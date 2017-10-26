@@ -100,7 +100,8 @@ Let's create the EmailList view skeleton and keep it super simple for now
          var that = this;
          var list;
 	
-         this.constructor = function(){		
+         this.constructor = function(){	
+              this.observe(false);	
          };	
 
          this.destroy = function(){	
