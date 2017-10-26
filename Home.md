@@ -167,7 +167,7 @@ We've got now everything to display our list so let's put it together in the vie
      };
      OGX.Views.EmailList = {scopes:['public']};
 
-Now that we have our list of emails displayed, we want to listen to the user interactions and display the actual email entirely. To follow the best practices, we are going to use the _this.ux_ method embedded in the framework, to turn on and off our listening of the user interaction on the list.
+Now that we have our scrolling list of emails displayed, we want to listen to the user interactions and display the actual email entirely. To follow the best practices, we are going to use the _this.ux_ method embedded in the framework, to turn on and off our listening of the user interaction on the list.
 
 One of the few reserved variables of the view Object is the _this.el_ public variable which holds the _jQueryfied_ element representing the view. The main use is to provide a shortcut to listening and manipulating the DOM. In the following piece of code, _that_, another reserved variable holds the root of the scope of the view is used instead of _this_. It's an old trick to be able to never get lost in _callback hell_ as the scope of _this_ can be overwritten along a process/function.
 
@@ -181,6 +181,49 @@ One of the few reserved variables of the view Object is the _this.el_ public var
           }
      };
 
-We also used some statics from OGX.DynamicList as references to the events the list can broadcast. In our piece of code, we implemented listening to a selection event of the list, or in others words, be alerted when the user taps/selects an item of the list
+We also used some statics from OGX.DynamicList as references to the events the list can broadcast. In our piece of code, we implemented listening to a selection event of the list, or in others words, be alerted when the user taps/selects an item of the list.
+
+### Windows
+Now it would be fun to display the content of the selected email without losing our list, so we are going to use a window.
+Windows can have any relative sizes, be animated from the top, left, right or bottom, have a top bar with a title and icons and can holds views just like a stage does.
+
+So let's go ahead and create a window to hold the content of our email when an item is selected.
+
+     //optional - check if the window already exists and remove it - in our case _WINDOW_NAME_ would be _emailWindow_
+     if(app.windowExists('WINDOW_NAME')){
+          app.removeWindow('WINDOW_NAME');
+     }
+     
+     //create new window passing a name and a config object
+     //we want the content of our view to scroll so we pass _scroll:true_
+     let win = app.addWindow('emailWindow', {scroll:true});	
+     
+Just like a stage, a window without a view (padoomtish!) is kind of useless so we need to create a view for the email itself. Before we can pass a view to the window, we need to go create one, using a again the same minimal skeleton.
+
+      OGX.Views.prototype.Email = function(){
+         'use strict';
+         var that = this;
+         var config;
+	
+         this.constructor = function(__config){	
+              config = __config;	
+         };	
+
+         this.destroy = function(){	
+         };	
+     };
+     OGX.Views.Email = {scopes:['public']};
+
+Because this view is going to be reused for every email, we need to pass it the actual email data. We use the constructor to pass a _config_ object which will represent that data. We also didn't turn off the render events of this view because we are going to need it.
+
+Now to render the content of the email we also need some HTML where the data is going to be rendered and we have more than once choices available to do that. We can either pass the HTML to be used by the view when the add the view to a stage (like we did with _EmailList_), or we can render the HTML from within the view. We are going to be the later.
+
+Let's craft a very basic template.
+
+     var html = '<span class="name"></span>';
+     html += '<span class="email"></span>';
+     html += '<span class="date"></span>';
+     html += '<span class="title"></span>';
+     html += '<span class="email_body"></span>';
 
 
