@@ -77,4 +77,6 @@ Very basic quick start to be enhanced as I have time. This tutorial will help yo
           $(document).ready(function(){
                app = new OGX.MobileCore({scopes:['public']});   
                app.addStage('stage1', 'Stage', {scopes:['public'], html:'<div id="stage1"></div>'});
+           });
+      }
                
