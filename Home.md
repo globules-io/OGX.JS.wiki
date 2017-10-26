@@ -12,6 +12,8 @@ OGX.JS is also scope based, scope as in Oauth scope, meaning (most) its componen
   
 OGX.JS is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires jQuery while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript.
 
+OGX.JS is heavily developed at the time I'm creating this article so I don't have time for pull requests. It might change in the future but for now we have to stick to this because of our production flow.
+
 ### Stage Skeleton
 For many reasons I'm not going to explain here, every stage needs to respect a format/skeleton to function properly with the core.
 
