@@ -175,11 +175,12 @@ One of the few reserved variables of the view Object is the _this.el_ public var
 
      this.ux = function(__bool){
           if(__bool){
-              that.el.on(OGX.DynamicList.SELECT, function(__event, __data){
+              //listen to the list for a SELECT event
+              list.el.on(OGX.DynamicList.SELECT, function(__event, __data){
                    //__data here is the instance of the email object as it is in the JSON response
               });
           }else{
-              that.el.off(OGX.DynamicList.SELECT);
+              list.el.off(OGX.DynamicList.SELECT);
           }
      };
 
@@ -265,24 +266,27 @@ Now we can finally use that _Email_ view inside our window, passing a name for t
               this.observe(false);
               let template = '<span class="email_date">$date</span><span class="email_from">$from.first_name $from.last_name ($from.email)</span><span class="email_title">$title</span><span class="email_preview">$preview</span>';
               list = new OGX.MobileList({container:'#email_list', template:template});	
-               //Here you do your call to your API to get the email list
-               //Something along (up to you to handle this)
+               //pseudo call
                MyApiInstance.getEmails(onEmailList);
          };	
 
          this.ux = function(__bool){
              if(__bool){
-                   that.el.on(OGX.DynamicList.SELECT, function(__event, __data){
+                   list.el.on(OGX.DynamicList.SELECT, function(__event, __data){
                        //__data here is the instance of the email object as it is in the JSON response
+                       if(app.windowExists('WINDOW_NAME')){
+                            app.removeWindow('WINDOW_NAME');
+                       }
+                       app.addToWindow('email', 'Email', {data:__data});
                    });
             }else{
-               that.el.off(OGX.DynamicList.SELECT);
+               list.el.off(OGX.DynamicList.SELECT);
             }
          };
 
-         this.destroy = function(){
-              //don't forget to destroy the list	
-              list.destroy();
+         this.destroy = function(){  
+              that.ux(false);            	
+              list.destroy();              
          };	
  
          //callback from your API
@@ -298,7 +302,7 @@ Now we can finally use that _Email_ view inside our window, passing a name for t
 
       
 
-     app.addToWindow('gate', 'Gate', {html:'<div id="gate"><div id="gate_video"><video id="gate_stream" autoplay="true"></video></div><div id="gate_info"></div></div>'});	
+     	
 
 
 
