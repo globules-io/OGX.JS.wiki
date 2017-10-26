@@ -96,14 +96,14 @@ Now a stage without at least one view is useless, so we created a DIV '#email_li
 Let's create the skeleton and keep it super simple for now
 
      OGX.Views.prototype.EmailList = function(){
-	'use strict';
-	var that = this;
-	var list;
+         'use strict';
+         var that = this;
+         var list;
 	
-	this.constructor = function(){		
-	};	
+         this.constructor = function(){		
+         };	
 
-	this.destroy = function(){	
-	};	
+         this.destroy = function(){	
+         };	
      };
      OGX.Views.EmailList = {scopes:['public']};
