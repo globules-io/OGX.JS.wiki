@@ -18,6 +18,10 @@ For many reasons I'm not going to explain here, every stage needs to respect a f
      OGX.prototype.Stage = function(){
          'use strict';
          var that = this;
+         this.constructor = function(){	
+         };
+     };
+
 
 
 
