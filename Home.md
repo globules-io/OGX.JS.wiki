@@ -155,7 +155,8 @@ We've got now everything to display our list so let's put it together in the vie
                MyApiInstance.getEmails(onEmailList);
          };	
 
-         this.destroy = function(){	
+         this.destroy = function(){
+              //don't forget to destroy the list	
               list.destroy();
          };	
  
