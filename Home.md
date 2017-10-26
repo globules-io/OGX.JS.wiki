@@ -12,7 +12,16 @@ OGX.JS is also scope based, scope as in Oauth scope, meaning (most) its componen
   
 OGX.JS is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews).
 
-### View Squeleton
+### Stage Skeleton
+For many reasons I'm not going to explain here, every stage needs to respect a format/skeleton to function properly with the core.
+
+     OGX.prototype.Stage = function(){
+         'use strict';
+         var that = this;
+
+
+
+### View Skeleton
 For many reasons I'm not going to explain here, every view needs to respect a format/skeleton to function properly with the core.
 
     OGX.Views.prototype.NAME_OF_YOUR_VIEW = function(){
