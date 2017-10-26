@@ -174,7 +174,7 @@ One of the few reserved variables of the view Object is the _this.el_ public var
      this.ux = function(__bool){
           if(__bool){
               that.el.on(OGX.DynamicList.SELECT, function(__event, __data){
-                       //__data here is the instance of the email object as it is in the JSON response
+                   //__data here is the instance of the email object as it is in the JSON response
               });
           }else{
               that.el.off(OGX.DynamicList.SELECT);
