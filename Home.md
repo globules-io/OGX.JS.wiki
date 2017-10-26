@@ -92,3 +92,18 @@ Here we wait for the device to fire its ready event and then initiate jQuery's d
 Of course, prior to doing this, we would have created a stage from the stage skeleton and name it Stage1 (OGX.prototype.Stage1). At this point, our stage doesn't need anything so we'll come back to it later. The HTML is rendered as soon as the stage is created. Each stage becomes a super object with inherited properties and methods, so it's best to check out the documentation before adding public methods to a stage (rarely needed).    
    
 Now a stage without at least one view is useless, so we created a DIV '#email_list' where we will display a list of emails. Which brings us to our next step, the view that will hold and control the list. For the list itself, we are going to use the **OGX.MobileList** component, which is a combination of the **OGX.MobileScrollContainer** and **OGX.DynamicList**.     
+
+Let's create the skeleton and keep it super simple for now
+
+     OGX.Views.prototype.EmailList = function(){
+	'use strict';
+	var that = this;
+	var list;
+	
+	this.constructor = function(){		
+	};	
+
+	this.destroy = function(){	
+	};	
+     };
+     OGX.Views.EmailList = {scopes:['public']};
