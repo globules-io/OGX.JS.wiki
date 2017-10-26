@@ -1,0 +1,62 @@
+#Welcome to the OGX.JS wiki!
+
+##Quick start up guide (for now)
+
+###Overvall Concept
+OGX.JS (or OrganicJS) is mainly a mobile framework for Cordova/Webview to rapidly create apps. I say mainly because a lot of its components can be used for the web too, but for now let's stick to mobile.
+OGX.JS is stage based. An app can have one than one stage. Each stage holds "views" and windows which also holds "views".
+The concept of view in OGX.JS is basically a zone in the display (an html element, mainly but non restricted to DIV) that is going to have its own behavior (OOP). As everything is event based, you can use the stage as a main controller to orchestrate the bevahior of every view.
+OGX.JS is also scope based, scope as in Oath scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them.
+OGX.JS is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews).
+
+###View Squeleton
+For many reasons I'm not going to explain here, every view needs to respect a format/skeleton to function properly with the core.
+
+     OGX.Views.prototype.NAME_OF_YOUR_VIEW = function(){
+	   'use strict';
+	    var that = this;	
+	
+	    this.constructor = function(){
+                //optional - stop watching this view rendering
+		this.observe(false);		
+	    };
+
+	    //mandatory - focus the view
+	    this.focus = function(){
+		
+	    };
+
+	    //mandatory - blur the view
+	    this.blur = function(){
+		
+	    };
+
+	    //mandatory - turn on off listners
+	    this.ux = function(__bool){
+		if(__bool){
+			
+		}else{
+			
+		}
+	     };	
+            
+             //mandatory
+	     this.destroy = function(){
+		this.ux(false);		
+	     };	
+        };	
+        //mandatory - scope for your view
+        OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
+
+###Basic Application
+Very basic quick start to be enhanced as I have time. This tutorial will help you create a clone of the Google/Android email client.
+
+
+     let app;
+     document.addEventListener('deviceready', onDeviceReady, false);
+  
+     function onDeviceReady(){
+          $(document).ready(function(){
+               app = new OGX.MobileCore({scopes:['public']});   
+               app.addStage('stage1', 'Stage', {scopes:['public'], html:'<div id="stage1"></div>'});
+               
