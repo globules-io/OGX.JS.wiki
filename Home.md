@@ -109,14 +109,14 @@ Let's create the EmailList view skeleton and keep it super simple for now
      };
      OGX.Views.EmailList = {scopes:['public']};
 
-The only thing added to the minimal skeleton here is _var list;_ which is going to hold our OGX.MobileList.
+The only thing added to the minimal skeleton here is _var list;_ which is going to hold our OGX.MobileList. We kept _this.observe(false);_ because for now, we don't care about listening to some rendering events (when HTML elements are added to the view).
 
 ### MobileList Component
 The MobileList component is a powerful object to create, manipulate and display a list of objects integrated into an automatic scroll pane that both works on Android and iOS webviews.
 We are going to use this component to display a list of emails coming from an API. Consider the following JSON response:
 
      {
-	result:'success', 
+	success:true, 
 	emails:[
 		{
 			from:{
@@ -138,5 +138,33 @@ We are going to use this component to display a list of emails coming from an AP
 Now in order to display this array of objects, our list needs a template. Let's go ahead and create a basic template that can display partially the content of the email.
 
      let template = '<span class="email_date">$date</span><span class="email_from">$from.first_name $from.last_name ($from.email)</span><span class="email_title">$title</span><span class="email_preview">$preview</span>';
+
+We've got now everything to display our list so let's put it together in the view.
+
+     OGX.Views.prototype.EmailList = function(){
+         'use strict';
+         var that = this;
+         var list;
+	
+         this.constructor = function(){	
+              this.observe(false);
+              let template = '<span class="email_date">$date</span><span class="email_from">$from.first_name $from.last_name ($from.email)</span><span class="email_title">$title</span><span class="email_preview">$preview</span>';
+              list = new OGX.MobileList({container:'#email_list', template:template});	
+               //Here you do your call to your API to get the email list
+               //Something along (up to you to handle this)
+               MyApiInstance.getEmails(onEmailList);
+         };	
+
+         this.destroy = function(){	
+         };	
+ 
+         //callback from your API
+         function onEmailList(__result){
+               if(__result.success){
+                     list.getList().setList(__result.emails);
+               }
+         }
+     };
+     OGX.Views.EmailList = {scopes:['public']};
 
 
