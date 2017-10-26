@@ -73,7 +73,7 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
       //mandatory - scope for your view
       OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
 
-### Basic Application
+### Core Application
 Very basic quick start to be enhanced as I have time. This tutorial will help you create a clone of the Google/Android email client.
 
 Here we wait for the device to fire its ready event and then initiate jQuery's document ready, to finally initiate the app(it is good practice so hide the splashscreen in the stage's constructor). Once the app is created,  we add a stage object Stage1 (YOUR_STAGE_NAME) as 'stage1' (stage short name) with 'public' scope and a simple html display.
@@ -93,7 +93,7 @@ Of course, prior to doing this, we would have created a stage from the stage ske
    
 Now a stage without at least one view is useless, so we created a DIV '#email_list' where we will display a list of emails. Which brings us to our next step, the view that will hold and control the list. For the list itself, we are going to use the **OGX.MobileList** component, which is a combination of the **OGX.MobileScrollContainer** and **OGX.DynamicList**.     
 
-Let's create the skeleton and keep it super simple for now
+Let's create the EmailList view skeleton and keep it super simple for now
 
      OGX.Views.prototype.EmailList = function(){
          'use strict';
@@ -107,3 +107,33 @@ Let's create the skeleton and keep it super simple for now
          };	
      };
      OGX.Views.EmailList = {scopes:['public']};
+
+The only thing added to the minimal skeleton here is _var list;_ which is going to hold our OGX.MobileList.
+
+### MobileList Component
+The MobileList component is a powerful object to create, manipulate and display a list of objects integrated into an automatic scroll pane that both works on Android and iOS webviews.
+We are going to use this component to display a list of emails coming from an API. Consider the following JSON response:
+
+`{
+	result:'success', 
+	emails:[
+		{
+			from:{
+				first_name:'John',
+				last_name:'Cena',
+				email:'johnny6969@yahoo.com'
+			},
+			date:'2017-01-01 08:00:00',
+			title:'You gotta check this out',
+			preview:'Hey John, you gotta check this video man...',
+		 	body:'Hey John, you gotta check this video man it\'s off the hook!! Let me know when you got this I know you\'re going to lose your mind when you see it',
+			read:false
+		},
+		{...},
+		{...}
+	]
+}`
+
+
+
+
