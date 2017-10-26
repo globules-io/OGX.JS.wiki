@@ -15,7 +15,7 @@ OGX.JS is oriented ease of use and maximum compatibility so might not support al
 ### Stage Skeleton
 For many reasons I'm not going to explain here, every stage needs to respect a format/skeleton to function properly with the core.
 
-     OGX.prototype.Stage = function(){
+     OGX.prototype.NAME_OF_YOUR_STAGE = function(){
          'use strict';
          var that = this;
          this.constructor = function(){	
@@ -75,7 +75,9 @@ Very basic quick start to be enhanced as I have time. This tutorial will help yo
   
      function onDeviceReady(){
           $(document).ready(function(){
+               //create app
                app = new OGX.MobileCore({scopes:['public']});   
+               //add stage object Stage as 'stage1' with 'public' scope and a simple display
                app.addStage('stage1', 'Stage', {scopes:['public'], html:'<div id="stage1"></div>'});
            });
       }
