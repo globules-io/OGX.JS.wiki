@@ -206,6 +206,7 @@ Just like a stage, a window without a view (padoomtish!) is kind of useless so w
          var config;
 	
          this.constructor = function(__config){	
+              this.observe(false);
               config = __config;	
          };	
 
@@ -214,7 +215,7 @@ Just like a stage, a window without a view (padoomtish!) is kind of useless so w
      };
      OGX.Views.Email = {scopes:['public']};
 
-Because this view is going to be reused for every email, we need to pass it the actual email data. We use the constructor to pass a _config_ object which will represent that data. We also didn't turn off the render events of this view because we are going to need it.
+Because this view is going to be reused for every email, we need to pass it the actual email data. We use the constructor to pass a _config_ object which will represent that data.
 
 Now to render the content of the email we also need some HTML where the data is going to be rendered and we have more than once choices available to do that. We can either pass the HTML to be used by the view when we add the view to a stage (like we did with _EmailList_), or we can render the HTML from within the view. We are going to be the later.
 
