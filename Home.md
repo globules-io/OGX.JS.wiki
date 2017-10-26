@@ -9,7 +9,7 @@ The concept of view in OGX.JS is basically a zone in the display (an html elemen
 OGX.JS is also scope based, scope as in Oath scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them.
 OGX.JS is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews).
 
-###View Squeleton
+### View Squeleton
 For many reasons I'm not going to explain here, every view needs to respect a format/skeleton to function properly with the core.
 
      OGX.Views.prototype.NAME_OF_YOUR_VIEW = function(){
@@ -48,7 +48,7 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
         //mandatory - scope for your view
         OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
 
-###Basic Application
+### Basic Application
 Very basic quick start to be enhanced as I have time. This tutorial will help you create a clone of the Google/Android email client.
 
 
