@@ -75,6 +75,7 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
 ### Basic Application
 Very basic quick start to be enhanced as I have time. This tutorial will help you create a clone of the Google/Android email client.
 
+Here we wait for the device to fire its ready event and then initiate jQuery's document ready, to finally initiate the app(it is good practice so hide the splashscreen in the stage's constructor). Once the app is created,  we add a stage object Stage1 (YOUR_STAGE_NAME) as 'stage1' (stage short name) with 'public' scope and a simple html display.
 
      let app;
      document.addEventListener('deviceready', onDeviceReady, false);
@@ -82,9 +83,9 @@ Very basic quick start to be enhanced as I have time. This tutorial will help yo
      function onDeviceReady(){
           $(document).ready(function(){
                //create app
-               app = new OGX.MobileCore({scopes:['public']});   
-               //add stage object Stage as 'stage1' with 'public' scope and a simple display
-               app.addStage('stage1', 'Stage', {scopes:['public'], html:'<div id="stage1"></div>'});
+               app = new OGX.MobileCore({scopes:['public']});                
+               app.addStage('stage1', 'Stage1', {scopes:['public'], html:'<div id="stage1"></div>'});
            });
       }
-               
+
+Of course, prior to doing this, we would have created a stage from the stage skeleton and name it Stage1 (OGX.prototype.Stage1).               
