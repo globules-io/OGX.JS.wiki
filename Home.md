@@ -40,10 +40,10 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
 		}
 	     };	
             
-             //mandatory
-	     this.destroy = function(){
+            //mandatory
+	    this.destroy = function(){
 		this.ux(false);		
-	     };	
+	    };	
       };	
 
       //mandatory - scope for your view
