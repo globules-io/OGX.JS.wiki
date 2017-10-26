@@ -156,6 +156,7 @@ We've got now everything to display our list so let's put it together in the vie
          };	
 
          this.destroy = function(){	
+              list.destroy();
          };	
  
          //callback from your API
