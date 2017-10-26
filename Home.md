@@ -253,6 +253,53 @@ It's time to render the content now, so let's put it all together in our view.
      };
      OGX.Views.Email = {scopes:['public']};
 
+Now we can finally use that _Email_ view inside our window, passing a name for the view, the View Object/Class it's going to use from our _SELECT_ event from the _EmailList_ view. _EmailList_ now becomes
+
+
+    OGX.Views.prototype.EmailList = function(){
+         'use strict';
+         var that = this;
+         var list;
+	
+         this.constructor = function(){	
+              this.observe(false);
+              let template = '<span class="email_date">$date</span><span class="email_from">$from.first_name $from.last_name ($from.email)</span><span class="email_title">$title</span><span class="email_preview">$preview</span>';
+              list = new OGX.MobileList({container:'#email_list', template:template});	
+               //Here you do your call to your API to get the email list
+               //Something along (up to you to handle this)
+               MyApiInstance.getEmails(onEmailList);
+         };	
+
+         this.ux = function(__bool){
+             if(__bool){
+                   that.el.on(OGX.DynamicList.SELECT, function(__event, __data){
+                       //__data here is the instance of the email object as it is in the JSON response
+                   });
+            }else{
+               that.el.off(OGX.DynamicList.SELECT);
+            }
+         };
+
+         this.destroy = function(){
+              //don't forget to destroy the list	
+              list.destroy();
+         };	
+ 
+         //callback from your API
+         function onEmailList(__result){
+               if(__result.success){
+                     list.getList().setList(__result.emails);
+               }
+         }
+     };
+     OGX.Views.EmailList = {scopes:['public']};
+
+
+
+      
+
+     app.addToWindow('gate', 'Gate', {html:'<div id="gate"><div id="gate_video"><video id="gate_stream" autoplay="true"></video></div><div id="gate_info"></div></div>'});	
+
 
 
 
