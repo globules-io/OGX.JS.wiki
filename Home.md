@@ -12,7 +12,7 @@ OGX.JS is oriented ease of use and maximum compatibility so might not support al
 ### View Squeleton
 For many reasons I'm not going to explain here, every view needs to respect a format/skeleton to function properly with the core.
 
-     OGX.Views.prototype.NAME_OF_YOUR_VIEW = function(){
+    OGX.Views.prototype.NAME_OF_YOUR_VIEW = function(){
 	   'use strict';
 	    var that = this;	
 	
@@ -44,9 +44,10 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
 	     this.destroy = function(){
 		this.ux(false);		
 	     };	
-        };	
-        //mandatory - scope for your view
-        OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
+      };	
+
+      //mandatory - scope for your view
+      OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
 
 ### Basic Application
 Very basic quick start to be enhanced as I have time. This tutorial will help you create a clone of the Google/Android email client.
