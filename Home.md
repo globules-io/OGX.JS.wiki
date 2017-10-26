@@ -53,7 +53,7 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
             //a good practice is to call that.ux(false); here to turn off listeners on blur
 	    };
 
-	    //mandatory - turn on off listners
+	    //optional - turn on off listeners
 	    this.ux = function(__bool){
 		if(__bool){
 		  //code here is fired by the core - this is where to turn on listeners	
@@ -64,7 +64,8 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
             
         //mandatory
 	    this.destroy = function(){
-                //code here is fired by the core - destroy everything
+                //code here is fired by the core - destroy everything 
+                //if your view uses listeners, it's good practice to turn them off at destroy
 		this.ux(false);		
 	    };	
       };	
