@@ -35,30 +35,34 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
         //mandatory
 	    this.constructor = function(){
             //optional - stop watching this view rendering
-	        this.observe(false);		
+	        this.observe(false);	
+                //code is fired once the instance is ready	
 	    };
 
 	    //mandatory - focus the view
 	    this.focus = function(){
-		
+		//code here is fired when the view is visible (ie. not child of a hidden stage or hidden window)
+                //a good practice is to call that.ux(true); here to turn on listeners on focus
 	    };
 
 	    //mandatory - blur the view
 	    this.blur = function(){
-		
+		//code here is fired when the view becomes invisible (ie. part of a hidding stage or window)
+                //a good practice is to call that.ux(false); here to turn off listeners on blur
 	    };
 
 	    //mandatory - turn on off listners
 	    this.ux = function(__bool){
 		if(__bool){
-			
+		  //code here is fired by the core - this is where to turn on listeners	
 		}else{
-			
+		  //code here is fired by the core - this is where to turn off listeners	
 		}
 	     };	
             
         //mandatory
 	    this.destroy = function(){
+                //code here is fired by the core - destroy everything
 		this.ux(false);		
 	    };	
       };	
