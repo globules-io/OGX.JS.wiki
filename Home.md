@@ -19,9 +19,10 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
 	   'use strict';
 	    var that = this;	
 	
+            //mandatory
 	    this.constructor = function(){
                 //optional - stop watching this view rendering
-		this.observe(false);		
+	        this.observe(false);		
 	    };
 
 	    //mandatory - focus the view
