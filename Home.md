@@ -167,4 +167,20 @@ We've got now everything to display our list so let's put it together in the vie
      };
      OGX.Views.EmailList = {scopes:['public']};
 
+Now that we have our list of emails displayed, we want to listen to the user interactions and display the actual email entirely. To follow the best practices, we are going to use the _this.ux_ method embedded in the framework, to turn on and off our listening of the user interaction on the list.
+
+One of the few reserved variables of the view Object is the _this.el_ public variable which holds the _jQueryfied_ element representing the view. The main use is to provide a shortcut to listening and manipulating. In the following piece of code, _that_, another reserved variable holds the root of the scope of the view is used instead of _this_. It's an old trick to be able to never get lost in _callback hell_ as the scope of _this_ can be overwritten along a process/function.
+
+     this.ux = function(__bool){
+          if(__bool){
+              that.el.on(OGX.DynamicList.SELECT, function(__event, __data){
+                       //__data here is the instance of the email object as it is in the JSON response
+              });
+          }else{
+              that.el.off(OGX.DynamicList.SELECT);
+          }
+     };
+
+We also used some statics from OGX.DynamicList as references to the events the list can broadcast. In our piece of code, we implemented listening to a selection event of the list, or in others words, be alerted when the user taps/selects an item of the list
+
 
