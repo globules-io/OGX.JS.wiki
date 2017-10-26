@@ -21,7 +21,7 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
 	
         //mandatory
 	    this.constructor = function(){
-                //optional - stop watching this view rendering
+            //optional - stop watching this view rendering
 	        this.observe(false);		
 	    };
 
