@@ -10,7 +10,7 @@ The concept of view in OGX.JS is basically a zone in the display (an html elemen
   
 OGX.JS is also scope based, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them.
   
-OGX.JS is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews).
+OGX.JS is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires jQuery while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript.
 
 ### Stage Skeleton
 For many reasons I'm not going to explain here, every stage needs to respect a format/skeleton to function properly with the core.
