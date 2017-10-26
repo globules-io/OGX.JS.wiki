@@ -44,7 +44,7 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
 		}
 	     };	
             
-            //mandatory
+        //mandatory
 	    this.destroy = function(){
 		this.ux(false);		
 	    };	
