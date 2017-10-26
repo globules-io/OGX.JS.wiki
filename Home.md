@@ -114,7 +114,7 @@ The only thing added to the minimal skeleton here is _var list;_ which is going 
 The MobileList component is a powerful object to create, manipulate and display a list of objects integrated into an automatic scroll pane that both works on Android and iOS webviews.
 We are going to use this component to display a list of emails coming from an API. Consider the following JSON response:
 
-`{
+     {
 	result:'success', 
 	emails:[
 		{
@@ -132,7 +132,7 @@ We are going to use this component to display a list of emails coming from an AP
 		{...},
 		{...}
 	]
-}`
+     }
 
 
 
