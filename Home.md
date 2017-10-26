@@ -84,8 +84,9 @@ Here we wait for the device to fire its ready event and then initiate jQuery's d
           $(document).ready(function(){
                //create app
                app = new OGX.MobileCore({scopes:['public']});                
-               app.addStage('stage1', 'Stage1', {scopes:['public'], html:'<div id="stage1"></div>'});
+               app.addStage('stage1', 'Stage1', {scopes:['public'], html:'<div id="email_list"></div>'});
            });
       }
 
-Of course, prior to doing this, we would have created a stage from the stage skeleton and name it Stage1 (OGX.prototype.Stage1).               
+Of course, prior to doing this, we would have created a stage from the stage skeleton and name it Stage1 (OGX.prototype.Stage1). At this point, our stage doesn't need anything so we'll come back to it later.
+Now a stage without at least one view is useless, so we created a DIV '#email_list' where we will display a list of emails. The HTML is rendered as soon as the stage is created. Each stage becomes a super object with inherited properties and methods, so it's best to check out the documentation before adding public methods to a stage (rarely needed).             
