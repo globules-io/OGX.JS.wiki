@@ -206,6 +206,8 @@ Windows can have any relative sizes, be animated from the top, left, right or bo
 
 So let's go ahead and create a window to hold the content of our email when an item is selected.
 
+to do : window icons tutorial
+
      //optional - check if the window already exists and remove it - in our case _WINDOW_NAME_ would be _emailWindow_
      if(app.windowExists('WINDOW_NAME')){
           app.removeWindow('WINDOW_NAME');
@@ -375,6 +377,18 @@ But this is not going to work yet, we need to create our composer view. So again
          };	
      };
      OGX.Views.EmailComposer = {scopes:['public']};
+
+So before we go further, we need to understand what we need to do in this view. We want to reply to an email so we have to display the sender, the email and an input field for the user to type in his reply. So we will be getting the email data from the interaction on the list, display it in a window then from this window (icon), send the data to the composer, swap stages and display the composer view.
+
+So the first part is quite simple. To pass the data from the window to the composer view, we can use the core methods _getView_ to retrieve the view then call the setEmail method such as
+
+     app.useStage('stage2');
+     let view = app.getView('#email_composer');
+     view.setEmail(email);
+     app.useStage('stage1');
+
+
+
 
 
 
