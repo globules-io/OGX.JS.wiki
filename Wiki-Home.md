@@ -151,7 +151,7 @@ _$(@age>30?@css="grey":@css="blue")_ means if the _age_ property of the object i
 
 In the following example, we create a new property _dage_ that takes and displays the value of the property _age_ if the property _age_hidden_ is not set to true.
 
-     let template = '<span class="age">$(@age_hidden===true?@dage="":@dage=", "+@dage)$dage</span>';
+     let template = '<span class="name">$name</span><span class="age">$(@age_hidden===true?@dage="":@dage=", "+@age)$dage</span>';
 
 Ok now let's get back to our app. We've got now everything to display our list so let's put it together in the view.
 
