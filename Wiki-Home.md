@@ -206,8 +206,6 @@ Windows can have any relative sizes, be animated from the top, left, right or bo
 
 So let's go ahead and create a window to hold the content of our email when an item is selected.
 
-to do : window icons tutorial
-
      //optional - check if the window already exists and remove it - in our case _WINDOW_NAME_ would be _emailWindow_
      if(app.windowExists('WINDOW_NAME')){
           app.removeWindow('WINDOW_NAME');
@@ -215,7 +213,8 @@ to do : window icons tutorial
      
      //create new window passing a name and a config object
      //we want the content of our view to scroll so we pass _scroll:true_
-     let win = app.addWindow('WINDOW_NAME', {scroll:true});	
+     //we also want "reply" icon in our window
+     let win = app.addWindow('WINDOW_NAME', {scroll:true, icons:['img/reply.svg']});	
      
 Just like a stage, a window without a view (padoomtish!) is kind of useless so we need to create a view for the email itself. Before we can pass a view to the window, we need to go create one, using a again the same minimal skeleton.
 
@@ -293,6 +292,7 @@ Now we can finally use that _Email_ view inside our window, passing a name for t
                        if(app.windowExists('emailWindow')){
                             app.removeWindow('emailWindow');
                        }
+                       app.addWindow('emailWindow', {scroll:true, icons:['img/reply.svg']}; 
                        app.addToWindow('email', 'Email', {email:__data});
                        app.showWindow('email', OGX.MobileWindow.ANIM_LEFT);
                    });
