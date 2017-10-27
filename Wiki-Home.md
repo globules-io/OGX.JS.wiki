@@ -414,7 +414,7 @@ OK so again, same principle, we embedded the template inside the view, and then 
 
      app.showStage('stage2', OGX.MobileStage.ANIM_SWAP);
 
-Now there is no need to use the _useStage_ method because the active stage always becomes the latest one to be shown.
+Now there is no need to use the _useStage_ method because the stage becomes automatically active when it is shown.
 
 
 
