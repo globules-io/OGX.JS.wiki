@@ -140,6 +140,15 @@ Now in order to display this array of objects, our list needs a template. Let's 
 
      let template = '<span class="email_date">$date</span><span class="email_from">$from.first_name $from.last_name ($from.email)</span><span class="email_title">$title</span><span class="email_preview">$preview</span>';
 
+Quick note about templating that doesn't apply to this email app but worth mentioning, OGX.JS templating system supports operations such as
+     
+     let template = '<div class="user $(@age>30?@css="grey":@css="blue")$css"><span class="age">$age</span></div>';
+
+_$(@age>30?@css="grey":@css="blue")_ means if the _age_ property of the object is bigger than 30, set (or create) a property _css_ on my object. Then add the value of the property _css_ inside the class attribute. Which would give, if obj.age = 40, once the object is _templatized_:
+    
+     '<div class="user grey"><span class="age">40</span></div>';
+
+
 We've got now everything to display our list so let's put it together in the view.
 
      OGX.Views.prototype.EmailList = function(){
