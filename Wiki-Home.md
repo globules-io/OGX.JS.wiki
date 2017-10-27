@@ -236,7 +236,7 @@ Just like a stage, a window without a view (padoomtish!) is kind of useless so w
 
 Because this view is going to be reused for every email, we need to pass it the actual email data. We use the constructor to pass a _config_ object which will represent that data.
 
-Now to render the content of the email we also need some HTML where the data is going to be rendered and we have more than once choices available to do that. We can either pass the HTML to be used by the view when we add the view to a stage (like we did with _EmailList_), or we can render the HTML from within the view. We are going to go for the later.
+Now to render the content of the email we also need some HTML where the data is going to be rendered and we have more than one choices available to do that. We can either pass the HTML to be used by the view when we add the view to a stage (like we did with _EmailList_), or we can render the HTML from within the view. We are going to go for the later.
 
 Let's craft a very basic template that is going to resemble the one we did for the list. As a matter of facts, the templating engine of OGX.JS is held inside OGX.DynamicList and not inside the core.
 
