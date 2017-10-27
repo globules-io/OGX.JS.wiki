@@ -269,7 +269,7 @@ It's time to render the content now, so let's put it all together in our view.
      };
      OGX.Views.Email = {scopes:['public']};
 
-Now we can finally use that _Email_ view inside our window, passing a name for the view, the View Object/Class it's going to use from our _SELECT_ event from the _EmailList_ view. _EmailList_ now becomes
+Now we can finally use that _Email_ view inside our window, passing a name for the view, the View Object/Class it's going to use from our _SELECT_ event coming from the _EmailList_ view. _EmailList_ now becomes
 
 
     OGX.Views.prototype.EmailList = function(){
