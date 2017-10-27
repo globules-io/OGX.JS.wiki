@@ -216,7 +216,7 @@ So let's go ahead and create a window to hold the content of our email when an i
      //we also want "reply" icon in our window
      let win = app.addWindow('WINDOW_NAME', {scroll:true, icons:['img/reply.svg']});	
      
-Just like a stage, a window without a view (padoomtish!) is kind of useless so we need to create a view for the email itself. Before we can pass a view to the window, we need to go create one, using a again the same minimal skeleton.
+Just like a stage, a window without a view (padoomtish!) is kind of useless so we need to create a view for the email itself. Before we can pass a view to the window, we need to go create one, using again the same minimal skeleton.
 
       OGX.Views.prototype.Email = function(){
          'use strict';
