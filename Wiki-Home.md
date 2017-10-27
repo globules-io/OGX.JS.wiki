@@ -74,7 +74,7 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
 ### Core Application
 Very basic quick start to be enhanced as I have time. This tutorial will help you create a clone of the Google/Android email client. The result (video) of the app can be seen [here](https://youtu.be/nR2PlGNLZ6E)
 
-Here we wait for the device to fire its ready event and then initiate jQuery's document ready, to finally initiate the app(it is good practice so hide the splashscreen in the stage's constructor). Once the app is created,  we add a stage object Stage1 (YOUR_STAGE_NAME) as 'stage1' (stage short name) with 'public' scope and a simple html display.
+Here we wait for the device to fire its ready event and then initiate jQuery's document ready, to finally initiate the app (it is good practice to hide the splashscreen in the stage's constructor). Once the app is created,  we add a stage object Stage1 (YOUR_STAGE_NAME) as 'stage1' (stage short name) with 'public' scope and a simple html display.
 
      let app;
      document.addEventListener('deviceready', onDeviceReady, false);
