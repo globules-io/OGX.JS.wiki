@@ -403,16 +403,14 @@ Ok so now our _EmailComposer_ view on _stage2_ receives data. We want to display
              email = __email;
              let html = OGX.DynamicList.templateObject(__email, template);
              this.render(html);
-	 };
+	     };
 
          this.destroy = function(){	
          };	         
      };
      OGX.Views.EmailComposer = {scopes:['public']};
 
-
-
-Now that we have passed the email data to the composer view, let's show it (is stage).
+OK so again, same principle, we embedded the template inside the view, and then when the data is passed to the view, render the view using the _templatized_ object. Now that we have passed the email data to the composer view, let's show it (its stage).
 
      app.showStage('stage2', OGX.MobileStage.ANIM_SWAP);
 
