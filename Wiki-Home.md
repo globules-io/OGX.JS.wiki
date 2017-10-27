@@ -387,6 +387,31 @@ So the first part is quite simple. To pass the data from the window to the compo
      view.setEmail(email);
      app.useStage('stage1');
 
+Ok so now our _EmailComposer_ view on _stage2_ receives data. We want to display that data so let's change again our _EmailComposer_ class.
+
+   OGX.Views.prototype.EmailComposer = function(){
+         'use strict';
+         var that = this;
+         var template = '<textarea id="reply_body"></textarea><div>$body</div>';
+         var email;
+	
+         this.constructor = function(){	
+              this.observe(false);	
+         };
+
+         this.setEmail = function(__email){
+             email = __email;
+             let html = OGX.DynamicList.templateObject(__email, template);
+             this.render(html);
+	     };
+
+         this.destroy = function(){	
+         };	         
+     };
+     OGX.Views.EmailComposer = {scopes:['public']};
+
+
+
 Now that we have passed the email data to the composer view, let's show it (is stage).
 
      app.showStage('stage2', OGX.MobileStage.ANIM_SWAP);
