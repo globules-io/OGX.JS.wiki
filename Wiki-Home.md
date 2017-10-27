@@ -345,7 +345,7 @@ Also if you are doing a lot of view manipulation from one stage to the other, yo
 
 To interact with a _snoozed_ stage via core methods not expecting a stage parameter, use _useStage_ as follow:
 
-     app.useStage('stage2');
+     app.useStage('stage1');
      app.addToStage('#myDivOnStage1', MyClass, {html:'<p>hello from stage1</p>'});
      app.useStage('stage2');
      app.addToStage('#myDivOnStage2', MyClass, {html:'<p>hello from stage2</p>'});
