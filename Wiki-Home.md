@@ -202,7 +202,7 @@ We also used some statics from OGX.DynamicList as references to the events the l
 
 ### Windows
 Now it would be fun to display the content of the selected email without losing our list, so we are going to use a window.
-Windows can have any relative sizes, be animated from the top, left, right or bottom, have a top bar with a title and icons and can holds views just like a stage does.
+Windows can have any relative sizes, be animated from the top, left, right or bottom, have a top bar with a title and icons and can hold views just like a stage does.
 
 So let's go ahead and create a window to hold the content of our email when an item is selected.
 
