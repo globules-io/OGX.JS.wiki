@@ -326,13 +326,17 @@ Of course we are going to create a new stage name it Stage2 just like we did for
           $(document).ready(function(){
                //create app
                app = new OGX.MobileCore({scopes:['public']});     
-               app.addStage('stage1', 'Stage1', {scopes:['public'], html:'<div id="email_list"></div>'}, true);           
+               app.addStage('stage1', 'Stage1', {scopes:['public'], html:'<div id="email_list"></div>'}, true);   
+               app.addToStage('#email_list', 'EmailList', {});        
                app.addStage('stage2', 'Stage2', {scopes:['public'], html:'<div id="email_composer"></div>'}, false);
+               app.useStage('stage2');
+               app.addToStage('#email_composer', 'EmailComposer', {});  
+               app.useStage('stage1');   
            });
       }
 
 What happened here is that we added another stage to our app and added a parameter _true|false_ in _addStage_
-That parameter sets the stage to visible/usable.
+That parameter sets the stage to visible/usable. Since stage1 is still the usable stage, we have to specify useStage('stage2') before adding a view to it. Then since we are going to keep on working on stage1, we have to turn it back on to 'stage1'.
 
 Now some methods of the core, you will discover soon enough, require to be passed a stage and some others don't. The reason is simple. You can work on/with a view that is on another stage that is currently _snoozed_ (it is not attached anymore and all its views are blurred). For instance, you can use the method _app.getView(STAGE_NAME, VIEW_ELEMENT)_ to get the view object from another stage. But the method _app.getWindow(WINDOW_NAME)_ does not require a stage for the reason that windows aren't active anymore when a stage is _snoozed_.
 Also if you are doing a lot of view manipulation from one stage to the other, you can use the method _useStage_ which tells the core that all upcoming calls to methods that imply a stage without requiring it expressively as parameter, will be affecting the current stage in use/visible.
@@ -351,6 +355,26 @@ Finally, back to what we were doing, to swap from one stage to the other, do
 Also you can use (costly)
 
       app.showStage('stage2', OGX.MobileStage.ANIM_FLIP);
+
+But this is not going to work yet, we need to create our composer view. So again let's start with the same skeleton. I'm going to go ahead and add a _setEmail_ method to the skeleton to be able to pass it some data without having to destroy/recreate the view. We'll see later what we do with it.
+
+     OGX.Views.prototype.EmailComposer = function(){
+         'use strict';
+         var that = this;
+         var email;
+	
+         this.constructor = function(){	
+              this.observe(false);	
+         };
+
+         this.setEmail = function(__email){
+             email = __email;
+	 };
+
+         this.destroy = function(){	
+         };	
+     };
+     OGX.Views.EmailComposer = {scopes:['public']};
 
 
 
