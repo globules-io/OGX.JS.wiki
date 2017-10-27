@@ -338,7 +338,7 @@ Of course we are going to create a new stage name it Stage2 just like we did for
       }
 
 What happened here is that we added another stage to our app and added a parameter _true|false_ in _addStage_
-That parameter sets the stage to visible/usable. Since stage1 is still the usable stage, we have to specify useStage('stage2') before adding a view to it. Then since we are going to keep on working on stage1, we have to turn it back on to 'stage1'.
+That parameter sets the stage to visible/usable. Since stage1 is still the usable stage, we have to specify _useStage('stage2')_ before adding a view to it. Then since we are going to keep on working on stage1, we have to turn it back on to 'stage1'.
 
 Now some methods of the core, you will discover soon enough, require to be passed a stage and some others don't. The reason is simple. You can work on/with a view that is on another stage that is currently _snoozed_ (it is not attached anymore and all its views are blurred). For instance, you can use the method _app.getView(STAGE_NAME, VIEW_ELEMENT)_ to get the view object from another stage. But the method _app.getWindow(WINDOW_NAME)_ does not require a stage for the reason that windows aren't active anymore when a stage is _snoozed_.
 Also if you are doing a lot of view manipulation from one stage to the other, you can use the method _useStage_ which tells the core that all upcoming calls to methods that imply a stage without requiring it expressively as parameter, will be affecting the current stage in use/visible.
