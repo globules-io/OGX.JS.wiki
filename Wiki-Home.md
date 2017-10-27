@@ -372,7 +372,7 @@ But this is not going to work yet, we need to create our composer view. So again
 	 };
 
          this.destroy = function(){	
-         };	
+             };	
      };
      OGX.Views.EmailComposer = {scopes:['public']};
 
