@@ -25,8 +25,6 @@ For many reasons I'm not going to explain here, every stage needs to respect a f
      };
 
 
-
-
 ### View Skeleton
 For many reasons I'm not going to explain here, every view needs to respect a format/skeleton to function properly with the core.
 
@@ -74,7 +72,7 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
       OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
 
 ### Core Application
-Very basic quick start to be enhanced as I have time. This tutorial will help you create a clone of the Google/Android email client.
+Very basic quick start to be enhanced as I have time. This tutorial will help you create a clone of the Google/Android email client. The result (video) of the app can be seen [here](https://youtu.be/nR2PlGNLZ6E)
 
 Here we wait for the device to fire its ready event and then initiate jQuery's document ready, to finally initiate the app(it is good practice so hide the splashscreen in the stage's constructor). Once the app is created,  we add a stage object Stage1 (YOUR_STAGE_NAME) as 'stage1' (stage short name) with 'public' scope and a simple html display.
 
@@ -313,6 +311,9 @@ Now we can finally use that _Email_ view inside our window, passing a name for t
      OGX.Views.EmailList = {scopes:['public']};
 
 And finally to show the window, we just needed to add _app.showWindow('email', OGX.MobileWindow.ANIM_LEFT);_. Windows are always created and placed outside of their stage. A window must be shown first to be seen, either using an animation or not.
+
+### Multiple Stages
+Now that we have our list of emails, our window where we can read the actual email, it would be nice to be able to reply to that email without interrupting our flow, so we are going to use a 2nd stage that will hold our _composer _view.
 
 
 
