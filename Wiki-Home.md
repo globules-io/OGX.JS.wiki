@@ -212,7 +212,7 @@ So let's go ahead and create a window to hold the content of our email when an i
      
      //create new window passing a name and a config object
      //we want the content of our view to scroll so we pass _scroll:true_
-     let win = app.addWindow('emailWindow', {scroll:true});	
+     let win = app.addWindow('WINDOW_NAME', {scroll:true});	
      
 Just like a stage, a window without a view (padoomtish!) is kind of useless so we need to create a view for the email itself. Before we can pass a view to the window, we need to go create one, using a again the same minimal skeleton.
 
