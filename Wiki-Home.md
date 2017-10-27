@@ -135,6 +135,7 @@ We are going to use this component to display a list of emails coming from an AP
 	]
      }
 
+#### Templating
 Now in order to display this array of objects, our list needs a template. Let's go ahead and create a basic template that can display partially the content of the email.
 
      let template = '<span class="email_date">$date</span><span class="email_from">$from.first_name $from.last_name ($from.email)</span><span class="email_title">$title</span><span class="email_preview">$preview</span>';
