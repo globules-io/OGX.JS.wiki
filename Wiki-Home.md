@@ -387,6 +387,12 @@ So the first part is quite simple. To pass the data from the window to the compo
      view.setEmail(email);
      app.useStage('stage1');
 
+Now that we have passed the email data to the composer view, let's show it (is stage).
+
+     app.showStage('stage2', OGX.MobileStage.ANIM_SWAP);
+
+Now there is no need to use the _useStage_ method because the active stage always becomes the latest one to be shown.
+
 
 
 
