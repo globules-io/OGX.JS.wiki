@@ -389,7 +389,7 @@ So the first part is quite simple. To pass the data from the window to the compo
 
 Ok so now our _EmailComposer_ view on _stage2_ receives data. We want to display that data so let's change again our _EmailComposer_ class.
 
-   OGX.Views.prototype.EmailComposer = function(){
+    OGX.Views.prototype.EmailComposer = function(){
          'use strict';
          var that = this;
          var template = '<textarea id="reply_body"></textarea><div>$body</div>';
@@ -403,7 +403,7 @@ Ok so now our _EmailComposer_ view on _stage2_ receives data. We want to display
              email = __email;
              let html = OGX.DynamicList.templateObject(__email, template);
              this.render(html);
-	     };
+	 };
 
          this.destroy = function(){	
          };	         
