@@ -290,7 +290,7 @@ Now we can finally use that _Email_ view inside our window, passing a name for t
                        if(app.windowExists('emailWindow')){
                             app.removeWindow('emailWindow');
                        }
-                       app.addToWindow('email', 'Email', {data:__data});
+                       app.addToWindow('email', 'Email', {email:__data});
                        app.showWindow('email', OGX.MobileWindow.ANIM_LEFT);
                    });
             }else{
