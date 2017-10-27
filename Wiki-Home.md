@@ -185,7 +185,7 @@ Ok now let's get back to our app. We've got now everything to display our list s
 
 Now that we have our scrolling list of emails displayed, we want to listen to the user interactions and display the actual email entirely. To follow the best practices, we are going to use the _this.ux_ method embedded in the framework, to turn on and off our listening of the user interaction on the list.
 
-One of the few reserved variables of the view Object is the _this.el_ public variable which holds the _jQueryfied_ element representing the view. The main use is to provide a shortcut to listening and manipulating the DOM. In the following piece of code, _that_, another reserved variable holds the root of the scope of the view is used instead of _this_. It's an old trick to be able to never get lost in _callback hell_ as the scope of _this_ can be overwritten along a process/function.
+One of the few reserved variables of the view Object is the _this.el_ public variable which holds the _jQueryfied_ element representing the view. The main use is to provide a shortcut to listening and manipulating the DOM.
 
      this.ux = function(__bool){
           if(__bool){
@@ -300,7 +300,7 @@ Now we can finally use that _Email_ view inside our window, passing a name for t
          };
 
          this.destroy = function(){  
-              that.ux(false);            	
+              this.ux(false);            	
               list.destroy();              
          };	
  
