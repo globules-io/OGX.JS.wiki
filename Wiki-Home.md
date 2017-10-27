@@ -311,6 +311,7 @@ Now we can finally use that _Email_ view inside our window, passing a name for t
      OGX.Views.EmailList = {scopes:['public']};
 
 And finally to show the window, we just needed to add _app.showWindow('email', OGX.MobileWindow.ANIM_LEFT);_. Windows are always created and placed outside of their stage. A window must be shown first to be seen, either using an animation or not.
+  
 
 ### Multiple Stages
 Now that we have our list of emails, our window where we can read the actual email, it would be nice to be able to reply to that email without interrupting our flow, so we are going to use a 2nd stage that will hold our _composer_ view.
