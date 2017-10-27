@@ -153,7 +153,7 @@ In the following example, we create a new property _dage_ that takes and display
 
      let template = '<span class="name">$name</span><span class="age">$(@age_hidden===true?@dage="":@dage=", "+@age)$dage</span>';
 
-Ok now let's get back to our app. We've got now everything to display our list so let's put it together in the view.
+Ok now let's get back to our app. We've now got everything to display our list so let's put it together in the view.
 
      OGX.Views.prototype.EmailList = function(){
          'use strict';
