@@ -278,7 +278,7 @@ Now we can finally use that _Email_ view inside our window, passing a name for t
                             app.removeWindow('emailWindow');
                        }
                        app.addToWindow('email', 'Email', {data:__data});
-
+                       app.showWindow('email', OGX.MobileWindow.ANIM_LEFT);
                    });
             }else{
                list.el.off(OGX.DynamicList.SELECT);
