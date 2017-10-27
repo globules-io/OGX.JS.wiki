@@ -84,6 +84,7 @@ Here we wait for the device to fire its ready event and then initiate jQuery's d
                //create app
                app = new OGX.MobileCore({scopes:['public']});                
                app.addStage('stage1', 'Stage1', {scopes:['public'], html:'<div id="email_list"></div>'});
+               app.addToStage('#email_list', 'EmailList', {});
            });
       }
 
@@ -108,6 +109,8 @@ Let's create the EmailList view skeleton and keep it super simple for now
      OGX.Views.EmailList = {scopes:['public']};
 
 The only thing added to the minimal skeleton here is _var list;_ which is going to hold our OGX.MobileList. We kept _this.observe(false);_ because for now, we don't care about listening to some rendering events (when HTML elements are added to the view).
+
+
 
 ### MobileList Component
 The MobileList component is a powerful object to create, manipulate and display a list of objects integrated into an automatic scroll pane that both works on Android and iOS webviews.
@@ -323,13 +326,31 @@ Of course we are going to create a new stage name it Stage2 just like we did for
           $(document).ready(function(){
                //create app
                app = new OGX.MobileCore({scopes:['public']});     
-               app.addStage('stage1', 'Stage1', {scopes:['public'], html:'<div id="email_list"></div>'});           
-               app.addStage('stage2', 'Stage2', {scopes:['public'], html:'<div id="email_composer"></div>'});
+               app.addStage('stage1', 'Stage1', {scopes:['public'], html:'<div id="email_list"></div>'}, true);           
+               app.addStage('stage2', 'Stage2', {scopes:['public'], html:'<div id="email_composer"></div>'}, false);
            });
       }
 
-Now some methods of the core, you will discover soon enough, require to be passed a stage and some others don't. The reason is simple. You can work on/with a view that is on another stage that is currently _snoozed_ (it is not attached anymore and all its views are blurred). For instance, you can use the method _app.getView(STAGE_NAME, VIEW_ELEMENT)_ to get the view object from another stage. But the method app.getWindow(WINDOW_NAME) does not require a stage for the reason that windows aren't active anymore when a stage is _snoozed_.
+What happened here is that we added another stage to our app and added a parameter _true|false_ in _addStage_
+That parameter sets the stage to visible/usable.
 
+Now some methods of the core, you will discover soon enough, require to be passed a stage and some others don't. The reason is simple. You can work on/with a view that is on another stage that is currently _snoozed_ (it is not attached anymore and all its views are blurred). For instance, you can use the method _app.getView(STAGE_NAME, VIEW_ELEMENT)_ to get the view object from another stage. But the method app.getWindow(WINDOW_NAME) does not require a stage for the reason that windows aren't active anymore when a stage is _snoozed_.
+Also if you are doing a lot of view manipulation from one stage to the other, you can use the method _useStage_ which tells the core that all upcoming calls to methods that imply a stage without requiring it expressively as parameter, will be affecting the current stage in use/visible.
+
+To interact with a _snoozed_ stage via core methods not expecting a stage parameter, use _useStage_ as follow:
+
+     app.useStage('stage2');
+     app.addToStage('#myDivOnStage1', MyClass, {html:'<p>hello from stage1</p>'});
+     app.useStage('stage2');
+     app.addToStage('#myDivOnStage2', MyClass, {html:'<p>hello from stage2</p>'});
+
+Finally, back to what we were doing, to swap from one stage to the other, do
+
+     app.showStage('stage2', OGX.MobileStage.ANIM_SWAP);
+
+Also you can use (costly)
+
+      app.showStage('stage2', OGX.MobileStage.ANIM_FLIP);
 
 
 
