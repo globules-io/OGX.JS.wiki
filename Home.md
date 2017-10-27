@@ -274,10 +274,11 @@ Now we can finally use that _Email_ view inside our window, passing a name for t
              if(__bool){
                    list.el.on(OGX.DynamicList.SELECT, function(__event, __data){
                        //__data here is the instance of the email object as it is in the JSON response
-                       if(app.windowExists('WINDOW_NAME')){
-                            app.removeWindow('WINDOW_NAME');
+                       if(app.windowExists('emailWindow')){
+                            app.removeWindow('emailWindow');
                        }
                        app.addToWindow('email', 'Email', {data:__data});
+
                    });
             }else{
                list.el.off(OGX.DynamicList.SELECT);
