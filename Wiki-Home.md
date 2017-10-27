@@ -313,7 +313,21 @@ Now we can finally use that _Email_ view inside our window, passing a name for t
 And finally to show the window, we just needed to add _app.showWindow('email', OGX.MobileWindow.ANIM_LEFT);_. Windows are always created and placed outside of their stage. A window must be shown first to be seen, either using an animation or not.
 
 ### Multiple Stages
-Now that we have our list of emails, our window where we can read the actual email, it would be nice to be able to reply to that email without interrupting our flow, so we are going to use a 2nd stage that will hold our _composer _view.
+Now that we have our list of emails, our window where we can read the actual email, it would be nice to be able to reply to that email without interrupting our flow, so we are going to use a 2nd stage that will hold our _composer_ view.
+It's important to remember that animations are costly and swapping heavy stages can result in poor performances.
+
+Of course we are going to create a new stage name it Stage2 just like we did for Stage1 and add it to our app. So let's change a bit our first _onReady_ block:
+
+     function onDeviceReady(){
+          $(document).ready(function(){
+               //create app
+               app = new OGX.MobileCore({scopes:['public']});     
+               app.addStage('stage1', 'Stage1', {scopes:['public'], html:'<div id="email_list"></div>'});           
+               app.addStage('stage2', 'Stage2', {scopes:['public'], html:'<div id="email_composer"></div>'});
+           });
+      }
+
+Now some methods of the core, you will discover soon enough, require to be passed a stage and some others don't. The reason is simple. You can work on/with a view that is on another stage that is currently _snoozed_ (it is not attached anymore and all its views are blurred). For instance, you can use the method _app.getView(STAGE_NAME, VIEW_ELEMENT)_ to get the view object from another stage. But the method app.getWindow(WINDOW_NAME) does not require a stage for the reason that windows aren't active anymore when a stage is _snoozed_.
 
 
 
