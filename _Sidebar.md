@@ -1,5 +1,5 @@
 * Welcome
-* Getting started
+* [[Getting started|Quick-start-up-guide]]
 * Core
    * MobileCore
    * MobileApi
