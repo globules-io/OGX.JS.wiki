@@ -37,6 +37,32 @@
 
 >Now we need to take care of the _Menu_ view that will help use display our choices. Let's create this view:
 
+    OGX.Views.prototype.Menu = function(){
+	  use strict';
+	  var that = this;	
+          var list;
+	
+	  this.constructor = function(){          
+	       this.observe(false);	  
+               let config = {container:'#menu_list', data:[
+                    {label:'Section A', scopes:['public']},
+                    {label:'Section B', scopes:['public'], items:[
+                         {label:'Section B1', scopes:['public']}       
+                    ]},
+                    {label:'Section C', scopes:['public']}
+               ]};
+               list = OGX.StackedTree(config);
+	  };            
+
+	  this.destroy = function(){
+	       list.destroy();
+	  };	
+      };	
+
+      OGX.Views.Menu = {scopes:['public']};
+
+>Here we created the _Menu_ view that will be held inside the _MenuWindow_ window. 
+
 
 
 
