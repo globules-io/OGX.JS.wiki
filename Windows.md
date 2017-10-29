@@ -14,11 +14,11 @@ Windows are parts of the core, can have static or relative sizes, a main icon, a
     let win = app.addWindow(_WINDOW_NAME_, _OPTIONS_, _ANIMATION_, _Z-INDEX_);
 
 Example - create a window of 50% screen width, with no head and without showing it:
-    let options = {
+     let options = {
         style: OGX.MobileWindow.STYLE_NONE,
         width: '50%'       
-    }  
-    let win = app.addWindow('MyWindow', options);
+     }  
+     let win = app.addWindow('MyWindow', options);
 
 Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away
     let options = {
