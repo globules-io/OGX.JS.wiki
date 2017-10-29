@@ -4,7 +4,7 @@
 
 >OGX.MobileViewSwiper can be bound to OGX.MobileTabs to automatically handle a tab change on a swipe, and a swipe/animation on tab tap.
 
-## Intantiate
+## Instantiate
 
      let config = {
           container:_SELECTOR_,
