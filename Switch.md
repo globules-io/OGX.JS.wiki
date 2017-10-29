@@ -13,7 +13,7 @@
      };
      let switch = new OGX.Switch(config);
 
-## Change
+## Toggle
 
      switch.toggle();
 
