@@ -55,3 +55,4 @@
 
 ## Remove
      app.removeWindow(_WINDOW_NAME);
+>Removing (deleting) a window triggers the destroy method of ALL views embedded in the window.
