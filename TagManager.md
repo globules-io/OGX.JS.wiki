@@ -19,10 +19,10 @@
 
 ## Get/Set
 
-     tagm.setTags(_ARRAY_);
-     tagm.getTags();
-     tagm.getCurrentTags();
-     tagm.showTags(_ARRAY_);
+     tagm.setTags(_ARRAY_); //Set auto complete tags
+     tagm.getTags(); //Get auto complete tags
+     tagm.getCurrentTags(); //Get currently displayed tags
+     tagm.showTags(_ARRAY_);  //Show array of tags
 
 
 ## Add/Remove
