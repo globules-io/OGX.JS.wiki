@@ -3,3 +3,9 @@
 >OGX.MobileViewIceberg represents a single container containing 2 or 3 views. The concept of iceberg comes from the fact that one part of the container is visible but there is more to it like the bloc of ice floating in the sea. Swiping left or right slides the main view to reveal an "hidden" part of it (via another view).
 
 >A practical example would be: you have a view that takes the whole screen and swiping LEFT could reveal a menu on the right side of the screen. The right side of the screen doesn't have to be of the same size as the main view, hence the term iceberg. The main view is still partially visible on the screen, but now a previously hidden right view/menu is displayed.
+
+## Instantiate
+
+## Get/Set
+
+## Destroy
