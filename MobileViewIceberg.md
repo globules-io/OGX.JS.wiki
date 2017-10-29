@@ -7,8 +7,8 @@
 ## Instantiate
      let config = {
           container:_SELECTOR_, 
-          left:_WIDTH_, 
-          right:_WIDTH_
+          left:_WIDTH_, //in % or px
+          right:_WIDTH_ //in % or px
      };
      let iceberg = new OGX.MobileViewIceberg(config);
 
