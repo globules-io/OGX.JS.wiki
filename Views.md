@@ -1,5 +1,9 @@
 # Views
 
+>A view on OGX.JS is an interactive object linked to an HTML element (usually - but not limited to - a DIV). It is a controller in the way that it handles users interactions and its own display.
+
+>Views must respect a skeleton to function with _MobileCore_ as follow:
+
 ## Skeleton
 
     OGX.Views.prototype.NAME_OF_YOUR_VIEW = function(){
@@ -46,3 +50,16 @@
       OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
 
 ## Custom Events
+ 
+>It is possible to use custom event to dispatch from the HTML element linked to the view respecting this format:
+
+     OGX.Views.NAME_OF_YOUR_VIEW.NAME_OF_YOUR_EVENT = 'nameOfYourViewNameOfYourEvent';
+
+>In the following example, we create a custom event 'OBJECT_UPDATED' to be dispatched by our view _MyView_. It could be used, for instance, to broadcast that an object has been updated from this view, and as a result be handled by a main controller, such as a stage.
+  
+     OGX.Views.MyView.OBJECT_UPDATED = 'myViewObjectUpdated';
+
+>Trigger this event from within the view by doing
+
+     this.el.trigger(OGX.Views.MyView.OBJECT_UPDATED, {some_property:'some value'});
+     
