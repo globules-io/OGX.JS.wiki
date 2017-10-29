@@ -2,16 +2,16 @@
 Windows are parts of the core, can have static or relative sizes, a main icon, a toolbar with icons, a title, a head bar and a view. For the following documentation consider _app_ being an instance of _MobileCore_
 
 ## Instantiate 
-    `_OPTIONS_ = {`
-        `style: OGX.MobileWindow.STYLE_NONE | `
-               `OGX.MobileWindow.STYLE_CLOSE |`
-               `OGX.MobileWindow.STYLE_BACK, //defaults to OGX.MobileWindow.STYLE_NONE`
-        `width: _WIDTH_% | _WIDTH_px,`
-        `scroll:true|false, //Defaults to false`
-        `css:_CUSTOM_CSS_CLASS_ `
-     `};  `
+     _OPTIONS_ = {
+        style: OGX.MobileWindow.STYLE_NONE |
+               OGX.MobileWindow.STYLE_CLOSE |
+               OGX.MobileWindow.STYLE_BACK, //defaults to OGX.MobileWindow.STYLE_NONE
+        width: _WIDTH_% | _WIDTH_px,
+        scroll:true|false, //Defaults to false
+        css:_CUSTOM_CSS_CLASS_ 
+     }; 
 
-     `_ANIMATION_ = OGX.MobileWindow.ANIM_LEFT | OGX.MobileWindow.ANIM_RIGHT | OGX.MobileWindow.ANIM_TOP | OGX.MobileWindow.ANIM_BOTTOM; `
+     _ANIMATION_ = OGX.MobileWindow.ANIM_LEFT | OGX.MobileWindow.ANIM_RIGHT | OGX.MobileWindow.ANIM_TOP | OGX.MobileWindow.ANIM_BOTTOM;
 
      let win = app.addWindow(_WINDOW_NAME_, _OPTIONS_, _ANIMATION_, _Z-INDEX_);
 
