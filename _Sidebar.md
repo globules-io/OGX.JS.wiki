@@ -25,4 +25,4 @@
    * TagManager
    * ResponsiveGraphics
 * Tutorials
-   * Gmail mobile app clone
+   * [[Gmail mobile app clone|Quick-start-up-guide]]
