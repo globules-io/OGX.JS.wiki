@@ -11,3 +11,6 @@ OGX.JS is also scope based, scope as in Oauth scope, meaning (most) its componen
 OGX.JS is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires jQuery while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript.
 
 OGX.JS is heavily developed at the time I'm creating this article so I don't have time for pull requests. It might change in the future but for now we have to stick to this because of our production flow. There might also be some inconsistencies here and there when it comes to variable naming that will be fixed as I go so use at your own risks until an official release.
+
+## Getting started
+The easiest way to get started with OGX.JS is to follow the getting started guide to build your first app (a Gmail clone) located [[here|Home]]
