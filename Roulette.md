@@ -24,4 +24,4 @@
 
 >Set the current value
 
-     roulette.val(value);
+     roulette.val(_VALUE_);
