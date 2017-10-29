@@ -1,5 +1,21 @@
 # Quick start up guide (to be continued)
 
+### Page Skeleton
+>The following example, despite being for Cordova, could be applicable to any other environment using webview.
+
+`<!DOCTYPE html>`
+`<html lang="en">`
+`<head>    `
+`<meta http-equiv="Content-Security-Policy" content="default-src 'self' gap://ready file://* 'unsafe-inline' *; style-src 'self' 'unsafe-inline' *; script-src 'self' 'unsafe-inline' 'unsafe-eval' *; img-src * data:* cdvfile://*;">`
+`<meta charset="UTF-8">`
+`<meta name="format-detection" content="telephone=no">`
+`<meta name="msapplication-tap-highlight" content="no">`
+`<meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height">`
+`<title>App Titke</title>`
+`<script type="text/javascript" src="cordova.js"></script>`
+
+
+
 ### Stage Skeleton
 >For many reasons I'm not going to explain here, every stage needs to respect a format/skeleton to function properly with the core.
 
