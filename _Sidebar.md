@@ -14,7 +14,7 @@
    * [[MobileScrollContainer|MobileScrollContainer]]
    * [[MobileTabs|MobileTabs]]
    * [[DynamicList|DynamicList]]
-   * GroupedList
+   * [[GroupedList|GroupedList]]
    * [[Roulette|Roulette]]
    * [[stackedTree|StackedTree]]
    * [[NestedList|NestedList]]
