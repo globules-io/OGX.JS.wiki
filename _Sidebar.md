@@ -8,7 +8,7 @@
    * [[Popups|Popups]]
    * [[Overlays|Overlays]]
 * Components
-   * MobileList
+   * [[MobileList|MobileList]]
    * MobileViewIceberg
    * MobileViewSwiper
    * MobileScrollContainer
