@@ -7,6 +7,7 @@
      let config = {
           container:_SELECTOR_,
           editable:true|false,
+          enabled:true|false,
           tags:_ARRAY_, //Array of available tags
           currentTags:_ARRAY_,  //Array of selected tags, defaults to []
           tagAscii:_OBJECT_, //Optional, an key store object holding the ascii value of all tags for speed
@@ -18,6 +19,29 @@
 
 ## Get/Set
 
+     tagm.setTags(_ARRAY_);
+     tagm.getTags();
+     tagm.getCurrentTags();
+     tagm.showTags(_ARRAY_);
+
+
+## Add/Remove
+
+     tagm.addTag(_STRING_);
+     tagm.removeTag(_STRING_);
+
+
 ## Listen
 
+     tamg.el.on(
+          OGX.TagManager.TAG_ADDED |
+          OGX.TagManager.TAG_REMOVED, function(__event, __data){
+     });
+     tamg.el.off(
+          OGX.TagManager.TAG_ADDED |
+          OGX.TagManager.TAG_REMOVED
+     );          
+
 ## Destroy
+
+    tagm.destroy();
