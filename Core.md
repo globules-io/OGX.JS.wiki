@@ -36,4 +36,4 @@
      app.removeFromWindow(_WINDOW_NAME_, _SELECTOR_);
      app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
 
->By default, a window has a view element. If _SELECTOR_ is not specified, app will use the default view element to display the view. But you can also create a custom window that holds 2 views (_#view1_ and _#view2_ DIVs) and assign a view to each of these elements.
+>By default, a window has a view element. If _SELECTOR_ is not specified, app will use the default view element to display the view. But you can also create a custom window that holds 2 views (or more - _#view1_ and _#view2_ DIVs) and assign a view to each of these elements.
