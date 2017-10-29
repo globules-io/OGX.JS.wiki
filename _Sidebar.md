@@ -1,9 +1,9 @@
-1 Welcome
-2 Getting started
-3 Components
-3.1 MobileList
-** MobileViewIceberg
-** MobileViewSwiper
+1. Welcome
+2. Getting started
+3. Components
+4. MobileList
+* MobileViewIceberg
+* MobileViewSwiper
 ** MobileScrollContainer
 ** MobileTabs
 ** DynamicList
