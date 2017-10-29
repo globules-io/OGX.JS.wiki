@@ -19,5 +19,15 @@
      .ogx_video  //always display the whole video in container, keep aspect ratio, not centered (scale from left)
      .ogx_video_poster  //always display the whole video in container, keep aspect ratio, centered
      .ogx_video_resp  //fill X & Y + keep aspect ratio + center on Y	
+
+## Binding
+
+>OGX.JS does not automatically handle added elements at runtime unless you specify to watch for changes in one or more HTML elements. For instance, if we create a progressive list that loads 20 items at a time once the user reaches the bottom of the list, we need to tell the responsive graphics extension of the core, that the HTML element into which our _OGX.MobileList_ displays needs to be watched for changes.
+
+>In this case we simply bind the responsive graphics to that element which will make sure that if any other graphic elements are created inside that HTML element will be handled.
+
+     app.bindGfx(_BIND_NAME_, _SELECTOR_);
+
+>_BIND_NAME_ is an arbitrary name that you have to pass, _SELECTOR_ the selector representing the HTML element to observe. 
      
 
