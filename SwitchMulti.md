@@ -17,6 +17,14 @@
 
 ## Get/Set
 
+>Set value and animate to it
+
+     swt.val(_VALUE_);
+
+>Get selected value
+
+     swt.val();
+
 ## Enable/Disable
 
      swt.enable();
