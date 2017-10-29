@@ -1,6 +1,6 @@
 # NestedList
 
->OGX.NestedList is as its name indicates, a nested list component that can shrink or expend to show its subcontent.
+>OGX.NestedList is as its name indicates, a nested list component that can shrink or expend its nodes to show their content.
 
 ## Instantiate
 
