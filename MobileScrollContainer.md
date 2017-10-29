@@ -11,3 +11,24 @@
      let scroller = new OGX.MobileScrollContainer(config);
 
 >In most case, it is recommended to use the _natural_scroll_ option, which provides a smoother scrolling. On iOS webview, depending on the z ordering and positioning, in some race cases, the _natural_scroll_ might not work. To prevent this issue, you can turn off _natural_scroll_ and use the built in simulated scroll/throw.
+
+## Get/Set
+
+>Retrieve the HTML elements representing the content (inner) and the scroller object (outer)
+
+     scroller.getInner();
+     scroller.getOuter();
+
+## Updating/Redrawing
+
+>In order to update/force the redraw of the scroller (for isntance, once its content has been updated) you can use the following:
+
+     scroller.update();
+
+## Scrolling
+
+>Scroll to the top/bottom
+
+     scroller.top();
+     scroller.bottom();
+
