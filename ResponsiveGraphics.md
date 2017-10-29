@@ -2,6 +2,8 @@
 
 >OGX.JS has its own responsive graphics engine so there is no need to use a third party plugin or library. It handles following a set of pre-defined rules, the resizing and positioning of graphics elements such as images and videos. It offers targeted re-rendering to minimize the overhead that resizing many elements at the same time produce.
 
+## Creating responsive images and videos
+
 >One important thing to remember is that images and videos must be created using their native resolution such as
 
       <img src="img/my_image.png" width="300" height="500" class="_RESPONSIVE_MODE_">
