@@ -24,6 +24,12 @@
 
 ## Bind
 
+>This component is bindable with _OGX.MobileViewSwiper_ using _OGX.MobileViewSwiper_ as main object (wip)
+
+     swiper.bind(tabs);
+     swiper.unbind(tabs);
+
+
 ## Destoy
      
      tabs.destroy();
