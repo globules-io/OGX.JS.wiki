@@ -13,4 +13,7 @@ OGX.JS is oriented ease of use and maximum compatibility so might not support al
 OGX.JS is heavily developed at the time I'm creating this article so I don't have time for pull requests. It might change in the future but for now we have to stick to this because of our production flow. There might also be some inconsistencies here and there when it comes to variable naming that will be fixed as I go so use at your own risks until an official release.
 
 ## Getting started
-The easiest way to get started with OGX.JS is to follow the getting started guide to build your first app (a Gmail clone) located [[here|Home]]
+The easiest way to get started with OGX.JS is to follow the getting started guide to build your first app (a Gmail clone) located [[here|Quick-start-up-guide]].
+
+## Components in depth
+To get more information about each component and how to use them, check them out individually from the nagivation pane or even check out the complete documentation [here](http://docs.globules.io).
