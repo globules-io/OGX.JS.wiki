@@ -1,7 +1,7 @@
 # DynamicList
 OGX.DynamicList as its name indicates, is an object to display and manipulate lists of objects based on a template.
 
-### instancing
+### Instancing
     let config = {container:'#myDIV', template:'<span>$name</span>'};
     let list = new OGX.DynamicList(config);
 ### Get/Set
