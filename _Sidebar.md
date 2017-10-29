@@ -2,7 +2,7 @@
 * [[Getting started|Quick-start-up-guide]]
 * Core
    * Core
-   * Stages
+   * [[Stages|Stages]]
    * Views
    * [[Windows|Windows]]
    * [[Popups|Popups]]
