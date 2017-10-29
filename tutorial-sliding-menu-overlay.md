@@ -35,6 +35,10 @@
           };         
       };
 
+>Now we need to take care of the _Menu_ view that will help use display our choices. Let's create this view:
+
+
+
 
 
 
