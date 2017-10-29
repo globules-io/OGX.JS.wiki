@@ -17,4 +17,4 @@
 
      swiper.destroy();
 
->Destroying this object also executes the destroy methods of all views used in it.
+>Destroying this object also executes the destroy methods of all views used within it.
