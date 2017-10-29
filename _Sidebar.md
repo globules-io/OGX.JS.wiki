@@ -27,4 +27,5 @@
    * Views
    * Components
 * [[Tutorials|Tutorials]]
+   * [[Create a main sliding menu with an overlay|tutorial-sliding-menu-overlay]]
    * [[Gmail mobile app clone|Quick-start-up-guide]]
