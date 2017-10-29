@@ -24,5 +24,8 @@
    * SwitchMulti
    * TagManager
    * ResponsiveGraphics
+* Styling
+   * Views
+   * Components
 * [[Tutorials|Tutorials]]
    * [[Gmail mobile app clone|Quick-start-up-guide]]
