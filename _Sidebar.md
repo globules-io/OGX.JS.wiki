@@ -18,11 +18,11 @@
    * GroupedList
    * [[Roulette|Roulette]]
    * [[stackedTree|StackedTree]]
-   * NestedList
+   * [[NestedList|NestedList]]
    * [[NestedTree|NestedTree]]
    * Switch
    * SwitchMulti
-   * TagManager
+   * [[TagManager|TagManager]]
    * ResponsiveGraphics
 * Styling
    * Views
