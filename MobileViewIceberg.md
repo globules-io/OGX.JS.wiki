@@ -21,6 +21,13 @@
           function(__event, __data){
      });
 
+     iceberg.el.off(
+          OGX.MobileViewIceberg.READY |
+          OGX.MobileViewIceberg.SWIPE |
+          OGX.MobileViewIceberg.SWIPE_LEFT |
+          OGX.MobileViewIceberg.SWIPE_RIGHT
+    );
+
 ## Destroy
 
      iceberg.destroy();
