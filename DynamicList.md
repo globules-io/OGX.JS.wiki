@@ -71,9 +71,9 @@
 
     list.bind(_LIST_, _LOCAL_PROPERTY_, _REMOTE_PROPERTY_, _MODE_);
 
->In other words, if I want to filter out the objects of list_1 by their common property _sex_ by tapping on list_2 an object with the matched property _gender_
+>In other words, if I want to filter out the objects of _list_1_ by their common property _sex_ by tapping on _list_2_ an object with the matched property _gender_
 
-    list.bind(list2, 'sex', 'gender');
+    list_1.bind(list_2, 'sex', 'gender');
 
 >Passing no mode means match.
 
