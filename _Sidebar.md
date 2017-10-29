@@ -9,7 +9,7 @@
    * [[Overlays|Overlays]]
 * Components
    * [[MobileList|MobileList]]
-   * MobileViewIceberg
+   * [[MobileViewIceberg|MobileViewIceberg]]
    * MobileViewSwiper
    * MobileScrollContainer
    * MobileTabs
