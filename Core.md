@@ -37,3 +37,16 @@
      app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
 
 >By default, a window has a view element. If _SELECTOR_ is not specified, app will use the default view element to display the view. But you can also create a custom window that holds 2 views (or more - _#view1_ and _#view2_ DIVs) and assign a view to each of these elements.
+
+## Popups and Overlays
+
+>OGX.MobileCore has popups and overlays embedded in its core. A popup is a centered and detached view that can or cannot be placed over an overlay. Overlays can also be used under windows, to create for instance, a sliding menu.
+
+     app.addPopup(_WIDTH_, _HEIGHT_, _VIEW_, _VIEW_CONFIG_, _ANIMATION_, _LISTEN_OVERLAY_);
+     app.removePopup(_ANIMATION_);
+
+>To easily add an overlay to the display, do
+
+     app.addOverlay(_CLOSE_ON_CLICK, _ANIMATION_);
+
+>This way, it is possible to have different behaviors when it comes to popups and windows.
