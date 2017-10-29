@@ -1,7 +1,7 @@
 * [[Welcome|Wiki]]
 * [[Getting started|Quick-start-up-guide]]
 * Core
-   * Core
+   * [[Core|Core]]
    * [[Stages|Stages]]
    * [[Views|Views]]
    * [[Windows|Windows]]
