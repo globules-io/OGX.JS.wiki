@@ -1,7 +1,7 @@
 # Quick start up guide (to be continued)
 
 ### Stage Skeleton
-For many reasons I'm not going to explain here, every stage needs to respect a format/skeleton to function properly with the core.
+>For many reasons I'm not going to explain here, every stage needs to respect a format/skeleton to function properly with the core.
 
      OGX.prototype.NAME_OF_YOUR_STAGE = function(){
          'use strict';
@@ -12,7 +12,7 @@ For many reasons I'm not going to explain here, every stage needs to respect a f
 
 
 ### View Skeleton
-For many reasons I'm not going to explain here, every view needs to respect a format/skeleton to function properly with the core.
+>For many reasons I'm not going to explain here, every view needs to respect a format/skeleton to function properly with the core.
 
     OGX.Views.prototype.NAME_OF_YOUR_VIEW = function(){
 	   'use strict';
@@ -58,9 +58,9 @@ For many reasons I'm not going to explain here, every view needs to respect a fo
       OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
 
 ### Core Application
-Very basic quick start to be enhanced as I have time. This tutorial will help you create a clone of the Google/Android email client. The result (video) of the app can be seen [here](https://youtu.be/nR2PlGNLZ6E)
+>Very basic quick start to be enhanced as I have time. This tutorial will help you create a clone of the Google/Android email client. The result (video) of the app can be seen [here](https://youtu.be/nR2PlGNLZ6E)
 
-Here we wait for the device to fire its ready event and then initiate jQuery's document ready, to finally initiate the app (it is good practice to hide the splashscreen in the stage's constructor). Once the app is created,  we add a stage object Stage1 (YOUR_STAGE_NAME) as 'stage1' (stage short name) with 'public' scope and a simple html display.
+>Here we wait for the device to fire its ready event and then initiate jQuery's document ready, to finally initiate the app (it is good practice to hide the splashscreen in the stage's constructor). Once the app is created,  we add a stage object Stage1 (YOUR_STAGE_NAME) as 'stage1' (stage short name) with 'public' scope and a simple html display.
 
      let app;
      document.addEventListener('deviceready', onDeviceReady, false);
