@@ -29,7 +29,11 @@
           app = new OGX.MobileCore({scopes:['public']});       
           ... 
      }
-     </script>
+     </script> 
+     </head>
+     <body> 
+     </body>
+     </html>
 
 ### Stage Skeleton
 >For many reasons I'm not going to explain here, every stage needs to respect a format/skeleton to function properly with the core.
