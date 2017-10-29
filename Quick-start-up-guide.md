@@ -11,12 +11,12 @@
      <meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height">
      <title>App Title</title>
      <script type="text/javascript" src="cordova.js"></script>
-     <script type="text/javascript" src="js/lib/jquery/jquery-3.1.1.min.js"></script> 
-     <script type="text/javascript" src="js/lib/globules/components/js/ES5/MOBILE/class.MobileCore.min.js"></script>
-     <script type="text/javascript" src="js/lib/globules/components/js/ES5/MOBILE/class.MobileBaseStage.min.js"></script>
-     <script type="text/javascript" src="js/lib/globules/components/js/ES5/MOBILE/class.MobileBaseView.min.js"></script>
-     <script type="text/javascript" src="js/lib/globules/components/js/ES5/MOBILE/class.MobileWindow.min.js"></script>
-     <script type="text/javascript" src="js/lib/globules/components/js/ES5/MOBILE/class.MobileScrollContainer.min.js"></script> 
+     <script type="text/javascript" src="js/jquery-3.1.1.min.js"></script> 
+     <script type="text/javascript" src="js/class.MobileCore.min.js"></script>
+     <script type="text/javascript" src="js/class.MobileBaseStage.min.js"></script>
+     <script type="text/javascript" src="js/class.MobileBaseView.min.js"></script>
+     <script type="text/javascript" src="js/class.MobileWindow.min.js"></script>
+     <script type="text/javascript" src="js/class.MobileScrollContainer.min.js"></script> 
      ... more components as needed
      <script type="text/javascript">
      document.addEventListener('deviceready', onDeviceReady, false);   
@@ -25,6 +25,10 @@
             onReady();			
         });
      }   
+     function onReady(){
+          app = new OGX.MobileCore({scopes:['public']});       
+          ... 
+     }
      </script>
 
 ### Stage Skeleton
