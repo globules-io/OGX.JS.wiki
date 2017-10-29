@@ -3,7 +3,19 @@
 Overlays are parts of the core. For the following documentation consider _app_ being an instance of _MobileCore_
 
 ## Adding
+
      app.addOverlay(_CLOSE_ON_CLICK_, _ANIMATION_);
+
+Example - Adding an overlay with a fade and expecting it to disappears if the user taps on it
+     
+     app.addOverlay(true, OGX.MobileCore.POPUP_FADE);
+
+Example - Adding an overlay with no animation and ignore if the user taps on it
+     
+     app.addOverlay(false, OGX.MobileCore.POPUP_NOANIM);
+
 
 ## Removing
      app.removeOverlay(_ANIMATION_);
+
+> Removing a popup without passing an animation will use the animation used when the popup was created. Passing an animation overrides it.
