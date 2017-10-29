@@ -3,7 +3,7 @@
 * Core
    * Core
    * [[Stages|Stages]]
-   * Views
+   * [[Views|Views]]
    * [[Windows|Windows]]
    * [[Popups|Popups]]
    * [[Overlays|Overlays]]
