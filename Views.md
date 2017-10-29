@@ -1,5 +1,7 @@
 # Views
 
+## Skeleton
+
     OGX.Views.prototype.NAME_OF_YOUR_VIEW = function(){
 	   'use strict';
 	    var that = this;	
@@ -42,3 +44,5 @@
 
       //mandatory - scope for your view
       OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
+
+## Custom Events
