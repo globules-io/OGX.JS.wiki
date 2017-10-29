@@ -15,6 +15,8 @@
      };
      let swt = new OGX.SwitchMulti(config);
 
+>There are 2 different behaviors (_MODE_) for this component. _OGX.SwitchMulti.MODE_TOGGLE_ cycles from one value to the other on a tap, while OGX.SwitchMulti.MODE_TARGET moves to the closest location of a tap and takes the value of the corresponding item.
+
 ## Get/Set
 
 >Set value and animate to it
