@@ -5,8 +5,8 @@
 
      let config = {
           container:_SELECTOR_, 
-          natural_scroll:true|false, 
-          ... other options inherited from OGX.DynamicList
+          natural_scroll:true|false, //OGX.MobileScrollContainer option
+          ... //other options inherited from OGX.DynamicList
      }
      let list = new OGX.MobileList(config);
 
