@@ -7,7 +7,8 @@
      let config = {
           container:_SELECTOR_,       
           scopes:_ARRAY_, //Defaults to ['public']
-          openOnDrag:true|false //Defaults to true - opens the node if it is dragged
+          openOnDrag:true|false, //Defaults to true - opens the node if it is dragged
+          data:_OBJECT_
      }; 
      let tree = new OGX.NestredTree(config);
 
