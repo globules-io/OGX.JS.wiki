@@ -2,7 +2,7 @@
 * [[Getting started|Quick-start-up-guide]]
 * Core
    * Core
-   * Windows
+   * [[Windows|Windows]]
    * Popups
 * Components
    * MobileList
