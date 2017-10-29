@@ -1,1 +1,9 @@
-to do
+# DynamicList
+
+### Creating
+
+### Templating
+
+### Sorting
+
+### Binding
