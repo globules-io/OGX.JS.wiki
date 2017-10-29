@@ -28,6 +28,10 @@
 
      app.bindGfx(_BIND_NAME_, _SELECTOR_);
 
->_BIND_NAME_ is an arbitrary name that you have to pass, _SELECTOR_ the selector representing the HTML element to observe. 
+>_BIND_NAME_ is an arbitrary name that you have to pass, _SELECTOR_ the selector representing the HTML element to observe. To break the bind, simply do
+
+     app.unbind(_BIND_NAME_);
+
+
      
 
