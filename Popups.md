@@ -16,3 +16,5 @@
 ## Delete
 
      app.removePopup(_ANIMATION_);
+
+>Deleting a popup will also call the _destroy_ method of a view.
