@@ -32,8 +32,14 @@
           OGX.MobileScrollContainer.TOP  |
           OGX.MobileScrollContainer.BOTTOM |
           OGX.MobileScrollContainer.SCROLL, function(__event, __data){
-
      });
+
+     scroller.el.off(
+          OGX.MobileScrollContainer.READY |
+          OGX.MobileScrollContainer.TOP  |
+          OGX.MobileScrollContainer.BOTTOM |
+          OGX.MobileScrollContainer.SCROLL
+     );
           
 
 ## Scrolling
