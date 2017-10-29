@@ -12,3 +12,9 @@
           ]
      };
      let swiper = new OGX.MobileViewSwiper(config);
+
+## Destroy
+
+     swiper.destroy();
+
+>Destroying this object also executes the destroy methods of all views used in it.
