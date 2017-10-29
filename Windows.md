@@ -32,9 +32,21 @@ Example - create a window of 300px width with a scrollable body and a 'BACK' hea
     };
     let win = app.addWindow('MyWindow', options, OGX.MobileWindow.ANIM_LEFT);
 
+## Get/Set
+    let win = app.getWindow(_WINDOW_NAME);
+    let view = app.getWindowView(_SELECTOR_);
+    app.addToWindow(_WINDOW_NAME, _VIEW_, _CONFIG_, _SELECTOR_);
+    app.removeFromWindow(_WINDOW_NAME,_SELECTOR_);
+
+## Blur/Focus
+    app.blurWindow(_WINDOW_NAME);
+    app.focusWindow(_WINDOW_NAME);
+
 ## Open
      let win = app.addWindow('MyWindow', options, OGX.MobileWindow.ANIM_LEFT);
+
 ## Close
-     app.hideWindow(_WINDOW_NAME_, _CALLBACK_, _ANIMATION_)
+     app.hideWindow(_WINDOW_NAME_, _CALLBACK_, _ANIMATION_);
+
 ## Remove
      app.removeWindow(_WINDOW_NAME);
