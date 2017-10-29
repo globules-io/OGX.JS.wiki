@@ -17,7 +17,7 @@
    * DynamicPager
    * GroupedList
    * [[Roulette|Roulette]]
-   * stackedTree
+   * [[stackedTree|StackedTree]]
    * NestedList
    * NestedTree
    * Switch
