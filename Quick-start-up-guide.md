@@ -3,18 +3,29 @@
 ### Page Skeleton
 >The following example, despite being for Cordova, could be applicable to any other environment using webview.
 
-`<!DOCTYPE html>`
-`<html lang="en">`
-`<head>    `
-`<meta http-equiv="Content-Security-Policy" content="default-src 'self' gap://ready file://* 'unsafe-inline' *; style-src 'self' 'unsafe-inline' *; script-src 'self' 'unsafe-inline' 'unsafe-eval' *; img-src * data:* cdvfile://*;">`
-`<meta charset="UTF-8">`
-`<meta name="format-detection" content="telephone=no">`
-`<meta name="msapplication-tap-highlight" content="no">`
-`<meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height">`
-`<title>App Titke</title>`
-`<script type="text/javascript" src="cordova.js"></script>`
-
-
+     <!DOCTYPE html>
+     <html lang="en">
+     <head>
+     <meta http-equiv="Content-Security-Policy" content="default-src 'self' gap://ready file://* 'unsafe-inline' *; style-src 'self' 'unsafe-inline' *; script-src 'self' 'unsafe-inline' 'unsafe-eval' *; img-src * data:* cdvfile://*;">
+     <meta charset="UTF-8">
+     <meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height">
+     <title>App Title</title>
+     <script type="text/javascript" src="cordova.js"></script>
+     <script type="text/javascript" src="js/lib/jquery/jquery-3.1.1.min.js"></script> 
+     <script type="text/javascript" src="js/lib/globules/components/js/ES5/MOBILE/class.MobileCore.min.js"></script>
+     <script type="text/javascript" src="js/lib/globules/components/js/ES5/MOBILE/class.MobileBaseStage.min.js"></script>
+     <script type="text/javascript" src="js/lib/globules/components/js/ES5/MOBILE/class.MobileBaseView.min.js"></script>
+     <script type="text/javascript" src="js/lib/globules/components/js/ES5/MOBILE/class.MobileWindow.min.js"></script>
+     <script type="text/javascript" src="js/lib/globules/components/js/ES5/MOBILE/class.MobileScrollContainer.min.js"></script> 
+     ... more components as needed
+     <script type="text/javascript">
+     document.addEventListener('deviceready', onDeviceReady, false);   
+     function onDeviceReady(){ 	
+        $(document).ready(function(){
+            onReady();			
+        });
+     }   
+     </script>
 
 ### Stage Skeleton
 >For many reasons I'm not going to explain here, every stage needs to respect a format/skeleton to function properly with the core.
