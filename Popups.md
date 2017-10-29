@@ -1,5 +1,5 @@
 # Popups
->Popups are parts of the core, have a size and a view. For the following documentation consider app being an instance of MobileCore. There can only be one popup at a time.
+>Popups are parts of the core, have a size and a view. For the following documentation consider _app_ being an instance of _MobileCore_. There can only be one popup at a time.
 
 ## Instantiate
      app.addPopup(_WIDTH_, _HEIGHT_, _VIEW_, _VIEW_CONFIG_, _ANIMATION_, _LISTEN_OVERLAY_);
