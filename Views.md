@@ -62,4 +62,10 @@
 >Trigger this event from within the view by doing
 
      this.el.trigger(OGX.Views.MyView.OBJECT_UPDATED, {some_property:'some value'});
+
+>Listen to this event from within its stage
+
+     this.el.on(OGX.Views.MyView.OBJECT_UPDATED, function(__event, __object){
+          //__object is {some_property:'some value'}
+     });
      
