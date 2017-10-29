@@ -23,7 +23,7 @@ Example - create a window of 50% screen width, with no head and without showing 
      };  
      let win = app.addWindow('MyWindow', options);
 
-Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away
+Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
 
     let options = {
         style: OGX.MobileWindow.STYLE_BACK,
