@@ -23,7 +23,7 @@
    * [[Switch|Switch]]
    * SwitchMulti
    * [[TagManager|TagManager]]
-   * ResponsiveGraphics
+   * [[ResponsiveGraphics|ResponsiveGraphics]]
 * Styling
    * Views
    * Components
