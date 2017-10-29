@@ -19,6 +19,21 @@
 
      swiper.showView(_INT_POSITION_IN_ARRAY_);
 
+## Listen
+
+     swiper.el.on(
+          OGX.MobileViewSwiper.READY |
+          OGX.MobileViewSwiper.SWIPE |
+          OGX.MobileViewSwiper.RESTORE, function(__event, __object){
+
+     });
+
+     swiper.el.off(
+          OGX.MobileViewSwiper.READY |
+          OGX.MobileViewSwiper.SWIPE |
+          OGX.MobileViewSwiper.RESTORE
+     );   
+
 ## Destroy
 
      swiper.destroy();
