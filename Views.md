@@ -49,6 +49,22 @@
       //mandatory - scope for your view
       OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
 
+## Instantiate 
+
+>To a stage
+     app.addToStage(_SELECTOR_, _VIEW_, _CONFIG_);
+
+>To a window
+     app.addToWindow(_WINDOW_NAME, _VIEW_, _CONFIG_, _SELECTOR_);
+
+## Get/Set
+
+>Get view on a stage
+     let view = app.getView(_STAGE_, _SELECTOR_);
+
+>Get view in a window
+     let view = app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
+
 ## Custom Events
  
 >It is possible to use custom event to dispatch from the HTML element linked to the view respecting this format:
