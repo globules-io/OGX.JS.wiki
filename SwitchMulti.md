@@ -17,6 +17,13 @@
 
 >There are 2 different behaviors (_MODE_) for this component. _OGX.SwitchMulti.MODE_TOGGLE_ cycles from one value to the other on a tap, while OGX.SwitchMulti.MODE_TARGET moves to the closest location of a tap and takes the value of the corresponding item.
 
+>To create a SwitchMulti component that has 3 positions, data would be
+
+     data:[{label:_STRING_, value:*, icon:_STRING_}, {label:_STRING_, value:*, icon:_STRING_}, {label:_STRING_, value:*, icon:_STRING_}]
+
+>Icons are positioned under the location of each value, while labels are positioned on top.
+
+
 ## Get/Set
 
 >Set value and animate to it
