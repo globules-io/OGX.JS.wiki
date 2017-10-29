@@ -12,6 +12,15 @@
      };
      let iceberg = new OGX.MobileViewIceberg(config);
 
-## Get/Set
+## Listen
+     iceberg.el.on(
+          OGX.MobileViewIceberg.READY |
+          OGX.MobileViewIceberg.SWIPE |
+          OGX.MobileViewIceberg.SWIPE_LEFT |
+          OGX.MobileViewIceberg.SWIPE_RIGHT, 
+          function(__event, __data){
+     });
 
 ## Destroy
+
+     iceberg.destroy();
