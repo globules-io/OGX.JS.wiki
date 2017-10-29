@@ -1,5 +1,5 @@
 # DynamicList
-OGX.DynamicList as its name indicates, is an object to display and manipulate lists of objects based on a template.
+>OGX.DynamicList as its name indicates, is an object to display and manipulate lists of objects based on a template.
 
 ### Instancing
     let config = {
