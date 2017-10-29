@@ -17,7 +17,8 @@
          'use strict';
           var that = this;
          
-          this.constructor = function(){	
+          this.constructor = function(){
+               this.ux(true);	
           };
 
           this.ux = function(__bool){
