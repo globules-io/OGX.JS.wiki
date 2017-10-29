@@ -20,7 +20,7 @@
    * [[stackedTree|StackedTree]]
    * [[NestedList|NestedList]]
    * [[NestedTree|NestedTree]]
-   * Switch
+   * [[Switch|Switch]]
    * SwitchMulti
    * [[TagManager|TagManager]]
    * ResponsiveGraphics
