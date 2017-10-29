@@ -5,7 +5,7 @@ OGX.DynamicList as its name indicates, is an object to display and manipulate li
     let config = {container:'#myDIV', template:'<span>$name</span>'};
     let list = new OGX.DynamicList(config);
 ### Get/Set
-    list.setList(_ARRAY_); OR config.list = _ARRAY_
+    list.setList(_ARRAY_); **OR** config.list = _ARRAY_
     let array = list.getList();
 ### Templating
 #### Simple template
