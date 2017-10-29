@@ -9,7 +9,7 @@
    * MobileViewSwiper
    * MobileScrollContainer
    * MobileTabs
-   * DynamicList
+   * [[DynamicList|DynamicList]]
    * DynamicPager
    * GroupedList
    * Roulette
