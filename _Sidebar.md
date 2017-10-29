@@ -12,7 +12,7 @@
    * [[MobileViewIceberg|MobileViewIceberg]]
    * [[MobileViewSwiper|MobileViewSwiper]]
    * [[MobileScrollContainer|MobileScrollContainer]]
-   * MobileTabs
+   * [[MobileTabs|MobileTabs]]
    * [[DynamicList|DynamicList]]
    * DynamicPager
    * GroupedList
