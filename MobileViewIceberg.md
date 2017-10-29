@@ -10,7 +10,7 @@
           left:_WIDTH_, 
           right:_WIDTH_
      };
-     let iceberg = new OGX.MobileViewIceberg();
+     let iceberg = new OGX.MobileViewIceberg(config);
 
 ## Get/Set
 
