@@ -1,11 +1,11 @@
 1. Welcome
 2. Getting started
 3. Core
-* MobileCore
-* MobileApi
+   * MobileCore
+   * MobileApi
 4. Components
-* MobileList
-* MobileViewIceberg
+   * MobileList
+   * MobileViewIceberg
 * MobileViewSwiper
 * MobileScrollContainer
 * MobileTabs
