@@ -6,6 +6,8 @@
      
      let config = {
           container:_SELECTOR_,
-          natural_scroll:true|false
+          natural_scroll:true|false  //defaults to true
      };
      let scroller = new OGX.MobileScrollContainer(config);
+
+>In most case, it is recommended to use the _natural_scroll_ option, which provides a smoother scrolling. On iOS webview, depending on the z ordering and positioning, in some race cases, the _natural_scroll_ might not work. To prevent this issue, you can turn off _natural_scroll_ and use the built in simulated scroll/throw.
