@@ -1,22 +1,22 @@
-1. Welcome
-2. Getting started
-3. Core
+* Welcome
+* Getting started
+* Core
    * MobileCore
    * MobileApi
-4. Components
+* Components
    * MobileList
    * MobileViewIceberg
-* MobileViewSwiper
-* MobileScrollContainer
-* MobileTabs
-* DynamicList
-* DynamicPager
-* GroupedList
-* Roulette
-* stackedTree
-* NestedList
-* NestedTree
-* Switch
-* SwitchMulti
-** TagManager
-** ResponsiveGraphics
+   * MobileViewSwiper
+   * MobileScrollContainer
+   * MobileTabs
+   * DynamicList
+   * DynamicPager
+   * GroupedList
+   * Roulette
+   * stackedTree
+   * NestedList
+   * NestedTree
+   * Switch
+   * SwitchMulti
+   * TagManager
+   * ResponsiveGraphics
