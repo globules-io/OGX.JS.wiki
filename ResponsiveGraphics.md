@@ -30,7 +30,13 @@
 
 >_BIND_NAME_ is an arbitrary name that you have to pass, _SELECTOR_ the selector representing the HTML element to observe. To break the bind, simply do
 
-     app.unbind(_BIND_NAME_);
+     app.unbindGfx(_BIND_NAME_);
+
+## Forced Refresh
+
+>It is possible also instead of watching separate element to refresh the whole screen (less recommended)
+
+     app.refreshGfx();
 
 
      
