@@ -21,7 +21,7 @@
    * [[NestedList|NestedList]]
    * [[NestedTree|NestedTree]]
    * [[Switch|Switch]]
-   * SwitchMulti
+   * [[SwitchMulti|SwitchMulti]]
    * [[TagManager|TagManager]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
 * Styling
