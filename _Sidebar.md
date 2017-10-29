@@ -2,8 +2,11 @@
 * [[Getting started|Quick-start-up-guide]]
 * Core
    * Core
+   * Stages
+   * Views
    * [[Windows|Windows]]
    * [[Popups|Popups]]
+   * Overlays
 * Components
    * MobileList
    * MobileViewIceberg
