@@ -1,7 +1,7 @@
 * Welcome
 * Getting started
 * Components
-** MobileList
+++ MobileList
 ** MobileViewIceberg
 ** MobileViewSwiper
 ** MobileScrollContainer
