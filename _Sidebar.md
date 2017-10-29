@@ -24,3 +24,5 @@
    * SwitchMulti
    * TagManager
    * ResponsiveGraphics
+* Tutorials
+   * Gmail clone
