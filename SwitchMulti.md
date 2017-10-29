@@ -9,7 +9,7 @@
           enabled:true|false,
           use_icons:true|false,
           use_labels:true|false,
-          mode:_MODE_, //Defaults to toggle
+          mode:_MODE_, //OGX.SwitchMulti.MODE_TOGGLE (default) | OGX.SwitchMulti.MODE_TARGET
           speed:_INT_, /Animation speed, defaults to 250ms
           data:_ARRAY_          
      };
