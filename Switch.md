@@ -6,12 +6,21 @@
 
      let config = {
           container:_SELECTOR_,
-          data:[{label:_STRING_, value:*}, {label:_STRING_, value:*}],
-          
+          data:[{label:_STRING_, value:*}, {label:_STRING_, value:*}],  //Defaults to [{label:'OFF', value:0}, {label:'ON', value:1}]
+          enabled:true|false,
+          value:*, //The current value
+          speed:_INT_ //Animation speed, defaults to 250ms          
      };
      let switch = new OGX.Switch(config);
 
 ## Get/Set
+
+     switch.toggle();
+
+## Enable/Disable
+
+     switch.enable();
+     switch.disable();
 
 ## Listen
 
