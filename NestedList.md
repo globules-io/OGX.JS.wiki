@@ -1,0 +1,36 @@
+# NestedList
+
+>OGX.NestedList is as its name indicates, a nested list component that can shrink or expend to show its subcontent.
+
+## Instantiate
+
+     let config = {
+          container:_SELECTOR_,
+          scopes:_ARRAY_, //Defaults to ['public']  
+          data:_ARRAY_      
+     };
+     let list = new OGX.NestedList(config);
+
+## Get/Set
+
+     list.setScopes(_ARRAY_);
+     list.updateItem(_INDEX_, _HTML_STRING_);
+
+## Listen
+
+     list.el.on(
+          OGX.NestedList.OPEN |
+          OGX.NestedList.CLOSE |
+          OGX.NestedList.RENDER, function(__event, __data){
+     });
+
+     list.el.off(
+          OGX.NestedList.OPEN |
+          OGX.NestedList.CLOSE |
+          OGX.NestedList.RENDER
+     });
+
+     
+## Destroy
+
+     list.destroy();
