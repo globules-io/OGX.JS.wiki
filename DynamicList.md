@@ -7,6 +7,9 @@ OGX.DynamicList as its name indicates, is an object to display and manipulate li
 ### Get/Set
     list.setList(_ARRAY_); OR config.list = _ARRAY_
     let array = list.getList();
+### Enable/Disable
+    list.enable();
+    list.disable();
 ### Templating
 #### Simple template
     let template = '<span>$name</span><span>$age</span>';
@@ -15,9 +18,25 @@ OGX.DynamicList as its name indicates, is an object to display and manipulate li
 ### Sorting
     list.sort(_PROPERTY_, _WAY_);
 ### Adding
-    list.addItem(_OBJ_);
-    list.addItemAt(_OBJ_, _POSITION_);
+    list.addItem(_OBJECT_);
+    list.addItemAt(_OBJECT_, _POSITION_);
 ### Selecting
     list.selectItems(_PROPERTY_, _VALUE_);
-
+    list.getSelectedItem();
+    list.getSelectedItems();
+    list.resetSelection();
+### Removing
+    list.removeSelectedItems();
+    list.removeItem(_PROPERTY_, _VALUE_);
+### Updating
+    list.updateItem(_PROPERTY_, _VALUE_, _NEW_OBJECT_);
+    list.updateSelectedItem(_OBJECT_);
+    list.updateSelectedItems(_ARRAY_OF_OBJECTS_);
+### Rendering
+    list.renderSelectedItem();
+    list.renderSelectedItems();
+    list.renderList();
 ### Binding
+
+### Destroying
+    list.destroy();
