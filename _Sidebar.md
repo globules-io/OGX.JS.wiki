@@ -1,8 +1,9 @@
 * Welcome
 * [[Getting started|Quick-start-up-guide]]
 * Core
-   * MobileCore
-   * MobileApi
+   * Core
+   * Windows
+   * Popups
 * Components
    * MobileList
    * MobileViewIceberg
