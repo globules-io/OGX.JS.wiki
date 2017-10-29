@@ -8,8 +8,8 @@
 
      let config = {
           container:_SELECTOR_,
-          views:[
-          ]
+          views:_ARRAY_OF_VIEWS_,
+          current:_INT_POSITION_IN_ARRAY_          
      };
      let swiper = new OGX.MobileViewSwiper(config);
 
