@@ -1,4 +1,4 @@
-* [[Welcome|Wiki]]
+* [[Welcome|Home]]
 * [[Getting started|Quick-start-up-guide]]
 * Core
    * [[Core|Core]]
