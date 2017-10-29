@@ -33,3 +33,4 @@
    * [[Gmail mobile app clone|Quick-start-up-guide]]
    * Create a date time picker popup with roulettes
    * Create a list and its filters inside an iceberg
+   * Create a 3 tabs/views application
