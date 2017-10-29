@@ -13,6 +13,12 @@
      };
      let swiper = new OGX.MobileViewSwiper(config);
 
+## Get/Set
+
+>To set and show the view to display
+
+     swiper.showView(_INT_POSITION_IN_ARRAY_);
+
 ## Destroy
 
      swiper.destroy();
