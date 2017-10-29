@@ -45,5 +45,8 @@ OGX.DynamicList as its name indicates, is an object to display and manipulate li
 ### Binding
     list.bind(_OBJECT_, _PROPERTY_, _OPTION_, _MODE_);
     list.unbind(_PROPERTY_, _OPTION_);
+### Listening
+    list.el.on(_EVENT_, _FUNCTION_);
+    list.el.off(_EVENT_);
 ### Destroying
     list.destroy();
