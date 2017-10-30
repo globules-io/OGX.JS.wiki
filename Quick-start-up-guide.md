@@ -258,7 +258,7 @@ Windows can have any relative sizes, be animated from the top, left, right or bo
 
 >Now to render the content of the email we also need some HTML where the data is going to be rendered and we have more than one choice available to do that. We can either pass the HTML to be used by the view when we add the view to a stage (like we did with _EmailList_), or we can render the HTML from within the view. We are going to go for the later.
 
->Let's craft a very basic template that is going to resemble the one we did for the list. As a matter of fact, the templating engine of OGX.JS is held inside OGX.DynamicList and not inside the core.
+>Let's craft a very basic template that is going to resemble the one we did for the list.
 
      let html = '<span class="name">$from.first_name $from.last_name</span>';
      html += '<span class="email">$from.email</span>';
@@ -281,7 +281,7 @@ Windows can have any relative sizes, be animated from the top, left, right or bo
               template += '<span class="title">$title</span>';
               template += '<span class="email_body">$body</span>';
 	      template += ...
-              let html = OGX.DynamicList.templateObject(__config.email, template);
+              let html = OGX.Templater.templatize(__config.email, template);
               this.render(html);
          };	
 
