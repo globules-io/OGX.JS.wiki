@@ -13,6 +13,23 @@
 
 ## Listen
 
+     cal.el.on(
+          OGX.MobileActivityCalendar.SELECT |
+          OGX.MobileActivityCalendar.DAY_CHANGE |
+          OGX.MobileActivityCalendar.FIRST_DAY |
+          OGX.MobileActivityCalendar.LAST_DAY |
+          OGX.MobileActivityCalendar.RENDER , function(__event, __data){
+
+      });
+
+      cal.el.off(
+          OGX.MobileActivityCalendar.SELECT |
+          OGX.MobileActivityCalendar.DAY_CHANGE |
+          OGX.MobileActivityCalendar.FIRST_DAY |
+          OGX.MobileActivityCalendar.LAST_DAY |
+          OGX.MobileActivityCalendar.RENDER
+      );     
+
 ## Destroy
 
      cal.destroy();
