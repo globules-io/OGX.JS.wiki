@@ -76,7 +76,9 @@ OGX.JS templating system supports operations such as
 ### Selecting
     list.selectItems(_PROPERTY_, _VALUE_);
 
->Matches a property/value pair to select item(s)
+>Matches a property/value pair to select item(s), to select a user based on his id equal to 100, do
+
+    list.selectItems('id', 100);
 
     list.getSelectedItem();
     list.getSelectedItems();
