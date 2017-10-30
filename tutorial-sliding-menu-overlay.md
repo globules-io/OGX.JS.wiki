@@ -1,4 +1,4 @@
-# Sliding Menu Tutorial
+# Sliding Menu Tutorial (wip)
 
 >A lot of apps use a main/central menu and it is very easy to create one with OGX.JS. A menu after all is a window with a certain size, that holds a certain component that displays our menu choices. 
 
