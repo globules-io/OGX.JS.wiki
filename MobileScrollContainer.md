@@ -12,6 +12,21 @@
 
 >In most case, it is recommended to use the _natural_scroll_ option, which provides a smoother scrolling. On iOS webview, depending on the z ordering and positioning, in some race cases, the _natural_scroll_ might not work. To prevent this issue, you can turn off _natural_scroll_ and use the built in simulated scroll/throw.
 
+>In many cases, you'd want to wait for the component to be ready before you can add content to it. This component as an embedded process that fires an event when it is ready to run. Unfortunately, you cannot listen to the HTML element of this component before it is created, and listening to it after its creation might miss the event. Instead you should listen for that event from within the view and not the component element.
+
+>In short **DO NOT DO** (it might miss the READY event on faster devices)
+
+    scroller = new OGX.MobileScrollContainer(...
+    scroller.el.on(OGX.MobileScrollContainer.READY, function(...
+
+>but **DO** (from within a view)
+
+    this.el.on(OGX.MobileScrollContainer.READY, function(__e, __data){
+        that.el.off(OGX.MobileScrollContainer.READY);  //Turn it off right away
+        //now you can add content to it
+    });
+  
+
 ## Get/Set
 
 >Retrieve the HTML elements representing the content (inner) and the scroller object (outer)
