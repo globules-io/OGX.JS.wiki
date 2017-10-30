@@ -91,7 +91,7 @@ OGX.JS templating system supports operations such as
     list.renderSelectedItems();
     list.renderList();
 
-### Binding
+### Binding/Filtering
 >OGX.DynamicList can be bound to other elements that can control the filtering of the list. Tt is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
 
     list.bind(_OBJECT_, _PROPERTY_, _OPTION_, _MODE_);
