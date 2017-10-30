@@ -8,6 +8,10 @@
 
 ## Templating operations
 
+>Consider the following list of objects
+
+     let array = [{age:20, name:'Paul'}, {age:50, name:'Gillian'}, ...];
+
 >OGX.JS templating system supports operations such as
      
      let template = '<div class="user $(@age>30?@css="grey":@css="blue")$css"><span class="age">$age</span></div>';
