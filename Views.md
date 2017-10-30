@@ -103,4 +103,5 @@
      this.el.on(OGX.Views.MyView.OBJECT_UPDATED, function(__event, __object){
           //__object is {some_property:'some value'}
      });
+
      
