@@ -11,6 +11,13 @@
     };
     let list = new OGX.DynamicList(config);
 
+>You should provide a _key_ every time your objects have a unique id, which speeds up A LOT sorting and filtering of the list as the list relies on this property to compare objects. Otherwise, the list has to compare the entire objects to one another, which makes things slower. This works as an index and it is recommended to use it whenever possible.
+
+>For instance, if your list of objects is a list of users with unique id _id_, you should set your list this way
+
+     key:'id'
+
+
 ### Get/Set
     list.setList(_ARRAY_); OR config.list = _ARRAY_
     let array = list.getList();
