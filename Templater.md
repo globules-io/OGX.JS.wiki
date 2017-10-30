@@ -1,6 +1,6 @@
 # Templater
 
->OGX.JS contains its own templating engine crafted into a separate component that is used by more than one component (OGX.DynamicList, OGX.GroupedList...). It can also be used on demand to render _templatized_ objects. It is recommended to add it to your app.
+>OGX.JS contains its own templating engine crafted into a separate component that is used by more than one component (OGX.DynamicList, OGX.GroupedList...). It is recommended to add it to your app. It can also be used on demand to render _templatized_ objects. 
 
 >Consider the following list of objects
 
