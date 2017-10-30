@@ -164,7 +164,7 @@ We are going to use this component to display a list of emails coming from an AP
 
 >Quick note about templating that doesn't apply to this email app but worth mentioning, OGX.JS supports template operations. For more information, click [[here|Templater]]
 
->Ok now let's get back to our app. We've now got everything to display our list so let's put it together in the view.
+>We've now got everything to display our list so let's put it together in the view.
 
      OGX.Views.prototype.EmailList = function(){
          'use strict';
