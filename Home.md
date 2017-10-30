@@ -8,7 +8,7 @@ The concept of view in OGX.JS is basically a zone in the display (an html elemen
   
 >OGX.JS is also scope based, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them.
   
->OGX.JS is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires jQuery while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript.
+>OGX.JS is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires [[jQuery|https://github.com/jquery/jquery]] while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript.
 
 >OGX.JS also requires [[moment.js|https://github.com/moment/moment]]
 
