@@ -19,4 +19,4 @@ The concept of view in OGX.JS is basically a zone in the display (an html elemen
 >To get more information about each component and how to use them, check them out individually from the right navigation pane.
 
 ## Tutorials
->Tutorials will be added as we go and will be available [[here|Tutorials]]
+>Check our the right navigation pane for links to tutorials!
