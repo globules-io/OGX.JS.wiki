@@ -85,12 +85,12 @@ OGX.JS templating system supports operations such as
 
     list.updateItem(_PROPERTY_, _VALUE_, _NEW_OBJECT_);
 
->updateItem looks for a matching property/pair value, replaces the object by a new object and re-renders it
+>updateItem looks for a matching property/value pair, replaces the object by a new object and re-renders it
 
     list.updateSelectedItem(_OBJECT_);
     list.updateSelectedItems(_ARRAY_OF_OBJECTS_);
 
->Both methods are almost identical, the plural one is to be used if the _mode_ of the list is set to _'multi'_. _updateSelectedItems_ uses the _key_ parameter to compare objects. In this case, if the _key_ parameter is not used, the objects must be in the same order than the selection.
+>Both methods are almost identical, the plural one is to be used if the _mode_ of the list is set to _'multi'_. _updateSelectedItems_ uses the _key_ parameter to compare objects. In this case, if the _key_ parameter is not used, the objects must be in the same order as the selection.
 
 ### Rendering
 
