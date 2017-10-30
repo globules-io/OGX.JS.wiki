@@ -30,6 +30,8 @@
 
 >If you instantiate, then call a remote service that will add content the scroller, you might not need to listen to the READY event, as by the time your request comes back, the component should be ready (it's pretty fast). You should only listen to the READY event if you wish to add content to it right away after you created the instance.  
 
+>Remember that scrollers are emebedded in the system, so unless you want to create a scroller yourself on a sub part of a view, you should simply use {scroll:true} when creating a view or window.
+
 ## Get/Set
 
 >Retrieve the HTML elements representing the content (inner) and the scroller object (outer).
