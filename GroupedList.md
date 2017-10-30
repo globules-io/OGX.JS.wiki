@@ -47,6 +47,10 @@
 
 ## Listen
 
+     list.el.on(OGX.GroupedList.SELECT, function(__event, __data){
+     });
+     list.el.off(OGX.GroupedList.SELECT);
+
 ## Destroy
 
      list.destroy();
