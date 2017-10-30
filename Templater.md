@@ -2,15 +2,22 @@
 
 >OGX.JS contains its own templating engine crafted into a separate component that is used by more than one component (OGX.DynamicList, OGX.GroupedList...). It can also be used on demand to render _templatized_ objects.
 
+>Consider the following list of objects
+
+     let array = [{age:20, age_hidden:false, name:'Paul'}, {age:50, age_hidden:true, name:'Gillian'}, ...];
+
 ## Templating an object
 
      let html = OGX.Templater.templatize(_OBJECT_, _TEMPLATE_);
 
+>To replace the properties in a template with the actual values of an object, do
+
+     let template = '<span>$name</span><span>$age</span>';
+     let html = OGX.Templater.templatize(array[0], template);
+     //<span>Paul</span><span>20</span>
+
+
 ## Templating operations
-
->Consider the following list of objects
-
-     let array = [{age:20, age_hidden:false, name:'Paul'}, {age:50, age_hidden:true, name:'Gillian'}, ...];
 
 >OGX.JS templating system supports operations such as
      
