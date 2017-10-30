@@ -16,6 +16,7 @@
    * [[MobileActivityCalendar|MobileActivityCalendar]]
    * [[DynamicList|DynamicList]]
    * FullCalendar
+   * ContentIndicator
    * [[GroupedList|GroupedList]]
    * [[Roulette|Roulette]]
    * [[stackedTree|StackedTree]]
