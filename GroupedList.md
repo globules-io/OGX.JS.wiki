@@ -21,7 +21,7 @@
 >To group a list of objects by date range, in groups of increment of 30 days
 
     group_by:'date',
-    group_option:'numrange',
+    group_option:'daterange',
     group_param:30
 
 >To group a list of objects by the 5 first letter of their names
