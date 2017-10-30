@@ -7,10 +7,29 @@
      let config = {
           container:_SELETOR_,
           group_by:_STRING_, //The common property to group with
-          group_option:_STRING_,  //The optional operation
-          group_option_value:*  //The optional value to match to the result of the operation
+          group_option:_STRING_,  //The optional operation (strict, substr, numrange, daterange)
+          group_param:*  //The optional value to match to the result of the operation 
      };
      let list = new OGX.GroupedList(config);
+
+>To group a list of objects by price range, in groups of increment of $500
+
+    group_by:'price',
+    group_option:'numrange',
+    group_param:500
+
+>To group a list of objects by date range, in groups of increment of 30 days
+
+    group_by:'date',
+    group_option:'numrange',
+    group_param:30
+
+>To group a list of objects by the 5 first letter of their names
+
+    group_by:'name',
+    group_option:'substr',
+    group_param:[0, 5]
+
 
 ## Get/Set
 
