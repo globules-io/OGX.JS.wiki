@@ -69,6 +69,21 @@
 
      let view = app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
 
+## Loader
+
+>You can add a small loader popup in the middle of a view as you need, from within the view
+
+     this.showLoading(_BOOL_, _OBJECT_);
+
+>To display a loader popup of a size of 80x50px, do
+
+     this.showLoading(true, {width:80, height:50});
+
+>To hide it once you're done loading stuff
+
+     this.showLoading(false);
+     
+
 ## Custom Events
  
 >It is possible to use custom event to dispatch from the HTML element linked to the view respecting this format:
