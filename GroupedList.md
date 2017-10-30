@@ -37,7 +37,7 @@
     group_param:'month'
     group_param:'week'
 
->If a numeric value is used, the format output is expected
+>If a numeric value for the interval in days is used instead, the format output is expected such as _group_param:[30, 'YYYY-MM']_
 
 >To group a list of objects by the 5 first letter of their names
 
