@@ -71,11 +71,18 @@ OGX.JS templating system supports operations such as
     list.addItem(_OBJECT_);
     list.addItemAt(_OBJECT_, _POSITION_);
 
+>Adding an item at a given position might fail if the list is filtered. This method applies generally to non filtered lists. _POSITION_ is the array index.
+
 ### Selecting
     list.selectItems(_PROPERTY_, _VALUE_);
+
+>Matches a property/value pair to select item(s)
+
     list.getSelectedItem();
     list.getSelectedItems();
     list.resetSelection();
+
+>_getSelectedItems_ is only valid if the list _mode_ is set to '_multi_'
 
 ### Removing
     list.removeSelectedItems();
