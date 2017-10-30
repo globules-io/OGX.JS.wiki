@@ -30,6 +30,8 @@
 #### Simple template
     let template = '<span>$name</span><span>$age</span>';
 
+>You must name your local object properties starting with _$_. Parenthesis _$()_ are reserved for operations 
+
 #### Template operations
 
 OGX.JS templating system supports operations such as
