@@ -15,4 +15,9 @@
      list.getList();
      list.getScroller();
 
+## Destroy
+  
+     list.destroy();
+
+>Destroying this component also destroys both the list and the scroll components
 
