@@ -7,6 +7,8 @@
    * [[Windows|Windows]]
    * [[Popups|Popups]]
    * [[Overlays|Overlays]]
+* Templating
+   * [[Templater|Templater]]
 * Components
    * [[MobileList|MobileList]]
    * [[MobileViewIceberg|MobileViewIceberg]]
@@ -26,8 +28,6 @@
    * [[SwitchMulti|SwitchMulti]]
    * [[TagManager|TagManager]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
-* Templating
-   * [[Templater|Templater]]
 * Styling
    * Views
    * Components
