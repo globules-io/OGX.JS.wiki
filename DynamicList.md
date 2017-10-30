@@ -87,8 +87,14 @@ OGX.JS templating system supports operations such as
     list.updateSelectedItems(_ARRAY_OF_OBJECTS_);
 
 ### Rendering
+
+> Re-renders the selected item(s)
+
     list.renderSelectedItem();
     list.renderSelectedItems();
+
+> Re-renders the whole list (considers filtering and sorting)
+
     list.renderList();
 
 ### Binding/Filtering
