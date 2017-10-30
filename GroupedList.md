@@ -60,6 +60,10 @@
      list.enable();
      list.disable();
 
+## Group
+
+     list.groupBy(_GROUP_BY_, _GROUP_OPTION_, _GROUP_PARAM_);
+
 ## Sort
 
      list.sort(_PROPERTY_, _WAY_);
