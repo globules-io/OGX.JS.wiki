@@ -13,6 +13,8 @@
 
 ## Get/Set
 
+     list.setData(_ARRAY_);
+     list.getData();
      list.setScopes(_ARRAY_);
      list.updateItem(_INDEX_, _HTML_STRING_);
 
