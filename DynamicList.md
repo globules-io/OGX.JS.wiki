@@ -1,7 +1,7 @@
 # DynamicList
 >OGX.DynamicList as its name indicates, is an object to display and manipulate lists of objects based on a template.
 
-### Instantiate
+## Instantiate
     let config = {
         container:_SELECTOR_,  //mandatory
         template:_TEMPLATE_,  //mandatory
@@ -18,21 +18,21 @@
      key:'id'
 
 
-### Get/Set
+## Get/Set
     list.setList(_ARRAY_); OR config.list = _ARRAY_
     let array = list.getList();
 
-### Enable/Disable
+## Enable/Disable
     list.enable();
     list.disable();
 
-### Templating
-#### Simple template
+## Templating
+### Simple template
     let template = '<span>$name</span><span>$age</span>';
 
 >You must name your local object properties starting with _$_. Parenthesis _$()_ are reserved for operations 
 
-#### Template operations
+### Template operations
 
 OGX.JS templating system supports operations such as
      
@@ -57,7 +57,7 @@ OGX.JS templating system supports operations such as
 >depending if the property _age_hidden_ is set to true or false in this user
 
 
-### Sorting
+## Sorting
     list.sort(_PROPERTY_, _WAY_);
 
 >To sort a list of objects on their common property _first_name_ ascending do
@@ -69,13 +69,13 @@ OGX.JS templating system supports operations such as
     list.sort('age', -1);
 
 
-### Adding
+## Adding
     list.addItem(_OBJECT_);
     list.addItemAt(_OBJECT_, _POSITION_);
 
 >Adding an item at a given position might fail if the list is filtered. This method applies generally to non filtered lists. _POSITION_ is the array index.
 
-### Selecting
+## Selecting
     list.selectItems(_PROPERTY_, _VALUE_);
 
 >Matches a property/value pair to select item(s), to select a user based on his id equal to 100, do
@@ -93,11 +93,11 @@ OGX.JS templating system supports operations such as
 
 >_getSelectedItems_ is only valid if the list _mode_ is set to '_multi_'
 
-### Removing
+## Removing
     list.removeSelectedItems();
     list.removeItem(_PROPERTY_, _VALUE_);
 
-### Updating
+## Updating
 
     list.updateItem(_PROPERTY_, _VALUE_, _NEW_OBJECT_);
 
@@ -108,7 +108,7 @@ OGX.JS templating system supports operations such as
 
 >Both methods are almost identical, the plural one is to be used if the _mode_ of the list is set to _'multi'_. _updateSelectedItems_ uses the _key_ parameter to compare objects. In this case, if the _key_ parameter is not used, the objects must be in the same order as the selection.
 
-### Rendering
+## Rendering
 
 > Re-renders the selected item(s)
 
@@ -119,7 +119,7 @@ OGX.JS templating system supports operations such as
 
     list.renderList();
 
-### Binding/Filtering
+## Binding/Filtering
 >OGX.DynamicList can be bound to other elements that can control the filtering of the list. Tt is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
 
     list.bind(_OBJECT_, _PROPERTY_, _OPTION_, _MODE_);
@@ -151,9 +151,9 @@ OGX.JS templating system supports operations such as
      to //Date comparison
      strict //Defaults, any type, must match 100%
 
-### Listening
+## Listening
     list.el.on(_EVENT_, _FUNCTION_);
     list.el.off(_EVENT_);
 
-### Destroying
+## Destroying
     list.destroy();
