@@ -4,7 +4,7 @@
 
 >Consider the following list of objects
 
-     let array = [{age:20, age_hidden:false, name:'Paul'}, {age:50, age_hidden:true, name:'Gillian'}, ...];
+     let array = [{age:20, age_hidden:false, name:'Paul', home:{state:'ON'}}, {age:50, age_hidden:true, name:'Gillian', home:{state:'BC'}}}, ...];
 
 ## Templating an object
 
@@ -12,9 +12,9 @@
 
 >To replace the properties in a template with the actual values of an object, do
 
-     let template = '<span>$name</span><span>$age</span>';
+     let template = '<span>$name</span><span>$age</span><span>$home.state</span>';
      let html = OGX.Templater.templatize(array[0], template);
-     //<span>Paul</span><span>20</span>
+     //<span>Paul</span><span>20</span><span>ON</span>
 
 
 ## Templating operations
