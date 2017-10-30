@@ -25,6 +25,10 @@
     group_option:'numrange',
     group_param:500
 
+>_numrange_ also supports symbols (for currencies), if you wish to use symbols and display the currency, do
+
+    group_param:[500, '$', 'pre'] //The last value is the position, either 'pre' or 'post'
+
 >To group a list of objects by date range, in groups of increment of 30 days, with a group dates format of YYYY-MM
 
     group_by:'date',
