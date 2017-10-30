@@ -31,6 +31,14 @@
     group_option:'daterange',
     group_param:[30, 'YYYY-MM']
 
+>_group_param_ for _daterange_ accepts differents types of grouping such as
+
+    group_param:'year'
+    group_param:'month'
+    group_param:'week'
+
+>If a numeric value is used, the format output is expected
+
 >To group a list of objects by the 5 first letter of their names
 
     group_by:'name',
