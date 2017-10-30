@@ -162,17 +162,7 @@ We are going to use this component to display a list of emails coming from an AP
 
      let template = '<span class="email_date">$date</span><span class="email_from">$from.first_name $from.last_name ($from.email)</span><span class="email_title">$title</span><span class="email_preview">$preview</span>';
 
->Quick note about templating that doesn't apply to this email app but worth mentioning, OGX.JS templating system supports operations such as
-     
-     let template = '<div class="user $(@age>30?@css="grey":@css="blue")$css"><span class="age">$age</span></div>';
-
->_$(@age>30?@css="grey":@css="blue")_ means if the _age_ property of the object is bigger than 30, set (or create) a property _css_ on my object and give it a value of _"grey"_. Then add the value of the property _css_ inside the class attribute. Which would give, if obj.age = 40, once the object is _templatized_:
-    
-     '<div class="user grey"><span class="age">40</span></div>';
-
->In the following example, we create a new property _dage_ that takes and displays the value of the property _age_ if the property _age_hidden_ is not set to true.
-
-     let template = '<span class="name">$name</span><span class="age">$(@age_hidden===true?@dage="":@dage=", "+@age)$dage</span>';
+>Quick note about templating that doesn't apply to this email app but worth mentioning, OGX.JS supports template operations. For more information, click [[here|Templater]]
 
 >Ok now let's get back to our app. We've now got everything to display our list so let's put it together in the view.
 
