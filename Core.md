@@ -44,18 +44,55 @@
 
 ## Windows
 
+>Add a window to the current stage
+
      app.addWindow(_WINDOW_NAME_, _CONFIG_, _ANIMATION_, _ZINDEX_);
+
+>Get a window of the current stage
+
      app.getWindow(_WINDOW_NAME_);
+
+>Check if a window exists in the current stage
+
      app.windowExists(_WINDOW_NAME_);
+
+>Show a window in the current stage
+
      app.showWindow(_WINDOW_NAME_, _ANIMATION_, _ANIMATION_PARAMS_);
+
+>Hide it
+
      app.hideWindow(_WINDOW_NAME_, _CALLBACK_, _ANIMATION_, _ANIMATION_PARAMS_);
+
+>Snooze it (and all its views)
+
      app.snoozeWindow(_WINDOW_NAME_);
+
+>Wake a window and its views
+
      app.wakeWindow(_WINDOW_NAME_);
+
+>Blur a window (fires the blur method of a view)
      app.blurWindow(_WINDOW_NAME_);
+
+>Focus a window (fires the focus method of a view)
+
      app.focusWindow(_WINDOW_NAME_);
+
+>remove a window
+
      app.removeWindow(_WINDOW_NAME_);
+
+>Add a view to a window
+
      app.addToWindow(_WINDOW_NAME_, _VIEW_, _VIEW_CONFIG_, _SELECTOR_);
+
+>Remove a view from a window
+
      app.removeFromWindow(_WINDOW_NAME_, _SELECTOR_);
+
+>Get the default view for a window if the window uses the default template (no html passed)
+
      app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
 
 >By default, a window has a view element. If _SELECTOR_ is not specified, app will use the default view element to display the view. But you can also create a custom window that holds 2 views (or more - _#view1_ and _#view2_ DIVs) and assign a view to each of these elements.
