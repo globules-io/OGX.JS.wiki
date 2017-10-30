@@ -26,6 +26,8 @@
    * [[SwitchMulti|SwitchMulti]]
    * [[TagManager|TagManager]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
+* Templating
+   * [[Templater|Templater]]
 * Styling
    * Views
    * Components
