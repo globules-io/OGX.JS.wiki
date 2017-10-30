@@ -15,6 +15,10 @@
      };
      let list = new OGX.GroupedList(config);
 
+>To sort the list first by name descending, use
+
+    sort:{name:-1}
+
 >To group a list of objects by price range, in groups of increment of $500
 
     group_by:'price',
