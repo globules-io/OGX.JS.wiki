@@ -23,8 +23,12 @@
 
     this.el.on(OGX.MobileScrollContainer.READY, function(__e, __data){
         that.el.off(OGX.MobileScrollContainer.READY);  //Turn it off right away
-        //now you can add content to it
+        //now you can add content to scroller.getInner() which is the inner HTML element of the scrollpane
+        let inner = scroller.getInner();
+        $(inner).append(_SOME_HTML_CONTENT);
     });
+
+>If you instantiate, then call a remote service that will fill the scroll, you might not need to listen to the READY event, as by the time your request comes back, the component should be ready. You should only listen to the READY event if you wish to add content to it right away.
   
 
 ## Get/Set
