@@ -73,6 +73,7 @@
      app.wakeWindow(_WINDOW_NAME_);
 
 >Blur a window (fires the blur method of a view)
+
      app.blurWindow(_WINDOW_NAME_);
 
 >Focus a window (fires the focus method of a view)
