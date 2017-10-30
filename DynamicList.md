@@ -139,8 +139,15 @@ OGX.JS templating system supports operations such as
 
     list_1.bind(list_2, 'sex', 'gender');
 
->Passing no mode means match. Multi filters can be used on the same list, one filter per property.
+>Passing no mode means _strict_. Multi filters can be used on the same list, one filter per property. Here are the supported modes
 
+     min  //Numbers only
+     max  //Numbers only
+     include //String comparison
+     exclude //String comparison
+     from //Date comparison
+     to //Date comparison
+     strict //Defaults, any type, must match 100%
 
 ### Listening
     list.el.on(_EVENT_, _FUNCTION_);
