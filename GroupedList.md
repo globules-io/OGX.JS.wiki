@@ -36,6 +36,9 @@
 
 ## Get/Set
 
+     list.setData(_ARRAY_);
+     list.getData();
+
 ## Enable/Disable
 
      list.enable();
