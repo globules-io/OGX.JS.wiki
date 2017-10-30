@@ -1,4 +1,4 @@
-# Quick start up guide (to be continued)
+# Quick start up guide (wip)
 
 ### Page Skeleton
 >The following example, despite being for Cordova, could be applicable to any other environment using webview.
