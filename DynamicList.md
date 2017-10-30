@@ -58,6 +58,15 @@ OGX.JS templating system supports operations such as
 ### Sorting
     list.sort(_PROPERTY_, _WAY_);
 
+>To sort a list of objects on their common property _first_name_ ascending do
+
+    list.sort('fist_name', 1);
+
+>To sort a list of objects on their common property _age_ desscending do
+
+    list.sort('age', -1);
+
+
 ### Adding
     list.addItem(_OBJECT_);
     list.addItemAt(_OBJECT_, _POSITION_);
