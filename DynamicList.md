@@ -97,7 +97,7 @@ OGX.JS templating system supports operations such as
     list.bind(_OBJECT_, _PROPERTY_, _OPTION_, _MODE_);
     list.unbind(_PROPERTY_, _OPTION_);
 
->In this example, we filter our list by matching the common property _first_name_ via an _input[type=text]_
+>In this example, we filter our list by matching the common property _first_name_ via an _input[type=text]_. Every time the user inputs in this field, the list is going to be filtered and rendered
 
     list.bind('#my_input', 'first_name', null, 'include');
 
