@@ -80,8 +80,13 @@ OGX.JS templating system supports operations such as
 
     list.selectItems('id', 100);
 
+>Get selected item(s) 
+
     list.getSelectedItem();
     list.getSelectedItems();
+
+>Reset the selection of this list (unselect all)
+
     list.resetSelection();
 
 >_getSelectedItems_ is only valid if the list _mode_ is set to '_multi_'
