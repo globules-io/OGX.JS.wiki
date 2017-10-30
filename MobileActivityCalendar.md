@@ -11,6 +11,15 @@
 
 ## Get/Set
 
+     cal.setData(_OBJECT_);
+     cal.setDate(_DATE_);
+     cal.getDate();
+     
+## Edit
+
+     cal.addBlock(_BLOCK_);
+     cal.removeBlock(_BLOCK_);
+
 ## Listen
 
      cal.el.on(
