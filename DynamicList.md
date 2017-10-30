@@ -62,7 +62,7 @@ OGX.JS templating system supports operations such as
 
     list.sort('fist_name', 1);
 
->To sort a list of objects on their common property _age_ desscending do
+>To sort a list of objects on their common property _age_ descending do
 
     list.sort('age', -1);
 
