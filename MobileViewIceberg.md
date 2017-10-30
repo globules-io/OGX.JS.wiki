@@ -12,6 +12,8 @@
      };
      let iceberg = new OGX.MobileViewIceberg(config);
 
+>You can use _left_ or _right_ or both.
+
 ## Listen
      iceberg.el.on(
           OGX.MobileViewIceberg.READY |
