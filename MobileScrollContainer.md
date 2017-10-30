@@ -33,10 +33,13 @@
 
 ## Get/Set
 
->Retrieve the HTML elements representing the content (inner) and the scroller object (outer)
+>Retrieve the HTML elements representing the content (inner) and the scroller object (outer).
 
      scroller.getInner();
      scroller.getOuter();
+
+>The inner HTML element is the one to use to add content to your scroller. The outer is the HTML element the component was instantiated in, which is also the mask (visible zone). You must set an height to you div to create an "overflow" for the scroller to work.
+
 
 ## Updating/Redrawing
 
