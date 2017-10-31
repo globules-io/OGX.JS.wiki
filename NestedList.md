@@ -27,8 +27,10 @@
 ## Listen
 
      list.el.on(
-          OGX.NestedList.OPEN |
-          OGX.NestedList.CLOSE |
+          OGX.NestedList.OPEN |  //Triggered when the user opens an item
+          OGX.NestedList.OPENED |  //Triggered the item is done opening
+          OGX.NestedList.CLOSE |  //Triggered when the user closes an item
+          OGX.NestedList.CLOSED | //Triggered when the item is done closing
           OGX.NestedList.RENDER, function(__event, __data){
      });
 
