@@ -12,7 +12,7 @@
      };
      let list = new OGX.NestedList(config);
 
-### Data Format
+#### Data Format
 
 >OGX.NestedList expects as data an array of array following this format
 
