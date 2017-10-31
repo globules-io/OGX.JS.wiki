@@ -12,6 +12,12 @@
      };
      let list = new OGX.NestedList(config);
 
+### Data Format
+
+>OGX.NestedList expects as data an array of array following this format
+
+     {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_}
+
 ## Enable/Disable
 
      list.enable();
