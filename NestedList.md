@@ -31,7 +31,8 @@
           OGX.NestedList.OPENED |  //Triggered the item is done opening
           OGX.NestedList.CLOSE |  //Triggered when the user closes an item
           OGX.NestedList.CLOSED | //Triggered when the item is done closing
-          OGX.NestedList.RENDER, function(__event, __data){
+          OGX.NestedList.RENDER ,  //Triggered when the component has rendered
+          function(__event, __data){
      });
 
      list.el.off(
