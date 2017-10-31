@@ -54,6 +54,7 @@
 
      list.setData(_ARRAY_);
      list.getData();
+     list.getNested(); //Get the OGX.NestedList component used inside it
 
 ## Enable/Disable
 
