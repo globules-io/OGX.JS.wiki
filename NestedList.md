@@ -6,10 +6,16 @@
 
      let config = {
           container:_SELECTOR_,
+          enabled:true|false,
           scopes:_ARRAY_, //Defaults to ['public']  
           data:_ARRAY_      
      };
      let list = new OGX.NestedList(config);
+
+## Enable/Disable
+
+     list.enable();
+     list.disable();
 
 ## Get/Set
 
