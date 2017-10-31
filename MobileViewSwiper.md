@@ -23,7 +23,7 @@
 
      swiper.el.on(
           OGX.MobileViewSwiper.READY | //Triggered when the component is ready
-          OGX.MobileViewSwiper.SWIPE |  //Triggered when the user swipes
+          OGX.MobileViewSwiper.SWIPE | //Triggered when the user swipes
           OGX.MobileViewSwiper.RESTORE , //Triggered when the user swipe didn't complete and the view was restored
           function(__event, __object){
 
