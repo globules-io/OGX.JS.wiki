@@ -34,6 +34,10 @@
 
     array.findDelete('name', /^s/gi, 2);
 
+>To find the index of an object
+
+    array.findIndex('name', 'Sarah');  //Return an object of format {index:_INT_}
+
 ## Sorting
 
     array.order(_PROPERTY_, _WAY_);
