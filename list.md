@@ -48,7 +48,7 @@
 >Here is the list of available modes for filtering operations
 
      'eq' //Equal to
-     'neq' //Equal to
+     'neq' //Not equal to
      'in' //Contains
      'nin' //Doesn't contain
      'lt' //Lesser than
