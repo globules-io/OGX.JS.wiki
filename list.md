@@ -73,14 +73,14 @@
 
 >You can do the equivalent using the regex operator
 
-    array.addFilter('name', 'regex', /^S/g);
+    array.addFilter('name', 'regex', /^s/gi);
 
 >All of these filters produce the same result
 
     array.addFilter('gender', 'in', 'fe');  
     array.addFilter('gender', 'eq', 'female');
     array.addFilter('gender', 'neq', 'male'); 
-    array.addFilter('gender', 'regex', /^fe/g);
+    array.addFilter('gender', 'regex', /^fe/gi);
     array.addFilter('gender', 'substr', [0, 2, 'fe']);
      
 
