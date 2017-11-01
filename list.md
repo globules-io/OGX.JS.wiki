@@ -18,7 +18,7 @@
         {id:4, name:'Stacy', age:40, gender:'female'}
     );
 
-## Sort
+## Sorting
 
     array.order(_PROPERTY_, _WAY_);
 
@@ -26,7 +26,7 @@
 
     array.order('name', -1);
 
-## Filter
+## Filtering
 
 >OGX.List supports combined filters, one filter per property and also provided filtering operations inspired by mongodb. In order to filter the list, you must add filters to the super array then filter it. You can also remove filters.
 
@@ -55,7 +55,9 @@
      'lte' //Lesser or equal to
      'gt' //Greater than
      'gte' //Greater or equal to
-     'btw' //Between
+     'btw' //Between, expects value to be array [_from_, _to_]
+     'substr' //Substring mode, equal to, expects value to be array [_from_, _to_, _niddle_]
+     'regex' //Regex match
 
 
 
