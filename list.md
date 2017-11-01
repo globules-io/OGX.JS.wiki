@@ -41,7 +41,25 @@
     array.addFilter('age', 'gt', 25);
     let filtered_list = array.filter();
 
->Note that the return array is also a _super array_
+>Note that the returned array is also a _super array_.
+
+#### Filtering modes
+
+>Here is the list of available modes for filtering operations
+
+     'eq' //Equal to
+     'neq' //Equal to
+     'in' //Contains
+     'nin' //Doesn't contain
+     'lt' //Lesser than
+     'lte' //Lesser or equal to
+     'gt' //Greater than
+     'gte' //Greater or equal to
+     'btw' //Between
+
+
+
+
 
 
 
