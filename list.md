@@ -75,6 +75,15 @@
 
     array.addFilter('name', 'regex', /(?!S)/g);
 
+>All of these filters produce the same result
+
+    array.addFilter('gender', 'in', 'fe');  
+    array.addFilter('gender', 'eq', 'female');
+    array.addFilter('gender', 'neq', 'male'); 
+    array.addFilter('gender', 'regex', /(?!fe)/g);
+    array.addFilter('gender', 'substr', [0, 2, 'fe']);
+     
+
 
 
 
