@@ -12,10 +12,10 @@
 >For the rest of the documentation, please consider the following _super array_
 
     let array = new OGX.List(
-        {id:1, name:'Chad', age:20, gender:'male'},
-        {id:2, name:'Sarah', age:30, gender:'female'},
-        {id:3, name:'Tyrone', age:25, gender:'male'},
-        {id:4, name:'Stacy', age:40, gender:'female'}
+        {id:1, name:'Chad', age:20, gender:'male', registered:'2017-01-01'},
+        {id:2, name:'Sarah', age:30, gender:'female', registered:'2017-01-02'},
+        {id:3, name:'Tyrone', age:25, gender:'male',  registered:'2017-01-03'},
+        {id:4, name:'Stacy', age:40, gender:'female',  registered:'2017-01-04'}
     );
 
 ## Sorting
@@ -59,7 +59,13 @@
      'substr' //Substring mode, equal to, expects value to be array [_from_, _to_, _niddle_]
      'regex' //Regex match
 
+>OGX.JS also supports filtering over _dates_ and _date-time_ objects (as string). For instance, to filter all people registered between the 2017-01-01 and 2017-01-04 (not inclusive), do
 
+     array.addFilter('registered', 'btw', ['2017-01-01', '2017-01-04']);
+
+>Or to obtain people registered after the 1st of January, do
+
+    array.addFilter('registered', 'gt', '2017-01-01');
 
 
 
