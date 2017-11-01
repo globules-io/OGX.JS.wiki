@@ -73,6 +73,7 @@
 >Here is the list of available modes for filtering operations
 
      'eq' //Equal to
+     'eqjson' //For deep objects, JSON comparison, equal to
      'neq' //Not equal to
      'in' //Contains
      'nin' //Doesn't contain
