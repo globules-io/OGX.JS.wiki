@@ -11,7 +11,7 @@
     let array = new OGX.List({id:1},{id:2},{id:3});  //Array of objects, now we're talking!
     let array = new OGX.List([{id:1},{id:2},{id:3}]);  //Same result as previous line, array ignored
 
->Keep in mind this _super array_ is designed primarily to handle lists of objects. If you wish to manipulate multi dimensional arrays such as [[1,2], [3,4]], this object does not offer any improvements over a standard array, yet offers all the bells and whistles of the standard _Array_.
+>Keep in mind this _super array_ is designed primarily to handle lists of objects. If you wish to manipulate multi dimensional arrays such as `[[1,2], [3,4]]`, this object does not offer any improvements over a standard array, yet offers all the bells and whistles of the standard _Array_.
 
 
 >For the rest of the documentation, please consider the following _super array_
