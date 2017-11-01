@@ -30,7 +30,7 @@
     array.findDelete(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Delete item(s) matching the property/value pair
     array.findIndex(_PROPERTY_, _VALUE_); //Find index of the first element matching the property/value pair 
 
->Both _findDelete_ and _findIndex_ support regular expressions. The following line look for objects with the property _name_ starting with the letter _s_ and delete them and will stop after it has deleted 2
+>Both _findDelete_ and _findIndex_ support regular expressions. The following line look for objects with the property _name_ starting with the letter _s_ and delete them and will stop after it has deleted 2 matches
 
     array.findDelete('name', /^s/gi, 2);
 
