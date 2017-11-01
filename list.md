@@ -31,13 +31,17 @@
     array.findIndex(_PROPERTY_, _VALUE_); //Find index of the first element matching the property/value pair 
     array.find(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Returns a OGX.list with all matched items(s)
 
->Both _findDelete_ and _findIndex_ support regular expressions. The following line look for objects with the property _name_ starting with the letter _s_ and delete them and will stop after it has deleted 2 matches
+>Note that _find_,  _findDelete_ and _findIndex_ support regular expressions. The following line look for objects with the property _name_ starting with the letter _s_ and delete them and will stop after it has deleted 2 matches
 
     array.findDelete('name', /^s/gi, 2);
 
 >To find the index of an object
 
     array.findIndex('name', 'Sarah');  //Return an object of format {index:_INT_}
+
+>To find a maximum of 5 persons with _name_ starting with a letter _S_ 
+
+    array.find('name', /^s/gi, 5);
 
 ## Sorting
 
