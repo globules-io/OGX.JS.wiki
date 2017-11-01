@@ -4,7 +4,7 @@
 
 >OGX.List is used by many list components and it is recommended to include it in your project/app.
 
-## instantiate
+## Instantiate
 
     let array = new OGX.List(1,2,3);  //Standard array, doesn't offer much improvements over Array
     let array = new OGX.List({id:1},{id:2},{id:3});  //Array of objects, now we're talking!
