@@ -28,7 +28,7 @@
 
 ## Filtering
 
->OGX.List supports combined filters, one filter per property and also provides filtering operations inspired by _mongodb_. In order to filter the list, you must add filters to the _super array_ then filter it. You can also remove filters.
+>OGX.List supports combined filters, one filter per property and also provides filtering operations inspired by [[mongodb|https://www.mongodb.com]]. In order to filter the list, you must add filters to the _super array_ then filter it. You can also remove filters.
 
     array.addFilter(_PROPERTY_, _MODE_, _VALUE_);
     array.removeFilter(_PROPERTY_);
