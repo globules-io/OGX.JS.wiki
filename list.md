@@ -9,6 +9,8 @@
     let array = new OGX.List(1,2,3);  //Standard array, doesn't offer much improvements over Array
     let array = new OGX.List([1,2,3]); //You can also pass as array but it will give the same result (array ignored)
     let array = new OGX.List({id:1},{id:2},{id:3});  //Array of objects, now we're talking!
+    let array = new OGX.List([{id:1},{id:2},{id:3}]);  //Same result as previous line, array ignored
+
 
 >For the rest of the documentation, please consider the following _super array_
 
