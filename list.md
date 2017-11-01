@@ -41,7 +41,7 @@
 
 >To find a maximum of 5 persons with _name_ starting with a letter _S_ 
 
-    array.find('name', /^s/gi, 5);
+    array.find('name', /^s/gi, 5); //Returns new OGX.List with match item(s)
 
 ## Sorting
 
