@@ -1,5 +1,47 @@
 # List
 
->OGX.JS provides a _SuperArray_ named OGX.List which extends the natural Javascript _Array_ by adding methods without tempering any of the native ones. It also converts properly to a JSON array using _JSON.srtringify_.
+>OGX.JS provides a _SuperArray_ named OGX.List which extends the natural Javascript _Array_ by adding methods without tempering any of the native ones. However, its power is found using array of objects, as it supports filtering and sorting by properties. It also converts properly to a JSON array using _JSON.srtringify_.
 
 >OGX.List is used by many list components and it is recommended to include it in your project/app.
+
+## instantiate
+
+    let array = new OGX.List(1,2,3);  //Standard array, doesn't offer much improvements over Array
+    let array = new OGX.List({id:1},{id:2},{id:3});  //Array of objects, now we're talking!
+
+>For the rest of the documentation, please consider the following _super array_
+
+    let array = new OGX.List(
+        {id:1, name:'Chad', age:20, gender:'male'},
+        {id:2, name:'Sarah', age:30, gender:'female'},
+        {id:3, name:'Tyrone', age:25, gender:'male'},
+        {id:4, name:'Stacy', age:40, gender:'female'}
+    );
+
+## Sort
+
+    array.order(_PROPERTY_, _WAY_);
+
+>For instance, to sort by name descending
+
+    array.order('name', -1);
+
+## Filter
+
+>OGX.List supports combined filters, one filter per property and also provided filtering operations inspired by mongodb. In order to filter the list, you must add filters to the super array then filter it. You can also remove filters.
+
+    array.addFilter(_PROPERTY_, _MODE_, _VALUE_);
+    array.removeFilter(_PROPERTY_);
+    array.getFilters();
+    array.resetFilters();
+
+>In the following example, we filter our (sorted now) list by only keeping female(s) older than 25 years old
+
+    array.addFilter('gender', 'eq', 'female');
+    array.addFilter('age', 'gt', 25);
+    let filtered_list = array.filter();
+
+>Note that the return array is also a _super array_
+
+
+
