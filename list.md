@@ -67,6 +67,14 @@
 
     array.addFilter('registered', 'gt', '2017-01-01');
 
+>To obtain people whose first name starts by the letter _S_, you can do
+
+    array.addFilter('name', 'substr', [0, 1, 'S']);
+
+>You can do the equivalent using the regex operator
+
+    array.addFilter('name', 'regex', /(?!S)/g);
+
 
 
 
