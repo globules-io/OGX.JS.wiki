@@ -95,11 +95,11 @@
 
 >In this example, we filter our list by matching the common property _first_name_ via an _input[type=text]_. Every time the user inputs in this field, the list is going to be filtered and rendered
 
-    list.bind('#my_input', 'first_name', null, 'include');
+    list.bind('#my_input', 'first_name', null, 'in');
 
->In this example, we filter our list by matching the common property _price_ via an _input[type=range]_ using the option 'max' as a price limit
+>In this example, we filter our list by matching the common property _price_ via an _input[type=range]_ using the option 'lt' (lesser than) as a price limit
 
-    list.bind('#my_input', 'price', null, 'max');
+    list.bind('#my_input', 'price', null, 'lt');
 
 >OGX.DynamicList can be bound to another instance of OGX.DynamicList. The second list doesn't have to have the same properties as they can be mapped as follow:
 
