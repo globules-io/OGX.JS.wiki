@@ -11,7 +11,8 @@
         mode:'single|multi|toggle',  //optional, defaults to 'single'
         trigger:true|false,  //optional, triggers on rendering, defaults to false
         key:'_UNIQUE_OBJ_KEY_'  //optional but recommended,
-        list:_ARRAY_ //optional , the data as array as objects
+        list:_ARRAY_, //optional , the data as array as objects,
+        css:_STRING_ //optional, a css class to add to each item
     };
     let list = new OGX.DynamicList(config);
 
