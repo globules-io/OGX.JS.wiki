@@ -109,7 +109,7 @@
 
     list_1.bind(list_2, 'sex', 'gender', 'eq');
 
->__MODE__ is the comparison mode. For more information about the supported comparison modes, please refer to [[OGX.List|List]].
+>__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
 
 ## Listening
     list.el.on(_EVENT_, _FUNCTION_);
