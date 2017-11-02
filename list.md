@@ -71,7 +71,10 @@
  
     array.group('registered', 'date', 'month');
 
->The supported _mode_values_ for a grouping by _date_ are _'year'_, _'month'_ and '_week_'.
+>The supported _mode_values_ for a grouping by _date_ are _'year'_, _'month'_ and '_week_'. You can also pass a numeric value instead representing the numbers of days. To group by groups of 80 days, do
+
+    array.group('registered', 'date', 80);
+
 >To group by the first letter of the name
 
     array.group('name', 'substr', [0, 1]);
