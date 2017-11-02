@@ -2,13 +2,12 @@
 
 >OGX.GroupedList is a component to group a list of object by the value of a common property and display groups in a nested fashion. This components only supports one level of grouping for now. It also supports sorting.
 
->OGX.GroupedList extends [[OGX.NestedList|NestedList]] and requires [[OGX.Templater|Templater]] so both components are needed to run this one.
+>OGX.GroupedList extends [[OGX.NestedList|NestedList]] and requires [[OGX.Templater|Templater]] and [[OGX.List|List]] so both components are needed to run this one.
 
 ## Instantiate
 
      let config = {
           container:_SELECTOR_,
-          sort:_OBJECT_, //Optional, A sorting object such as {property:1|-1}
           group_by:_STRING_, //The common property to group with
           group_option:_STRING_,  //Optional, The optional operation (strict, substr, numrange, daterange)
           group_param:*  //Optional, The optional value to match to the result of the operation 
