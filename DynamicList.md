@@ -87,6 +87,7 @@
     list.addFilter(__property, __mode, __value);
     list.removeFilter(__property, __mode, __value);
     list.resetFilters();
+    list.getFilters();
     list.filter();
     list.unfilter();
 
