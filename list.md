@@ -59,7 +59,7 @@
 
     array.group(
         _BY_,   //Common property to group by
-       _MODE_,  //The grouping mode, substr, numrange or date
+       _MODE_,  //The grouping mode, substr, numrange, date or a numeric value in days to group by
        _MODE_VALUE_  //The value to use for the grouping mode
     );
 
