@@ -101,11 +101,11 @@
 
 >OGX.List supports combined filters, one filter per property and also provides filtering operations inspired by [[mongodb|https://www.mongodb.com]]. In order to filter the list, you must add filters to the _super array_ then filter it. You can also remove filters.
 
-    array.addFilter(_PROPERTY_, _MODE_, _VALUE_);
-    array.removeFilter(_PROPERTY_);
+    array.addFilter(_PROPERTY_, _MODE_, _VALUE_); //Add a filter
+    array.removeFilter(_PROPERTY_); //Remove a filter
     array.getFilters(); //Returns a filter object
     array.setFilters(_FILTERS_); //Sets the filters
-    array.resetFilters();
+    array.resetFilters(); //Remove all filters
     array.filter(); //Filters the list and returns a new OGX.List
 
 >In the following example, we filter our (sorted now) list by only keeping female(s) older than 25 years old
