@@ -79,7 +79,7 @@
 
 >Get selected item(s) 
 
-    list.getSelection();
+    list.getSelection(); //Return an OGX.list
 
 >Reset the selection of this list (unselect all)
 
