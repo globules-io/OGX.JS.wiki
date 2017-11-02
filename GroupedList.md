@@ -8,6 +8,7 @@
 
      let config = {
           container:_SELECTOR_,
+          css:_STRING_, //Optional, a css class to add to each item
           group_by:_STRING_, //The common property to group with
           group_option:_STRING_,  //Optional, The optional operation (substr, numrange, date)
           group_param:*  //Optional, The optional value to match to the result of the operation 
@@ -16,7 +17,7 @@
 
 >To sort the list first by name descending, use
 
-    sort:{name:-1}
+    list.val().sort({name:-1});
 
 >To group a list of objects by price range, in groups of increment of $500
 
