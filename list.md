@@ -103,7 +103,8 @@
 
     array.addFilter(_PROPERTY_, _MODE_, _VALUE_);
     array.removeFilter(_PROPERTY_);
-    array.getFilters();
+    array.getFilters(); //Returns a filter object
+    array.setFilters(_FILTERS_); //Sets the filters
     array.resetFilters();
 
 >In the following example, we filter our (sorted now) list by only keeping female(s) older than 25 years old
@@ -113,6 +114,11 @@
     let filtered_list = array.filter();
 
 >Note that the returned array is also a _super array_.
+
+>You can also import/exports filters between _OGX.List_ instances, such as
+
+    let filters = array.getFilters();
+    some_other_array.setFilters(filters);
 
 #### Filtering modes
 
