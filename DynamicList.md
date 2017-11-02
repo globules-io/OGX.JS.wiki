@@ -51,7 +51,7 @@
 ## Edit
     list.insert(_OBJECT_, _INDEX_); //If index is not specified, the object will be added at the end of the list
     list.delete(_INDEX_); //In the displayed/filtered list only  
-    list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_); //Finds and replace first match
+    list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _RENDER_); //Finds and replace first match
 
 >Adding an item at a given position might fail if the list is filtered. This method inserts at . _POSITION_ in the original array which is lost if the list is sorted or filtered.
 
@@ -77,9 +77,12 @@
 
 ## Rendering
 
-> Re-renders the whole list (considers filtering and sorting)
+    list.render(); //Renders the whole list
+    list.refresh(); //Re-renders the current selected item (single mode only)
 
-    list.render();
+>To replace and update an item in the list without rendering the entire list, do
+
+    list.update('id', 1, {});
 
 ## Filtering
 >OGX.DynamicList can be filtered using the same filters as [[OGX.List|List]]. it provides shortcut methods to the internal list.
