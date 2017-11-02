@@ -7,12 +7,14 @@
 ## Instantiate
     let config = {
         container:_SELECTOR_,  //mandatory
-        template:_TEMPLATE_,  //mandatory
+        template:_TEMPLATE_,  //mandatory, HTML string
         mode:'single|multi|toggle',  //optional, defaults to 'single'
         trigger:true|false,  //optional, triggers on rendering, defaults to false
         key:'_UNIQUE_OBJ_KEY_'  //optional but recommended
     };
     let list = new OGX.DynamicList(config);
+
+>The _mode_ option defines the selection mode. _SINGLE_ stands for only one item selected at a time, _MULTI_ for multiple selection and _TOGGLE_ to only have one item at a time that you can unselect as well.
 
 >You should provide a _key_ every time your objects have a unique id, which speeds up A LOT sorting and filtering of the list as the list relies on this property to compare objects. Otherwise, the list has to compare the entire objects to one another, which makes things slower. This works as an index and it is recommended to use it whenever possible.
 
