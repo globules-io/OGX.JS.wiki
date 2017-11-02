@@ -53,6 +53,26 @@
 
     array.order('name', -1);
 
+## Grouping
+
+>OGX.List can also return a grouped list by one property (one level of grouping only). 
+
+    array.group(
+        _BY_,   //Common property to group by
+       _MODE_,  //The grouping mode, substr, numrange or date
+       _MODE_VALUE_  //The value to use for the grouping mode
+    );
+
+To group our array by 'age' by groups of 10 years, do
+
+    array.group('age', 'numrange', 10);
+
+To group by month (year-month)
+ 
+    array.group('registered', 'date', 'month');
+
+> The supported _mode_values_ for a grouping by _date_ are _'year'_, _'month'_ and '_week_'.
+
 ## Filtering
 
 >OGX.List supports combined filters, one filter per property and also provides filtering operations inspired by [[mongodb|https://www.mongodb.com]]. In order to filter the list, you must add filters to the _super array_ then filter it. You can also remove filters.
