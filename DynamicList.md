@@ -112,8 +112,18 @@
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
 
 ## Listening
-    list.el.on(_EVENT_, _FUNCTION_);
-    list.el.off(_EVENT_);
+    list.el.on(
+         OGX.DynamicList.SELECT |
+         OGX.DynamicList.UNSELECT |
+         OGX.DynamicList.FILTER , 
+         function(__event, __data){
+    });
+ 
+    list.el.off(
+         OGX.DynamicList.SELECT |
+         OGX.DynamicList.UNSELECT |
+         OGX.DynamicList.FILTER
+    );
 
 ## Destroying
     list.destroy();
