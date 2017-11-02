@@ -107,17 +107,9 @@
 
 >In other words, if I want to filter out the objects of _list_1_ by their common property _sex_ by tapping on _list_2_ an object with the matched property _gender_
 
-    list_1.bind(list_2, 'sex', 'gender');
+    list_1.bind(list_2, 'sex', 'gender', 'eq');
 
->Passing no mode means _strict_. Multi filters can be used on the same list, one filter per property. Here are the supported modes
-
-     min  //Numbers only
-     max  //Numbers only
-     include //String comparison
-     exclude //String comparison
-     from //Date comparison
-     to //Date comparison
-     strict //Defaults, any type, must match 100%
+>__MODE__ is the comparison mode. For more information about the supported comparison modes, please refer to [[OGX.List|List]].
 
 ## Listening
     list.el.on(_EVENT_, _FUNCTION_);
