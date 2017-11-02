@@ -95,6 +95,11 @@
     list.update('id', 1, {name:'Chaddy'});
     list.refresh();
 
+>Which is the same as (in single selection mode)
+
+    list.getSelection()[0].name = 'Chaddy';
+    list.refresh();
+
 >This is useful for instance, if the end user edits the value, via a form or another view, of a property of a selected object, and that change should be reflected in the display.
 
 ## Filtering
