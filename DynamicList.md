@@ -10,7 +10,8 @@
         template:_TEMPLATE_,  //mandatory, HTML string
         mode:'single|multi|toggle',  //optional, defaults to 'single'
         trigger:true|false,  //optional, triggers on rendering, defaults to false
-        key:'_UNIQUE_OBJ_KEY_'  //optional but recommended
+        key:'_UNIQUE_OBJ_KEY_'  //optional but recommended,
+        list:_ARRAY_ //optional , the data as array as objects
     };
     let list = new OGX.DynamicList(config);
 
@@ -24,7 +25,7 @@
 
 
 ## Get/Set
-    list.val(_ARRAY_); OR config.list = _ARRAY_
+    list.val(_ARRAY_);
     let array = list.val();
 
 ## Enable/Disable
