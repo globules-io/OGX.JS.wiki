@@ -1,3 +1,4 @@
+(WIP)
 # DynamicList
 >OGX.DynamicList as its name indicates, is an object to display and manipulate lists of objects based on a template.
 
@@ -7,8 +8,8 @@
     let config = {
         container:_SELECTOR_,  //mandatory
         template:_TEMPLATE_,  //mandatory
-        mode:'single|multi',  //optional, defaults to 'single'
-        trigger:true|false,  //optional, defaults to false
+        mode:'single|multi|toggle',  //optional, defaults to 'single'
+        trigger:true|false,  //optional, triggers on rendering, defaults to false
         key:'_UNIQUE_OBJ_KEY_'  //optional but recommended
     };
     let list = new OGX.DynamicList(config);
@@ -59,45 +60,44 @@ OGX.JS templating system supports operations such as
 >depending if the property _age_hidden_ is set to true or false in this user
 
 
-## Sorting
-    list.sort(_PROPERTY_, _WAY_);
+## Sort
+    list.order(_PROPERTY_, _WAY_);
 
 >To sort a list of objects on their common property _first_name_ ascending do
 
-    list.sort('fist_name', 1);
+    list.order('fist_name', 1);
 
 >To sort a list of objects on their common property _age_ descending do
 
-    list.sort('age', -1);
+    list.order('age', -1);
 
 
-## Adding
-    list.addItem(_OBJECT_);
-    list.addItemAt(_OBJECT_, _POSITION_);
+## Add/remove
+    list.insert(_OBJECT_, _INDEX_); //If index is not specified, the object will be added at the end of the list
 
->Adding an item at a given position might fail if the list is filtered. This method applies generally to non filtered lists. _POSITION_ is the array index.
+>Adding an item at a given position might fail if the list is filtered. This method inserts at . _POSITION_ in the original array which is lost if the list is sorted or filtered.
 
-## Selecting
-    list.selectItems(_PROPERTY_, _VALUE_);
+## Select
+    list.select(_PROPERTY_, _VALUE_);
+    list.unselect(_PROPERTY_, _VALUE_);
+    list.selectIndex(_INDEX_); //In the displayed/filtered list only
+    list.unselectIndex(_INDEX_); //In the displayed/filtered list only  
+    list.getSelection(); 
+    list.resetSelection();
 
 >Matches a property/value pair to select item(s), to select a user based on his id equal to 100, do
 
-    list.selectItems('id', 100);
+    list.select('id', 100);
 
 >Get selected item(s) 
 
-    list.getSelectedItem();
-    list.getSelectedItems();
+    list.getSelection();
 
 >Reset the selection of this list (unselect all)
 
     list.resetSelection();
 
 >_getSelectedItems_ is only valid if the list _mode_ is set to '_multi_'
-
-## Removing
-    list.removeSelectedItems();
-    list.removeItem(_PROPERTY_, _VALUE_);
 
 ## Updating
 
