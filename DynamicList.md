@@ -72,31 +72,22 @@
 
     list.resetSelection();
 
->_getSelectedItems_ is only valid if the list _mode_ is set to '_multi_'
-
-## Updating
-
-    list.updateItem(_PROPERTY_, _VALUE_, _NEW_OBJECT_);
-
->updateItem looks for a matching property/value pair, replaces the object by a new object and re-renders it
-
-    list.updateSelectedItem(_OBJECT_);
-    list.updateSelectedItems(_ARRAY_OF_OBJECTS_);
-
->Both methods are almost identical, the plural one is to be used if the _mode_ of the list is set to _'multi'_. _updateSelectedItems_ uses the _key_ parameter to compare objects. In this case, if the _key_ parameter is not used, the objects must be in the same order as the selection.
-
 ## Rendering
-
-> Re-renders the selected item(s)
-
-    list.renderSelectedItem();
-    list.renderSelectedItems();
 
 > Re-renders the whole list (considers filtering and sorting)
 
-    list.renderList();
+    list.render();
 
-## Binding/Filtering
+## Filtering
+>OGX.DynamicList can be filtered using the same filters as [[OGX.List|OGX.List]]. it provides shortcut methods to the internal list
+
+    list.addFilter(__property, __mode, __value);
+    list.removeFilter(__property, __mode, __value);
+    list.resetFilters();
+    list.filter();
+    list.unfilter();
+
+## Binding
 >OGX.DynamicList can be bound to other elements that can control the filtering of the list. Tt is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
 
     list.bind(_OBJECT_, _PROPERTY_, _OPTION_, _MODE_);
