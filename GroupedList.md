@@ -9,7 +9,7 @@
      let config = {
           container:_SELECTOR_,
           group_by:_STRING_, //The common property to group with
-          group_option:_STRING_,  //Optional, The optional operation (strict, substr, numrange, daterange)
+          group_option:_STRING_,  //Optional, The optional operation (substr, numrange, date)
           group_param:*  //Optional, The optional value to match to the result of the operation 
      };
      let list = new OGX.GroupedList(config);
@@ -31,7 +31,7 @@
 >To group a list of objects by date range, in groups of increment of 30 days, with a group dates format of YYYY-MM
 
     group_by:'date',
-    group_option:'daterange',
+    group_option:'date',
     group_param:[30, 'YYYY-MM']
 
 >_group_param_ for _daterange_ accepts differents types of grouping such as
@@ -51,8 +51,8 @@
 
 ## Get/Set
 
-     list.setData(_ARRAY_);
-     list.getData();
+     list.val(_ARRAY_); //Set data
+     list.val(); //Get data
      list.getNested(); //Get the OGX.NestedList component used inside it
 
 ## Enable/Disable
