@@ -91,7 +91,10 @@
 
 >To replace and update an item in the list without rendering the entire list, do
 
-    list.update('id', 1, {});
+    list.replace('id', 1, {id:1, name:'Chaddy', age:20, gender:'male', registered:'2017-01-01'});
+    list.refresh();
+
+>This is useful if the end user edits the value, via a form or another view, of a property of a selected object. In order to update, for instance, _name_ every time the user does an _input_ on an _HTML input field_, you should r
 
 ## Filtering
 >OGX.DynamicList can be filtered using the same filters as [[OGX.List|List]]. it provides shortcut methods to the internal list.
