@@ -45,6 +45,10 @@
 
     array.find('name', /^s/gi, 5); //Returns new OGX.List with match item(s)
 
+>To change the age to 50, for all males, do
+
+    array.findUpdate('genre', 'male', {age:50});
+
 ## Sorting
 
     array.order(_PROPERTY_, _WAY_);
