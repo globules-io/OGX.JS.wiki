@@ -188,7 +188,7 @@ We are going to use this component to display a list of emails coming from an AP
          //callback from your API
          function onEmailList(__result){
                if(__result.success){
-                     list.getList().setList(__result.emails);
+                     list.getList().val(__result.emails);
                }
          }
      };
@@ -320,7 +320,7 @@ Windows can have any relative sizes, be animated from the top, left, right or bo
          //callback from your API
          function onEmailList(__result){
                if(__result.success){
-                     list.getList().setList(__result.emails);
+                     list.getList().val(__result.emails);
                }
          }
      };
