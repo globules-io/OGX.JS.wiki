@@ -17,10 +17,10 @@
 >For the rest of the documentation, please consider the following _super array_
 
     let array = new OGX.List(
-        {id:1, name:'Chad', age:20, gender:'male', registered:'2017-01-01'},
-        {id:2, name:'Sarah', age:30, gender:'female', registered:'2017-01-02'},
-        {id:3, name:'Tyrone', age:25, gender:'male',  registered:'2017-01-03'},
-        {id:4, name:'Stacy', age:40, gender:'female',  registered:'2017-01-04'}
+        {id:1, name:'Chad', age:20, gender:'male', registered:'2017-01-01', salary:10000},
+        {id:2, name:'Sarah', age:30, gender:'female', registered:'2017-01-02', salary:25000},
+        {id:3, name:'Tyrone', age:25, gender:'male',  registered:'2017-01-03', salary:35000},
+        {id:4, name:'Stacy', age:40, gender:'female',  registered:'2017-01-04', salary:60000},
     );
 
 ## Extended methods
@@ -63,15 +63,28 @@
        _MODE_VALUE_  //The value to use for the grouping mode
     );
 
-To group our array by _age_ of groups of 10 years, do
+>To group our array by _age_ of groups of 10 years, do
 
     array.group('age', 'numrange', 10);
 
-To group by month (year-month)
+>To group by month (year-month)
  
     array.group('registered', 'date', 'month');
 
-> The supported _mode_values_ for a grouping by _date_ are _'year'_, _'month'_ and '_week_'.
+>The supported _mode_values_ for a grouping by _date_ are _'year'_, _'month'_ and '_week_'.
+>To group by the first letter of the name
+
+    array.group('name', 'substr', [0, 1]);
+
+>_numrange_ accepts up to 3 parameters, such as
+
+     array.group('salary', 'numrange', [_VALUE_, _UNIT_, _POSITION_]);
+
+>Which is very useful to group by number and display a unit (dollars, meters, etc.). To group by salary with groups of $10,000 and display it as _$low-high_ such as _$10000-$20000_, do
+
+    array.group('salary', 'numrange', [10000, '$', 'pre']);
+   
+>_POSITION_ only accepts _'pre'_ or _'post'_
 
 ## Filtering
 
