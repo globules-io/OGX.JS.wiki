@@ -115,14 +115,15 @@
     list.el.on(
          OGX.DynamicList.SELECT |
          OGX.DynamicList.UNSELECT |
-         OGX.DynamicList.FILTER , 
+         OGX.DynamicList.RENDER, //Triggered when the list has rendered. Can also be used to track filtering actions
          function(__event, __data){
+                //__data is the object if the event is SELECT
     });
  
     list.el.off(
          OGX.DynamicList.SELECT |
          OGX.DynamicList.UNSELECT |
-         OGX.DynamicList.FILTER
+         OGX.DynamicList.RENDER
     );
 
 ## Destroying
