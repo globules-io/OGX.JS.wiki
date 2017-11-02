@@ -60,7 +60,7 @@
 
 ## Edit
     list.insert(_OBJECT_, _INDEX_); //If index is not specified, the object will be added at the end of the list
-    list.delete(_INDEX_); //In the displayed/filtered list only  
+    list.delete(_INDEX_); //This is the display index here, must be displayed
     list.deleteSelection(); //Delete the selected items
     list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _RENDER_); //Finds and replace first match
     list.update(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _RENDER_); //Finds and updates first match with a partial or complete object
