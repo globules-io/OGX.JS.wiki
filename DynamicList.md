@@ -45,9 +45,10 @@
     list.order('age', -1);
 
 
-## Add/remove
+## Add/remove/replace
     list.insert(_OBJECT_, _INDEX_); //If index is not specified, the object will be added at the end of the list
     list.delete(_INDEX_); //In the displayed/filtered list only  
+    list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_); //Finds and replace first match
 
 >Adding an item at a given position might fail if the list is filtered. This method inserts at . _POSITION_ in the original array which is lost if the list is sorted or filtered.
 
