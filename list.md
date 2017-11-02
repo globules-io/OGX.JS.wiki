@@ -63,7 +63,7 @@
        _MODE_VALUE_  //The value to use for the grouping mode
     );
 
-To group our array by 'age' by groups of 10 years, do
+To group our array by _age_ of groups of 10 years, do
 
     array.group('age', 'numrange', 10);
 
