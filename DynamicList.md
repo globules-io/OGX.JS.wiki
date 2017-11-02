@@ -24,8 +24,8 @@
 
 
 ## Get/Set
-    list.setList(_ARRAY_); OR config.list = _ARRAY_
-    let array = list.getList();
+    list.val(_ARRAY_); OR config.list = _ARRAY_
+    let array = list.val();
 
 ## Enable/Disable
     list.enable();
