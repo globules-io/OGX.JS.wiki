@@ -14,7 +14,7 @@
     };
     let list = new OGX.DynamicList(config);
 
->The _mode_ option defines the selection mode. _SINGLE_ stands for only one item selected at a time, _MULTI_ for multiple selection and _TOGGLE_ to only have one item at a time that you can unselect as well.
+>The _mode_ option defines the selection mode. _'single'_ stands for only one item selected at a time, _'multi'_ for multiple selection and _'toggle'_ to only have one item at a time that you can unselect as well.
 
 >You should provide a _key_ every time your objects have a unique id, which speeds up A LOT sorting and filtering of the list as the list relies on this property to compare objects. Otherwise, the list has to compare the entire objects to one another, which makes things slower. This works as an index and it is recommended to use it whenever possible.
 
