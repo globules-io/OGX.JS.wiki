@@ -49,6 +49,10 @@
 
     array.findUpdate('genre', 'male', {age:50});
 
+>To change the salary and the age of _'Chad'_, do
+
+    array.findUpdate('name', 'Chad', {age:16, salary:1000}, 1);
+
 ## Sorting
 
     array.order(_PROPERTY_, _WAY_);
