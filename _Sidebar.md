@@ -33,6 +33,7 @@
    * Views
    * Components
 * Tutorials
+   * [[Create a grouped list|https://github.com/globules-io/OGX.JS-tutorials/tree/master/grouped-list]]
    * [[Create a sliding menu|tutorial-sliding-menu-overlay]]
    * [[Gmail mobile app clone|Quick-start-up-guide]]
    * Create a date time picker popup with roulettes
