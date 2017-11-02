@@ -85,6 +85,9 @@
      'substr' //Substring mode, equal to, expects value to be array [_from_, _to_, _niddle_]
      'regex' //Regex match
 
+>Note that filtering over strings is case insensitive. To filter case sensitive, use the regex operator.
+
+
 >OGX.JS also supports filtering over _dates_ and _date-time_ objects (as string). For instance, to filter all people registered between the 2017-01-01 and 2017-01-04 (not inclusive), do
 
      array.addFilter('registered', 'btw', ['2017-01-01', '2017-01-04']);
