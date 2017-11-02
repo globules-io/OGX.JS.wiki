@@ -28,6 +28,7 @@
     array.insert(_*_, _INDEX_);  //Insert item at position
     array.delete(_INDEX_); //Delete item at position   
     array.findDelete(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Delete item(s) matching the property/value pair, returns number of deleted items
+    array.findReplace(_PROPERTY_, _VALUE_, _OBJECT_); //Find and replace the first match
     array.findIndex(_PROPERTY_, _VALUE_); //Find index of the first element matching the property/value pair 
     array.find(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Returns a OGX.list with all matched items(s)
 
