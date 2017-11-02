@@ -67,6 +67,16 @@
 
     array.group('age', 'numrange', 10);
 
+>_numrange_ accepts up to 3 parameters, such as
+
+     array.group('salary', 'numrange', [_VALUE_, _UNIT_, _POSITION_]);
+
+>Which is very useful to group by number and display a unit (dollars, meters, etc.). To group by salary with groups of $10,000 and display it as _$low-high_ such as _$10000-$20000_, do
+
+    array.group('salary', 'numrange', [10000, '$', 'pre']);
+   
+>_POSITION_ only accepts _'pre'_ or _'post'_
+
 >To group by month (year-month)
  
     array.group('registered', 'date', 'month');
@@ -78,16 +88,6 @@
 >To group by the first letter of the name
 
     array.group('name', 'substr', [0, 1]);
-
->_numrange_ accepts up to 3 parameters, such as
-
-     array.group('salary', 'numrange', [_VALUE_, _UNIT_, _POSITION_]);
-
->Which is very useful to group by number and display a unit (dollars, meters, etc.). To group by salary with groups of $10,000 and display it as _$low-high_ such as _$10000-$20000_, do
-
-    array.group('salary', 'numrange', [10000, '$', 'pre']);
-   
->_POSITION_ only accepts _'pre'_ or _'post'_
 
 ## Filtering
 
