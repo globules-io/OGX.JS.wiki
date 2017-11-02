@@ -52,8 +52,8 @@
 
 ## Get/Set
 
-     list.val(_ARRAY_); //Set data
-     list.val(); //Get data
+     list.val(_ARRAY_); //Set data Array or OGX.List
+     list.val(); //Get returns an OGX.List
      list.getNested(); //Get the OGX.NestedList component used inside it
 
 ## Enable/Disable
