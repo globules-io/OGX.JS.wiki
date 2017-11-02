@@ -45,7 +45,7 @@
     list.order('age', -1);
 
 
-## Add/remove/replace
+## Edit
     list.insert(_OBJECT_, _INDEX_); //If index is not specified, the object will be added at the end of the list
     list.delete(_INDEX_); //In the displayed/filtered list only  
     list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_); //Finds and replace first match
