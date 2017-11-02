@@ -79,7 +79,7 @@
     list.render();
 
 ## Filtering
->OGX.DynamicList can be filtered using the same filters as [[OGX.List|List]]. it provides shortcut methods to the internal list
+>OGX.DynamicList can be filtered using the same filters as [[OGX.List|List]]. it provides shortcut methods to the internal list.
 
     list.addFilter(__property, __mode, __value);
     list.removeFilter(__property, __mode, __value);
