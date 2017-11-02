@@ -34,7 +34,7 @@
     group_option:'date',
     group_param:[30, 'YYYY-MM']
 
->_group_param_ for _daterange_ accepts differents types of grouping such as
+>_group_param_ for _date_ accepts different types of grouping such as
 
     group_param:'year'
     group_param:'month'
