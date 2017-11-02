@@ -106,6 +106,7 @@
     array.getFilters(); //Returns a filter object
     array.setFilters(_FILTERS_); //Sets the filters
     array.resetFilters();
+    array.filter(); //Filters the list and returns a new OGX.List
 
 >In the following example, we filter our (sorted now) list by only keeping female(s) older than 25 years old
 
