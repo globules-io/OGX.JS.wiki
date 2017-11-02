@@ -64,7 +64,7 @@
     list.deleteSelection(); //Delete the selected items
     list.findDelete(_PROPERTY_, _VALUE_, _LIMIT_); //Find and delete items
     list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _RENDER_); //Finds and replace first match
-    list.update(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _RENDER_); //Finds and updates first match with a partial or complete object
+    list.update(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _LIMIT_); //Finds and updates first match with a partial or complete object
 
 >Adding an item at a given position might fail if the list is filtered. This method inserts at . _POSITION_ in the original array which is lost if the list is sorted or filtered.
 
