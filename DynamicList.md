@@ -23,6 +23,15 @@
 
      key:'id'
 
+>For the rest of the documentation, please consider the following _super array_ (simple array acceptable too)
+
+    let array = new OGX.List(
+        {id:1, name:'Chad', age:20, gender:'male', registered:'2017-01-01'},
+        {id:2, name:'Sarah', age:30, gender:'female', registered:'2017-01-02'},
+        {id:3, name:'Tyrone', age:25, gender:'male',  registered:'2017-01-03'},
+        {id:4, name:'Stacy', age:40, gender:'female',  registered:'2017-01-04'}
+    );
+
 
 ## Get/Set
     list.val(_ARRAY_);
