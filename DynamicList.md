@@ -109,7 +109,7 @@
 >OGX.DynamicList can be bound to other elements that can control the filtering of the list. It is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
 
     list.bind(_PROPERTY_, _OBJECT_, _OPTION_, _MODE_);
-    list.unbind(_PROPERTY_, _OPTION_);
+    list.unbind(_PROPERTY_);
 
 >In this example, we filter our list by matching the common property _first_name_ via an _input[type=text]_. Every time the user inputs in this field, the list is going to be filtered and rendered
 
