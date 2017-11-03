@@ -87,7 +87,7 @@
 ## Rendering
 
     list.render(); //Renders the whole list
-    list.refresh(); //Re-renders the current selected item (single mode only)
+    list.clear(); //Clears the display
 
 >To update a selected object in the list from a partial object and without rendering the entire list, do
 
@@ -143,6 +143,9 @@
          OGX.DynamicList.UNSELECT |
          OGX.DynamicList.RENDER
     );
+
+## Resetting
+    list.reset();   
 
 ## Destroying
     list.destroy();
