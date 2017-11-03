@@ -66,13 +66,11 @@
     list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _RENDER_); //Finds and replace first match
     list.update(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _LIMIT_); //Finds and updates first match with a partial or complete object
 
->Adding an item at a given position might fail if the list is filtered. This method inserts at . _POSITION_ in the original array which is lost if the list is sorted or filtered.
-
 ## Select
     list.select(_PROPERTY_, _VALUE_);
     list.unselect(_PROPERTY_, _VALUE_);
-    list.selectIndex(_INDEX_); //In the displayed/filtered list only
-    list.unselectIndex(_INDEX_); //In the displayed/filtered list only  
+    list.selectIndex(_INDEX_); //In the displayed list only
+    list.unselectIndex(_INDEX_); //In the displayed list only  
     list.getSelection(); 
     list.resetSelection();
 
@@ -96,12 +94,6 @@
 >To update a selected object in the list from a partial object and without rendering the entire list, do
 
     list.update('id', 1, {name:'Chaddy'});
-    list.refresh();
-
->Which is the same as (in single selection mode)
-
-    list.getSelection()[0].name = 'Chaddy';
-    list.refresh();
 
 >This is useful for instance, if the end user edits the value, via a form or another view, of a property of a selected object, and that change should be reflected in the display.
 
