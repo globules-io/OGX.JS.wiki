@@ -108,24 +108,24 @@
 ## Binding
 >OGX.DynamicList can be bound to other elements that can control the filtering of the list. It is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
 
-    list.bind(_OBJECT_, _PROPERTY_, _OPTION_, _MODE_);
+    list.bind(_PROPERTY_, _OBJECT_, _OPTION_, _MODE_);
     list.unbind(_PROPERTY_, _OPTION_);
 
 >In this example, we filter our list by matching the common property _first_name_ via an _input[type=text]_. Every time the user inputs in this field, the list is going to be filtered and rendered
 
-    list.bind('#my_input', 'first_name', null, 'in');
+    list.bind('first_name', '#my_input', null, 'in');
 
 >In this example, we filter our list by matching the common property _price_ via an _input[type=range]_ using the option 'lt' (lesser than) as a price limit
 
-    list.bind('#my_input', 'price', null, 'lt');
+    list.bind('price', '#my_input', null, 'lt');
 
 >OGX.DynamicList can be bound to another instance of OGX.DynamicList. The second list doesn't have to have the same properties as they can be mapped as follow:
 
-    list.bind(_LIST_, _LOCAL_PROPERTY_, _REMOTE_PROPERTY_, _MODE_);
+    list.bind(_PROPERTY_, _LIST_, _REMOTE_PROPERTY_, _MODE_);
 
 >In other words, if I want to filter out the objects of _list_1_ by their common property _sex_ by tapping on _list_2_ an object with the matched property _gender_
 
-    list_1.bind(list_2, 'sex', 'gender', 'eq');
+    list_1.bind('sex', list_2, 'gender', 'eq');
 
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
 
