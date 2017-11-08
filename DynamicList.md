@@ -61,7 +61,7 @@
     list.delete(_INDEX_); //This is the display index here, must be displayed
     list.deleteSelection(); //Delete the selected items
     list.findDelete(_PROPERTY_, _VALUE_, _LIMIT_); //Find and delete items
-    list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _RENDER_); //Finds and replace first match
+    list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_); //Finds and replace first match
     list.update(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _LIMIT_); //Finds and updates first match with a partial or complete object
 
 ## Select
