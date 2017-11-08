@@ -72,6 +72,10 @@
      });
      list.el.off(OGX.GroupedList.SELECT);
 
+## Refresh
+>To re-render the selected item, do
+     list.refresh();
+
 ## Destroy
 
      list.destroy();
