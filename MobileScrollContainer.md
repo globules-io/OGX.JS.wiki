@@ -6,7 +6,8 @@
      
      let config = {
           container:_SELECTOR_,
-          natural_scroll:true|false  //defaults to true
+          natural_scroll:true|false  //defaults to true,
+          observe:true|false //defaults to true
      };
      let scroller = new OGX.MobileScrollContainer(config);
 
@@ -47,6 +48,8 @@
 >In order to update/force the redraw of the scroller (for isntance, once its content has been updated) you can use the following:
 
      scroller.update();
+
+>By default, via the _observe_ config parameter, the scroller will watch for added or removed elements in its inner container and will redraw the scroll bar accordingly. There is no need to use the update method if _observe_ is set to true.
 
 ## Listening
 
