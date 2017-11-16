@@ -21,6 +21,7 @@
 
      tagm.setTags(_ARRAY_); //Set auto complete tags
      tagm.getTags(); //Get auto complete tags
+     tagm.setCurrentTags(); //Set tags to display
      tagm.getCurrentTags(); //Get currently displayed tags
      tagm.showTags(_ARRAY_);  //Show array of tags
 
