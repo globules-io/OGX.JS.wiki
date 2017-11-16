@@ -162,7 +162,9 @@
     array.addFilter('gender', 'regex', /^fe/gi);
     array.addFilter('gender', 'substr', [0, 2, 'fe']);
 
->Note that filtering over strings is case insensitive. To filter case sensitive, use the regex operator.
+>Note that filtering over strings is case insensitive. To filter case sensitive, use the regex operator. Also note that the 'in' and 'nin' operators also accept array to array comparison. For the following example, consider that the elements of our list have tags such as _['red', 'blue', 'yellow', 'black']_. To filter all elements that have BOTH _red_ and _blue_ tags, do
+
+    array.addFilter('tags', 'in', ['red', 'blue']);
      
 
 
