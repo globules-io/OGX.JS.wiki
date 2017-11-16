@@ -30,6 +30,11 @@
      tagm.addTag(_STRING_);
      tagm.removeTag(_STRING_);
 
+## Enable/Disable
+
+     tagm.enable();
+     tagm.disable();
+
 
 ## Listen
 
