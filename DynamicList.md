@@ -42,6 +42,8 @@
 ## Templating
 >OGX.DynamicList uses [[OGX.Templater|Templater]] to _templatize_ the items of the list. It is recommended you check it out now if you haven't done so yet.
 
+    list.template(_STRING_); //Sets the template, if no value passed, returns the current template
+
 
 ## Sort
     list.order(_PROPERTY_, _WAY_);
@@ -61,8 +63,7 @@
     list.deleteSelection(); //Delete the selected items
     list.findDelete(_PROPERTY_, _VALUE_, _LIMIT_); //Find and delete items, returns number of deleted items
     list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_); //Finds and replace first match, returns true|false
-    list.update(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _LIMIT_); //Finds and updates first match with a partial or complete object, returns number of updated items
-    list.template(_STRING_); //Sets the template, if no value passed, returns the current template
+    list.update(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _LIMIT_); //Finds and updates first match with a partial or complete object, returns number of updated items    
 
 ## Select
     list.select(_PROPERTY_, _VALUE_);
