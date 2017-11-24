@@ -53,6 +53,7 @@
 
 > In this case, the property _bind_ represents the common property for every object of the list that will hold the template name per item. In other words, if your list have 2 different types of items to be rendered with different templates, you must set your template object this way:
 
+    //Our list would look like: [{name:'John', type:'styleA'}, {name:'Rachelle', type:'styleB'}, ...]
     let template = {bind:'type', templates:{styleA:'<span>...</span>', styleB:'<div>...</div>'}};
     list.template(template); //Or set it at config, {template:template ... }
 
