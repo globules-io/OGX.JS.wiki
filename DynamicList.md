@@ -54,10 +54,9 @@
 >In other words, if your list have 2 different types of items to be rendered with different templates, you must set your template object this way:
 
     let template = {bind:'type', templates:{styleA:'<span>...</span>', styleB:'<div>...</div>'}};
+    list.template(template); //Or set it at config, {template:template ... }
 
 >In this case, _'type'_ is a common property on every object and this property holds the name of the template to use for this object. It should have a value of _'styleA'_ or _'styleB'_. You can name your templates the way you want. If the property _'type'_ is not found in the object, the object won't have a template and won't render.
-
-    list.template(_OBJECT_); //Sets the template(s) object to use for multiple templates
 
 
 ## Sort
