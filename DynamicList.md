@@ -6,7 +6,7 @@
 ## Instantiate
     let config = {
         container:_SELECTOR_,  //mandatory
-        template:_TEMPLATE_,  //mandatory, HTML string
+        template:_TEMPLATE_,  //mandatory, HTML string or OBJECT, see below
         mode:'single|multi|toggle',  //optional, defaults to 'single'
         trigger:true|false,  //optional, triggers on rendering, defaults to false
         key:'_UNIQUE_OBJ_KEY_'  //optional but recommended,
@@ -40,9 +40,24 @@
     list.disable();
 
 ## Templating
->OGX.DynamicList uses [[OGX.Templater|Templater]] to _templatize_ the items of the list. It is recommended you check it out now if you haven't done so yet.
+>OGX.DynamicList uses [[OGX.Templater|Templater]] to _templatize_ the items of the list. It is recommended you check it out now if you haven't done so yet. But this component brings a few advantages, such as multiple templates.
+
+>If you only need to use the same template for every object, simply pass your HTML template as string
 
     list.template(_STRING_); //Sets the template, if no value passed, returns the current template
+
+>If you need to have multiple templates to render different items displayed with different templates, you can set a template object instead respecting the following format. In this case, the property _bind_ represents the common property for every object of the list that will hold the template name per item.
+
+    let template = {bind:_PROPERTY_, templates:{_NAME_:_VALUE_}};
+    list.template(template); //Or set it at config, {template:template ... }
+
+>In other words, if your list have 2 different types of items to be rendered with different templates, you must set your template object this way:
+
+    let template = {bind:'type', templates:{styleA:'<span>...</span>', styleB:'<div>...</div>'}};
+
+>In this case, _'type'_ is a common property on every object and this property holds the name of the template to use for this object. It should have a value of _'styleA'_ or _'styleB'_. You can name your templates the way you want. If the property _'type'_ is not found in the object, the object won't have a template and won't render.
+
+    list.template(_OBJECT_); //Sets the template(s) object to use for multiple templates
 
 
 ## Sort
