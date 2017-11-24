@@ -46,12 +46,12 @@
 
     list.template(_STRING_); //Sets the template, if no value passed, returns the current template
 
->If you need to have multiple templates to render different items displayed with different templates, you can set a template object instead respecting the following format. In this case, the property _bind_ represents the common property for every object of the list that will hold the template name per item.
+>If you need to have multiple templates to render different items displayed with different templates, you can set a template object instead respecting the following format.
 
     let template = {bind:_PROPERTY_, templates:{_NAME_:_VALUE_}};
     list.template(template); //Or set it at config, {template:template ... }
 
->In other words, if your list have 2 different types of items to be rendered with different templates, you must set your template object this way:
+> In this case, the property _bind_ represents the common property for every object of the list that will hold the template name per item. In other words, if your list have 2 different types of items to be rendered with different templates, you must set your template object this way:
 
     let template = {bind:'type', templates:{styleA:'<span>...</span>', styleB:'<div>...</div>'}};
     list.template(template); //Or set it at config, {template:template ... }
