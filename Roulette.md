@@ -30,7 +30,7 @@
 
 >Set the current value
 
-     roulette.val(_VALUE_);
+     roulette.val(_VALUE_, _ANIMATE_); //Animate is a boolean
 
 ## Listening
 
