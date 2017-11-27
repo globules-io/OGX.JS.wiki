@@ -69,6 +69,14 @@
 
      let view = app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
 
+>Check if a stage has a view of a certain class
+
+     app.hasView(_STAGE_NAME_, _VIEW_CLASS_NAME_);
+
+>Get class of view given a stage and container
+
+     app.getViewClass(_STAGE_NAME_, _SELECTOR_);
+
 ## Loader
 
 >You can add a small loader popup in the middle of a view as you need, from within the view
