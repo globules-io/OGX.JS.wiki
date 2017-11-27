@@ -71,11 +71,11 @@
 
 >Check if a stage has a view of a certain class
 
-     app.hasView(_STAGE_NAME_, _VIEW_CLASS_NAME_);
+     let bool = app.hasView(_STAGE_NAME_, _VIEW_CLASS_NAME_);
 
 >Get class of view given a stage and container
 
-     app.getViewClass(_STAGE_NAME_, _SELECTOR_);
+     let className = app.getViewClass(_STAGE_NAME_, _SELECTOR_);
 
 ## Loader
 
