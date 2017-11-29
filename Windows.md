@@ -7,7 +7,8 @@
                OGX.MobileWindow.STYLE_CLOSE |
                OGX.MobileWindow.STYLE_BACK, //defaults to OGX.MobileWindow.STYLE_NONE
         width: _WIDTH_% | _WIDTH_px,
-        scroll:true|false, //Defaults to false
+        scroll:true|false, //Optional, defaults to false,
+        naturalScroll:true|false //Optional, defaults to true,
         css:_CUSTOM_CSS_CLASS_ 
      }; 
 
