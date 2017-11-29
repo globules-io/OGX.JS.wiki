@@ -34,11 +34,13 @@
     let win = app.addWindow('MyWindow', options, OGX.MobileWindow.ANIM_LEFT);
 
 ### Scrolling
->If the _scroll_ property is set to true, a OGX.MobileScrollContainer is automatically created in the window, taking the full height of the window. If this case, to render some HTML within the view added to the window, do not use _this.render()_ method but do:
+>If the _scroll_ property is set to true, a OGX.MobileScrollContainer is automatically created in the window, taking the full height of the window. If this case, to render some HTML within the view added to the window, do not use _this.render(_HTML_)_ (from within the view) but do:
 
       let win = app.getWindow(_WINDOW_NAME_);
       let container = win.getContainer();
       container.html(_HTML_);
+
+>This insert your _HTML_ content inside the scroller. Using _this.render(_HTML_) would overwrite the scroller internal elements and thus destroy it partially. 
 
 ## Get/Set
     let win = app.getWindow(_WINDOW_NAME);
