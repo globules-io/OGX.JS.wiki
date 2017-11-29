@@ -42,7 +42,7 @@
 
 >This insert your _HTML_ content inside the scroller. Using _this.render(_HTML_)_ would overwrite the scroller internal elements and thus destroy it partially. 
 
->In most cases, _naturalScroll_ is the better choice and should be used whenever possible. While the problem doesn't happen on Android Webview, the stack ordering of iOS Webview breaks the _naturalScroll_ in this particular case (scroll in anime-able window). To prevent this, you can use the _synthetic scroll_ by setting _naturalScroll_ to _false_, which will mimics the unavailable natural scroll.
+>There are two scrolling modes available in this component. In most cases, _naturalScroll_ is the better choice and should be used whenever possible. While the problem doesn't happen on Android Webview, the stack ordering of iOS Webview breaks the _naturalScroll_ in this particular case (scroll in anime-able window). To prevent this, you can use the _synthetic scroll_ by setting _naturalScroll_ to _false_, which will mimics the unavailable natural scroll.
 
 ## Get/Set
     let win = app.getWindow(_WINDOW_NAME);
