@@ -16,6 +16,14 @@
 
      let win = app.addWindow(_WINDOW_NAME_, _OPTIONS_, _ANIMATION_, _Z-INDEX_);
 
+### Scrolling
+>If the _scroll_ property is set to true, a OGX.MobileScrollContainer is automatically created in the window, taking the full height of the window. If this case, to render some HTML within the view added to the window, do not use _this.render()_ method but do:
+
+      let win = app.getWindow(_WINDOW_NAME_);
+      let container = win.getContainer();
+      container.html(_HTML_);
+
+
 >Example - create a window of 50% screen width, with no head and without showing it:
 
      let options = {
