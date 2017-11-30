@@ -28,6 +28,7 @@
    * [[Switch|Switch]]
    * [[SwitchMulti|SwitchMulti]]
    * [[TagManager|TagManager]]
+   * [[ToolTiper|ToolTiper]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
 * Styling
    * Views
