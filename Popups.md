@@ -9,9 +9,17 @@
    
      app.addPopp(400, 300, 'MyView', {}, OGX.MobileCore.POPUP_FADE, false);
 
+>Same but with percent instead
+
+     app.addPopp('80%', '80%', 'MyView', {}, OGX.MobileCore.POPUP_FADE, false);
+
 >Example - Create a popup of 400x300px, pass it a view 'MyView', with an config object, no animation and close the popup and hide its underlying overlay when the user taps on the overlay
 
      app.addPopp(400, 300, 'MyView', {content:'Hello World'}, OGX.MobileCore.POPUP_NOANIM, true);
+
+
+
+
 
 ## Delete
 
