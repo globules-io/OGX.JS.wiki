@@ -20,7 +20,7 @@
         {id:1, name:'Chad', age:20, gender:'male', registered:'2017-01-01', salary:10000},
         {id:2, name:'Sarah', age:30, gender:'female', registered:'2017-01-02', salary:25000},
         {id:3, name:'Tyrone', age:25, gender:'male',  registered:'2017-01-03', salary:35000},
-        {id:4, name:'Stacy', age:40, gender:'female',  registered:'2017-01-04', salary:60000},
+        {id:4, name:'Stacy', age:40, gender:'female',  registered:'2017-01-04', salary:60000}
     );
 
 ## Extended methods
