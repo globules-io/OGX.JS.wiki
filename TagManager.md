@@ -6,7 +6,8 @@
 
      let config = {
           container:_SELECTOR_,
-          editable:true|false,
+          editable:true|false, //Allow user to type to search for tag or add tags (see user_add)
+          add_new:true|false, //Allow user to add new tag that isn't in the list of tags of the component
           enabled:true|false,
           tags:_ARRAY_, //Array of available tags
           currentTags:_ARRAY_,  //Array of selected tags, defaults to []
