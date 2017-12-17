@@ -17,7 +17,7 @@
      };
      let tagm = OGX.TagManager(config);
 
-## Modes
+### Modes
 
 >OGX.TagManager offers different modes of operation when it comes to searching and proposing tags (autocomplete).
 
