@@ -1,6 +1,6 @@
 # TagManager
 
->OGX.TagManager is a component to display and manage tags. It includes an auto complete mechanism.
+>OGX.TagManager is a component to display and manage tags. It includes an auto complete mechanism. This component can be used in multiple scenarios, either using strings or objects.
 
 ## Instantiate
 
@@ -16,6 +16,23 @@
           placeholder:_STRING_ //The default text to display in the input field
      };
      let tagm = OGX.TagManager(config);
+
+>OGX.TagManager offers different modes of operation when it comes to searching and proposing tags (autocomplete).
+>If the operating mode is set to _OGX.TagManager.MODE_STRING_, the component expects the array to be a simple array of strings. If the component is set to editable, meaning that the end user can add tags, the added tags will be stored as string as well.
+>If the operating mode is set to _OGX.TagManager.MODE_OBJECT_, the component expect the array to be a array of object, each object owning at least the property 'label'.
+
+      [{label:'Tornado', date:'2017-05-12'}, {label:'Hurricane', date:'2017-05-15'} ...]
+
+>Every tag added by the end user in this mode will result in the following object added to the list
+
+      {label:_USER_INPUT_STRING_}
+ 
+
+
+The standard mode OGX.TagManager.MODE_STRING treats all tags as strings, which is the default mode.
+
+
+
 
 ## Get/Set
 
