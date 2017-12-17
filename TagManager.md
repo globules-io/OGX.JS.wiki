@@ -26,12 +26,6 @@
 >Every tag added by the end user in this mode will result in the following object added to the list
 
       {label:_USER_INPUT_STRING_}
- 
-
-
-The standard mode OGX.TagManager.MODE_STRING treats all tags as strings, which is the default mode.
-
-
 
 
 ## Get/Set
