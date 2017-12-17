@@ -17,6 +17,8 @@
      };
      let tagm = OGX.TagManager(config);
 
+## Modes
+
 >OGX.TagManager offers different modes of operation when it comes to searching and proposing tags (autocomplete).
 
 >If the operating mode is set to _OGX.TagManager.MODE_STRING_, the component expects the array to be a simple array of strings. If the component is set to editable, meaning that the end user can add tags, the added tags will be stored as string as well.
@@ -30,6 +32,7 @@
 >Every tag added by the end user in this mode will result in the following object added to the list
 
       {label:_USER_INPUT_STRING_}
+
 
 
 ## Get/Set
