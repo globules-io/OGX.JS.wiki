@@ -21,6 +21,8 @@
 
 >If the operating mode is set to _OGX.TagManager.MODE_STRING_, the component expects the array to be a simple array of strings. If the component is set to editable, meaning that the end user can add tags, the added tags will be stored as string as well.
 
+      ['Tornado', 'Hurricane', ...]
+
 >If the operating mode is set to _OGX.TagManager.MODE_OBJECT_, the component expect the array to be a array of object, each object owning at least the property 'label'.
 
       [{label:'Tornado', date:'2017-05-12'}, {label:'Hurricane', date:'2017-05-15'} ...]
