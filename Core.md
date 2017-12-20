@@ -105,6 +105,8 @@
      app.addPopup(_WIDTH_, _HEIGHT_, _VIEW_, _VIEW_CONFIG_, _ANIMATION_, _LISTEN_OVERLAY_);
      app.removePopup(_ANIMATION_);
 
+>For more information about popups, see [[Popups|Popups]]
+
 >To easily add an overlay to the display, do
 
      app.addOverlay(_CLOSE_ON_CLICK, _ANIMATION_);
