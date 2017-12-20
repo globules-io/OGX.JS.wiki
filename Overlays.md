@@ -4,7 +4,11 @@
 
 ## Adding
 
-     app.addOverlay(_CLOSE_ON_CLICK_, _ANIMATION_);
+     app.addOverlay(
+          _CLOSE_ON_CLICK_, //Bool, if the overlay hides itself on click/tap
+          _ANIMATION_, //The animation to use to show/hide the overlay, 
+          _DELAY_, //The timeout/delay defore the animation starts
+     );
 
 > Example - Adding an overlay with a fade and expecting it to disappears if the user taps on it
      
