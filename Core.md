@@ -111,4 +111,4 @@
 
      app.addOverlay(_CLOSE_ON_CLICK, _ANIMATION_);
 
->This way, it is possible to have different behaviors when it comes to popups and windows.
+>This way, it is possible to have different behaviors when it comes to popups and windows. For more information about overlays, see [[Overlays|Overlays]]
