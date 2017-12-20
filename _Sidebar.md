@@ -31,7 +31,7 @@
    * [[ToolTiper|ToolTiper]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
 * Styling
-   * Views
+   * [[Views|Styling-Views]]
    * [[Components|Styling-Components]]
 * Tutorials
    * [[Create a grouped list|https://github.com/globules-io/OGX.JS-tutorials/tree/master/grouped-list]]
