@@ -18,6 +18,8 @@
      
      app.addOverlay(false, OGX.MobileCore.POPUP_NOANIM);
 
+> Special note on the _delay_ parameter: if you animate other elements on top of a fading overlay (such as a popup, a menu), depending on the platform (Android or iOS), you might need to adjust the delay so the animation starts a bit after another animation. iOS is very sensitive to this. The value defaults to 350ms.
+
 
 ## Removing
      app.removeOverlay(_ANIMATION_);
