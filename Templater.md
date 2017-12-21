@@ -42,3 +42,28 @@
      let html = OGX.Templater.templatize(array[1], template); 
      //<span class="name">Gillian</span><span class="age"></span>
 
+## Loops
+
+> OGX.Templater also supports loops depending on a property. Please consider the following dataset
+
+      let array = [
+           {name:'Lemon', images:[{src:'a.jpg', width:100, height:100}, {src:'b.jpg', width:100, height:100}]},
+           {name:'Orange', images:[{src:'c.jpg', width:100, height:100}]},
+           {name:'Apple', images:[]}
+      ]
+
+> Consider the following template
+
+      let template = '<span>$name</span><ul>$(loop @images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>)</ul>';
+
+> The loop operator works this way
+
+      $(loop array_to_loop_on template_to_use)
+
+> So by doing 
+
+      $(loop @images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>)
+
+> We are looping on the array _images_ of the object and for each loop we add the markup _<img src="$images.$.src" width="$images.$.width" height="$images.$.height">_ while replacing the corresponding values.
+
+> Operations can be inserted anywhere within a template, they are removed from the template once processed. But the loop operators will generate the sub template in its place.
