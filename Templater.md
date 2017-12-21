@@ -66,4 +66,6 @@
 
 > We are looping on the array _images_ of the object and for each loop we add the markup _<img src="$images.$.src" width="$images.$.width" height="$images.$.height">_ while replacing the corresponding values.
 
+      <span>Lemon</span><ul><li><img src="a.jpg" width="100" height="100"></li><li><img src="b.jpg" width="100" height="100"></li></ul><span>Orange</span><ul><li><img src="c.jpg" width="100" height="100"></ul><span>Apple</span><ul></ul>
+
 > Operations can be inserted anywhere within a template, they are removed from the template once processed. But the loop operators will generate the sub template in its place.
