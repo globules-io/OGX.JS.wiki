@@ -68,7 +68,7 @@
 
      <img src="$images.$.src" width="$images.$.width" height="$images.$.height"> 
 
->The final HTML look like
+>The final HTML look like (if  you _templatize_ every object of the array)
 
      <span>Lemon</span><ul><li><img src="a.jpg" width="100" height="100"></li><li><img src="b.jpg" width="100" height="100"></li></ul><span>Orange</span><ul><li><img src="c.jpg" width="100" height="100"></ul><span>Apple</span><ul></ul>
 
