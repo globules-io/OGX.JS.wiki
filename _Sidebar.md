@@ -30,6 +30,7 @@
    * [[TagManager|TagManager]]
    * [[ToolTiper|ToolTiper]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
+   * [[FormTools|FormTools]]
 * Styling
    * [[Views|Styling-Views]]
    * [[Components|Styling-Components]]
