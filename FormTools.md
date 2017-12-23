@@ -31,10 +31,12 @@
 
 >If you don't want to use callbacks, you can listen to your field as usual and the "change" event will be replaced by OGX.FormTools "change" event and will fire after 1500ms or by pressing the return key.
 
+
      $('input[name="title"]').on('change', function(__e){
           console.log($(this).val()); //The value of the field
      });
 
+>The input_cb is fired when the user presses a key (same as 'input' event) if you wish to use this shortcut.
 
 ## Forms
 
