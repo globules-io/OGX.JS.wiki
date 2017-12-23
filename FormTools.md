@@ -4,7 +4,7 @@
 
 ## Fields
 
-     OGX.FormTolls.bindField(_SELECTOR_, _OPTIONS_);
+     OGX.FormTools.bindField(_SELECTOR_, _OPTIONS_);
 
 ### Options
 
