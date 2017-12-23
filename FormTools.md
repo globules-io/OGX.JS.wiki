@@ -49,6 +49,7 @@
      <form id="myForm">
           <input type="text" name="first_name" placeholder="First Name" val="John">
           <input type="text" name="last_name" placeholder="Last Name" val="Green">
+          <input type="submit" value="send">
      </form>
 
 > Will return
