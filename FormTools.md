@@ -1,0 +1,39 @@
+# FormTools
+
+> OGX.FormTools is an helper object to deal with fields and forms specially on mobile. It doesn't need to be instantiated, it is built as a static class.
+
+## Fields
+
+     OGX.FormTolls.bindField(_SELECTOR_, _OPTIONS_);
+
+### Options
+
+> The expected _OPTIONS_ object is as follow
+
+     {
+          input_cb:_FUNCTION_, // callback function when the user types in, defaults to null
+          change_cb:_FUNCTION_, // callback function when the value of the field is considered "final"
+          wait:_INT_ //Int, Time in MS after a user input to consider the value as "final",
+          multiline:_BOOL //Boolean, if the field should be treated as multiline (return keypress doesn't trigger change)
+     }
+
+> Binding a field listens to its changes and broadcasts (or calls a callback) the change after a certain time. It also broadcasts (or calls a callback) if the key enter is pressed.
+
+>In the following example, we listen to a field that will call a function once the value of the field is considered final either by waiting 1500ms after the last input or by pressing return
+
+     function onFieldChange(__obj){
+          console.log(__obj); //An object such as {field_name:value} 
+     }
+
+     OGX.FormTools.bindField('input[name="title"]', {input_cb:null, change_cb:onFieldChange, wait:1500});
+
+>If you don't want to use callbacks, you can listen to your field as usual and the "change" event will be replaced by OGX.FormTools "change" event and will fire after 1500ms or by pressing the return key.
+
+     $('input[name="title"]').on('change', function(__e){
+          console.log($(this).val()); //The value of the field
+     });
+
+
+## Forms
+
+     OGX.FormTools.bindForm(_SELECTOR_, _OPTIONS_);
