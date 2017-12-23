@@ -7,6 +7,7 @@
 > Binding a field is general used if you want to save the information that was entered by the end user, without requiring to tap/click on a button or any other step to save the data.
 
      OGX.FormTools.bindField(_SELECTOR_, _OPTIONS_);
+     OGX.FormTools.unbindField(_SELECTOR_);
 
 ### Options
 
@@ -43,6 +44,7 @@
 > You can also bind a form to OGX.FormTools which will prevent the default _submit_ behavior.
 
      OGX.FormTools.bindForm(_SELECTOR_, _CALLBACK_); //callback is optional
+     OGX.FormTools.unbindForm(_SELECTOR_);
 
 > OGX.FormTools will return a JSON object composed by the names of the fields as properties and their value such as
 
