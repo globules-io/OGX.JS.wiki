@@ -36,4 +36,33 @@
 
 ## Forms
 
-     OGX.FormTools.bindForm(_SELECTOR_, _OPTIONS_);
+> You can also bind a form to OGX.FormTools which will prevent the default _submit_ behavior.
+
+     OGX.FormTools.bindForm(_SELECTOR_, _CALLBACK_); //callback is optional
+
+> OGX.FormTools will return a JSON object composed by the names of the fields as properties and their value such as
+
+     <form id="myForm">
+          <input type="text" name="first_name" placeholder="First Name" val="John">
+          <input type="text" name="last_name" placeholder="Last Name" val="Green">
+     </form>
+
+> Will return
+
+     {first_name:"John", last_name:"Green"}
+
+> by either going the callback route
+
+     function onSubmit(__obj){
+         console.log('user wants to send out', __obj);
+     }
+
+     OGX.FormTools.bindForm('#myForm', onSubmit);
+
+> or by listening for a change
+
+     OGX.FormTools.bindForm('#myForm');
+
+     $('#myForm').on('change', function(__e, __data){
+           console.log('user wants to send out', __data);
+     });
