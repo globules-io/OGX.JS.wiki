@@ -2,7 +2,7 @@
 
 > OGX.JS comes with a helper object _OGX.GeoTools_ to use when it comes to dealing with Google Maps Javascript API + Places API. It provides a bunch of methods as shortcuts to acquire or transform locations information. To use this component you have to enable Google Maps and Places APIs and add the necessary links to Google resources in your index page.
 
-> For now the methods only deal with **north american addresses**
+> For now most of the methods provided only deal with **north american addresses**. This will be extended in the future.
 
 ## Instantiate
 
@@ -18,10 +18,15 @@
           __params, //Object, optional, optional obj that will be returned in the callback 
      ) 
 
-> 
+> Retrieve the geo boundaries of a city
+
     geotools.getCityBoundaries = function(
-          __city, 
-          __state, __country, __cb, __params)
+          __city, //String, city
+          __state, //String, state or province
+          __country, //String, usa or canada
+          __cb, //Function, return callback
+          __params //Object, optional, optional obj that will be returned in the callback 
+    )
   
 
 
