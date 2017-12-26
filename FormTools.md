@@ -67,8 +67,8 @@
 
 > by either going the callback route
 
-     function onSubmit(__obj){
-         console.log('user wants to send out', __obj);
+     function onSubmit(__data){
+         console.log('user wants to send out', __data.obj);
      }
 
      OGX.FormTools.bindForm('#myForm', onSubmit);
@@ -78,5 +78,5 @@
      OGX.FormTools.bindForm('#myForm');
 
      $('#myForm').on('change', function(__e, __data){
-           console.log('user wants to send out', __data);
+           console.log('user wants to send out', __data.obj);
      });
