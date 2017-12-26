@@ -60,7 +60,10 @@
 
 > Will return
 
-     {obj:{first_name:"John", last_name:"Green"}, el:_FORM_ELEMENT_}
+     {
+          obj:{first_name:"John", last_name:"Green"}, 
+          el:_HTML_ELEMENT_
+     }
 
 > by either going the callback route
 
