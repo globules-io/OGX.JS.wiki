@@ -55,9 +55,17 @@
     app.blurWindow(_WINDOW_NAME);
     app.focusWindow(_WINDOW_NAME);
 
+> The _blur_ method is automatically called when a window becomes fully hidden. The _focus_ method is called when the window becomes fully shown. You still have access to _blur_ or _focus_ any window at anytime. It is highly recommended to use these methods in the [[OGX.View|views]] that embedded inside a window, since they will be triggered too.
+
+> The idea behind it is to turn off any listeners when the window is blurred to save on memory.
+
 ## Snooze/Wake
     app.snoozeWindow(_WINDOW_NAME);
     app.wakeWindow(_WINDOW_NAME);
+
+> Snoozing a window will blur it as well but also detach it (off of the DOM) and becomes fully unavailable programmatically.
+
+> Waking a window will re-attach the window and call focus upon it.
 
 ## Open
      let win = app.addWindow('MyWindow', options, OGX.MobileWindow.ANIM_LEFT);
