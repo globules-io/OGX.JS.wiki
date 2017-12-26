@@ -68,7 +68,11 @@
 > Waking a window will re-attach the window and call focus upon it.
 
 ## Open
-     let win = app.addWindow('MyWindow', options, OGX.MobileWindow.ANIM_LEFT);
+     //Create and open
+     let win = app.addWindow(_WINDOW_NAME_, _OPTIONS_, _ANIMATION_);
+     
+     //Open existing window
+     app.showWindow(_WINDOW_NAME_, _ANIMATION_);
 
 ## Close
      app.hideWindow(_WINDOW_NAME_, _CALLBACK_, _ANIMATION_);
