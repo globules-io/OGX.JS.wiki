@@ -35,6 +35,21 @@
           __cb, //Function, return callback
           __params //Object, optional, optional obj that will be returned in the callback 
      );
-  
+
+> Convert a location object (latitude + longitude) into a country, state, city object
+
+     geotools.latLngToCountryStateCity(
+          __loc, //Object, such as {lat:_NUMBER_, lng:_NUMBER_}
+          __cb, //Function, return callback
+          __params //Object, optional, optional obj that will be returned in the callback 
+     );
+
+> Attemptp to convert a partial address into a country, state, city object
+
+     geotools.partialAddressToCountryStateCity(
+          __address, //String, partial or complete address
+          __callback, //Function, return callback
+          __params, //Object, optional, optional obj that will be returned in the callback 
+     );
 
 
