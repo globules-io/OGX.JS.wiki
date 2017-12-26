@@ -44,7 +44,7 @@
           __params //Object, optional, optional obj that will be returned in the callback 
      );
 
-> Attemptp to convert a partial address into a country, state, city object
+> Attempt to convert a partial address into a country, state, city object
 
      geotools.partialAddressToCountryStateCity(
           __address, //String, partial or complete address
