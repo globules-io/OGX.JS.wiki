@@ -98,7 +98,7 @@
 
 ## Open
      //Create and open
-     let win = app.addWindow(_WINDOW_NAME_, _OPTIONS_, _ANIMATION_);
+     let win = app.addWindow(_WINDOW_NAME_, _OPTIONS_, _ANIMATION_, _Z-INDEX_);
      
      //Open existing window
      app.showWindow(_WINDOW_NAME_, _ANIMATION_);
@@ -110,4 +110,5 @@
 
 ## Remove
      app.removeWindow(_WINDOW_NAME);
+
 >Removing (deleting) a window triggers the destroy method of ALL views embedded in the window.
