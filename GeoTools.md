@@ -26,6 +26,15 @@
           __params //Object, optional, optional obj that will be returned in the callback 
      );
 
+> Retrieve location object given zip/postal code
+
+     geotools.zipToLatLng(
+          __zip, //String, zip or postal code
+          __cb, //Function, return callback
+          __params //Object, optional, optional obj that will be returned in the callback 
+     );
+
+
 > Convert zip/postal code to address
 
      geotools.zipToAddress(
