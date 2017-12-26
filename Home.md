@@ -1,5 +1,7 @@
 # Welcome to the OGX.JS wiki!
 
+![OGX.JS stack](https://drive.google.com/uc?id=1NYWktWlilxIxjvXs65iYGsrLMGkW44di)
+
 ## Overvall Concept
 >OGX.JS (or **OrganicJS**) is mainly a mobile framework for Cordova/Webview to rapidly create apps. I say mainly because a lot of its components can be used for the web too, but for now let's stick to mobile.
   
