@@ -31,6 +31,7 @@
    * [[ToolTiper|ToolTiper]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
    * [[FormTools|FormTools]]
+   * [[GeoTools|GeoTools]]
 * Styling
    * [[Views|Styling-Views]]
    * [[Components|Styling-Components]]
