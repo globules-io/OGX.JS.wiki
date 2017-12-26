@@ -18,6 +18,23 @@
           __params, //Object, optional, optional obj that will be returned in the callback 
      ) 
 
+> Retrieve address given location object
+
+     geotools.latLngToAddress(
+          __loc, //Object, such as {lat:_NUMBER_, lng:_NUMBER_}
+          __cb, //Function, return callback
+          __params //Object, optional, optional obj that will be returned in the callback 
+     );
+
+> Convert zip/postal code to address
+
+     geotools.zipToAddress(
+          __zip, //String, zip or postal code
+          __callback, //Function, return callback
+          __params, //Object, optional, optional obj that will be returned in the callback  
+     );
+
+
 > Retrieve the geo boundaries of a city
 
     geotools.getCityBoundaries = function(
@@ -51,5 +68,8 @@
           __callback, //Function, return callback
           __params, //Object, optional, optional obj that will be returned in the callback 
      );
+
+   
+
 
 
