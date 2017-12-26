@@ -18,7 +18,7 @@
           __params, //Object, optional, optional obj that will be returned in the callback 
      ) 
 
-> **partialAddressToCountryStateCity**:Retrieve address given location object
+> Retrieve address given location object
 
      geotools.latLngToAddress(
           __loc, //Object, such as {lat:_NUMBER_, lng:_NUMBER_}
