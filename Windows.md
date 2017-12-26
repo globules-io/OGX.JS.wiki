@@ -45,11 +45,40 @@
 >There are two scrolling modes available in this component. In most cases, _naturalScroll_ is the better choice and should be used whenever possible. While the problem doesn't happen on Android Webview, the stack ordering of iOS Webview breaks the _naturalScroll_ in this particular case (scroll in anime-able window). To prevent this, you can use the _synthetic scroll_ by setting _naturalScroll_ to _false_, which will mimics the unavailable natural scroll.
 
 ## Get/Set
-    let win = app.getWindow(_WINDOW_NAME);
-    let view = app.getWindowView(_SELECTOR_);
-    app.addToWindow(_WINDOW_NAME, _VIEW_, _CONFIG_, _SELECTOR_);
-    app.removeFromWindow(_WINDOW_NAME,_SELECTOR_);
+
+    let win = app.getWindow(_WINDOW_NAME); //Get the OGX.Window instance by passing its name   
+
+> To get the OGX.Window instance of a window in another stage, you have to switch stages first 
+
+    app.useStage('Stage2');
+    let win = app.getWindow(_WINDOW_NAME_);
+
+> Get the OGX.View instance embedded in a window
+
+    let view = app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
+
+> If no selector is passed, the default view will be used. Remember that you can have a view that holds for instance 4 HTML elements which are themselves views.
+
+> To add a view to a window
+
+    app.addToWindow(
+        _WINDOW_NAME, //String, name of the window
+        _VIEW_, //String, name of the view, i.e. OGX.Views.Test = 'Test'
+        _CONFIG_, //Object, the config object for the view, optional
+        _SELECTOR_ //The HTML element to use for that view, optional
+     );
+
+> To remove a view from a window
+
+    app.removeFromWindow(
+        _WINDOW_NAME, //String, name of the window
+        _SELECTOR _//The HTML element to use for that view, optional
+     );
+
+> Check if a window exists
+
     app.windowExists(_WINDOW_NAME_);
+
 
 ## Blur/Focus
     app.blurWindow(_WINDOW_NAME);
