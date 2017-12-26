@@ -25,7 +25,7 @@
 >In the following example, we listen to a field that will call a function once the value of the field is considered final either by waiting 1500ms after the last input or by pressing return
 
      function onFieldChange(__obj){
-          console.log(__obj); //An object such as {field_name:value, el:'input[name="title"]'} 
+          console.log(__obj); //An object such as {obj:{field_name:value}, el:'input[name="title"]'} 
      }
 
      OGX.FormTools.bindField('input[name="title"]', {input_cb:null, change_cb:onFieldChange, wait:1500});
@@ -56,7 +56,7 @@
 
 > Will return
 
-     {first_name:"John", last_name:"Green"}
+     {obj:{first_name:"John", last_name:"Green"}, el:_FORM_ELEMENT_}
 
 > by either going the callback route
 
