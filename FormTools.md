@@ -28,6 +28,7 @@
           console.log(__obj); //An object such as 
           {
                obj:{field_name:value}, 
+               value:value,
                el:_HTML_ELEMENT_
           } 
      }
