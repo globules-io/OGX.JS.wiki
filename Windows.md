@@ -53,7 +53,7 @@
     app.useStage('Stage2');
     let win = app.getWindow(_WINDOW_NAME_);
 
-> Get the OGX.View instance embedded in a window
+> Get the [[OGX.View|OGX.View]] instance embedded in a window
 
     let view = app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
 
