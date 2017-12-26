@@ -26,7 +26,15 @@
           __country, //String, usa or canada
           __cb, //Function, return callback
           __params //Object, optional, optional obj that will be returned in the callback 
-    )
+    );
+
+> Convert a location object (latitude + longitude) into zip/postal code
+
+     geotools.latLngToZip(
+          __loc, //Object, such as {lat:_NUMBER_, lng:_NUMBER_}
+          __cb, //Function, return callback
+          __params //Object, optional, optional obj that will be returned in the callback 
+     );
   
 
 
