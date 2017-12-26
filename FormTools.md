@@ -4,7 +4,7 @@
 
 ## Fields
 
-> Binding a field (input[type=text] only) is generally used if you want to save the information that was entered by the end user, without requiring to tap/click on a button or any other step to save the data.
+> Binding a field (**input[type=text] only**) is generally used if you want to save the information that was entered by the end user, without requiring to tap/click on a button or any other step to save the data.
 
      OGX.FormTools.bindField(_SELECTOR_, _OPTIONS_);
      OGX.FormTools.unbindField(_SELECTOR_);
