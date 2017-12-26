@@ -65,6 +65,8 @@
 ## Close
      app.hideWindow(_WINDOW_NAME_, _CALLBACK_, _ANIMATION_);
 
+> The callback is optional and expect a function to be called once the window is fully hidden. If no animation is passed, the animation used to show the window will be reused.
+
 ## Remove
      app.removeWindow(_WINDOW_NAME);
 >Removing (deleting) a window triggers the destroy method of ALL views embedded in the window.
