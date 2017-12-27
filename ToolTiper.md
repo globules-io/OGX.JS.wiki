@@ -11,7 +11,7 @@
 > Now instantiate the component
 
      let config = {
-          cls:'.tooltip .whatever', //CSS classes that will generate a tooltip
+          cls:'.tooltip, .whatever', //CSS classes that will generate a tooltip
           data:'tip' //The name of the data attribute holding the text for the tool tip,
           template:_HTML_STRING_ //Optional, the template to use for the tool tip
      };
