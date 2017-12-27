@@ -1,5 +1,5 @@
 # ToolTiper
->OGX.ToolTiper is a simple component to create tooltips.
+>OGX.ToolTiper is a simple component to create tooltips/help bubbles.
 
 ## Instantiate
 
