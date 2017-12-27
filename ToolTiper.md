@@ -1,4 +1,7 @@
 # ToolTiper
+
+NOT VALID ANYMORE WILL UPDATE SPOON
+
 >OGX.ToolTiper is a simple component to create tooltips/help bubbles.
 
 ## Instantiate
