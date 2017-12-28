@@ -10,6 +10,8 @@
 
      var geotools = OGX.GeoTools();
 
+> to do : document map obj methods
+
 ## Geo Methods
 
 > Retrieve latitude and longitude given a partial or complete address
