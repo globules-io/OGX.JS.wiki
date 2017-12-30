@@ -7,15 +7,14 @@
 ## Skeleton
 
     OGX.Views.prototype.NAME_OF_YOUR_VIEW = function(){
-	   'use strict';
-	  
+	  'use strict';	  
 	
-        //mandatory
-	    this.constructor = function(){
-            //optional - stop watching this view rendering
-	        this.observe(false);	
+         //mandatory
+	 this.constructor = function(){
+         //optional - stop watching this view rendering
+	     this.observe(false);	
                 //code is fired once the instance is ready	
-	    };
+	     };
 
 	    //optional - focus the view
 	    this.focus = function(){
