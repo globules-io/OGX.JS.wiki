@@ -39,7 +39,7 @@
 
 >Add a view to the stage in use 
 
-     app.addToStage(_SELETOR_, _VIEW_, _VIEW_CONFIG_);
+     app.addToStage(_SELECTOR_, _VIEW_, _VIEW_CONFIG_);
 
 >Remove a view from the stage in use
      app.removeFromStage(_SELECTOR_);
