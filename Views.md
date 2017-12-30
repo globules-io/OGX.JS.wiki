@@ -8,7 +8,7 @@
 
     OGX.Views.prototype.NAME_OF_YOUR_VIEW = function(){
 	   'use strict';
-	    var that = this;	
+	  
 	
         //mandatory
 	    this.constructor = function(){
