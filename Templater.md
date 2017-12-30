@@ -37,7 +37,7 @@
      let template = '<span class="name">$name</span><span class="age">$(@age_hidden===true?@dage="":@dage=", "+@age)$dage</span>';
 
      let html = OGX.Templater.templatize(array[0], template); 
-     //<span class="name">Paul</span><span class="age">20</span>
+     //<span class="name">Paul</span><span class="age">, 20</span>
 
      let html = OGX.Templater.templatize(array[1], template); 
      //<span class="name">Gillian</span><span class="age"></span>
