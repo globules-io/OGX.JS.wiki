@@ -21,7 +21,7 @@
 
 >OGX.JS templating system supports operations such as
      
-     let template = '<div class="user $(@age>30?@css="grey":@css="blue")$$css"><span class="age">$age</span></div>';
+     let template = ' $(@age>30?@css="grey":@css="blue")$<div class="user$css"><span class="age">$age</span></div>';
 
 >_$(@age>30?@css="grey":@css="blue")$_ means if the _age_ property of the object is bigger than 30, set (or create) a property _css_ on my object and give it a value of _"grey"_. Then add the value of the property _css_ inside the class attribute. Which would give, once the object is _templatized_:
 
