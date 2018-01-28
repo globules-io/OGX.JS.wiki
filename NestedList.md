@@ -75,4 +75,6 @@ Here is an example of a configuration for the component.
                {title:'Notes', body:'some html', scopes:['admoin', 'hr'], open:false}
           ]
       }
+
+      let nested = new OGX.NestedList(config);
 	
