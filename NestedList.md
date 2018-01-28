@@ -1,6 +1,6 @@
 # NestedList
 
->OGX.NestedList is as its name indicates, a nested list component that can shrink or expend its nodes to show their content.
+>OGX.NestedList is as its name indicates, a nested list component that can shrink or expend its nodes to show their content. It is also scope sensitive, meaning that it can display different containers based on its current scope (see _scoping_ at the bottom).
 
 ## Instantiate
 
@@ -52,3 +52,20 @@
 ## Destroy
 
      list.destroy();
+
+## Scoping
+
+The component can display different containers based on a scope. To use scoping, you must first pass a scope to each item in the configuration such as
+
+     let config = {
+          container:'#mydiv', 
+          data:[
+               {title:'Permissions', body:'some html', scopes:['admin'], open:false},
+               {title:'Details', body:'some html', scopes:['admin', 'hr'], open:true},
+               {title:'Profile', body:'some html', scopes:['admin', 'hr'], open:true}, 
+               {title:'Rate', body:'some html', scopes:['admin', 'finance'], open:true},              
+               {title:'Stats', body:'some html', scopes:['admin', 'hr'], open:true}, 
+               {title:'Notes', body:'some html', scopes:['admoin', 'hr'], open:false}
+          ]
+      }
+	
