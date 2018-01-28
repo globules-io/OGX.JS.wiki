@@ -66,6 +66,33 @@
 
      list.group(_GROUP_BY_, _GROUP_OPTION_, _GROUP_PARAM_);
 
+## Filtering
+>OGX.GroupedList can be filtered using the same filters as [[OGX.List|List]]. it provides shortcut methods to the internal list.
+
+    list.addFilter(__property, __mode, __value);
+    list.removeFilter(__property, __mode, __value);
+    list.resetFilters();
+    list.getFilters();
+    list.filter();
+    list.unfilter();
+
+## Binding
+>OGX.GroupedList can be bound to other elements that can control the filtering of the list. It is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
+
+    list.bind(_PROPERTY_, _OBJECT_, _OPTION_, _MODE_);
+    list.unbind(_PROPERTY_);
+
+>In this example, we filter our list by matching the common property _first_name_ via an _input[type=text]_. Every time the user inputs in this field, the list is going to be filtered and rendered
+
+    list.bind('first_name', '#my_input', null, 'in');
+
+>In this example, we filter our list by matching the common property _price_ via an _input[type=range]_ using the option 'lt' (lesser than) as a price limit
+
+    list.bind('price', '#my_input', null, 'lt');
+
+>__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
+
+
 ## Listen
 
      list.el.on(OGX.GroupedList.SELECT, function(__event, __data){
@@ -73,6 +100,7 @@
      list.el.off(OGX.GroupedList.SELECT);
 
 ## Refresh
+
 >To re-render the selected item, do
 
      list.refresh();
