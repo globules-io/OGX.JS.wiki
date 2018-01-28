@@ -55,7 +55,7 @@
 
 ## Scoping
 
-The component can display different containers based on scopes. To use scoping, you must first set the current scopes of the component
+The component can display different containers based on scopes. To use scoping, you must set the current scopes of the component in its config
 
      scopes:['admin', 'finance']
 
