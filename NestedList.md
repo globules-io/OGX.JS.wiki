@@ -55,10 +55,17 @@
 
 ## Scoping
 
-The component can display different containers based on a scope. To use scoping, you must first pass a scope to each item in the configuration such as
+The component can display different containers based on scopes. To use scoping, you must first set the current scopes of the component
+
+     scopes:['admin', 'finance']
+
+meaning the component will display all containers that match the _admin_ OR _finance_ scope. If a node or container does not possess any of the scopes, it won't display. You can of course update the scopes of the component on the fly using _setScopes_
+
+Here is an example of a configuration for the component.
 
      let config = {
           container:'#mydiv', 
+          scopes:['admin', 'finance'],
           data:[
                {title:'Permissions', body:'some html', scopes:['admin'], open:false},
                {title:'Details', body:'some html', scopes:['admin', 'hr'], open:true},
