@@ -64,7 +64,7 @@ _$colors.$_ means value of the current position in the loop of the color propert
 
 > Consider the following template
 
-      let template = '<span>$name</span><ul>$(loop $images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>)$</ul>';
+      let template = '<span>$name</span><ul>{{loop $images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>}}</ul>';
 
 > The loop operator works this way
 
