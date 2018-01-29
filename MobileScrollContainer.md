@@ -7,6 +7,7 @@
      let config = {
           container:_SELECTOR_,
           natural_scroll:true|false  //defaults to true,
+          zindex:_INT_, //defaults to 9999
           observe:true|false //defaults to true
      };
      let scroller = new OGX.MobileScrollContainer(config);
