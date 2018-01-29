@@ -44,7 +44,17 @@
 
 ## Loops
 
-> OGX.Templater also supports loops depending on a property. Please consider the following dataset
+> OGX.Templater supports loops based on a property of type array. Please consider the following dataset.
+
+     let array = [{name:'blue', colors:['#0000FF', '#0011FF', '#0022FF']}, {name:'red', colors:['#FF0000', '#FF0011', '#FF0022']}];
+
+> Consider the following template
+
+      let template = '<span>$name</span><ul>{{loop $colors <li style="background-color:$colors.$"></li>)$</ul>';
+
+_$colors.$_ means value of the current position in the loop of the color property (array[i].colors[j])    
+
+> OGX.Templater also supports loops based on a property of an object inside an array. Please consider the following dataset
 
       let array = [
            {name:'Lemon', images:[{src:'a.jpg', width:100, height:100}, {src:'b.jpg', width:100, height:100}]},
@@ -54,7 +64,7 @@
 
 > Consider the following template
 
-      let template = '<span>$name</span><ul>$(loop @images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>)$</ul>';
+      let template = '<span>$name</span><ul>$(loop $images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>)$</ul>';
 
 > The loop operator works this way
 
@@ -62,7 +72,7 @@
 
 > So by doing 
 
-      {{loop @images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>}}
+      {{loop $images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>}}
 
 > We are looping on the array _images_ of the object and for each image, we add the markup while replacing the corresponding values.
 
