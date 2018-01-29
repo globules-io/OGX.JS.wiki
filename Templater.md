@@ -52,6 +52,10 @@
 
       let template = '<span>$name</span><ul>{{loop $colors <li style="background-color:$colors.$"></li>)$</ul>';
 
+> The resulting html is the following
+
+      <span>blue</span><ul><li style="background-color:#0000FF"></li><li style="background-color:#0011FF"></li><li style="background-color:#0022FF"></li></ul><span>red</span><ul><li style="background-color:#FF0000"></li><li style="background-color:#FF0011"></li><li style="background-color:#FF0022"></li></ul>
+
 _$colors.$_ means value of the current position in the loop of the color property (array[i].colors[j])    
 
 > OGX.Templater also supports loops based on a property of an object inside an array. Please consider the following dataset
