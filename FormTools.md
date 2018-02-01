@@ -6,7 +6,7 @@
 
 > Binding a <b>text</b> field (and variants such as tel, email, password...) is generally used if you want to save the information that was entered by the end user, without requiring to tap/click on a button or any other step to save the data.
 
-     OGX.FormTools.bindField(_SELECTOR_, _OPTIONS_);
+     OGX.FormTools.bindField(_SELECTOR_, _OPTIONS_, _EXTRA_PARAM_);
      OGX.FormTools.unbindField(_SELECTOR_);
 
 ### Options
@@ -20,11 +20,13 @@
           multiline:_BOOL //Boolean, if the field should be treated as multiline (return keypress doesn't trigger change)
      }
 
+> _EXTRA_PARAM_ is an optional parameter that will be passed to the callback
+
 > Binding a field listens to its changes and broadcasts (or calls a callback) the change after a certain time. It also broadcasts (or calls a callback) if the key enter is pressed.
 
 >In the following example, we listen to a field that will call a function once the value of the field is considered final either by waiting 1500ms after the last input or by pressing return
 
-     function onFieldChange(__obj){
+     function onFieldChange(__obj, __extra_param){
           console.log(__obj); //An object such as 
           {
                obj:{field_name:value}, 
@@ -48,7 +50,7 @@
 
 > You can also bind a form to OGX.FormTools which will prevent the default _submit_ behavior.
 
-     OGX.FormTools.bindForm(_SELECTOR_, _CALLBACK_); //callback is optional
+     OGX.FormTools.bindForm(_SELECTOR_, _CALLBACK_, _EXTRA_PARAM_); //callback is optional
      OGX.FormTools.unbindForm(_SELECTOR_);
 
 > OGX.FormTools will return a JSON object composed by the names of the fields as properties and their value such as
@@ -68,7 +70,7 @@
 
 > by either going the callback route
 
-     function onSubmit(__data){
+     function onSubmit(__data, __extra_param){
          console.log('user wants to send out', __data.obj);
      }
 
