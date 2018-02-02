@@ -18,6 +18,7 @@
    * [[MobileTabs|MobileTabs]]
    * [[MobileActivityCalendar|MobileActivityCalendar]]
    * [[DynamicList|DynamicList]]
+   * [[DisplayList|DisplayList]]
    * [[FullCalendar|FullCalendar]]
    * [[ContentIndicator|ContentIndicator]]
    * [[GroupedList|GroupedList]]
