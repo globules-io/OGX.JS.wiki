@@ -13,4 +13,12 @@ OGX.DisplayList uses [[OGX.Templater|Templater]] and is built as a static class/
      let template = '<span>$type</span><span>$price</span>';
      OGX.DisplayList.render('#list', array, template);
 
->To learn more about templating, check out [[OGX.Templater|Templater]]
+>The result will be
+
+     <div id="list">
+          <div class="ogx_display_list_item"><span>sedan</span><span>5000</span></div>
+          <div class="ogx_display_list_item"><span>coupe</span><span>10000</span></div>
+          <div class="ogx_display_list_item"><span>pickup</span><span>8000</span></div>
+     </div>
+
+>To create more complex lists or learn more about templating, check out [[OGX.Templater|Templater]]
