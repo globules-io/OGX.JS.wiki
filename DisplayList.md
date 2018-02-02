@@ -16,9 +16,9 @@ OGX.DisplayList uses [[OGX.Templater|Templater]] and is built as a static class/
 >The result will be
 
      <div id="list">
-          <div class="ogx_display_list_item"><span>sedan</span><span>5000</span></div>
-          <div class="ogx_display_list_item"><span>coupe</span><span>10000</span></div>
-          <div class="ogx_display_list_item"><span>pickup</span><span>8000</span></div>
+         <span>sedan</span><span>5000</span>
+         <span>coupe</span><span>10000</span>
+         <span>pickup</span><span>8000</span>
      </div>
 
 >You can also know when the list has render by listening to its container doing
