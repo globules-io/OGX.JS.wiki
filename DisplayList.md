@@ -24,6 +24,7 @@ OGX.DisplayList uses [[OGX.Templater|Templater]] and is built as a static class/
 >You can also know when the list has render by listening to its container doing
 
      $('#list').on(OGX.DisplayList.RENDER, function(event){
+           //the list has rendered
      });
 
 >To create more complex lists or learn more about templating, check out [[OGX.Templater|Templater]]
