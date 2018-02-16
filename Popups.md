@@ -6,6 +6,8 @@
      let config = {
           width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
+          title:_STRING_, //Optional, the title of the popup,
+          buttons:_ARRAY_, //Optional, an array of strings
           view:_STRING_, //Optional, the view to instantiate in the popup
           config:_OBJECT_, //Optional, the config object for the view
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
