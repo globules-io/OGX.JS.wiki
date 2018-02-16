@@ -34,6 +34,8 @@
 
 >Remember that scrollers are emebedded in the system, so unless you want to create a scroller yourself on a sub part of a view, you should simply use {scroll:true} when creating a view or window. In that case the scroller will already be ready once the constructor of the view is fired.
 
+>Last note, the height of the target container must be set in pixels or percent.
+
 ## Get/Set
 
 >Retrieve the HTML elements representing the content (inner) and the scroller object (outer).
