@@ -2,23 +2,26 @@
 >Popups are parts of the core, have a size and a view. For the following documentation consider _app_ being an instance of _MobileCore_. There can only be one popup at a time.
 
 ## Instantiate
-     app.addPopup(_WIDTH_, _HEIGHT_, _VIEW_, _VIEW_CONFIG_, _ANIMATION_, _LISTEN_OVERLAY_);
+
+     let config = {
+          width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
+          height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
+          view:_STRING_, //Optional, the view to instantiate in the popup
+          config:_OBJECT_, //Optional, the config object for the view
+          html:_STRING_, //Optional, some HTML content to add to the body of the popup
+          animation:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
+          listen_overlay:_BOOLEAN_, //Optional, if the core should listen for clicks on the overlay and hide it
+     };
+     app.addPopup(config);
    
 
 >Example - Create a popup of 400x300px, pass it a view 'MyView', with an empty object, a fade animation and ignore user interactions on the _underlying overlay_ (tapping the overlay won't do anything).
    
-     app.addPopp(400, 300, 'MyView', {}, OGX.MobileCore.POPUP_FADE, false);
+     app.addPopp({width:400, height:300, view:'MyView', config:{}, animation:OGX.MobileCore.POPUP_FADE, listen_overlay:false});
 
 >Same but with percent instead
 
-     app.addPopp('80%', '80%', 'MyView', {}, OGX.MobileCore.POPUP_FADE, false);
-
->Example - Create a popup of 400x300px, pass it a view 'MyView', with an config object, no animation and close the popup and hide its underlying overlay when the user taps on the overlay
-
-     app.addPopp(400, 300, 'MyView', {content:'Hello World'}, OGX.MobileCore.POPUP_NOANIM, true);
-
-
-
+     app.addPopp({width:'80%', height:'80%', view:'MyView', config:{}, animation:OGX.MobileCore.POPUP_FADE, listen_overlay:false});
 
 
 ## Delete
