@@ -9,7 +9,7 @@
           view:_STRING_, //Optional, the view to instantiate in the popup
           config:_OBJECT_, //Optional, the config object for the view
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
-          animation:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
+          anim:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
           listen_overlay:_BOOLEAN_, //Optional, if the core should listen for clicks on the overlay and hide it
      };
      app.addPopup(config);
