@@ -1,4 +1,7 @@
-# Windows
+**renaming pending**
+
+# OGX.MobileWindow
+
 >Windows are parts of the core, can have static or relative sizes, a main icon, a toolbar with icons, a title, a head bar and a view. For the following documentation consider _app_ being an instance of [[OGX.MobileCore|Core]]
 
 ## Instantiate 
