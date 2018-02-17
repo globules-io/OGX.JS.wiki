@@ -4,7 +4,7 @@
 #Instantiate
 
      let config = {
-          container:_SELETOR_, //Required, the HTML element
+          container:_SELEcTOR_, //Required, the HTML element
           depth:_INT_, //Required, the number of rows
           row:_INT_, //Required, the current row
      };
