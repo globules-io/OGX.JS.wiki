@@ -1,3 +1,5 @@
+# OGX.Calendar
+
 >OGX.Calendar is an infinite multi function calendar that can display the content of a schedule in different manners for different views. Views aren't limited to months and days, views can be anything that can be quantified with time*. These views can also use different rendering engines that allows the creation of a multitude of time based components.
 >_* at the time of the documentation only month, week and day views are available but will be extended to custom ranges
 
