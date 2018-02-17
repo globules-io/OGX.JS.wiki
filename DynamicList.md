@@ -1,4 +1,4 @@
-# DynamicList
+# OGX.DynamicList
 >OGX.DynamicList as its name indicates, is an object to manipulate and  display a list of objects based on a template.
 
 >OGX.DynamicList requires [[OGX.Templater|Templater]] and [[OGX.List|List]].
