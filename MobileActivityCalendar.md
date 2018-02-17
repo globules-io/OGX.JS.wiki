@@ -1,3 +1,5 @@
+**obsolete : merged under OGX.Calendar**
+
 # MobileActivityCalendar
 
 >OGX.MobileActivityCalendar is a day by day calendar that supports unique and recurring activities.
