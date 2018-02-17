@@ -9,3 +9,9 @@
           row:_INT_, //Required, the current row
      };
      let swiper = new OGX.QuadSwiper(config);
+
+## Enable/Disable
+
+     swiper.enable();
+     swiper.disable();
+
