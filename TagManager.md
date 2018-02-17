@@ -1,4 +1,4 @@
-# TagManager
+# OGX.TagManager
 
 >OGX.TagManager is a component to display and manage tags. It includes an auto complete mechanism. This component can be used in multiple scenarios, either using strings or objects.
 
