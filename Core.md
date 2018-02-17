@@ -1,4 +1,6 @@
-# Core
+**renaming pending**
+
+# OGX.MobileCore
 
 >OGX.MobileCore as its name indicates, is the core of the mobile application. It can hold multi stages, add/remove windows into stages, add/remove views into stages and windows as well as some other base functions.
 
