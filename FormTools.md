@@ -1,4 +1,4 @@
-# FormTools
+# OGX.FormTools
 
 > OGX.FormTools is an helper object to deal with fields and forms specially on mobile. It doesn't need to be instantiated, it is built as a static class.
 
