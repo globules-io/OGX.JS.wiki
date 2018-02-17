@@ -1,4 +1,4 @@
-# NestedTree
+# OGX.NestedTree
 
 >OGX.NestedTree is a component to display a tree of information with multi sublevels with collapsible and manipulable nodes.
 
