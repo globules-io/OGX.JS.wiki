@@ -20,7 +20,7 @@
    * [[DynamicList|DynamicList]]
    * [[DisplayList|DisplayList]]
    * [[FullCalendar|FullCalendar]]
-   * [[FlexCalendar|FlexCalendar]]
+   * [[Calendar|Calendar]]
    * [[ContentIndicator|ContentIndicator]]
    * [[GroupedList|GroupedList]]
    * [[Roulette|Roulette]]
