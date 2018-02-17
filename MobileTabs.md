@@ -1,4 +1,6 @@
-# MobileTabs
+**Renaming pending**
+
+# OGX.MobileTabs
 
 >OGX.MobileTabs is a simple component to display a list tabs. It is bindable with other components of the OGX.JS framework.
 
