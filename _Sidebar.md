@@ -16,7 +16,6 @@
    * [[MobileViewSwiper|MobileViewSwiper]]
    * [[MobileScrollContainer|MobileScrollContainer]]
    * [[MobileTabs|MobileTabs]]
-   * [[MobileActivityCalendar|MobileActivityCalendar]]
    * [[DynamicList|DynamicList]]
    * [[DisplayList|DisplayList]]
    * [[Calendar|Calendar]]
