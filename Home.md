@@ -18,6 +18,8 @@ The concept of view in OGX.JS is basically a zone in the display (an html elemen
 
 ## Getting started
 >The easiest way to get started with OGX.JS is to follow the getting started guide to build your first app (a Gmail clone) located [[here|Quick-start-up-guide]].
+>_This guide needs to be updated_
+
 
 ## Components in depth
 >To get more information about each component and how to use them, check them out individually from the right navigation pane.
