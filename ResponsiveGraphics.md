@@ -1,4 +1,4 @@
-# ResponsiveGraphics
+# OGX.ResponsiveGraphics
 
 >OGX.JS has its own responsive graphics engine so there is no need to use a third party plugin or library. It handles following a set of pre-defined rules, the resizing and positioning of graphics elements such as images and videos. It offers targeted re-rendering to minimize the overhead that resizing many elements at the same time produce.
 
