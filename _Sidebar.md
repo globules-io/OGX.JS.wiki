@@ -13,7 +13,6 @@
 * Components
    * [[MobileList|MobileList]]
    * [[MobileViewIceberg|MobileViewIceberg]]
-   * [[MobileViewSwiper|MobileViewSwiper]]
    * [[MobileScrollContainer|MobileScrollContainer]]
    * [[MobileTabs|MobileTabs]]
    * [[DynamicList|DynamicList]]
