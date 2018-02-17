@@ -26,7 +26,7 @@
    * [[stackedTree|StackedTree]]
    * [[NestedList|NestedList]]
    * [[NestedTree|NestedTree]]
-   * [[InfiniteSwiper|InfiniteSwiper]]
+   * [[QuadSwiper|QuadSwiper]]
    * [[Switch|Switch]]
    * [[SwitchMulti|SwitchMulti]]
    * [[TagManager|TagManager]]
