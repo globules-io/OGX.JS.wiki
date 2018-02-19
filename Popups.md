@@ -13,7 +13,8 @@
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
           anim:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
           listen_overlay:_BOOLEAN_, //Optional, if the core should listen for clicks on the overlay and hide it
-          zindex:_INT_ //Optional, the z-index of the popup
+          zindex:_INT_ //Optional, the z-index of the popup,
+          css:_STRING_ //Optional, an css class to be added to the body of the popup
      };
      app.addPopup(config);
    
@@ -32,3 +33,10 @@
      app.removePopup(_ANIMATION_);
 
 >Deleting a popup will also call the _destroy_ method of a view.
+
+## Listen
+
+>All popup events are dispatched at document level. To catch a click event on the first popup button.
+
+     $(document).on('click', '.ogx_popup_button:eq(0)', function(){...});
+
