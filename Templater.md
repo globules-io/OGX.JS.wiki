@@ -40,7 +40,23 @@
      //<span class="name">Paul</span><span class="age">20</span>
 
      let html = OGX.Templater.templatize(array[1], template); 
-     //<span class="name">Gillian</span><span class="age"></span>
+     //<span class="name">Gillian</span><span class="age"></span>+
+
+>It is also possible to use custom functions within a template to extend the data manipulation capabilities of the component. Consider the following function to add decimal to a number
+
+     function addDec(__num){
+          return parseFloat(Math.round(__num*100)/100).toFixed(2);
+     }
+
+>To apply this function inside a template (to add decimals to a common property)
+ 
+
+     let array = [{price:10}];
+     let template = '<span class="price">{{@price=addDec(@price)}}$$price</span>';
+
+>Would result in
+
+     <span class="price">$10.00</span>
 
 ## Loops
 
