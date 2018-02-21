@@ -165,6 +165,21 @@
 >Note that filtering over strings is case insensitive. To filter case sensitive, use the regex operator. Also note that the 'in' and 'nin' operators also accept array to array comparison, and in this case the filtering is case sensitive and type sensitive. For the following example, consider that the elements of our list have tags such as _['red', 'blue', 'yellow', 'black']_. To filter all elements that have BOTH _red_ and _blue_ tags, do
 
     array.addFilter('tags', 'in', ['red', 'blue']);
+
+### Custom filters
+
+>OGX.List also offers the possibility to extend its filtering capabilities by using custom filtering functions. All custom filters must return _true_ or _false_.
+
+     //custom filter receiving the value of the filtered property 
+     function myCustomFilter(__val){
+          if(...){
+                return true;
+          }
+          return false;
+     }
+
+     //filtering with it
+     list.addFilter('some_property', myCustomFilter, null);
      
 
 
