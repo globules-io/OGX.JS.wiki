@@ -47,7 +47,7 @@
 
 >To change the age to 50, for all males, do
 
-    array.findUpdate('genre', 'male', {age:50});
+    array.findUpdate('gender', 'male', {age:50});
 
 >To change the salary and the age of _'Chad'_, do
 
