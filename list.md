@@ -97,6 +97,12 @@
 
     array.group('name', 'substr', [0, 1]);
 
+>Simple grouping
+
+    array.group('age');
+
+
+
 ## Filtering
 
 >OGX.List supports combined filters, one filter per property and also provides filtering operations inspired by [[mongodb|https://www.mongodb.com]]. In order to filter the list, you must add filters to the _super array_ then filter it. You can also remove filters.
