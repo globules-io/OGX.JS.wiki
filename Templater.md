@@ -103,3 +103,23 @@ _$colors.$_ means value of the current position in the loop of the color propert
      <span>Lemon</span><ul><li><img src="a.jpg" width="100" height="100"></li><li><img src="b.jpg" width="100" height="100"></li></ul><span>Orange</span><ul><li><img src="c.jpg" width="100" height="100"></ul><span>Apple</span><ul></ul>
 
 > Operations can be inserted anywhere within a template, they are removed from the template once processed. But the loop operators will generate the sub template in its place.
+
+## Preloading and Storing
+
+You can also preload your HTML templates and get them as you need. All templates must be stored by name such as
+
+     OGX.Templater.loadTemplates([{name:'templateA', file:'/path/to/fileA.html'}, {name:'templateB', file:'/path/to/fileB.html'}]);
+
+And you can listen for loaded templates one by one
+
+     $(document).on(OGX.Templater.TEMPLATE_LOADED, function(__event, __object){
+          //__object.name = name of the template
+          //__object.html = html as string
+     });
+
+Or when they're all loaded
+
+      $(document).on(OGX.Templater.TEMPLATES_LOADED, function(__event){
+           //Simple event, no data
+      });
+
