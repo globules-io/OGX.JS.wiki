@@ -123,3 +123,6 @@ Or when they're all loaded
            //Simple event, no data
       });
 
+To retrieve a template (as HTML string), do
+
+     let template = OGX.Templater.getTemplate(__name);
