@@ -123,6 +123,14 @@ Or when they're all loaded
            //Simple event, no data
       });
 
+You can also use a callback instead of an event, such as
+
+     OGX.Templater.loadTemplates([{name:'templateA', file:'/path/to/fileA.html'}, {name:'templateB', file:'/path/to/fileB.html'}], onTemplatesLoaded);
+
+     function onTemplatesLoaded(){
+           //console.log('all loaded!');
+     }
+
 To retrieve a template (as HTML string), do
 
      let template = OGX.Templater.getTemplate(__name);
