@@ -78,4 +78,8 @@
           }  
      };
 
+> When we are done manipulating the template, we tell the app the route has been routed by passing it the final HTML to use for the view that has been requested
+  
+     app.routed(route, html);
+
 
