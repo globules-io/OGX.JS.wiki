@@ -2,11 +2,11 @@
 
 > The routing must respect the following format:
 
-     _STAGE_|_CLASS_|_PARAMS_
+     _STAGE_|_NAME_|_PARAMS_
 
 > To be used to display a view onto a stage
 
-     app.go(_STAGE_|_CLASS_|_PARAMS_);
+     app.go(_STAGE_|_NAME_|_PARAMS_);
 
 > At this point the app will check in the routes for a matching route and handle that route. Please consider the following case for the sake of this tutorial.
 
