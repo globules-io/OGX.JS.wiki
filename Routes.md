@@ -25,7 +25,7 @@
 
 > Then from here, we would handle the loading, for instance, of users, and display the users from within the view/class.
 
-> Now from a click on a user from the list, we want to display the profile in the same view (replacing the view People with the view Profile.
+> Now from a click on a user from the list, we want to display the profile in the same HTML element (replacing the view People with the view Profile).
 
      app.go('stage1|People|id:123456');
 
