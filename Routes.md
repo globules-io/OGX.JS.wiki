@@ -87,7 +87,3 @@
      app.router(route, html, {some:'data'});
 
 > In this case, the Object will be passed to the constructor of the view.
-
-> OGX.JS is flexible enough that if you _hate_ the routing system, and would rather load and build everything inside views (load the template, fetch the data, replace the values and display), nothing is stopping you to keep a very simple structure, such as:
-
-
