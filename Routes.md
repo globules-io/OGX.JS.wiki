@@ -19,7 +19,7 @@
 
 > The route _stage1|People_ represents a GET to display the view/class People onto stage 1. Since this route has no router, the app will simply initialize a view instance of class _People_ will use the HTML template _People_ (that would have been loaded and stored into OGX.Templater).
 
-> The route 'stage1|People' can be roughly translated, if this was a server side script in a regular web environment
+> The route _stage1|People_ can be roughly translated, if this was a server side script in a regular web environment
     
       http://www.mydomain.com/people
 
