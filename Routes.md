@@ -55,6 +55,25 @@
           }; 
      };
 
-> The route of the router is available via _this.route_ and the parameters via _this.data_
+> The route of the router is available via _this.route_ and the parameters via _this.data_ (as an Object). Let's modify the router now to fit our need for the People screen.
+
+     OGX.Router.prototype.Profile = function(){
+          'use strict';
+          var route = this;
+          this.constructor = function(){         
+               console.log(this.route) //will log 'stage1|people'
+               console.log(JSON.stringify(this.data)) //Will log '{id:123456}'   
+               //Here we fetch our data, up to you to handle this part if you don't use our API services
+               //Basically a GET JSON call here to a remote API
+               api.call('getUser', this.data, onData);
+          };
+
+          function onData(__response){
+                if(__response.success){
+                     let html = OGX.Templater.templatize(__response.user, 'Profile');
+                     app.routed(route, html);
+                }
+          }  
+     };
 
 
