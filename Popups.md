@@ -1,4 +1,3 @@
-# Popups
 >Popups are parts of the core, have a size and a view. For the following documentation consider _app_ being an instance of _MobileCore_. There can only be one popup at a time.
 
 ## Instantiate
