@@ -19,3 +19,7 @@
 
 > The route _stage1|People_ represents a GET to display the view/class People onto stage 1. Since this route has no router, the app will simply initialize a view instance of class _People_ will use the HTML template _People_ (that would have been loaded and stored into OGX.Templater).
 
+> So to display our _People_ view into the _stage1_ stage into the HTML element _#view_, we would do
+
+     app.go('stage1|People');
+
