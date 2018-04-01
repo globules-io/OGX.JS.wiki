@@ -51,7 +51,7 @@
           var route = this;
           this.constructor = function(){         
                console.log(this.route) //will log 'stage1|people'
-               console.log(this.data) //Will log '{id:123456}'   
+               console.log(JSON.stringify(this.data)) //Will log '{id:123456}'   
           }; 
      };
 
