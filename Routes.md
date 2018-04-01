@@ -10,7 +10,7 @@
 
 > At this point the app will check in the routes for a matching route and handle that route. But we must first tell our app the routing configuration. 
 
-> Consider the following routing configuration
+> Consider the following routing configuration for a very simple app that displays a list of users, and a user profile when you click on a user. We would need 2 routes, one to display the list and one to display a selected user's profile.
 
      let routing = {
           'stage1|People':{view:'#view', class:'People', template:'People'},
@@ -22,4 +22,12 @@
 > So to display our _People_ view into the _stage1_ stage into the HTML element _#view_, we would do
 
      app.go('stage1|People');
+
+> Then from here, we would handle the loading, for instance, of users, and display the users from within the view/class.
+
+> Now from a click on a user from the list, we want to display the profile in the same view (replacing the view People with the view Profile.
+
+     app.go('stage1|People|id:123456');
+
+> In this case, the app will look for that route and finds that it has a router. The reason we need a router here, is that the Profile view is a dynamic view (via OGX.Templater) that will display the data for one user, just like a server page. So to replace the data placeholder in the template (such as $name, $age...), we first need to load the data for that specific user (id:123456).
 
