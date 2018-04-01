@@ -10,6 +10,8 @@
    * [[List|list]]
 * Templating
    * [[Templater|Templater]]
+* Routing
+   * [[Routes|Routes]]
 * Components
    * [[MobileList|MobileList]]
    * [[MobileViewIceberg|MobileViewIceberg]]
