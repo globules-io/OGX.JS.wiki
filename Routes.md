@@ -49,8 +49,12 @@
      OGX.Router.prototype.MyRouter = function(){
           'use strict';
           var route = this;
-          this.constructor = function(){            
+          this.constructor = function(){         
+               console.log(this.route) //will log 'stage1|people'
+               console.log(this.data) //Will log '{id:123456}'   
           }; 
      };
+
+> The route of the router is available via _this.route_ and the parameters via _this.data_
 
 
