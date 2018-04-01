@@ -82,4 +82,8 @@
   
      app.routed(route, html);
 
+> Note that _routed_ also accepts another parameter (Object) to be passed to the view as well, such as
+
+     app.router(route, html, {some:'data'});
+
 
