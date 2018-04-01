@@ -33,5 +33,15 @@
 
      app.go('stage1|People|id:123456');
 
-> In this case, the app will look for that route and finds that it has a router. The reason we need a router here, is that the Profile view is a dynamic view (via [[OGX.Templater|Templater]]) that will display the data for one user, just like a server page. So to replace the data placeholder in the template (such as $name, $age...), we first need to load the data for that specific user (id:123456).
+> In this case, the app will look for that route and finds that it has a router. The reason we need a router here, is that the Profile view is a dynamic view (via [[OGX.Templater|Templater]]) that will display the data for one user, just like a server page. So to replace the data placeholder in the template (such as $name, $age...), we first need to load the data for that specific user (id:123456). Again, if this was a regular server environment, it would be translated to
+
+     http://www.mydomain.com/people/123456
+
+> In our case, the display onto the HTML element _#view_ of _stage1_ the view _Profile_ which as _Profile_ as template. But first, we need to replace the values in the template. Consider the following "micro" template (template.Profile.js) that we would have loaded and stored in [[OGX.Templater|Templater]].
+
+     <div class="profile">
+          <span class="name">$name</span>
+          <span class="name">$age</span>
+     </div>
+
 
