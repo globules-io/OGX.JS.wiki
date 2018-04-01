@@ -1,5 +1,3 @@
-# Views
-
 >A view on OGX.JS is an interactive object linked to an HTML element (usually - but not limited to - a DIV). It is a controller in the way that it handles users interactions and its own display.
 
 >Views must respect a skeleton to function with _MobileCore_ as follow:
