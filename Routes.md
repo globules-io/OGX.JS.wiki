@@ -47,10 +47,10 @@
 > Before we can send that HTML to our view, we need to load the user data and replace the variables. For that we need a router. Here is the skeleton for a router:
 
      OGX.Router.prototype.MyRouter = function(){
-	'use strict';
-	var route = this;
-	this.constructor = function(){            
-	}; 
+          'use strict';
+          var route = this;
+          this.constructor = function(){            
+          }; 
      };
 
 
