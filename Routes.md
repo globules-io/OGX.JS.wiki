@@ -86,4 +86,6 @@
 
      app.router(route, html, {some:'data'});
 
+> In this case, the Object will be passed to the constructor of the view
+
 
