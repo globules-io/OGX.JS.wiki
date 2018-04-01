@@ -8,9 +8,9 @@
 
      app.go(_STAGE_|_CLASS_|_PARAMS_);
 
-> At this point the app will check in the routes for a matching route and handle that route. But we must first tell our app the routing configuration. 
+> At this point the app will check in the routes for a matching route and handle that route. Please consider the following case for the sake of this tutorial.
 
-> Consider the following routing configuration for a very simple app that displays a list of users, and a user profile when you click on a user. We would need 2 routes, one to display the list and one to display a selected user's profile.
+> We want to build a 2 screens/views app, one to display a list of users and one to display the profile of a user. We would need 2 routes, one to display the list and one to display the profile.
 
      let routing = {
           'stage1|People':{view:'#view', class:'People', template:'People'},
