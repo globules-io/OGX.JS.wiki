@@ -4,7 +4,7 @@
 
      _STAGE_|_CLASS_|_PARAMS_
 
-> To be used by doing
+> To be used to display a view onto a stage
 
      app.go(_STAGE_|_CLASS_|_PARAMS_);
 
@@ -16,4 +16,6 @@
           'stage1|People':{view:'#view', class:'People', template:'People'},
           'stage1|People|id:123456':{view:'#view', class:'Profile', template:'Profile', router:'Profile'}
      };
+
+> The route _stage1|People_ represents a GET to display the view/class People onto stage 1. Since this route has no router, the app will simply initialize a view instance of class _People_ will use the HTML template _People_ (which stands for template.People.js)
 
