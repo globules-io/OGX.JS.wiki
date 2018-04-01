@@ -70,7 +70,9 @@
 
           function onData(__response){
                 if(__response.success){
+                     //Now merge the data and the template 
                      let html = OGX.Templater.templatize(__response.user, 'Profile');
+                     //Tell the app you're done with modifying stuff and that the HTML is final
                      app.routed(route, html);
                 }
           }  
