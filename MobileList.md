@@ -1,3 +1,5 @@
+(To be renamed OGX.ScrollList)
+
 # OGX.MobileList
 >OGX.MobileList is a proxy object, a combination of [[OGX.MobileScrollContainer|MobileScrollContainer]] and [[OGX.DynamicList|DynamicList]]. It automatically instantiates both classes within itself. Since _OGX.DynamicList_ requires also [[OGX.Templater|Templater]] and [[OGX.List|List]], they should be added to your project is you intent to use this component.
 
