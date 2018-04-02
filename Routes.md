@@ -62,12 +62,12 @@
      OGX.Router.prototype.Profile = function(){
           'use strict';
           var route = this;
-          this.constructor = function(){         
-               console.log(this.route) //will log 'stage1|people'
-               console.log(JSON.stringify(this.data)) //Will log '{id:123456}'   
+          this.constructor = function(__route, __data){         
+               console.log(__route) //will log 'stage1|people'
+               console.log(JSON.stringify(__data)) //Will log '{id:123456}'   
                //Here we fetch our data, up to you to handle this part if you don't use our API services
                //Basically a GET JSON call here to a remote API
-               api.call('getUser', this.data, onData);
+               api.call('getUser', __data, onData);
           };
 
           function onData(__response){
