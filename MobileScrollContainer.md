@@ -1,4 +1,4 @@
-**renaming pending**
+(To be renamed to OGX.Scroller)
 
 # OGX.MobileScrollContainer
 
