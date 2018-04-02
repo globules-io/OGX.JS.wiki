@@ -43,7 +43,3 @@
    * [[Create a mobile list with filters|https://github.com/globules-io/OGX.JS-tutorials/tree/master/mobile-list-filter]]
    * [[Create a sliding menu|tutorial-sliding-menu-overlay]]
    * [[Gmail mobile app clone|Quick-start-up-guide]]
-   * Create a date time picker popup with roulettes
-   * Create a list and its filters inside an iceberg
-   * Create a 3 tabs/views application
-   * Create a scrollable timeline
