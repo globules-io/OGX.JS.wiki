@@ -212,7 +212,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > If you are not, you can create the controller by hand
 
-     OGX.controller.prototype.People = function(){
+     OGX.Controllers.prototype.People = function(){
          'use strict';
          this.constructor = function(){
     
@@ -232,7 +232,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now let's put our data loading mechanism in the controller, set the data to the list view when it's ready
 
-     OGX.controller.prototype.People = function(){
+     OGX.Controllers.prototype.People = function(){
          'use strict';
          this.constructor = function(){
               api.call('getUsers', {}, onUsers);
