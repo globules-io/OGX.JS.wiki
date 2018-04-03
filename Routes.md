@@ -230,7 +230,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > which resemble a lot of the view object. We are going to use this to capture events between view.
 
-> Now let's put our data loading mechanism in the controller, set the data to the list view when it's ready and listen to the user interaction
+> Now let's put our data loading mechanism in the controller, set the data to the list view when it's ready
 
      OGX.controller.prototype.People = function(){
          'use strict';
@@ -246,4 +246,27 @@ For something as simple as this, adding a routing would actually be more lines o
               }
          }   
      };
+
+> Now we would want to listen to the user interaction and display the profile of a user when he clicks one in the list. Let's now consider the People view
+
+     OGX.Views.prototype.People = function(){
+          'use strict'; 
+          var list;
+    
+          this.constructor = function(){	
+               this.observe(false); 
+               this.showLoading(true, {width:80, height:50});        
+               list = new OGX.MobileList({container:'#list', key:'_id', template:OGX.Templater.getTemplate('User')}); 
+          };     
+    
+          this.destroy = function(){
+             list.destroy();
+          };
+
+          this.setData = function(__array){
+              this.showLoading(false);
+              list.getList().val(__array);
+          };
+     };
+
   
