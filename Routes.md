@@ -2,22 +2,42 @@
 
 > OGX.JS provides a routing system that is also linked to the browser history. A route in OGX.JS is a combination of a URL, a HTML template and some data.
 
-> The routing must respect the following format:
+> Let's pretend we want to build a 2 screen app, one to display a list of users and one to display the profile of a user when we select him/her in the list. We have 2 HTML templates, one for the screen where the list is displayed, and one where the profile is displayed.
 
-     _STAGE_/_ROUTE_/_PARAMS_
+> Now the data flow is going to be different for these 2 pages and this is the important part about the routing system. You have to make a choice between the following available flows: 
 
-> To be used to display a view onto a stage
+> Simple view with no markup
 
-     app.go(_STAGE_/_ROUTE_/_PARAMS_);
+     Request url/route => route has a view but no template or router => the view is instanced and nothing is passed to it
 
-> At this point the app will check in the routes for a matching route and handle that route. Please consider the following case for the sake of this tutorial.
+> Simple view with static markup
+   
+     Request url/route => route has a view and a template, no router => the view is instanced and its element is filled with the template
 
-> We want to build a 2 screens/views app, one to display a list of users and one to display the profile of a user. We would need 2 routes, one to display the list and one to display the profile.
+> Dynamic view
+
+     Request url/route => route has a view, a template and a router => the template is loaded => the router is instanced and passed the template and the data from the routing => the router process some data and the template => the router returns some data and template => the view is instance and its element is filled with the template and is passed the route data in its constructor.
+    
+The screen where the user list is displayed will handle the data fetching and create the list once it gets the data, for reason such as, loading users per batch, filtering etc. but in the case of the profile, where we reuse the same template and just render it with different data, we
 
      let routing = {
           'stage1/People':{view:'#view', class:'People', template:'People'},
           'stage1/People/id:[0-9]+':{view:'#view', class:'Profile', template:'Profile', router:'Profile'}
      };
+
+> The routing must respect the following format:
+
+     _STAGE_/_ROUTE_
+
+> Where _STAGE_ is the target stage, route is the virtual url
+
+> To be used to display a view onto a stage such as
+
+     app.goto('stage1/people');
+
+> At this point the app will check in the routes for a matching route and handle that route. Please consider the following case for the sake of this tutorial.
+
+
 
 > The route _stage1/People_ represents a GET to display the view/class People onto stage 1. Since this route has no router, the app will simply initialize a view instance of class _People_ will use the HTML template _People_ (that would have been loaded and stored into OGX.Templater).
 
