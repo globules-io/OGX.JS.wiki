@@ -86,6 +86,6 @@
 
 > Note that _routed_ also accepts another parameter (Object) to be passed to the view as well, such as
 
-     app.router(route, html, {some:'data'});
+     app.routed(route, html, {some:'data'});
 
 > In this case, the Object will be passed to the constructor of the view.
