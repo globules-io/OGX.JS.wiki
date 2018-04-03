@@ -121,7 +121,7 @@ For something as simple as this, adding a routing would actually be more lines o
       ogx create waypoint People
       ogx create template Profile
 
-> If you are not, here is the skeleton for a router
+> If you are not, here is the skeleton for a waypoint
 
      OGX.Waypoint.People = function(){
 	'use strict';
