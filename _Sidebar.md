@@ -1,5 +1,6 @@
 * [[Welcome|Home]]
 * [[Getting started|Quick-start-up-guide]]
+* [[CLI|CLI]]
 * Core
    * [[Core|Core]]
    * [[Stages|Stages]]
