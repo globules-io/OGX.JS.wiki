@@ -172,7 +172,31 @@ For something as simple as this, adding a routing would actually be more lines o
 
 ![OGX.JS adv stage](https://drive.google.com/uc?id=1gfLlKAwjQmMJi0eSYgbzPlGmYql16MZn)
 
-> For that we will need to change our Stage markup to have 2 elements where we can instantiate views
+> For that we will need to change our Stage markup to have 2 elements where we can instantiate views. If our Stage markup is never going to change, we can just pass it when we instantiate the stage.
 
-      app.addStage('stage1', 'Stage', {scopes:['public'], routing:routing, observe:false, html:'<div id="bar"></div><div id="viewA"></div><div id="viewB"></div>'});  
+      app.addStage('stage1', 'Stage', {scopes:['public'], routing:routing, observe:false, html:'<div id="viewA"></div><div id="viewB"></div>'});  
+
+> If we ever wanted our stage to have dynamic markup, then we would instead pass the markup in the routing such as
+
+      'stage1/people':{
+                views:{
+                     '#viewA':{view:'People'},
+                     '#viewB':{view:'Profile'},
+                },
+                stage:{
+                     html:'<div id="viewA"></div><div id="viewB"></div>'
+                } 
+          }
+
+> If we ever wanted instead to use templates for the stage too, then we would do
+
+         'stage1/people':{
+               views:{
+                     '#viewA':{view:'People'},
+                     '#viewB':{view:'Profile'},
+                },
+                stage:{
+                     template:'DualView'
+                } 
+          }
   
