@@ -199,4 +199,33 @@ For something as simple as this, adding a routing would actually be more lines o
                      template:'DualView'
                 } 
           }
+
+> Now we have 2 views that are both instantiated on _stage1_. Again, we can keep things really simple and pretend that one of the 2 views will be the main controller for the duo.
+
+> For instance, we could say that we won't use a router and our _People_ view will take care of loading the data and render the profile when we select a user in the list. If the app never changes, there is no reason to complicate things and we could keep it that way. But we might change our mind on how we want to architect this app and change our layout.
+
+> If we do decide that later on we would like to change our layout without rewriting the part where we load and render our data, we should put that mechanism in a separate object. And we should as well put there the mechanism that orchestrate both views. So we are going to use a controller.
+
+> If you are using the CLI, you can create a controller skeleton by doing
+     
+     ogx create controller People
+
+> If you are not, you can create the controller by hand
+
+     OGX.controller.prototype.People = function(){
+         'use strict';
+         this.constructor = function(){
+    
+         };
+    
+         this.ux = function(){
+    
+         };
+    
+         this.destroy = function(){
+    
+         };
+    
+     };
+
   
