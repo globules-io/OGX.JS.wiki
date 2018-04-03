@@ -4,8 +4,8 @@
      project_root/www
      project_root/www/html
      project_root/www/js
-     project_root/www/controllers
-     project_root/www/views
-     project_root/www/waypoints
+     project_root/www/js/controllers
+     project_root/www/js/views
+     project_root/www/js/waypoints
 
 
