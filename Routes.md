@@ -32,7 +32,7 @@ For something as simple as this, adding a routing would actually be more lines o
      //add view UserList into #view element
      app.addToStage('#view', 'UserList', {html:'<div id="list"></div>});	
 
-> Then from the Intro view itself, replace UserList by UserProfile using a template
+> Then from the UserList view itself, replace UserList by UserProfile using a template
 
      $('#my_button').on('click', function(){
           let template = OGX.Templater.getTemplate('user');
