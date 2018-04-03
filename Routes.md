@@ -155,11 +155,11 @@ For something as simple as this, adding a routing would actually be more lines o
          function onUserData(__response, __template){
               if(response.success){
                      let html = OGX.templater.templatize(__response.user, __template);
-                     app.routed(route);
+                     app.routed(route, html, __response.user);
               }
          }
      };
 
-> Our router has called our API and its _onUserData_ function received the data. We then, within that function, templatize the object and tell the app that we are doing routing this request _app.routed(route)_
+> Our router has called our API and its _onUserData_ function received the data. We then, within that function, templatize the object and tell the app that we are done routing this request and we pass it both the HTML markup and optionally some data.
 
   
