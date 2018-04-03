@@ -96,8 +96,8 @@ For something as simple as this, adding a routing would actually be more lines o
                 }   
           }
 
-> and capture the id using the regular expression ([0-9]+) and the vars array. It will then load the User template and pass the template and the captured data to an instance of the view Profile into the element #view. 
-> Consider the following HTML template for a User Profile. If you want to learn about templating, please check out [[OGX.Templater|Templater]]
+> and capture the id using the regular expression ([0-9]+) and mapping the 1st group ([0-9]+) to the 1st variable in vars ('id'). It will then load the User template and pass the template and the captured data to an instance of the view Profile into the element #view. 
+> Consider the following HTML template for a User Profile. If you want to learn about templating, please check out [[OGX.Templater|Templater]].
 
      <div class="profile">
           <span class="name">$name</span>
