@@ -2,7 +2,43 @@
 
 > OGX.JS provides a routing system that is also linked to the browser history.
 
-> In OGX.JS, a route defines a set a views to be instanced into some elements of a stage and a controller to manage the set of views.
+> In OGX.JS, a route defines a set a views to be instanced into some elements of a stage and a controller to manage the set of views. But you don't have to use the routing system, it's up to you. In the case of a very simple application, you might not need routing at all.
+
+> Let's explore the different cases where using the routing would save us time or not.
+
+## Simple static application with one main view
+
+> Let's pretend we want to build a very simple app that has 2 screens and each screen will take the entire screen. We first display one view and on click on a button in that view, we display the 2nd screen/view. For something as simple as this, adding a routing would actually be more lines of code than not using it at all. In this case you would simply load a view into an HTML element of the stage (that takes the whole stage), in our case, the element _#view_ and from the view itself, handle the click and the loading on the other view in place, such as
+
+     //add view View1 into #view element
+     app.addToStage('#view', 'View1', {html:'<div id="view1"></div>});	
+
+> Then from the Intro view itself, replace View1 by View2
+
+     $('#my_button').on('click', function(){
+          app.addToStage('#view', 'View2', {html:'<div id="view2"></div>});
+          //....	
+
+> In this case, we bypass the routing by coding in directly into the view what screen/view we load where and it is perfectly fine. This also means using this method, you are more likely, from this view, to display a loading animation, load and display HTML and data without using any external mechanism.
+
+## Simple dynamic view
+
+> Now let's pretend that our 2nd view is a "dynamic view", meaning that the information that will be displayed in it is influenced by an action. Let's keep the same example, but this time, we're going to use a template to display the 2nd screen, still without using the routing system
+
+     //add view UserList into #view element
+     app.addToStage('#view', 'UserList', {html:'<div id="list"></div>});	
+
+> Then from the Intro view itself, replace UserList by UserProfile using a template
+
+     $('#my_button').on('click', function(){
+          let template = OGX.Templater.getTemplate('user');
+          //here we can imagine that the click happened on an element of a list, holding data, such as a list of items
+          //hardcoded for this example
+          let data = {id:'13245', name:'Tom', age:12};
+          let html = OGX.Templater.templatize(data, template);
+          //replace the view with our dynamic data
+          app.addToStage('#view', 'UserProfile', {html:html, data:data});
+
 
 > Let's pretend we want to build a 2 screen app, one to display a list of users and one to display the profile of a user when we select him/her in the list. We have 2 HTML templates, one for the screen where the list is displayed, and one where the profile is displayed.
 
