@@ -80,9 +80,27 @@ For something as simple as this, adding a routing would actually be more lines o
                 }      
          }
 
-> and will load the corresponding template (_template.People.html_) and instantiate the view People (_view.People.js_) into the #view element of _stage1_
+> and will load the corresponding template (_template.People.html_) and instantiate the view People (_view.People.js_) into the #view element of _stage1_. This route replaced this line of code
 
-> Then from here, we would handle the loading, for instance, of users, and display the users from within the view/class.
+     app.addToStage('#view', 'UserList', {html:'<div id="list"></div>});
+
+> Well that didn't save too many lines of code... for now. Let's pretend that from the UserList view we fetch from a server a list of users that we then display in the view, and on click of a user (id:123456), display the Profile view for that user. We then, instead of loading the template and templatizing the object like we did earlier, call, or go to, our 2nd view by doing
+
+     app.goto('stage1/People/12345');
+
+> Which is going to find the route
+
+     'stage1/people/([0-9]+)':{
+                'views':{
+                     '#view':{'view':'Profile', 'template':'User', vars:['id']},
+                }   
+          }
+
+> and capture the id using the regular expression ([0-9]+) and the vars array. It will then load the User template and pass the template and the captured data to an instance of the view Profile into the element #view.
+
+    
+
+
 
 > Now from a click on a user from the list, we want to display the profile in the same HTML element (replacing the view People with the view Profile).
 
