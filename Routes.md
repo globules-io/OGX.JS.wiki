@@ -228,4 +228,22 @@ For something as simple as this, adding a routing would actually be more lines o
     
      };
 
+> which resemble a lot of the view object. We are going to use this to capture events between view.
+
+> Now let's put our data loading mechanism in the controller, set the data to the list view when it's ready and listen to the user interaction
+
+   OGX.controller.prototype.People = function(){
+         'use strict';
+         this.constructor = function(){
+              api.call('getUsers', {}, onUsers);
+         };
+
+         /* ... */
+
+         function onUsers(__response){
+              if(__response.success){
+                     app.getView('#viewA').setData(__response.users);
+              }
+         }   
+     };
   
