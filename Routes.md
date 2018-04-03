@@ -99,7 +99,39 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > and capture the id using the regular expression and maps the 1st group ([0-9]+) to the 1st variable in the vars array ('id').
 
-> Since no template is used for this view, the view is instanced without any markup.
+> Since no template is used for this view, the view is instanced without any markup. It's up to the view to display a loading animation, load/fetch data and render its HTML markup into its own HTML element ('#view'). It is perfectly fine to opt for this method as it keeps things very simple and readable as each and every view is OOP and independent, for smaller projects.
+
+> Now let's pretend that we have so many views and templates that can render the same set of data in a different way, we wouldn't want to duplicate all the loading and rendering mechanism for every view. So, for this purpose, we can use a router.
+
+## Routers
+
+> The router will be used to load the data, and merge the data and the desired template so the view can be instanced with the proper HTML markup right away. For this we need to modify our 2nd route to add a router that we will also name _People_
+
+      'stage1/people/([0-9]+)':{
+                'views':{
+                     '#view':{view:'Profile', vars:['id'], router:'People'},
+                }   
+          }
+
+> If you are using the CLI, you can create an empty router file by doing 
+
+      ogx create router People
+
+> If you are not, here is the skeleton for a router
+
+     OGX.Router.prototype.People = function(){
+	'use strict';
+	 var route = this;
+   
+	 this.constructor = function(__array, __template){       
+	 };
+     };
+
+
+
+
+
+
 
 
 
