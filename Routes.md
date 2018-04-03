@@ -108,7 +108,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 ## Waypoints
 
-> A waypoint is a door the request passes through. It will be used to load the data, and merge the data and the desired template so the view can be instanced with the proper HTML markup right away. For this we need to modify our 2nd route to add a router that we will also name _People_ and we also will use a _Profile_ HTML template, as having hard coded html templates in the routing is not the best for complex markups.
+> A waypoint is a door the request passes through before reaching the state where views are instantiated. It will be used to load the data, and merge the data and the desired template so the view can be instanced with the proper HTML markup right away. For this we need to modify our 2nd route to add a router that we will also name _People_ and we also will use a _Profile_ HTML template, as having hard coded html templates in the routing is not the best for complex markups.
 
       'stage1/people/([0-9]+)':{
                 'views':{
