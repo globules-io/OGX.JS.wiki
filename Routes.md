@@ -53,7 +53,7 @@ For something as simple as this, adding a routing would actually be more lines o
      let routing = {
           'stage1/people':{
                'views':{
-                     '#view':{view:'People', template:'People'},
+                     '#view':{view:'People', html:'<div id="list"></div>'},
                 }      
           },
           'stage1/people/([0-9]+)':{
@@ -63,7 +63,7 @@ For something as simple as this, adding a routing would actually be more lines o
           }
      };
 
-> Our first route _stage1/people_ will be used to display our user list into the element #view and our 2nd route to display the view _Profile_ coupled with the User template.
+> Our first route _stage1/people_ will be used to display our user list into the element #view and our 2nd route to display the view _Profile_.
 
 > The routing must respect the following format:
 
@@ -77,11 +77,11 @@ For something as simple as this, adding a routing would actually be more lines o
 
       'stage1/people':{
                'views':{
-                     '#view':{view:'People', template:'People'},
+                     '#view':{view:'People', html:'<div id="list"></div>'},
                 }      
          }
 
-> and will load the corresponding template (_template.People.html_) and instantiate the view People (_view.People.js_) into the #view element of _stage1_. This route replaced this line of code
+> and will instantiate the view People (_view.People.js_) into the #view element of _stage1_. This route replaced this line of code
 
      app.addToStage('#view', 'People', {html:'<div id="list"></div>});
 
