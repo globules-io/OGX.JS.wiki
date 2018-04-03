@@ -27,7 +27,7 @@
 
 > So to display our _People_ view into the _stage1_ stage into the HTML element _#view_, we would do
 
-     app.go('stage1|People');
+     app.go('stage1/People');
 
 > Then from here, we would handle the loading, for instance, of users, and display the users from within the view/class.
 
