@@ -3,10 +3,11 @@
 > Available commands
 
      ogx help _COMMAND_ //Display help for a specific command
+     ogx init //Creates the default files/structure
      ogx create view _VIEW_NAME_  //creates a view skeleton
-     ogx create router _ROUTER_NAME_ //creates a router skeleton
-     ogx create template _TEMPLATE_NAME_ //creates an empty file
+     ogx create waypoint _WAYPOINT_NAME_ //creates a waypoint skeleton    
      ogx create controller _CONTROLLER_NAME_ //creates a controller skeleton
+     ogx create template _TEMPLATE_NAME_ //creates an empty file
      ogx compress //Compresses all JavaScript files into a minified file
      ogx restore //Restores files from compress
      ogx build debug //Build debug app
