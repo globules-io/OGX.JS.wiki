@@ -53,12 +53,12 @@ For something as simple as this, adding a routing would actually be more lines o
      let routing = {
           'stage1/people':{
                'views':{
-                     '#view':{'view':'People', 'template':'People'},
+                     '#view':{view:'People', template:'People'},
                 }      
           },
           'stage1/people/([0-9]+)':{
                 'views':{
-                     '#view':{'view':'Profile', vars:['id']},
+                     '#view':{view:'Profile', vars:['id']},
                 }   
           }
      };
@@ -77,7 +77,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
       'stage1/people':{
                'views':{
-                     '#view':{'view':'People', 'template':'People'},
+                     '#view':{view:'People', template:'People'},
                 }      
          }
 
@@ -93,11 +93,17 @@ For something as simple as this, adding a routing would actually be more lines o
 
      'stage1/people/([0-9]+)':{
                 'views':{
-                     '#view':{'view':'Profile', vars:['id']},
+                     '#view':{view:'Profile', vars:['id']},
                 }   
           }
 
-> and capture the id using the regular expression and mapping the 1st group ([0-9]+) to the 1st variable in the vars array ('id'). It will then load the User template and pass the template and the captured data to an instance of the view Profile into the element #view. This route puts together the view Profile, the template User and the data {id:12345}
+> and capture the id using the regular expression and maps the 1st group ([0-9]+) to the 1st variable in the vars array ('id').
+
+> Since no template is used for this view, the view is instanced without any markup.
+
+
+
+It will then load the User template and pass the template and the captured data to an instance of the view Profile into the element #view. This route puts together the view Profile, the template User and the data {id:12345}
 
 > Consider the following HTML template for a User Profile. If you want to learn about templating, please check out [[OGX.Templater|Templater]].
 
