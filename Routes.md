@@ -107,7 +107,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 ## Routers
 
-> The router will be used to load the data, and merge the data and the desired template so the view can be instanced with the proper HTML markup right away. For this we need to modify our 2nd route to add a router that we will also name _People_
+> The router will be used to load the data, and merge the data and the desired template so the view can be instanced with the proper HTML markup right away. For this we need to modify our 2nd route to add a router that we will also name _People_ and we also will use a _Profile_ HTML template, as having hard coded html templates in the routing is not the best for complex markups.
 
       'stage1/people/([0-9]+)':{
                 'views':{
@@ -115,9 +115,10 @@ For something as simple as this, adding a routing would actually be more lines o
                 }   
           }
 
-> If you are using the CLI, you can create an empty router file by doing 
+> If you are using the CLI, you can create an empty router and template file by doing 
 
       ogx create router People
+      ogx create template Profile
 
 > If you are not, here is the skeleton for a router
 
@@ -129,6 +130,8 @@ For something as simple as this, adding a routing would actually be more lines o
                  //__object the captured object, such as {id:12345}      
 	 };
      };
+
+> The template template.Profile.html is a totally empty file, if you are not using the CLI, just create it by hand inthe www/html folder.
 
 > Consider the following HTML template for a User Profile. If you want to learn about templating, please check out [[OGX.Templater|Templater]].
 
@@ -146,6 +149,7 @@ For something as simple as this, adding a routing would actually be more lines o
 	 this.constructor = function(__object, __template){ 
                //Here we fetch our data, if you are using our API services you would do something like
                api.call('getUser', __object, onUserData, __template);  
+            
 	 };
 
          function onUserData(__response, __template){
@@ -155,5 +159,7 @@ For something as simple as this, adding a routing would actually be more lines o
               }
          }
      };
+
+> Our router has called our API and its _onUserData_ function received the data. We then, within that function, templatize the object and tell the app that we are doing routing this request _app.routed(route)_
 
   
