@@ -68,14 +68,19 @@ For something as simple as this, adding a routing would actually be more lines o
 
      _STAGE_/_ROUTE_
 
-> Where _STAGE_ is the target stage, route is the virtual url (regex). The capture
-
-> To be used to display a view onto a stage such as
+> Where _STAGE_ is the target stage, route is the virtual url (regex), to be used to display a view onto a stage such as
 
      app.goto('stage1/people');
 
-> Which basically pushes to history 'index.html#stage1/people'. At this point the app will check in the routes for a matching route and handle that route.
+> Which basically pushes to history 'index.html#stage1/people'. At this point the app will check in the routes for a matching route and handle that route, will find the matching 'stage1/people'
 
+      'stage1/people':{
+               'views':{
+                     '#view':{'view':'People', 'template':'People'},
+                }      
+         }
+
+> and will load the corresponding template (_template.People.html_) and instantiate the view People (_view.People.js_) into the #view element of _stage1_
 
 > Then from here, we would handle the loading, for instance, of users, and display the users from within the view/class.
 
