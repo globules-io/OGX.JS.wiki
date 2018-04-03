@@ -29,10 +29,10 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now let's pretend that our 2nd view is a "dynamic view", meaning that the information that will be displayed in it is influenced by an action. Let's keep the same example, but this time, we're going to use a template to display the 2nd screen, still without using the routing system
 
-     //add view UserList into #view element
-     app.addToStage('#view', 'UserList', {html:'<div id="list"></div>});	
+     //add view People into #view element
+     app.addToStage('#view', 'People', {html:'<div id="list"></div>});	
 
-> Then from the UserList view itself, replace UserList by UserProfile using a template
+> Then from the People view itself, replace People by Profile using a template
 
      $('#my_button').on('click', function(){
           let template = OGX.Templater.getTemplate('user');
@@ -41,7 +41,7 @@ For something as simple as this, adding a routing would actually be more lines o
           let data = {id:'13245', name:'Tom', age:12};
           let html = OGX.Templater.templatize(data, template);
           //replace the view with our dynamic data
-          app.addToStage('#view', 'UserProfile', {html:html, data:data});
+          app.addToStage('#view', 'Profile', {html:html, data:data});
 
 > Now we could achieve the same result using the routing system. 
 
