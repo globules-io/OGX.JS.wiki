@@ -2,6 +2,8 @@
 
 > OGX.JS provides a routing system that is also linked to the browser history.
 
+> In OGX.JS, a route defines a set a views to be instanced into some elements of a stage and a controller to manage the set of views.
+
 > Let's pretend we want to build a 2 screen app, one to display a list of users and one to display the profile of a user when we select him/her in the list. We have 2 HTML templates, one for the screen where the list is displayed, and one where the profile is displayed.
 
 > Now the data flow is going to be different for these 2 pages and this is the important part about the routing system. You have to make a choice between the following available flows: 
