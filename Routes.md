@@ -256,7 +256,7 @@ For something as simple as this, adding a routing would actually be more lines o
           this.constructor = function(){	
                this.observe(false); 
                this.showLoading(true, {width:80, height:50});        
-               list = new OGX.MobileList({container:'#list', key:'_id', template:OGX.Templater.getTemplate('User')}); 
+               list = new OGX.MobileList({container:'#list', key:'id', template:OGX.Templater.getTemplate('User')}); 
           };     
     
           this.destroy = function(){
