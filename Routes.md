@@ -13,7 +13,7 @@
      //add view View1 into #view element
      app.addToStage('#view', 'View1', {html:'<div id="view1"></div>});	
 
-> Then from the Intro view itself, replace View1 by View2
+> Then from the View1 itself, replace View1 by View2
 
      $('#my_button').on('click', function(){
           app.addToStage('#view', 'View2', {html:'<div id="view2"></div>});
