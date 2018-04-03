@@ -35,6 +35,7 @@ For something as simple as this, adding a routing would actually be more lines o
 > Then from the People view itself, replace People by Profile using a template
 
      $('#my_button').on('click', function(){
+          //load a template (or hardcode it here)
           let template = OGX.Templater.getTemplate('user');
           //here we can imagine that the click happened on an element of a list, holding data, such as a list of items
           //hardcoded for this example but here you would fetch the data and get that response
