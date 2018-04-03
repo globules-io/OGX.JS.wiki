@@ -106,24 +106,24 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now let's pretend that we have so many views and templates that can render the same set of data in a different way, we wouldn't want to duplicate all the loading and rendering mechanism for every view. So, for this purpose, we can use a router.
 
-## Routers
+## Waypoints
 
 > The router will be used to load the data, and merge the data and the desired template so the view can be instanced with the proper HTML markup right away. For this we need to modify our 2nd route to add a router that we will also name _People_ and we also will use a _Profile_ HTML template, as having hard coded html templates in the routing is not the best for complex markups.
 
       'stage1/people/([0-9]+)':{
                 'views':{
-                     '#view':{view:'Profile', vars:['id'], template:'Profile', router:'People'},
+                     '#view':{view:'Profile', vars:['id'], template:'Profile', waypoint:'People'},
                 }   
           }
 
 > If you are using the CLI, you can create an empty router and template file by doing 
 
-      ogx create router People
+      ogx create waypoint People
       ogx create template Profile
 
 > If you are not, here is the skeleton for a router
 
-     OGX.Router.prototype.People = function(){
+     OGX.Waypoint.prototype.People = function(){
 	'use strict';
 	 let route = this;
    
@@ -141,9 +141,9 @@ For something as simple as this, adding a routing would actually be more lines o
           <span class="name">$age</span>
      </div>
 
-> Now we're going to use our router to load some data and replace the values in the template with our data. Let's modify our router
+> Now we're going to use our waypoint to load some data and replace the values in the template with our data. Let's modify our router
 
-      OGX.Router.prototype.People = function(){
+      OGX.Waypoint.prototype.People = function(){
           'use strict';
           let route = this;
    
@@ -161,7 +161,7 @@ For something as simple as this, adding a routing would actually be more lines o
          }
      };
 
-> Our router has called our API and its _onUserData_ function received the data. We then, within that function, templatize the object and tell the app that we are done routing this request and we pass it both the HTML markup and optionally some data.
+> Our waypoint has called our API and its _onUserData_ function received the data. We then, within that function, templatize the object and tell the app that we are done routing this request and we pass it both the HTML markup and optionally some data.
 
 > A side note on why the data is optional here. If we render the profile and have no controls in this view to change any of the associated data, such as name or age, then we wouldn't really need to pass any data to the view. If the view is just to render the user profile as read only, then rendering the markup would be sufficient. Otherwise, the data is passed into the constructor of the view.
 
@@ -203,7 +203,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now we have 2 views that are both instantiated on _stage1_. Again, we can keep things really simple and pretend that one of the 2 views will be the main controller for the duo.
 
-> For instance, we could say that we won't use a router and our _People_ view will take care of loading the data and render the profile when we select a user in the list. If the app never changes, there is no reason to complicate things and we could keep it that way. But we might change our mind on how we want to architect this app and change our layout.
+> For instance, we could say that we won't use a waypoint and our _People_ view will take care of loading the data and render the profile when we select a user in the list. If the app never changes, there is no reason to complicate things and we could keep it that way. But we might change our mind on how we want to architect this app and change our layout.
 
 > If we do decide that later on we would like to change our layout without rewriting the part where we load and render our data, we should put that mechanism in a separate object. And we should as well put there the mechanism that orchestrate both views. So we are going to use a controller.
 
