@@ -123,7 +123,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > If you are not, here is the skeleton for a router
 
-     OGX.Waypoint.prototype.People = function(){
+     OGX.Waypoint.People = function(){
 	'use strict';
 	 let route = this;
    
@@ -143,7 +143,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now we're going to use our waypoint to load some data and replace the values in the template with our data. Let's modify our router
 
-      OGX.Waypoint.prototype.People = function(){
+      OGX.Waypoint.People = function(){
           'use strict';
           let route = this;
    
