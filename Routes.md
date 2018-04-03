@@ -124,12 +124,12 @@ For something as simple as this, adding a routing would actually be more lines o
 > If you are not, here is the skeleton for a waypoint
 
      OGX.Waypoint.People = function(){
-	'use strict';
-	 let waypoint = this;
+          'use strict';
+          let waypoint = this;
    
-	 this.constructor = function(__object, __template){  
-                 //__object the captured object, such as {id:12345}      
-	 };
+          this.constructor = function(__object, __template){  
+               //__object the captured object, such as {id:12345}      
+          };
      };
 
 > The template template.Profile.html is a totally empty file, if you are not using the CLI, just create it by hand inthe www/html folder.
