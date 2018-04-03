@@ -145,7 +145,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
       OGX.Waypoint.prototype.People = function(){
           'use strict';
-          let route = this;
+          let waypoint = this;
    
           this.constructor = function(__object, __template){ 
                //Here we fetch our data, if you are using our API services you would do something like
@@ -156,7 +156,7 @@ For something as simple as this, adding a routing would actually be more lines o
           function onUserData(__response, __template){
               if(response.success){
                      let html = OGX.templater.templatize(__response.user, __template);
-                     app.routed(route, html, __response.user);
+                     app.routed(waypoint, html, __response.user);
               }
          }
      };
