@@ -123,7 +123,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > If you are not, here is the skeleton for a waypoint
 
-     OGX.Waypoint.People = function(){
+     OGX.Waypoint.prototype.People = function(){
           'use strict';
           let waypoint = this;
    
@@ -143,7 +143,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now we're going to use our waypoint to load some data and replace the values in the template with our data. Let's modify our waypoint
 
-      OGX.Waypoint.People = function(){
+      OGX.Waypoint.prototype.People = function(){
           'use strict';
           let route = this;
    
@@ -213,7 +213,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > If you are not, you can create the controller by hand
 
-     OGX.Controller.People = function(){
+     OGX.Controller.prototype.People = function(){
          'use strict';
          this.constructor = function(){
     
@@ -233,7 +233,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now let's put our data loading mechanism in the controller, set the data to the list view when it's ready
 
-     OGX.Controller.People = function(){
+     OGX.Controller.prototype.People = function(){
          'use strict';
          this.constructor = function(){
               api.call('getUsers', {}, onUsers);
@@ -274,7 +274,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now we can listen to the user interaction on the list and display the profile in the second view. Let's modify the controller.
 
-      OGX.Controller.People = function(){
+      OGX.Controller.prototype.People = function(){
          'use strict';
          this.constructor = function(){
               api.call('getUsers', {}, onUsers);
