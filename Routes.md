@@ -104,21 +104,6 @@ For something as simple as this, adding a routing would actually be more lines o
           <span class="name">$age</span>
      </div>
 
-    
-
-
-
-> Now from a click on a user from the list, we want to display the profile in the same HTML element (replacing the view People with the view Profile).
-
-     app.goto('stage1/People/123456');
-
-> In this case, the app will look for that route and finds that it has a router. The reason we need a router here, is that the Profile view is a dynamic view (via [[OGX.Templater|Templater]]) that will display the data for one user, just like a server page. So to replace the data placeholder in the template (such as $name, $age...), we first need to load the data for that specific user (id:123456). Again, if this was a regular server environment, it would be translated to
-
-     http://www.mydomain.com/app1/people/123456
-
-> In our case, the display onto the HTML element _#view_ of _stage1_ the view _Profile_ which as _Profile_ as template. But first, we need to replace the values in the template. Consider the following "micro" template (template.Profile.js) that we would have loaded and stored in [[OGX.Templater|Templater]].
-
-     
 
 > Before we can send that HTML to our view, we need to load the user data and replace the variables. For that we need a router. Here is the skeleton for a router:
 
