@@ -164,4 +164,13 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > A side note on why the data is optional here. If we render the profile and have no controls in this view to change any of the associated data, such as name or age, then we wouldn't really need to pass any data to the view. If the view is just to render the user profile as read only, then rendering the markup would be sufficient. Otherwise, the data is passed into the constructor of the view.
 
+> Now let's get into advanced displays and see how the routing can help us, coupled with controllers.
+
+## Controllers
+
+> Now let's change things a bit and pretend that the user profile is so small that it doesn't require its own full screen view and that both the list and the profile could displayed in the same screen.
+
+> For that we will need to change our Stage markup to have 2 elements where we can instantiate views
+
+      app.addStage('stage1', 'Stage', {scopes:['public'], routing:routing, observe:false, html:'<div id="bar"></div><div id="viewA"></div><div id="viewB"></div>'});  
   
