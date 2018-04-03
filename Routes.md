@@ -12,7 +12,7 @@
 
 ![OGX.JS simple stage](https://drive.google.com/uc?id=11SrzdL8BuepARTJGba_oCl7PdDHwQ7fL)
 
-For something as simple as this, adding a routing would actually be more lines of code than not using it at all. In this case you would simply load a view into an HTML element of the stage (that takes the whole stage), in our case, the element _#view_ and from the view itself, handle the click and the loading on the other view in place, such as
+For something as simple as this, adding a routing would actually be more lines of code than not using it at all. In this case you would simply load a view into an HTML element of the stage (from the Stage itself), in our case, the element _#view_ and from the view itself, handle the click and the loading on the other view in place, such as
 
      //add view View1 into #view element
      app.addToStage('#view', 'View1', {html:'<div id="view1"></div>});	
