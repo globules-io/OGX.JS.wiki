@@ -39,29 +39,25 @@
           //replace the view with our dynamic data
           app.addToStage('#view', 'UserProfile', {html:html, data:data});
 
-
-> Let's pretend we want to build a 2 screen app, one to display a list of users and one to display the profile of a user when we select him/her in the list. We have 2 HTML templates, one for the screen where the list is displayed, and one where the profile is displayed.
-
-> Now the data flow is going to be different for these 2 pages and this is the important part about the routing system. You have to make a choice between the following available flows: 
-
-> Simple view with no markup
-
-     Request url/route => route has a view but no template or router => the view is instanced and nothing is passed to it
-
-> Simple view with static markup
-   
-     Request url/route => route has a view and a template, no router => the view is instanced and its element is filled with the template
-
-> Dynamic view
-
-     Request url/route => route has a view, a template and a router => the template is loaded => the router is instanced and passed the template and the data from the routing => the router process some data and the template => the router returns some data and template => the view is instance and its element is filled with the template and is passed the route data in its constructor.
-    
-The screen where the user list is displayed will handle the data fetching and create the list once it gets the data, for reason such as, loading users per batch, filtering etc. but in the case of the profile, where we reuse the same template and just render it with different data, we
+> Now we could achieve the same result using the routing system. Let's define our routes first for the whole app. We need 2 routes, one to display the user list and one to display a user profile.
 
      let routing = {
-          'stage1/People':{view:'#view', class:'People', template:'People'},
-          'stage1/People/([0-9]+)':{view:'#view', class:'Profile', template:'Profile', router:'Profile', vars:['id']}
+          'stage1/people':{
+               'views':{
+                     '#view':{'view':'People', 'template':'People'},
+                }      
+          },
+          'stage1/people/([0-9]+)':{
+                'views':{
+                     '#view':{'view':'Profile', 'template':'User'},
+                }   
+          }
      };
+
+> Our first route _stage1/people_ will be used to display our user list into the element #view and our 2nd route to display the view _Profile_ coupled with the User template.
+
+
+
 
 > The routing must respect the following format:
 
