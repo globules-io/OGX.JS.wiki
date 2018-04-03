@@ -57,21 +57,18 @@ For something as simple as this, adding a routing would actually be more lines o
           },
           'stage1/people/([0-9]+)':{
                 'views':{
-                     '#view':{'view':'Profile', 'template':'User'},
+                     '#view':{'view':'Profile', 'template':'User', vars:['id']},
                 }   
           }
      };
 
 > Our first route _stage1/people_ will be used to display our user list into the element #view and our 2nd route to display the view _Profile_ coupled with the User template.
 
-
-
-
 > The routing must respect the following format:
 
      _STAGE_/_ROUTE_
 
-> Where _STAGE_ is the target stage, route is the virtual url
+> Where _STAGE_ is the target stage, route is the virtual url (regex). The capture
 
 > To be used to display a view onto a stage such as
 
