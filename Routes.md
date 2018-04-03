@@ -162,4 +162,6 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Our router has called our API and its _onUserData_ function received the data. We then, within that function, templatize the object and tell the app that we are done routing this request and we pass it both the HTML markup and optionally some data.
 
+> A side note on why the data is optional here. If we render the profile and have no controls in this view to change any of the associated data, such as name or age, then we wouldn't really need to pass any data to the view. If the view is just to render the user profile as read only, then rendering the markup would be sufficient. Otherwise, the data is passed into the constructor of the view.
+
   
