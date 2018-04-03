@@ -109,7 +109,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
       'stage1/people/([0-9]+)':{
                 'views':{
-                     '#view':{view:'Profile', vars:['id'], router:'People'},
+                     '#view':{view:'Profile', vars:['id'], template:'Profile', router:'People'},
                 }   
           }
 
@@ -121,21 +121,12 @@ For something as simple as this, adding a routing would actually be more lines o
 
      OGX.Router.prototype.People = function(){
 	'use strict';
-	 var route = this;
+	 let route = this;
    
-	 this.constructor = function(__array, __template){       
+	 this.constructor = function(__object, __template){  
+                 //__object the captured object, such as {id:12345}      
 	 };
      };
-
-
-
-
-
-
-
-
-
-It will then load the User template and pass the template and the captured data to an instance of the view Profile into the element #view. This route puts together the view Profile, the template User and the data {id:12345}
 
 > Consider the following HTML template for a User Profile. If you want to learn about templating, please check out [[OGX.Templater|Templater]].
 
@@ -144,50 +135,23 @@ It will then load the User template and pass the template and the captured data 
           <span class="name">$age</span>
      </div>
 
-> Now there's one issue we need to solve here. So far we only have the id of the user, at this point, we haven't loaded that data. We could keep things very simple and handle the loading from the _Profile_ view (which receives {id:12345} in its constructor) but in this case, we would display the template as it is, then once the data is loaded, we would need to templatize our user object with the template and render it again. A quick workaround would be to set display:none or visibility:hidden or even opacity:0 on the css class "profile" and re-render it then show it, which is also fine.
+> Now we're going to use our router to load some data and replace the values in the template with our data. Let's modify our router
 
-> If we don't want to double render the display and have to hide and show once the final render is done, we can use a router object to preload the data and handle the template before instantiating the view Profile, so it can be instantiated with its final HTML. 
+      OGX.Router.prototype.People = function(){
+	'use strict';
+	 let route = this;
+   
+	 this.constructor = function(__object, __template){ 
+               //Here we fetch our data, if you are using our API services you would do something like
+               api.call('getUser', __object, onUserData, __template);  
+	 };
 
-> Before we can send that HTML to our view, we need to load the user data and replace the variables. For that we need a router. Here is the skeleton for a router:
-
-     OGX.Router.prototype.Profile = function(__route, __data){
-          'use strict';
-          var route = this;
-          this.constructor = function(){         
-               console.log(__route) //will log 'stage1/people'
-               console.log(JSON.stringify(__data)) //Will log '{id:123456}'   
-          }; 
+         function onUserData(__response, __template){
+              if(response.success){
+                     let html = OGX.templater.templatize(__response.user, __template);
+                     app.routed(route);
+              }
+         }
      };
 
-> The route of the router is available via _this.route_ and the parameters via _this.data_ (as an Object). Let's modify the router now to fit our need for the People screen.
-
-     OGX.Router.prototype.Profile = function(){
-          'use strict';
-          var route = this;
-          this.constructor = function(__route, __data){         
-               console.log(__route) //will log 'stage1/people'
-               console.log(JSON.stringify(__data)) //Will log '{id:123456}'   
-               //Here we fetch our data, up to you to handle this part if you don't use our API services
-               //Basically a GET JSON call here to a remote API
-               api.call('getUser', __data, onData);
-          };
-
-          function onData(__response){
-                if(__response.success){
-                     //Now merge the data and the template 
-                     let html = OGX.Templater.templatize(__response.user, 'Profile');
-                     //Tell the app you're done with modifying stuff and that the HTML is final
-                     app.routed(route, html);
-                }
-          }  
-     };
-
-> When we are done manipulating the template, we tell the app the route has been routed by passing it the final HTML to use for the view that has been requested
   
-     app.routed(route, html);
-
-> Note that _routed_ also accepts another parameter (Object) to be passed to the view as well, such as
-
-     app.routed(route, html, {some:'data'});
-
-> In this case, the Object will be passed to the constructor of the view.
