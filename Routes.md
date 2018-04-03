@@ -85,7 +85,9 @@ For something as simple as this, adding a routing would actually be more lines o
 
      app.addToStage('#view', 'People', {html:'<div id="list"></div>});
 
-> Well that didn't save too many lines of code... for now. Let's pretend that from the UserList view we fetch from a server a list of users that we then display in the view, and on click of a user (id:123456), display the Profile view for that user. We then, instead of loading the template and templatizing the object like we did earlier, call, or go to, our 2nd view by doing
+> Well that didn't save too many lines of code... for now. 
+
+> Let's pretend that from the _People_ view, we fetch from a server a list of users that we then display in this view. On click of a user (id:123456), we display the _Profile_ view for that user.
 
      app.goto('stage1/People/12345');
 
@@ -97,9 +99,9 @@ For something as simple as this, adding a routing would actually be more lines o
                 }   
           }
 
-> and capture the id using the regular expression and maps the 1st group ([0-9]+) to the 1st variable in the vars array ('id').
+> and capture the id using the regular expression and maps the 1st group ([0-9]+) to the 1st variable in the vars array ('id') into an object ({id:12345});
 
-> Since no template is used for this view, the view is instanced without any markup. It's up to the view to display a loading animation, load/fetch data and render its HTML markup into its own HTML element ('#view'). It is perfectly fine to opt for this method as it keeps things very simple and readable as each and every view is OOP and independent, for smaller projects.
+> Since no template is used for this view, the view is instanced without any markup. It's up to the view to display a loading animation, load/fetch data and render its HTML markup into its own HTML element ('#list'). It is perfectly fine to opt for this method as it keeps things very simple and readable as each and every view is OOP and independent, for smaller projects.
 
 > Now let's pretend that we have so many views and templates that can render the same set of data in a different way, we wouldn't want to duplicate all the loading and rendering mechanism for every view. So, for this purpose, we can use a router.
 
