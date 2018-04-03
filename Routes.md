@@ -37,7 +37,7 @@ For something as simple as this, adding a routing would actually be more lines o
      $('#my_button').on('click', function(){
           let template = OGX.Templater.getTemplate('user');
           //here we can imagine that the click happened on an element of a list, holding data, such as a list of items
-          //hardcoded for this example
+          //hardcoded for this example but here you would fetch the data and get that response
           let data = {id:'13245', name:'Tom', age:12};
           let html = OGX.Templater.templatize(data, template);
           //replace the view with our dynamic data
