@@ -52,7 +52,7 @@
           'use strict';
           var route = this;
           this.constructor = function(){         
-               console.log(__route) //will log 'stage1|people'
+               console.log(__route) //will log 'stage1/people'
                console.log(JSON.stringify(__data)) //Will log '{id:123456}'   
           }; 
      };
@@ -63,7 +63,7 @@
           'use strict';
           var route = this;
           this.constructor = function(__route, __data){         
-               console.log(__route) //will log 'stage1|people'
+               console.log(__route) //will log 'stage1/people'
                console.log(JSON.stringify(__data)) //Will log '{id:123456}'   
                //Here we fetch our data, up to you to handle this part if you don't use our API services
                //Basically a GET JSON call here to a remote API
