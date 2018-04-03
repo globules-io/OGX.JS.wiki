@@ -58,7 +58,7 @@ For something as simple as this, adding a routing would actually be more lines o
           },
           'stage1/people/([0-9]+)':{
                 'views':{
-                     '#view':{'view':'Profile', 'template':'User', vars:['id']},
+                     '#view':{'view':'Profile', vars:['id']},
                 }   
           }
      };
@@ -83,7 +83,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > and will load the corresponding template (_template.People.html_) and instantiate the view People (_view.People.js_) into the #view element of _stage1_. This route replaced this line of code
 
-     app.addToStage('#view', 'UserList', {html:'<div id="list"></div>});
+     app.addToStage('#view', 'People', {html:'<div id="list"></div>});
 
 > Well that didn't save too many lines of code... for now. Let's pretend that from the UserList view we fetch from a server a list of users that we then display in the view, and on click of a user (id:123456), display the Profile view for that user. We then, instead of loading the template and templatizing the object like we did earlier, call, or go to, our 2nd view by doing
 
@@ -93,11 +93,12 @@ For something as simple as this, adding a routing would actually be more lines o
 
      'stage1/people/([0-9]+)':{
                 'views':{
-                     '#view':{'view':'Profile', 'template':'User', vars:['id']},
+                     '#view':{'view':'Profile', vars:['id']},
                 }   
           }
 
-> and capture the id using the regular expression ([0-9]+) and mapping the 1st group ([0-9]+) to the 1st variable in vars ('id'). It will then load the User template and pass the template and the captured data to an instance of the view Profile into the element #view. 
+> and capture the id using the regular expression and mapping the 1st group ([0-9]+) to the 1st variable in the vars array ('id'). It will then load the User template and pass the template and the captured data to an instance of the view Profile into the element #view. This route puts together the view Profile, the template User and the data {id:12345}
+
 > Consider the following HTML template for a User Profile. If you want to learn about templating, please check out [[OGX.Templater|Templater]].
 
      <div class="profile">
@@ -105,6 +106,9 @@ For something as simple as this, adding a routing would actually be more lines o
           <span class="name">$age</span>
      </div>
 
+> Now there's one issue we need to solve here. So far we only have the id of the user, at this point, we haven't loaded that data. We could keep things very simple and handle the loading from the _Profile_ view (which receives {id:12345} in its constructor) but in this case, we would display the template as it is, then once the data is loaded, we would need to templatize our user object with the template and render it again. A quick workaround would be to set display:none or visibility:hidden or even opacity:0 on the css class "profile" and re-render it then show it, which is also fine.
+
+> If we don't want to double render the display and have to hide and show once the final render is done, we can use a router object to preload the data and handle the template before instantiating the view Profile, so it can be instantiated with its final HTML. 
 
 > Before we can send that HTML to our view, we need to load the user data and replace the variables. For that we need a router. Here is the skeleton for a router:
 
