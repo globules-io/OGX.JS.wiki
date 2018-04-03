@@ -270,4 +270,41 @@ For something as simple as this, adding a routing would actually be more lines o
      };
 
 > Pretty simple view, we instantiate a scrolling dynamic list and added a setData method to pass the users array to the list.
+
+> Now we can listen to the user interaction on the list and display the profile in the second view. Let's modify the controller.
+
+      OGX.Controllers.prototype.People = function(){
+         'use strict';
+         this.constructor = function(){
+              api.call('getUsers', {}, onUsers);
+              this.ux(true);
+         };
+
+         this.ux = function(__bool){
+              if(__bool){
+                   $('#viewA').on(OGX.DynamicList.SELECT, function(__event, __data){
+                        api.call('getUser', {id:__data.id}, onUser);
+                   };
+              }else{
+                   $('#viewA').off(OGX.DynamicList.SELECT);
+              }
+         };
+
+         function onUsers(__response){
+              if(__response.success){
+                     app.getView('#viewA').setData(__response.users);
+              }
+         } 
+
+         function onUser(__response){
+               if(__response.success){
+                    app.getView('#viewB').setData(__response.user);
+                     
+              }
+         }  
+     };
+
+> We've used the _ux_ method of the controller to listen to the user interaction on the list, called our API to get the use data and passed it to the seconds view _#viewB_ where it would load the user template and templatize the data it receives and renders the HTML into itself.
+
+
   
