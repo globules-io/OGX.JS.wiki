@@ -8,6 +8,8 @@
 
 ## Simple static application with one main view
 
+![OGX.JS simple stage](https://drive.google.com/uc?id=11SrzdL8BuepARTJGba_oCl7PdDHwQ7fL)
+
 > Let's pretend we want to build a very simple app that has 2 screens and each screen will take the entire screen. We first display one view and on click on a button in that view, we display the 2nd screen/view. For something as simple as this, adding a routing would actually be more lines of code than not using it at all. In this case you would simply load a view into an HTML element of the stage (that takes the whole stage), in our case, the element _#view_ and from the view itself, handle the click and the loading on the other view in place, such as
 
      //add view View1 into #view element
