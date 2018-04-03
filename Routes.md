@@ -22,7 +22,7 @@ The screen where the user list is displayed will handle the data fetching and cr
 
      let routing = {
           'stage1/People':{view:'#view', class:'People', template:'People'},
-          'stage1/People/id:[0-9]+':{view:'#view', class:'Profile', template:'Profile', router:'Profile'}
+          'stage1/People/([0-9]+)':{view:'#view', class:'Profile', template:'Profile', router:'Profile', vars:['id']}
      };
 
 > The routing must respect the following format:
@@ -53,7 +53,7 @@ The screen where the user list is displayed will handle the data fetching and cr
 
 > Now from a click on a user from the list, we want to display the profile in the same HTML element (replacing the view People with the view Profile).
 
-     app.goto('stage1/People/id:123456');
+     app.goto('stage1/People/123456');
 
 > In this case, the app will look for that route and finds that it has a router. The reason we need a router here, is that the Profile view is a dynamic view (via [[OGX.Templater|Templater]]) that will display the data for one user, just like a server page. So to replace the data placeholder in the template (such as $name, $age...), we first need to load the data for that specific user (id:123456). Again, if this was a regular server environment, it would be translated to
 
