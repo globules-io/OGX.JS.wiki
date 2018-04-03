@@ -269,4 +269,5 @@ For something as simple as this, adding a routing would actually be more lines o
           };
      };
 
+> Pretty simple view, we instantiate a scrolling dynamic list and added a setData method to pass the users array to the list.
   
