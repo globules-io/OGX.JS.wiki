@@ -1,6 +1,6 @@
 (WIP - not final)
 
-> OGX.JS provides a routing system that is also linked to the browser history. A route in OGX.JS is a combination of a URL, a HTML template and some data.
+> OGX.JS provides a routing system that is also linked to the browser history.
 
 > Let's pretend we want to build a 2 screen app, one to display a list of users and one to display the profile of a user when we select him/her in the list. We have 2 HTML templates, one for the screen where the list is displayed, and one where the profile is displayed.
 
