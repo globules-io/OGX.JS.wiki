@@ -96,7 +96,13 @@ For something as simple as this, adding a routing would actually be more lines o
                 }   
           }
 
-> and capture the id using the regular expression ([0-9]+) and the vars array. It will then load the User template and pass the template and the captured data to an instance of the view Profile into the element #view.
+> and capture the id using the regular expression ([0-9]+) and the vars array. It will then load the User template and pass the template and the captured data to an instance of the view Profile into the element #view. 
+> Consider the following HTML template for a User Profile. If you want to learn about templating, please check out [[OGX.Templater|Templater]]
+
+     <div class="profile">
+          <span class="name">$name</span>
+          <span class="name">$age</span>
+     </div>
 
     
 
@@ -112,10 +118,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > In our case, the display onto the HTML element _#view_ of _stage1_ the view _Profile_ which as _Profile_ as template. But first, we need to replace the values in the template. Consider the following "micro" template (template.Profile.js) that we would have loaded and stored in [[OGX.Templater|Templater]].
 
-     <div class="profile">
-          <span class="name">$name</span>
-          <span class="name">$age</span>
-     </div>
+     
 
 > Before we can send that HTML to our view, we need to load the user data and replace the variables. For that we need a router. Here is the skeleton for a router:
 
