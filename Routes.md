@@ -108,7 +108,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 ## Waypoints
 
-> A waypoint is a door the request passes through before reaching the state where views are instantiated. It will be used to load the data, and merge the data and the desired template so the view can be instanced with the proper HTML markup right away. For this we need to modify our 2nd route to add a router that we will also name _People_ and we also will use a _Profile_ HTML template, as having hard coded html templates in the routing is not the best for complex markups.
+> A waypoint is a door the request passes through before reaching the state where views are instantiated. It will be used to load the data, and merge the data and the desired template so the view can be instanced with the proper HTML markup right away. For this we need to modify our 2nd route to add a waypoint that we will also name _People_ and we also will use a _Profile_ HTML template, as having hard coded html templates in the routing is not the best for complex markups.
 
       'stage1/people/([0-9]+)':{
                 'views':{
@@ -116,7 +116,7 @@ For something as simple as this, adding a routing would actually be more lines o
                 }   
           }
 
-> If you are using the CLI, you can create an empty router and template file by doing 
+> If you are using the CLI, you can create an empty waypoint and a template file by doing 
 
       ogx create waypoint People
       ogx create template Profile
@@ -125,7 +125,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
      OGX.Waypoint.People = function(){
 	'use strict';
-	 let route = this;
+	 let waypoint = this;
    
 	 this.constructor = function(__object, __template){  
                  //__object the captured object, such as {id:12345}      
@@ -141,7 +141,7 @@ For something as simple as this, adding a routing would actually be more lines o
           <span class="name">$age</span>
      </div>
 
-> Now we're going to use our waypoint to load some data and replace the values in the template with our data. Let's modify our router
+> Now we're going to use our waypoint to load some data and replace the values in the template with our data. Let's modify our waypoint
 
       OGX.Waypoint.People = function(){
           'use strict';
