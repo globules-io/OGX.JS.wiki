@@ -39,7 +39,11 @@
           //replace the view with our dynamic data
           app.addToStage('#view', 'UserProfile', {html:html, data:data});
 
-> Now we could achieve the same result using the routing system. Let's define our routes first for the whole app. We need 2 routes, one to display the user list and one to display a user profile.
+> Now we could achieve the same result using the routing system. 
+
+## Routes
+
+>Let's define our routes first for the whole app. We need 2 routes, one to display the user list and one to display a user profile.
 
      let routing = {
           'stage1/people':{
