@@ -1,4 +1,5 @@
 (WIP - not final)
+To do : routing in app.config
 
 > OGX.JS provides a routing system that is also linked to the browser history.
 
