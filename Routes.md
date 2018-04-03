@@ -143,16 +143,16 @@ For something as simple as this, adding a routing would actually be more lines o
 > Now we're going to use our router to load some data and replace the values in the template with our data. Let's modify our router
 
       OGX.Router.prototype.People = function(){
-	'use strict';
-	 let route = this;
+          'use strict';
+          let route = this;
    
-	 this.constructor = function(__object, __template){ 
+          this.constructor = function(__object, __template){ 
                //Here we fetch our data, if you are using our API services you would do something like
                api.call('getUser', __object, onUserData, __template);  
             
-	 };
+          };
 
-         function onUserData(__response, __template){
+          function onUserData(__response, __template){
               if(response.success){
                      let html = OGX.templater.templatize(__response.user, __template);
                      app.routed(route, html, __response.user);
