@@ -170,6 +170,8 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now let's change things a bit and pretend that the user profile is so small that it doesn't require its own full screen view and that both the list and the profile could displayed in the same screen.
 
+![OGX.JS adv stage](https://drive.google.com/uc?id=1gfLlKAwjQmMJi0eSYgbzPlGmYql16MZn)
+
 > For that we will need to change our Stage markup to have 2 elements where we can instantiate views
 
       app.addStage('stage1', 'Stage', {scopes:['public'], routing:routing, observe:false, html:'<div id="bar"></div><div id="viewA"></div><div id="viewB"></div>'});  
