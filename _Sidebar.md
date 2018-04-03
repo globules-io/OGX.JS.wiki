@@ -12,7 +12,7 @@
 * Templating
    * [[Templater|Templater]]
 * Routing
-   * [[Routes|Routes]]
+   * [[Routes and Controllers|Routes]]
 * Components
    * [[MobileList|MobileList]]
    * [[MobileViewIceberg|MobileViewIceberg]]
