@@ -2,7 +2,7 @@
 
      project_root/ogx
      project_root/www
-     project_root/www/html
+     project_root/www/html/templates
      project_root/www/js
      project_root/www/js/controllers
      project_root/www/js/views
