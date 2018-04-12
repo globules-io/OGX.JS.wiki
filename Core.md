@@ -60,11 +60,11 @@
 
 >Show a window in the current stage
 
-     app.showWindow(_WINDOW_NAME_, _ANIMATION_, _ANIMATION_PARAMS_);
+     app.showWindow(_CONFIG_);
 
 >Hide it
 
-     app.hideWindow(_WINDOW_NAME_, _CALLBACK_, _ANIMATION_, _ANIMATION_PARAMS_);
+     app.hideWindow(_CONFIG_);
 
 >Snooze it (and all its views)
 
