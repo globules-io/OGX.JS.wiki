@@ -13,4 +13,8 @@
           };
      };
 
->It is totally acceptable to add methods and variables to a stage even if it is rarely needed.
+>It is totally acceptable to add methods and variables to a stage even if it is rarely needed. 
+
+>If you are using the [[CLI|CLI]], you can create a new stage by doing
+
+     ogx create stage MyStage
