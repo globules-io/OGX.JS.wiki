@@ -10,7 +10,7 @@
         style: OGX.Window.STYLE_NONE |
                OGX.Window.STYLE_CLOSE |
                OGX.Window.STYLE_BACK, //Optional, defaults to OGX.Window.STYLE_NONE
-        animation: OGX.Window.ANIM_LEFT | 
+        anim: OGX.Window.ANIM_LEFT | 
                    OGX.Window.ANIM_RIGHT | 
                    OGX.Window.ANIM_TOP | 
                    OGX.Window.ANIM_BOTTOM, //Optional, default to 
