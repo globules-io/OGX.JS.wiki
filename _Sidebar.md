@@ -30,7 +30,7 @@
    * [[ScrollList|ScrollList]]
    * [[Switch|Switch]]
    * [[SwitchMulti|SwitchMulti]]
-   * [Tabs|Tabs]]
+   * [[Tabs|Tabs]]
    * [[TagManager|TagManager]]
    * [[ToolTiper|ToolTiper]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
