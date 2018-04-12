@@ -1,8 +1,6 @@
-(To be renamed to OGX.Scroller)
+# OGX.Scroller
 
-# OGX.MobileScrollContainer
-
->OGX.MobileScrollContainer is basically a scrollpane with a slider/button that works both on iOS and Android webviews. Its exotic name comes from the fact that this framework was at some point only a few sparse components sometimes fighting to take over one another. Along the development, OGX.Scroller which wasn't as good as OGX.MobileScrollContainer lost the war and OGX.MobileScrollContainer stuck. The name was never changed and since many components rely on it, it was decided to keep its name as is. So it is what it is, at least for now.
+>OGX.MobileScrollContainer is basically a scrollpane with a slider/button that works both on iOS and Android webviews.
 
 ## Instantiate
      
@@ -12,7 +10,7 @@
           zindex:_INT_, //defaults to 9999
           observe:true|false //defaults to true
      };
-     let scroller = new OGX.MobileScrollContainer(config);
+     let scroller = new OGX.Scroller(config);
 
 >In most case, it is recommended to use the _natural_scroll_ option, which provides a smoother scrolling. On iOS webview, depending on the z ordering and positioning, in some race cases, the _natural_scroll_ might not work. To prevent this issue, you can turn off _natural_scroll_ and use the built in simulated scroll/throw.
 
@@ -20,13 +18,13 @@
 
 >In short **DO NOT DO** (it might miss the READY event on faster devices)
 
-    scroller = new OGX.MobileScrollContainer(...
-    scroller.el.on(OGX.MobileScrollContainer.READY, function(...
+    scroller = new OGX.Scroller(...
+    scroller.el.on(OGX.Scroller.READY, function(...
 
 >but **DO** (from within a view)
 
-    this.el.on(OGX.MobileScrollContainer.READY, function(__e, __data){
-        that.el.off(OGX.MobileScrollContainer.READY);  //Turn it off right away
+    this.el.on(OGX.Scroller.READY, function(__e, __data){
+        that.el.off(OGX.Scroller.READY);  //Turn it off right away
         //now you can add content to scroller.getInner() which is the inner HTML element of the scrollpane
         let inner = scroller.getInner();
         $(inner).append(_SOME_HTML_CONTENT);
@@ -59,17 +57,17 @@
 ## Listening
 
      scroller.el.on(
-          OGX.MobileScrollContainer.READY |
-          OGX.MobileScrollContainer.TOP  |
-          OGX.MobileScrollContainer.BOTTOM |
-          OGX.MobileScrollContainer.SCROLL, function(__event, __data){
+          OGX.Scroller.READY |
+          OGX.Scroller.TOP  |
+          OGX.Scroller.BOTTOM |
+          OGX.Scroller.SCROLL, function(__event, __data){
      });
 
      scroller.el.off(
-          OGX.MobileScrollContainer.READY |
-          OGX.MobileScrollContainer.TOP  |
-          OGX.MobileScrollContainer.BOTTOM |
-          OGX.MobileScrollContainer.SCROLL
+          OGX.Scroller.READY |
+          OGX.Scroller.TOP  |
+          OGX.Scroller.BOTTOM |
+          OGX.Scroller.SCROLL
      );
           
 
