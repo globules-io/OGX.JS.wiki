@@ -12,4 +12,5 @@
      ogx restore //Restores files from compress
      ogx build debug //Build debug app
      ogx build release //Build release app
+     ogx test //Build and deploy debug app
      ogx deploy //Deploy to adb device
