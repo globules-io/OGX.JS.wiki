@@ -15,9 +15,7 @@
 * Routing
    * [[Routes and Controllers|Routes]]
 * Components
-   * [[ScrollList|ScrollList]]
-   * [[MobileViewIceberg|MobileViewIceberg]]
-   * [[Scroller|Scroller]]
+   * [[MobileViewIceberg|MobileViewIceberg]]  
    * [[MobileTabs|MobileTabs]]
    * [[DynamicList|DynamicList]]
    * [[DisplayList|DisplayList]]
@@ -29,6 +27,8 @@
    * [[NestedList|NestedList]]
    * [[NestedTree|NestedTree]]
    * [[QuadSwiper|QuadSwiper]]
+   * [[Scroller|Scroller]]
+   * [[ScrollList|ScrollList]]
    * [[Switch|Switch]]
    * [[SwitchMulti|SwitchMulti]]
    * [[TagManager|TagManager]]
