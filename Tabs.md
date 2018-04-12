@@ -1,8 +1,6 @@
-**Renaming pending**
+# OGX.Tabs
 
-# OGX.MobileTabs
-
->OGX.MobileTabs is a simple component to display a list tabs. It is bindable with other components of the OGX.JS framework.
+>OGX.Tabs is a simple component to display a list tabs. It is bindable with other components of the OGX.JS framework.
 
 ## Instantiate
 
@@ -11,7 +9,7 @@
           tabs:_ARRAY_,
           enabled:true|false, //Defaults to true
      };
-     let tabs = new OGX.MobileTabs(config);
+     let tabs = new OGX.Tabs(config);
 
 ## Get/Set
 
@@ -20,9 +18,9 @@
 
 ## Listen
 
-     tabs.el.on(OGX.MobileTabs.SELECT, function(__event, __data){
+     tabs.el.on(OGX.Tabs.SELECT, function(__event, __data){
      });
-     tabs.el.off(OGX.MobileTabs.SELECT);
+     tabs.el.off(OGX.Tabs.SELECT);
 
 ## Bind
 
