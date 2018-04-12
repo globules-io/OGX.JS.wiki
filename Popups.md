@@ -20,11 +20,11 @@
 
 >Example - Create a popup of 400x300px, pass it a view 'MyView', with an empty object, a fade animation and ignore user interactions on the _underlying overlay_ (tapping the overlay won't do anything).
    
-     app.addPopp({width:400, height:300, view:'MyView', config:{}, anim:OGX.MobileCore.POPUP_FADE, listen_overlay:false});
+     app.addPopup({width:400, height:300, view:'MyView', config:{}, anim:OGX.MobileCore.POPUP_FADE, listen_overlay:false});
 
 >Same but with percent instead
 
-     app.addPopp({width:'80%', height:'80%', view:'MyView', config:{}, anim:OGX.MobileCore.POPUP_FADE, listen_overlay:false});
+     app.addPopup({width:'80%', height:'80%', view:'MyView', config:{}, anim:OGX.MobileCore.POPUP_FADE, listen_overlay:false});
 
 
 ## Delete
