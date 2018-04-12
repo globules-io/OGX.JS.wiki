@@ -1,43 +1,49 @@
 **renaming pending**
 
-# OGX.MobileWindow
+# OGX.Window
 
 >Windows are parts of the core, can have static or relative sizes, a main icon, a toolbar with icons, a title, a head bar and a view. For the following documentation consider _app_ being an instance of [[OGX.MobileCore|Core]]
 
 ## Instantiate 
-     _OPTIONS_ = {
-        style: OGX.MobileWindow.STYLE_NONE |
-               OGX.MobileWindow.STYLE_CLOSE |
-               OGX.MobileWindow.STYLE_BACK, //defaults to OGX.MobileWindow.STYLE_NONE
-        width: _WIDTH_% | _WIDTH_px,
+     let config = {
+        name:_STRING_, //Required        
+        width: _WIDTH_% | _WIDTH_px, //Required
         scroll:true|false, //Optional, defaults to false,
         naturalScroll:true|false //Optional, defaults to true,
-        css:_CUSTOM_CSS_CLASS_ 
+        css:_CUSTOM_CSS_CLASS_,
+        style: OGX.Window.STYLE_NONE |
+               OGX.Window.STYLE_CLOSE |
+               OGX.Window.STYLE_BACK, //Optional, defaults to OGX.Window.STYLE_NONE
+        animation: OGX.Window.ANIM_LEFT | 
+                   OGX.Window.ANIM_RIGHT | 
+                   OGX.Window.ANIM_TOP | 
+                   OGX.Window.ANIM_BOTTOM, //Optional, default to 
+         zindex:_INT_ ///Optional
      }; 
-
-     _ANIMATION_ = OGX.MobileWindow.ANIM_LEFT | OGX.MobileWindow.ANIM_RIGHT | OGX.MobileWindow.ANIM_TOP | OGX.MobileWindow.ANIM_BOTTOM;
-
-     let win = app.addWindow(_WINDOW_NAME_, _OPTIONS_, _ANIMATION_, _Z-INDEX_);
+     let win = app.addWindow(config);
 
 >Example - create a window of 50% screen width, with no head and without showing it:
 
-     let options = {
-        style: OGX.MobileWindow.STYLE_NONE,
+     let config = {
+        name: 'MyWindow',
+        style: OGX.Window.STYLE_NONE,
         width: '50%'       
      };  
-     let win = app.addWindow('MyWindow', options);
+     let win = app.addWindow(config);
 
 >Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
 
-    let options = {
-        style: OGX.MobileWindow.STYLE_BACK,
+    let config = {
+        name: 'MyWindow',
+        style: OGX.Window.STYLE_BACK,
         width: '300px',
+        anim: OGX.MobileWindow.ANIM_LEFT,
         scroll:true     
     };
-    let win = app.addWindow('MyWindow', options, OGX.MobileWindow.ANIM_LEFT);
+    let win = app.addWindow(config);
 
 ### Scrolling
->If the _scroll_ property is set to true, a [[OGX.MobileScrollContainer|MobileScrollContainer]] is automatically created in the window, taking the full height of the window. If this case, to render some HTML within the view added to the window, do not use _this.render(_HTML_)_ (from within the view) but do:
+>If the _scroll_ property is set to true, a [[OGX.Scroller|MobileScrollContainer]] is automatically created in the window, taking the full height of the window. If this case, to render some HTML within the view added to the window, do not use _this.render(_HTML_)_ (from within the view) but do:
 
       let win = app.getWindow(_WINDOW_NAME_);
       let container = win.getContainer();
@@ -101,7 +107,7 @@
 
 ## Open
      //Create and open
-     let win = app.addWindow(_WINDOW_NAME_, _OPTIONS_, _ANIMATION_, _Z-INDEX_);
+     let win = app.addWindow(_CONFIG_);
      
      //Open existing window
      app.showWindow(_WINDOW_NAME_, _ANIMATION_);
