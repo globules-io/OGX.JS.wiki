@@ -3,6 +3,7 @@
 ## Instantiate
 
      let config = {
+          name:_STRING_, //Required, must be unique
           width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           title:_STRING_, //Optional, the title of the popup,
@@ -21,16 +22,16 @@
 
 >Example - Create a popup of 400x300px, pass it a view 'MyView', with an empty object, a fade animation and ignore user interactions on the _underlying overlay_ (tapping the overlay won't do anything).
    
-     app.addPopup({width:400, height:300, view:'MyView', config:{}, anim:OGX.App.POPUP_FADE, listen_overlay:false});
+     app.addPopup({name:'MyPopup', width:400, height:300, view:'MyView', config:{}, anim:OGX.Popup.POPUP_FADE, listen_overlay:false});
 
 >Same but with percent instead
 
-     app.addPopup({width:'80%', height:'80%', view:'MyView', config:{}, anim:OGX.App.POPUP_FADE, listen_overlay:false});
+     app.addPopup({name:'MyPopup', width:'80%', height:'80%', view:'MyView', config:{}, anim:OGX.App.POPUP_FADE, listen_overlay:false});
 
 
 ## Delete
 
-     app.removePopup(_ANIMATION_);
+     app.removePopup(_NAME_, _ANIMATION_);
 
 >Deleting a popup will also call the _destroy_ method of a view.
 
@@ -38,7 +39,7 @@
 
 >All popup events are dispatched at document level. If your popup has buttons, you can listen to a click/tap event on the buttons by doing
 
-     $(document).on(OGX.App.POPUP_BUTTON, function(__event, __data){
+     $(document).on(OGX.Popup.CLICK_BUTTON, function(__event, __data){
              console.log(__data); //logs {index:_INT_, value:_STRING}
      });
 
