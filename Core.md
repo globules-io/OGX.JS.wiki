@@ -1,6 +1,4 @@
-(To be renamed to OGX.Core)
-
-# OGX.MobileCore
+# OGX.Core
 
 >OGX.MobileCore as its name indicates, is the core of the mobile application. It can hold multi stages, add/remove windows into stages, add/remove views into stages and windows as well as some other base functions.
 
@@ -11,7 +9,7 @@
      let config = {
           scopes:_ARRAY_  //List of current permissions the user has - Defaults to ['public']
      };
-     let app = new OGX.MobileCore(config);
+     let app = new OGX.App(config);
 
 ## Stages
 
@@ -50,7 +48,7 @@
 
 >Add a window to the current stage
 
-     app.addWindow(_WINDOW_NAME_, _CONFIG_, _ANIMATION_, _ZINDEX_);
+     app.addWindow(_CONFIG_);
 
 >Get a window of the current stage
 
@@ -108,7 +106,7 @@
 
 >OGX.MobileCore has popups and overlays embedded in its core. A popup is a centered and detached view that can or cannot be placed over an overlay. Overlays can also be used under windows, to create for instance, a sliding menu.
 
-     app.addPopup(_WIDTH_, _HEIGHT_, _VIEW_, _VIEW_CONFIG_, _ANIMATION_, _LISTEN_OVERLAY_);
+     app.addPopup(_CONFIG_);
      app.removePopup(_ANIMATION_);
 
 >For more information about popups, see [[Popups|Popups]]
