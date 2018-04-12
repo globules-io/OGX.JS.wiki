@@ -15,7 +15,7 @@
 * Routing
    * [[Routes and Controllers|Routes]]
 * Components
-   * [[MobileList|MobileList]]
+   * [[ScrollList|ScrollList]]
    * [[MobileViewIceberg|MobileViewIceberg]]
    * [[MobileScrollContainer|MobileScrollContainer]]
    * [[MobileTabs|MobileTabs]]
