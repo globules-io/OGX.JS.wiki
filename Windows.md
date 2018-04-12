@@ -1,4 +1,5 @@
 >Windows are parts of the core, can have static or relative sizes, a main icon, a toolbar with icons, a title, a head bar and a view. In _OGX.JS_, windows are draggable sliding panels. If you wish to create a window like you would see in an operating system environment, you should use a [[popup|Popups]].
+
 >For the following documentation consider _app_ being an instance of [[OGX.Core|Core]]
 
 ## Instantiate 
