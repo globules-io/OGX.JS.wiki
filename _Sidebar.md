@@ -16,7 +16,6 @@
    * [[Routes and Controllers|Routes]]
 * Components
    * [[MobileViewIceberg|MobileViewIceberg]]  
-   * [[MobileTabs|MobileTabs]]
    * [[DynamicList|DynamicList]]
    * [[DisplayList|DisplayList]]
    * [[Calendar|Calendar]]
@@ -31,6 +30,7 @@
    * [[ScrollList|ScrollList]]
    * [[Switch|Switch]]
    * [[SwitchMulti|SwitchMulti]]
+   * [Tabs|Tabs]]
    * [[TagManager|TagManager]]
    * [[ToolTiper|ToolTiper]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
