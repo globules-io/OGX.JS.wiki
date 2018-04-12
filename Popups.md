@@ -35,7 +35,9 @@
 
 ## Listen
 
->All popup events are dispatched at document level. To catch a click event on the first popup button.
+>All popup events are dispatched at document level. If your popup has buttons, you can listen to a click/tap event on the buttons by doing
 
-     $(document).on('click', '.ogx_popup_button:eq(0)', function(){...});
+     $(document).on(OGX.App.POPUP_BUTTON, function(__event, __data){
+             console.log(__data); //logs {index:_INT_, value:_STRING}
+     });
 
