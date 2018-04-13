@@ -1,9 +1,6 @@
-(WIP - not final)
-To do : routing in app.config
+> _OGX.JS_ provides a routing system that is also linked to the browser history.
 
-> OGX.JS provides a routing system that is also linked to the browser history.
-
-> In OGX.JS, a route defines a set a views to be instanced into some elements of a stage and a controller to manage the set of views. But you don't have to use the routing system, it's up to you. In the case of a very simple application, you might not need routing at all.
+> In _OGX.JS_, a route defines a set a views to be instanced into some elements of a stage and a controller to manage the set of views. But you don't have to use the routing system, it's up to you. In the case of a very simple application, you might not need routing at all.
 
 > Let's explore the different cases where using the routing would save us time or not.
 
