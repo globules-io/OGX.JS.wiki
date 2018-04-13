@@ -20,7 +20,7 @@
 
 ### Modes
 
->OGX.TagManager offers different modes of operation when it comes to searching and proposing tags (autocomplete).
+>_OGX.TagManager_ offers different modes of operation when it comes to searching and proposing tags (autocomplete).
 
 >If the operating mode is set to _OGX.TagManager.MODE_STRING_, the component expects the array to be a simple array of strings. If the component is set to editable, meaning that the end user can add tags, the added tags will be stored as string as well.
 
