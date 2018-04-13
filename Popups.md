@@ -24,7 +24,15 @@
 
 >Example - Create a popup of 400x300px, pass it a view 'MyView', with an empty object, a fade animation and ignore user interactions on the _underlying overlay_ (tapping the overlay won't do anything).
    
-     app.addPopup({name:'MyPopup', width:400, height:300, view:'MyView', config:{}, anim:OGX.Popup.POPUP_FADE, listen_overlay:false});
+     app.addPopup({
+          name:'MyPopup', 
+          width:400, 
+          height:300, 
+          view:'MyView', 
+          config:{}, 
+          anim:OGX.Popup.POPUP_FADE, 
+          listen_overlay:false
+      });
 
 >Same but with percent instead
 
