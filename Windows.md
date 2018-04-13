@@ -73,10 +73,12 @@
 > To add a view to a window
 
     app.addToWindow(
-        _WINDOW_NAME, //String, name of the window
-        _VIEW_, //String, name of the view, i.e. OGX.Views.Test = 'Test'
-        _CONFIG_, //Object, the config object for the view, optional
-        _SELECTOR_ //The HTML element to use for that view, optional
+         {
+             name: _WINDOW_NAME, //Required, String, name of the window
+             view: _VIEW_, //Required, String, name of the view, i.e. OGX.Views.Test = 'Test'
+             data: _OBJECT_, //Object, the data object for the view, optional
+             container: _SELECTOR_ //String, The container where the view is going to be append to, i.e. '#mydiv'
+         }
      );
 
 > To remove a view from a window
