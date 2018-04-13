@@ -116,11 +116,10 @@
      //Open existing window
      app.showWindow(
           {
-               name:_WINDOW_NAME_, 
-               anim:_ANIMATION_, 
-               cb:_CALLBACK_,
-               params:_CALLBACK_PARAMS_,
-
+               name:_WINDOW_NAME_, //Required, string
+               anim:_ANIMATION_, //Optional, string or constant
+               cb:_CALLBACK_, //Optional, function to be called once the window is fully shown
+               params:_CALLBACK_PARAMS_, //Optional, params to apply to the callback
           }
      );
 
@@ -134,7 +133,6 @@
                anim:_ANIMATION_, //Optional, string or constant
                cb:_CALLBACK_, //Optional, function to be called once the window is fully shown
                params:_CALLBACK_PARAMS_, //Optional, params to apply to the callback
-
           }
      );
 
