@@ -114,10 +114,29 @@
      let win = app.addWindow(_CONFIG_);
      
      //Open existing window
-     app.showWindow(_WINDOW_NAME_, _ANIMATION_);
+     app.showWindow(
+          {
+               name:_WINDOW_NAME_, 
+               anim:_ANIMATION_, 
+               cb:_CALLBACK_,
+               params:_CALLBACK_PARAMS_,
+
+          }
+     );
+
+
 
 ## Close
-     app.hideWindow(_WINDOW_NAME_, _CALLBACK_, _ANIMATION_);
+
+     app.hideWindow(
+          {
+               name:_WINDOW_NAME_, //Required, string
+               anim:_ANIMATION_, //Optional, string or constant
+               cb:_CALLBACK_, //Optional, function to be called once the window is fully shown
+               params:_CALLBACK_PARAMS_, //Optional, params to apply to the callback
+
+          }
+     );
 
 > The callback is optional and expect a function to be called once the window is fully hidden. If no animation is passed, the animation used to show the window will be reused.
 
