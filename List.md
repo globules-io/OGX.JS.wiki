@@ -2,7 +2,7 @@
 
 >OGX.List is used by many list components and it is recommended to include it in your project/app.
 
->It also is the perfect companion if you are using our JavaScript document store [MonOGX](https://github.com/globules-io/MongOGX).
+>It also is the perfect companion if you are using our JavaScript document store [MongOGX](https://github.com/globules-io/MongOGX).
 
 ## Instantiate
 
