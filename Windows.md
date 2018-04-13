@@ -10,6 +10,8 @@
         width: _WIDTH_% | _WIDTH_px, //Required
         scroll: true|false, //Optional, defaults to false,
         naturalScroll: true|false //Optional, defaults to true,
+        html: _STRING_, //Optional, HTML string to append to the view of the window
+        template: _STRING_, //Optional, HTML template to append to the view of the window
         css: _CUSTOM_CSS_CLASS_,
         style: OGX.Window.STYLE_NONE |
                OGX.Window.STYLE_CLOSE |
@@ -18,7 +20,7 @@
                    OGX.Window.ANIM_RIGHT | 
                    OGX.Window.ANIM_TOP | 
                    OGX.Window.ANIM_BOTTOM, //Optional, default to 
-         zindex: _INT_ ///Optional
+        zindex: _INT_ ///Optional
      }; 
      let win = app.addWindow(config);
 
