@@ -85,7 +85,7 @@
 
     app.removeFromWindow(
         _WINDOW_NAME, //String, name of the window
-        _SELECTOR _//The HTML element to use for that view, optional
+        _SELECTOR _//String, the selector of the container where the view was append to
      );
 
 > Check if a window exists
