@@ -36,7 +36,15 @@
 
 >Same but with percent instead
 
-     app.addPopup({name:'MyPopup', width:'80%', height:'80%', view:'MyView', config:{}, anim:OGX.App.POPUP_FADE, listen_overlay:false});
+     app.addPopup({
+          name:'MyPopup', 
+          width:'80%',
+          height:'80%', 
+          view:'MyView', 
+          config:{}, 
+          anim:OGX.App.POPUP_FADE, 
+          listen_overlay:false
+     });
 
 
 ## Delete
