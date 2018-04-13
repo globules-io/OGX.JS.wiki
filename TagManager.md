@@ -12,8 +12,8 @@
           add_new:true|false, //Allow user to add new tag that isn't in the list of tags of the component
           enabled:true|false,
           tags:_ARRAY_, //Array of available tags
-          currentTags:_ARRAY_,  //Array of selected tags, defaults to []
-          tagAscii:_OBJECT_, //Optional, an key store object holding the ascii value of all tags for speed
+          current_tags:_ARRAY_,  //Array of selected tags, defaults to []
+          tags_ascii:_OBJECT_, //Optional, an key store object holding the ascii value of all tags for speed
           image:_URL, //image of the 'remove' icon embeddded in the tag
           mode:OGX.TagManager.MODE_STRING | OGX.TagManager.MODE_OBJECT | OGX.TagManager.MODE_ASCII, //Work with strings, objects or ascii
           placeholder:_STRING_ //The default text to display in the input field
