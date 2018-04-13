@@ -62,7 +62,6 @@
 > Views require a configuration object such as
 
      let config = {
-          view:_STRING_, //Name of the view (class)
           observe:_BOOL_, //If the mutation observe is active for the view
           scroll:_BOOL_, //If the view contains a scroller
           html:_STRING_, //HTML to be rendered in the view
