@@ -45,7 +45,7 @@
     let win = app.addWindow(config);
 
 ### Scrolling
->If the _scroll_ property is set to true, a [[OGX.Scroller|MobileScrollContainer]] is automatically created in the window, taking the full height of the window. If this case, to render some HTML within the view added to the window, do not use _this.render(_HTML_)_ (from within the view) but do:
+>If the _scroll_ property is set to true, a [[OGX.Scroller|Scroller]] is automatically created in the window, taking the full height of the window. If this case, to render some HTML within the view added to the window, do not use _this.render(_HTML_)_ (from within the view) but do:
 
       let win = app.getWindow(_WINDOW_NAME_);
       let container = win.getContainer();
