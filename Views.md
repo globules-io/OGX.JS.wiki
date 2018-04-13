@@ -55,7 +55,7 @@
 
 >To a window
 
-     app.addToWindow(_WINDOW_NAME, _VIEW_, _CONFIG_, _SELECTOR_);
+     app.addToWindow(_CONFIG_);
 
 ## Get/Set
 
