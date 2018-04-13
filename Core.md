@@ -88,7 +88,7 @@
 
 >Add a view to a window
 
-     app.addToWindow(_WINDOW_NAME_, _VIEW_, _VIEW_CONFIG_, _SELECTOR_);
+     app.addToWindow(_CONFIG_);
 
 >Remove a view from a window
 
