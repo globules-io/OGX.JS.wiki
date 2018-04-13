@@ -1,5 +1,3 @@
-# OGX.Core
-
 >OGX.Core as its name indicates, is the core of the application. It can hold multi stages, add/remove windows into stages, add/remove views into stages and windows as well as some other base functions.
 
 ![OGX.JS stack](https://drive.google.com/uc?id=1y5jtnmZplXD9Ct_7mI65PHTdj3fBsCva)
