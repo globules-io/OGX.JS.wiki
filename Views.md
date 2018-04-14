@@ -70,7 +70,7 @@
      };
 
 ### Scrolling
-If the scroll property is set to true, a OGX.Scroller is automatically created in the view, taking the full height of the view HTML element.
+> If the scroll property is set to true, a OGX.Scroller is automatically created in the view, taking the full height of the view HTML element.
 
 ## Get/Set
 
