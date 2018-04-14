@@ -17,7 +17,7 @@ The concept of view in OGX.JS is basically a zone in the display (an html elemen
 > _OGX.JS_ is heavily developed at the time I'm creating this article so I don't have time for pull requests. It might change in the future but for now we have to stick to this because of our production flow. There might also be some inconsistencies here and there when it comes to variable naming that will be fixed as I go so use at your own risks until an official release.
 
 ## Getting started
->The easiest way to get started with _OGX.JS_ is to follow the getting started guide to build your first app (a Gmail clone) located [[here|Quick-start-up-guide]].
+>The easiest way to get started with _OGX.JS_ is to follow the getting started guide to build your first app, located [[here|Quick-start-up-guide]].
 >_This guide needs to be updated_
 
 
