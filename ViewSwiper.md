@@ -13,3 +13,25 @@
 > If you simply want to create the swiper and its (empty) views and deal with the content on your own, just instantiate the components with an array of string. The component will detect that you are not trying to add views to the stage and will simply create empty views instead.
 
      let config = {..., views:['A', 'B', 'C']};
+
+## listen
+
+> You can listen to user interactions over this component by doing
+
+     swiper.el.on(
+          OGX.ViewSwiper.READY | //Fires when the component is ready
+          OGX.ViewSwiper.SWIPE | //Fires when the user has swiped
+          OGX.ViewSwiper.DRAG |  //Fires when the user starts a drag (before it is transformed to a swipe)
+          OGX.ViewSwiper.RESTORE, //Fires if DRAG isn't converted to SWIPE and restores the positions
+          function(__event, __data){
+          }
+      );
+
+> To stop listening
+
+    swiper.el.off(
+          OGX.ViewSwiper.READY | //Fires when the component is ready
+          OGX.ViewSwiper.SWIPE | //Fires when the user has swiped
+          OGX.ViewSwiper.DRAG |  //Fires when the user starts a drag (before it is transformed to a swipe)
+          OGX.ViewSwiper.RESTORE //Fires if DRAG isn't converted to SWIPE and restores the positions
+      );
