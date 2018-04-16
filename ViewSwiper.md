@@ -22,7 +22,7 @@
      swiper.el.on(
           OGX.ViewSwiper.READY | //Fires when the component is ready
           OGX.ViewSwiper.SWIPE | //Fires when the user has swiped
-          OGX.ViewSwiper.DRAG |  //Fires when the user starts a drag (before it is transformed to a swipe)
+          OGX.ViewSwiper.DRAG  | //Fires when the user starts a drag (before it is transformed to a swipe)
           OGX.ViewSwiper.RESTORE, //Fires if DRAG isn't converted to SWIPE and restores the positions
           function(__event, __data){
           }
@@ -33,7 +33,7 @@
     swiper.el.off(
           OGX.ViewSwiper.READY | //Fires when the component is ready
           OGX.ViewSwiper.SWIPE | //Fires when the user has swiped
-          OGX.ViewSwiper.DRAG  |  //Fires when the user starts a drag (before it is transformed to a swipe)
+          OGX.ViewSwiper.DRAG  | //Fires when the user starts a drag (before it is transformed to a swipe)
           OGX.ViewSwiper.RESTORE //Fires if DRAG isn't converted to SWIPE and restores the positions
       );
 
