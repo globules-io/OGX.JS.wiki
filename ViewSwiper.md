@@ -15,6 +15,12 @@
 
      let config = {..., views:['A', 'B', 'C']};
 
+## Methods
+
+> To show/slide to a view, pass its position
+
+     swiper.showView(_INT_);
+
 ## Listen
 
 > You can listen to user interactions over this component by doing
