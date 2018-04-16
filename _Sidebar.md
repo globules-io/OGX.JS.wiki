@@ -13,7 +13,8 @@
 * Templating
    * [[Templater|Templater]]
 * Routing
-   * [[Routes and Controllers|Routes]]
+   * [[Routes|Routes]]
+   * [[Controllers|Controllers]]
 * Components
    * [[Calendar|Calendar]]
    * [[ContentIndicator|ContentIndicator]] 
