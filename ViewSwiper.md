@@ -2,5 +2,8 @@
 
 ## Instantiate
 
-     let config = {};
+     let config = {
+          container: _STRING_, //Required, the HTML element
+          views: _ARRAY_, //Requited, an array of unique names
+     };
      let swiper = new OGX.ViewSwiper(config);
