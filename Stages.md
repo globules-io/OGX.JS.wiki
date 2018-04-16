@@ -4,6 +4,8 @@
 
 >Stages that are put in the background are offloaded off the screen and most of their components (windows, overlays, popups) are snoozed (in a sleep state) but you can still interact with views.
 
+## Skeleton
+
 >Due to the architecture of the framework, a stage must use the following skeleton.
 
      OGX.Stage.prototype.NAME_OF_YOUR_STAGE = function(){
@@ -18,3 +20,37 @@
 >If you are using the [[CLI|CLI]], you can create a new stage by doing
 
      ogx create stage MyStage
+
+## Methods
+
+> Add a stage to the app
+
+     app.addStage(_STAGE_NAME_, _STAGE_OBJECT, _CONFIG_);
+
+> Remove that stage from the app
+
+    app.removeStage(_STAGE_NAME_);
+
+> Use another stage (to add/remove views for instance)
+
+    app.useStage(_STAGE_NAME_);
+
+> Snooze a stage (all views, windows of this stage)
+
+   app.snoozeStage(_STAGE_NAME_);
+
+> Wake a stage (all views, windows of this stage)
+
+   app.wakeStage(_STAGE_NAME_);
+
+> Show a stage (and hide the current one if any)
+
+   app.showStage(_STAGE_NAME_, _ANIMATION_);
+
+> Add a view to the stage in use
+
+   app.addToStage(_CONFIG_);
+
+> Remove a view from the stage in use
+
+   app.removeFromStage(_SELECTOR_);
