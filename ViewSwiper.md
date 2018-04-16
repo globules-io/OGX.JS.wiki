@@ -15,7 +15,7 @@
 
      let config = {..., views:['A', 'B', 'C']};
 
-## listen
+## Listen
 
 > You can listen to user interactions over this component by doing
 
@@ -36,3 +36,10 @@
           OGX.ViewSwiper.DRAG |  //Fires when the user starts a drag (before it is transformed to a swipe)
           OGX.ViewSwiper.RESTORE //Fires if DRAG isn't converted to SWIPE and restores the positions
       );
+
+## Destroy
+
+> To destroy this component, do
+
+     swiper.destroy();
+
