@@ -14,6 +14,7 @@
    * [[Templater|Templater]]
 * Routing
    * [[Routes|Routes]]
+* Controllers
    * [[Controllers|Controllers]]
 * Components
    * [[Calendar|Calendar]]
