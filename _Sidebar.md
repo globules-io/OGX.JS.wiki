@@ -36,6 +36,7 @@
    * [[Tabs|Tabs]]
    * [[TagManager|TagManager]]
    * [[ToolTiper|ToolTiper]]
+   * [[ViewSwiper|ViewSwiper]]
 * Styling
    * [[Views|Styling-Views]]
    * [[Components|Styling-Components]]
