@@ -11,88 +11,89 @@
 
 ## Stages
 
->Add a stage to the app
+> Add a stage to the app
 
      app.addStage(_STAGE_NAME_, _STAGE_OBJECT, _CONFIG_);
 
->Remove that stage from the app
+> Remove that stage from the app
 
      app.removeStage(_STAGE_NAME_);
 
->Use another stage (to add/remove views for instance)
+> Use another stage (to add/remove views for instance)
 
      app.useStage(_STAGE_NAME_);
 
->Snooze a stage (all views, windows of this stage)
+> Snooze a stage (all views, windows of this stage)
 
      app.snoozeStage(_STAGE_NAME_);
 
->Wake a stage (all views, windows of this stage)
+> Wake a stage (all views, windows of this stage)
 
      app.wakeStage(_STAGE_NAME_);
 
->Show a stage (and hide the current one if any)
+> Show a stage (and hide the current one if any)
 
      app.showStage(_STAGE_NAME_, _ANIMATION_);
 
->Add a view to the stage in use 
+> Add a view to the stage in use 
 
      app.addToStage(_CONFIG_);
 
->Remove a view from the stage in use
+> Remove a view from the stage in use
+
      app.removeFromStage(_SELECTOR_);
 
 ## Windows
 
->Add a window to the current stage
+> Add a window to the current stage
 
      app.addWindow(_CONFIG_);
 
->Get a window of the current stage
+> Get a window of the current stage
 
      app.getWindow(_WINDOW_NAME_);
 
->Check if a window exists in the current stage
+> Check if a window exists in the current stage
 
      app.windowExists(_WINDOW_NAME_);
 
->Show a window in the current stage
+> Show a window in the current stage
 
      app.showWindow(_CONFIG_);
 
->Hide it
+> Hide it
 
      app.hideWindow(_CONFIG_);
 
->Snooze it (and all its views)
+> Snooze it (and all its views)
 
      app.snoozeWindow(_WINDOW_NAME_);
 
->Wake a window and its views
+> Wake a window and its views
 
      app.wakeWindow(_WINDOW_NAME_);
 
->Blur a window (fires the blur method of a view)
+> Blur a window (fires the blur method of a view)
 
      app.blurWindow(_WINDOW_NAME_);
 
->Focus a window (fires the focus method of a view)
+> Focus a window (fires the focus method of a view)
 
      app.focusWindow(_WINDOW_NAME_);
 
->remove a window
+> remove a window
 
      app.removeWindow(_WINDOW_NAME_);
 
->Add a view to a window
+> Add a view to a window
 
      app.addToWindow(_CONFIG_);
 
->Remove a view from a window
+> Remove a view from a window
 
      app.removeFromWindow(_WINDOW_NAME_, _SELECTOR_);
 
->Get the default view for a window if the window uses the default template (no html passed)
+> Get the default view for a window if the window uses the default template (no html passed)
 
      app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
 
@@ -107,10 +108,10 @@
      app.addPopup(_CONFIG_);
      app.removePopup(_ANIMATION_);
 
->For more information about popups, see [[Popups|Popups]]
+> For more information about popups, see [[Popups|Popups]]
 
->To easily add an overlay to the display, do
+> To easily add an overlay to the display, do
 
      app.addOverlay(_CLOSE_ON_CLICK, _ANIMATION_);
 
->This way, it is possible to have different behaviors when it comes to popups and windows. For more information about overlays, see [[Overlays|Overlays]]
+> This way, it is possible to have different behaviors when it comes to popups and windows. For more information about overlays, see [[Overlays|Overlays]]
