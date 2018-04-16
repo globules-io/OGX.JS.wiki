@@ -37,20 +37,20 @@
 
 > Snooze a stage (all views, windows of this stage)
 
-   app.snoozeStage(_STAGE_NAME_);
+    app.snoozeStage(_STAGE_NAME_);
 
 > Wake a stage (all views, windows of this stage)
 
-   app.wakeStage(_STAGE_NAME_);
+    app.wakeStage(_STAGE_NAME_);
 
 > Show a stage (and hide the current one if any)
 
-   app.showStage(_STAGE_NAME_, _ANIMATION_);
+    app.showStage(_STAGE_NAME_, _ANIMATION_);
 
 > Add a view to the stage in use
 
-   app.addToStage(_CONFIG_);
+    app.addToStage(_CONFIG_);
 
 > Remove a view from the stage in use
 
-   app.removeFromStage(_SELECTOR_);
+    app.removeFromStage(_SELECTOR_);
