@@ -48,7 +48,7 @@
 
 ## Buttons
 
-> You can add buttons to your popup either by passing an array of strings (labels of buttons) or an array of objects. If you use string, you will need to listen to the events of the popup, (see _Listen_), such as
+> You can add buttons to your popup either by passing an array of strings (labels of buttons) or an array of objects. If you use strings, you will need to listen to the events of the popup, (see _Listen_), such as
 
       app.addPopup({
          ...
