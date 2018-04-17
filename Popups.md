@@ -9,7 +9,7 @@
           width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           title:_STRING_, //Optional, the title of the popup,
-          buttons:_ARRAY_, //Optional, an array of strings
+          buttons:_ARRAY_, //Optional, an array of strings or objects
           view:_STRING_, //Optional, the view to instantiate in the popup
           config:_OBJECT_, //Optional, the config object for the view
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
@@ -45,6 +45,26 @@
           anim:OGX.App.POPUP_FADE, 
           listen_overlay:false
      });
+
+## Buttons
+
+> You can add buttons to your popup either by passing an array of strings (labels of buttons) or an array of objects. If you use string, you will need to listen to the events of the popup, (see _Listen_), such as
+
+      app.addPopup({
+         ...
+         buttons:['OK', 'Cancel']
+      });
+
+
+> If you'd rather not listen to events and have a callback called when the button is hit instead, do
+
+      app.addPopup({
+         ...
+         buttons:[{label:'OK', callback:myFunction}, {label:'Cancel', callback:otherFunction}]
+      });
+
+      function myFunction(){ ... }
+      function otherFunction(){ ... }
 
 
 ## Delete
