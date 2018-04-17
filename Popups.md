@@ -48,12 +48,16 @@
 
 ## Buttons
 
-> You can add buttons to your popup either by passing an array of strings (labels of buttons) or an array of objects. If you use strings, you will need to listen to the events of the popup, (see _Listen_ at the bottom), such as
+> You can add buttons to your popup either by passing an array of strings (labels of buttons) or an array of objects. If you use strings, you will need to listen to the events of the popup, such as
 
       app.addPopup({
          ...
          buttons:['OK', 'Cancel']
       });
+
+      $(document).on(OGX.Popup.CLICK_BUTTON, function(__event, __data){
+          console.log(__data); //logs {index:_INT_, value:_STRING} where index is the button index and value its label
+       });
 
 
 > If you'd rather not listen to events and have a callback called when the button is hit instead, do
@@ -73,11 +77,5 @@
 
 >Deleting a popup will also call the _destroy_ method of a view.
 
-## Listen
-
->All popup events are dispatched at document level. If your popup has buttons, you can listen to a click/tap event on the buttons by doing
-
-     $(document).on(OGX.Popup.CLICK_BUTTON, function(__event, __data){
-             console.log(__data); //logs {index:_INT_, value:_STRING}
-     });
+    
 
