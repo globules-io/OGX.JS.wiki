@@ -1,4 +1,4 @@
-> OGX.JS comes with a CLI to facilitate the creation of files and the preparation for debug or release builds (Windows only).
+> OGX.JS comes with a CLI to facilitate the creation of files and the preparation for debug or release builds (Windows only). This is only valid for a [Cordova](http://http://cordova.apache.org) project
 
 > Available commands
 
