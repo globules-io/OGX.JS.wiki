@@ -45,7 +45,7 @@
     let win = app.addWindow(config);
 
 ### Scrolling
->If the _scroll_ property is set to true, a [[OGX.Scroller|Scroller]] is automatically created in the window, taking the full height of the window. If this case, when using _this.render(_HTML_)_, the content will be rendered inside the [[scroller|Scroller]] inside the view.
+>If the _scroll_ property is set to true, a [[OGX.Scroller|Scroller]] is automatically created in the window, taking the full height of the window. If this case, when using _this.render(_HTML_)_, the content will be rendered inside the scroller inside the view.
 
 >There are two scrolling modes available in this component. In most cases, _naturalScroll_ is the better choice and should be used whenever possible. While the problem doesn't happen on Android Webview, the stack ordering of iOS Webview breaks the _naturalScroll_ in this particular case (scroll in anime-able window). To prevent this, you can use the _synthetic scroll_ by setting _naturalScroll_ to _false_, which will mimics the unavailable natural scroll.
 
