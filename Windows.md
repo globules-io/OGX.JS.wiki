@@ -9,7 +9,7 @@
         name:_STRING_, //Required        
         width: _WIDTH_% | _WIDTH_px, //Required
         scroll: true|false, //Optional, defaults to false,
-        naturalScroll: true|false //Optional, defaults to true,
+        natural_scroll: true|false //Optional, defaults to true,
         html: _STRING_, //Optional, HTML string to append to the view of the window
         template: _STRING_, //Optional, HTML template to append to the view of the window
         css: _CUSTOM_CSS_CLASS_,
