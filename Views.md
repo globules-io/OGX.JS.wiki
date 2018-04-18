@@ -96,6 +96,10 @@
 
      this.showLoading(_BOOL_, _OBJECT_);
 
+>To display the default loader popup, do
+ 
+     this.showLoading(true);
+
 >To display a loader popup of a size of 80x50px, do
 
      this.showLoading(true, {width:80, height:50});
