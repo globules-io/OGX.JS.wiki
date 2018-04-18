@@ -1,5 +1,3 @@
-# OGX.GroupedList
-
 >OGX.GroupedList is a component to group a list of objects by the value of a common property and display groups in a nested fashion. This components only supports one level of grouping for now. It also supports sorting.
 
 >OGX.GroupedList extends [[OGX.NestedList|NestedList]] and requires [[OGX.Templater|Templater]] and [[OGX.List|List]] so all 3 components are needed to run this one.
