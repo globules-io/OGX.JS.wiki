@@ -25,7 +25,22 @@
          ...
      }
 
-> The _home_ attribute defines the default route upon start of the application. It MUST have a default route. To know more about routes, click [[here|Routes]]
+> The _home_ attribute defines the default route upon start of the application. It MUST have a default route.
+
+## Templates
+
+> To load and store your HTML templates into the core, add them to the configuration file, such as
+
+     {
+         ...
+         "templates":{
+              "Stage1":"template.Stage1.html",
+              "News":"template.News.html",
+              "User":"template.User.html",
+              ...         
+         },
+         ...
+     }
      
 
 ## Instantiate
