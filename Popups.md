@@ -36,13 +36,14 @@
       });   
 
 
-> Example - Create a simple popup of 400px x 300px with a HTML template
+> Example - Create a simple popup of 400px x 300px with a HTML template, and an overlay
 
      app.addPopup({
           name:'MyPopup', 
           width:400, 
           height:300,          
           anim:OGX.Popup.POPUP_FADE, 
+          overlay:true,
           listen_overlay:false,
           template:'MyPopupTemplate'
       });   
