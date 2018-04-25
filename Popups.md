@@ -32,6 +32,7 @@
           html:'<p>Some HTML content</p>'
       });   
 
+
 > Example - Create a simple popup of 400px x 300px with a HTML template
 
      app.addPopup({
@@ -55,6 +56,7 @@
           view:{view:'MyView', scroll:false, observe:false}, 
       });
 
+
 >Same but with percent instead
 
      app.addPopup({
@@ -66,7 +68,8 @@
           view:{view:'MyView', scroll:false, observe:false}, 
      });
 
-> Note : it is important to remember that
+> Note : it is important to remember that HTML content can be injected either at popup level or view level, same remark for scrollers.
+
 
 ## Buttons
 
