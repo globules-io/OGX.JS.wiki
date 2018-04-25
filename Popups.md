@@ -9,7 +9,8 @@
           width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           title:_STRING_, //Optional, the title of the popup,
-          buttons:_ARRAY_, //Optional, an array of strings or objects         
+          buttons:_ARRAY_, //Optional, an array of strings or objects    
+          scroller:_BOOL_, //Optional, if the popup contains a scroller     
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
           template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
           anim:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
@@ -19,9 +20,31 @@
           view:_OBJECT_, //Optional, a view configuration object
      };
      app.addPopup(config);
-   
 
->Example - Create a popup of 400x300px, pass it a view 'MyView', with an empty object, a fade animation and ignore user interactions on the _underlying overlay_ (tapping the overlay won't do anything).
+> Example - Create a simple popup of 400px x 300px with custom HTML in it
+
+     app.addPopup({
+          name:'MyPopup', 
+          width:400, 
+          height:300,          
+          anim:OGX.Popup.POPUP_FADE, 
+          listen_overlay:false,
+          html:'<p>Some HTML content</p>'
+      });   
+
+> Example - Create a simple popup of 400px x 300px with a HTML template
+
+     app.addPopup({
+          name:'MyPopup', 
+          width:400, 
+          height:300,          
+          anim:OGX.Popup.POPUP_FADE, 
+          listen_overlay:false,
+          template:'MyPopupTemplate'
+      });   
+
+
+> Example - Create a popup of 400x300px, pass it a view 'MyView', with an empty object, a fade animation and ignore user interactions on the _underlying overlay_ (tapping the overlay won't do anything).
    
      app.addPopup({
           name:'MyPopup', 
@@ -42,6 +65,8 @@
           listen_overlay:false,
           view:{view:'MyView', scroll:false, observe:false}, 
      });
+
+> Note : it is important to remember that
 
 ## Buttons
 
