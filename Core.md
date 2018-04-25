@@ -13,7 +13,7 @@
 
 ## Routing
 
-> Check out the page dedicated to the routing system
+> The routing for the entire application must be defined in this file. To learn more about the routing system, out the [[page dedicated|Routes]] to this.
 
 ## Stages
 
