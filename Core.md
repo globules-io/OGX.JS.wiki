@@ -43,6 +43,10 @@
      }
 
 > Note that templates must be placed in the _www/html/templates_ folder.
+
+## Scopes
+
+> An array of available scopes for the entire application. If your application doesn't handle multiple types of users with different permissions, leave it to _["public"]_
      
 
 ## Instantiate
