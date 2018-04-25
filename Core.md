@@ -50,11 +50,8 @@
      
 
 ## Instantiate
-
-     let config = {
-          scopes:_ARRAY_  //List of current permissions the user has - Defaults to ['public']
-     };
-     let app = new OGX.App(config);
+    
+     let app = new OGX.App();
 
 ## Stages
 
