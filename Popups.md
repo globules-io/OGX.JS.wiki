@@ -12,6 +12,7 @@
           buttons:_ARRAY_, //Optional, an array of strings or objects
           view:_STRING_, //Optional, the view to instantiate in the popup
           config:_OBJECT_, //Optional, the config object for the view
+          data:_OBJECT_, //Optional, a data object to pass to the view
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
           template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
           anim:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
@@ -29,7 +30,6 @@
           width:400, 
           height:300, 
           view:'MyView', 
-          config:{}, 
           anim:OGX.Popup.POPUP_FADE, 
           listen_overlay:false
       });
@@ -41,7 +41,6 @@
           width:'80%',
           height:'80%', 
           view:'MyView', 
-          config:{}, 
           anim:OGX.App.POPUP_FADE, 
           listen_overlay:false
      });
