@@ -154,7 +154,7 @@
 
      app.removeFromPopup('MyPopup', '.my_selector');
 
-## Delete
+## Remove
 
      app.removePopup(_NAME_, _ANIMATION_);
 
