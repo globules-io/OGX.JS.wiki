@@ -13,7 +13,19 @@
 
 ## Routing
 
+> Check out the page dedicated to the routing system
 
+## Stages
+
+> The stages to be added to your app upon start. For instance, if your app is going to have one stage that you have named _stage1_, and will be using the Stage object _Stage1_ and the HTML template _Stage_, then your configuration will look like this 
+
+     {
+         ...
+         "stage1":{"stage":"Stage1", "template":"Stage", "observe":false, "use":true, "home":"stage1/news"}
+         ...
+     }
+
+> The _home_ attribute defines the default route upon start of the application. It MUST have a default route. To know more about routes, click [[here|Routes]]
      
 
 ## Instantiate
