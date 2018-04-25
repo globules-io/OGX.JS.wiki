@@ -1,6 +1,20 @@
->OGX.Core as its name indicates, is the core of the application. It can hold multi stages, add/remove windows into stages, add/remove views into stages and windows as well as some other base functions.
+> _OGX.App_ is the core of the application. It can hold multi stages, windows, popups and an overlay per stage.
 
 ![OGX.JS stack](https://drive.google.com/uc?id=1y5jtnmZplXD9Ct_7mI65PHTdj3fBsCva)
+
+> _OGX.App_ requires a configuration file _app.config_ that must exist in the www folder of your project. If you are using the [[CLI|CLI]], the file is automatically created when initialiazing the project by doing _ogx init_. Otherwise, create that file by hand, here is the skeleton
+
+     {
+         "routing":{},
+         "stages":{},
+         "templates":{},
+         "scopes":["public"]         
+     }
+
+## Routing
+
+
+     
 
 ## Instantiate
 
