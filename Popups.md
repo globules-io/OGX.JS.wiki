@@ -94,6 +94,7 @@
           view:{view:'MyView', scroll:false, observe:false}, 
      });
 
+> Note that using scrollers at view level is only useful when you have multiple views in the same popup. Otherwise, if your popup only contains 1 view then you should use the popup scroller instead.
 
 ## Buttons
 
