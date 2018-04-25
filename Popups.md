@@ -9,16 +9,14 @@
           width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           title:_STRING_, //Optional, the title of the popup,
-          buttons:_ARRAY_, //Optional, an array of strings or objects
-          view:_STRING_, //Optional, the view to instantiate in the popup
-          config:_OBJECT_, //Optional, the config object for the view
-          data:_OBJECT_, //Optional, a data object to pass to the view
+          buttons:_ARRAY_, //Optional, an array of strings or objects         
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
           template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
           anim:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
           listen_overlay:_BOOLEAN_, //Optional, defaults to false, if the core should listen for clicks on the overlay and hide it
           zindex:_INT_ //Optional, the z-index of the popup,
-          css:_STRING_ //Optional, an css class to be added to the body of the popup
+          css:_STRING_ //Optional, an css class to be added to the body of the popup,
+          view:_OBJECT_, //Optional, a view configuration object
      };
      app.addPopup(config);
    
@@ -29,7 +27,7 @@
           name:'MyPopup', 
           width:400, 
           height:300, 
-          view:'MyView', 
+          view:{view:'MyView', scroll:false, observe:false}, 
           anim:OGX.Popup.POPUP_FADE, 
           listen_overlay:false
       });
@@ -40,7 +38,7 @@
           name:'MyPopup', 
           width:'80%',
           height:'80%', 
-          view:'MyView', 
+          view:{view:'MyView', scroll:false, observe:false}, 
           anim:OGX.App.POPUP_FADE, 
           listen_overlay:false
      });
