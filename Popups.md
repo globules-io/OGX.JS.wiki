@@ -26,10 +26,10 @@
      app.addPopup({
           name:'MyPopup', 
           width:400, 
-          height:300, 
-          view:{view:'MyView', scroll:false, observe:false}, 
+          height:300,          
           anim:OGX.Popup.POPUP_FADE, 
-          listen_overlay:false
+          listen_overlay:false,
+          view:{view:'MyView', scroll:false, observe:false}, 
       });
 
 >Same but with percent instead
@@ -37,10 +37,10 @@
      app.addPopup({
           name:'MyPopup', 
           width:'80%',
-          height:'80%', 
-          view:{view:'MyView', scroll:false, observe:false}, 
+          height:'80%',           
           anim:OGX.App.POPUP_FADE, 
-          listen_overlay:false
+          listen_overlay:false,
+          view:{view:'MyView', scroll:false, observe:false}, 
      });
 
 ## Buttons
