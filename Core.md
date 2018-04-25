@@ -41,6 +41,8 @@
          },
          ...
      }
+
+> Note that templates must be placed in the _www/html/templates_ folder.
      
 
 ## Instantiate
