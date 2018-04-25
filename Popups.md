@@ -119,12 +119,45 @@
       function myFunction(){ ... }
       function otherFunction(){ ... }
 
+## Add/Remove views
+
+> To add a view to a popup
+
+     app.addToPopup(
+          {
+              name: _POPUP_NAME, //Required, String, name of the popup
+              view: _VIEW_, //Required, String, name of the view, i.e. OGX.Views.Test = 'Test'
+              data: _OBJECT_, //Object, the data object for the view, optional
+              container: _SELECTOR_ //String, optional. The container where the view is going to be append to, i.e. '#mydiv'. Defaults to '.ogx_popup_body:first'
+          }
+      );
+
+> If the container is not set, the default view for the popup will be used. But if your popup was instantiated with HTML content, and you wish to create a view inside the HTML element (corresponding to the selector '.my_selector'), do
+
+     app.addToPopup(
+          {
+              name:'MyPopup', 
+              view: 'MyView',
+              container:'.my_selector'
+          }
+      );
+
+> To remove a view from a popup
+
+     app.removeFromPopup(_POPUP_NAME_, _SELECTOR_);
+
+> For instance, remove the view that was instanced in the popup at the default container
+
+     app.removeFromPopup('MyPopup');
+
+> To remove a specific view in a specific container
+
+     app.removeFromPopup('MyPopup', '.my_selector');
 
 ## Delete
 
      app.removePopup(_NAME_, _ANIMATION_);
 
->Deleting a popup will also call the _destroy_ method of a view.
-
+> Deleting a popup will also call the _destroy_ method of any view embedded inside the popup.
     
 
