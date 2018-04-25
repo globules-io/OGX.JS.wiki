@@ -19,7 +19,9 @@
           css:_STRING_ //Optional, an css class to be added to the body of the popup,
           view:_OBJECT_, //Optional, a view configuration object
      };
+
      app.addPopup(config);
+
 
 > Example - Create a simple popup of 400px x 300px with custom HTML in it
 
