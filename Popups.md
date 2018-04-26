@@ -122,6 +122,16 @@
       function myFunction(){ ... }
       function otherFunction(){ ... }
 
+> You can also add custom parameters to your callbacks per button, which are going to be passed to the callback functions such as
+
+      app.addPopup({
+         ...
+         buttons:[{label:'OK', callback:myFunction, params:true}, {label:'Cancel', callback:otherFunction, params:false}]
+      });
+
+> A click on the _OK_ button of the popup will call _myFunction_ and pass it _true_
+
+
 ## Add/Remove views
 
 > To add a view to a popup
