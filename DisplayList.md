@@ -10,16 +10,16 @@ OGX.DisplayList uses [[OGX.Templater|Templater]] and is built as a static class/
 >To render a list with a template in this element, do
 
      let list = [{type:'sedan', price:5000}, {type:'coupe', price:10000}, {type:'pickup', price:8000}];
-     let template = '<span>$type</span><span>$price</span>';
+     let display = {html:'<span class="item"><span>$type</span><span>$price</span></span>'};
 
-     OGX.DisplayList.render({container:'#list', list:list, template:template});
+     OGX.DisplayList.render({container:'#list', list:list, display:display});
 
 >The result will be
 
      <div id="list">
-         <span>sedan</span><span>5000</span>
-         <span>coupe</span><span>10000</span>
-         <span>pickup</span><span>8000</span>
+         <span class="item"><span>sedan</span><span>5000</span></span>
+         <span class="item"><span>coupe</span><span>10000</span></span>
+         <span class="item"><span>pickup</span><span>8000</span></span>
      </div>
 
 >You can also know when the list has render by listening to its container doing
