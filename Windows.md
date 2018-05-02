@@ -103,6 +103,14 @@
 
 > Waking a window will re-attach the window and call focus upon it.
 
+## Drag
+
+> You also can enable or disable dragging of the window on the fly by doing
+
+    let win = app.getWindow('MyWindow');
+    win.enableDrag();
+    win.disableDrag();
+
 ## Open
      //Create and open
      let win = app.addWindow(_CONFIG_);
