@@ -39,7 +39,7 @@
            ...
       },
 
->To render a common calendar displaying month by month and swipable left/right, that can also display in view and day view, do
+>To render a common calendar displaying month by month and swipable left/right, that can also display a week and day view, do
 
       let config = {
            views:[
