@@ -19,7 +19,7 @@
          views:[
               {view:'Login', template:'Login', observe:false},
               {view:'Register', template:'Register', observe:false},
-              {view:'Recover', template:'Register', observe:false}
+              {view:'Recover', template:'Recover', observe:false}
          ]
     };
     let swiper = new OGX.ViewSwiper(config);
