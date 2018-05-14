@@ -11,7 +11,7 @@
      };
      let swiper = new OGX.ViewSwiper(config);
 
-> For instance, we could use this component for a login view, which could display 3 sub views, such as Login, Register and Recover. In this case, we would do
+> For instance, we could use this component for a home view, which would display 3 sub views, such as Login, Register and Recover. In this case, we would do
 
     let config = {
          container:'#home',
