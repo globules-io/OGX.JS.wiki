@@ -11,6 +11,19 @@
      };
      let swiper = new OGX.ViewSwiper(config);
 
+> For instance, we could use this component for a login view, which could display 3 sub views, such as Login, Register and Recover. In this case, we would do
+
+    let config = {
+         container:'#home',
+         core:app,
+         views:[
+              {view:'Login', template:'Login', observe:false},
+              {view:'Register', template:'Register', observe:false},
+              {view:'Recover', template:'Register', observe:false}
+         ]
+    };
+    let swiper = new OGX.ViewSwiper(config);
+
 > If you simply want to create the swiper and its (empty) views and deal with the content on your own, just instantiate the components with an array of string. The component will detect that you are not trying to add views to the stage and will simply create empty views instead.
 
      let config = {..., views:['A', 'B', 'C']};
