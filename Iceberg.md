@@ -8,14 +8,14 @@
      };
      let iceberg = new OGX.Iceberg(config);
 
-> You can use _left_ or _right_ or both. If the _WIDTH_ is in pixels, the expected value is an int/number. If you wish to use percentage, you have to pass the % symbol and the expected value is a string, such as "30%". If you are using this component as stand alone, you do not need to pass a center value, since the center view is always created by default.
+> You can use _left_ or _right_ or both. If the _WIDTH_ is in pixels, the expected value is an int/number. If you wish to use percentage, you have to pass the % symbol and the expected value is a string, such as "30%". If you are using this component as stand alone, you do not need to pass a _main_ value, since the main view is always created by default.
 
 > If you wish to auto instantiate views within the components, pass the view configuration object for each view instead, such as
 
      let config = {
           container:_SELECTOR_, 
           left:{width:'50%', view:'MyView', template:'MyTemplate', observe:false},
-          center:{view:'SomeView', template:'SomeTemplate', observe:false},
+          main:{view:'SomeView', template:'SomeTemplate', observe:false},
           right:{width:200, view:'MyOtherView', html:'<div class="myclass"></div>', observe:false},
           core:app
      };
