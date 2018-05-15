@@ -62,3 +62,5 @@
 
      swiper.destroy();
 
+> Note that calling destroy will also remove/destroy any view from the app if the component was used to instantiate views.
+
