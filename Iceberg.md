@@ -1,4 +1,4 @@
->_OGX.Iceberg_ represents a single container containing 2 or 3 views. The concept of iceberg comes from the fact that one part of the container is visible but there is more to it like the bloc of ice floating in the sea. Swiping left or right slides the main view to reveal an "hidden" part of it (via another view).
+>_OGX.Iceberg_ represents a single container containing 2 or 3 views. The concept of iceberg comes from the fact that one part of the container is visible but there is more to it like the block of ice floating in the sea. Swiping left or right slides the main view to reveal an "hidden" part of it (via another view).
 
 ## Instantiate
      let config = {
