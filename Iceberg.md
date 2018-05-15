@@ -12,7 +12,7 @@
      };
      let iceberg = new OGX.Iceberg(config);
 
->You can use _left_ or _right_ or both.
+> You can use _left_ or _right_ or both. If the _WIDTH_ is in pixels, the expected value is an int/number. If you wish to use percentage, you have to pass the % symbol and the expected value is a string, such as "30%".
 
 ## Listen
      iceberg.el.on(
