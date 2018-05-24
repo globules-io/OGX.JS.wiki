@@ -15,7 +15,7 @@
 
      let config = {
           container:'#mydiv',
-          users:[{_id:1, name:'Jack'}, {_id:2, name:'Diane'}]
+          users:[{_id:1, name:'Jack'}, {_id:2, name:'Diane'}, {_id:3, name:'Roger'} ...]
           key:'_id'
           user:1
      };
