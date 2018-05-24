@@ -31,7 +31,7 @@
    * [[QuadSwiper|QuadSwiper]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
    * [[Roulette|Roulette]]
-   * [[stackedTree|StackedTree]]  
+   * [[StackedTree|StackedTree]]  
    * [[Scroller|Scroller]]
    * [[ScrollList|ScrollList]]
    * [[Switch|Switch]]
