@@ -20,7 +20,16 @@
           user:1
      };
      let chatroom = new OGX.ChatRoom(config);
-    
+
+### Get/Set
+
+     chatroom.setUsers(_ARRAY_);
+     chatroom.setUser(_ID_);
+     chatroom.setMessages(_ARRAY_);
+     chatroom.addMessage(_MSG_OBJ_);
+     chatroom.userTyping(_BOOL_, _ID_);
+     chatroom.setCompose(_STRING);
+     chatroom.clear();    
 
 ## Destroy
 
