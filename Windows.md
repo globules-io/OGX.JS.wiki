@@ -39,7 +39,7 @@
         name: 'MyWindow',
         style: OGX.Window.STYLE_BACK,
         width: '300px',
-        anim: OGX.MobileWindow.ANIM_LEFT,
+        anim: OGX.Window.ANIM_LEFT,
         scroll:true     
     };
     let win = app.addWindow(config);
