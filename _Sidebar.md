@@ -18,6 +18,7 @@
    * [[Controllers|Controllers]]
 * Components
    * [[Calendar|Calendar]]
+   * [[ChatRoom|ChatRoom]]
    * [[ContentIndicator|ContentIndicator]] 
    * [[DisplayList|DisplayList]]
    * [[DynamicList|DynamicList]]
