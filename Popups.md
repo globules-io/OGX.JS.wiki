@@ -170,6 +170,13 @@
 
      app.removeFromPopup('MyPopup', '.my_selector');
 
+## Hide/SHow
+
+> You can also hide and show popups without removing them, in the case you have a workflow with multiple popups and you wish to switch from one to the other.
+
+    app.hidePopup(_NAME_);
+    app.showPopup(_NAME_);
+
 ## Remove
 
      app.removePopup(_NAME_, _ANIMATION_);
