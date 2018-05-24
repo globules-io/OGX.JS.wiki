@@ -7,6 +7,7 @@
           users:_ARRAY_, an array of objects representing a list of users
           key:_STRING_, the unique property such as an id common to the list of users
           user:_KEY_, the current user respecting the key property
+          messages:_ARRAY_ the array of objects representing the messages of the conversation
      };
      let chatroom = new OGX.ChatRoom(config);
 
