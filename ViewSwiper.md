@@ -24,9 +24,9 @@
     };
     let swiper = new OGX.ViewSwiper(config);
 
-> If you simply want to create the swiper and its (empty) views and deal with the content on your own, just instantiate the components with an array of string. The component will detect that you are not trying to add views to the stage and will simply create empty views instead.
+> If you simply want to render HTML content instead of adding views, simply pass the content as string.
 
-     let config = {..., views:['A', 'B', 'C']};
+     let config = {..., views:['<span>View A</span>', '<span>View B</span>', '<span>view C</span>']};
 
 ## Methods
 
