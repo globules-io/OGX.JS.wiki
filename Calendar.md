@@ -10,7 +10,9 @@
      let config = {
           container:_SELECTOR_, //Required, The selector for the target HTML element
           view:_INT_, //Required, the view to display
-          views:_ARRAY_, //Required, an array of view
+          views:_ARRAY_, //Required, an array of view,
+          selectable:_BOOL_, //Optional, user can select a day or not, defaults to true
+          swipable:_BOOL_, //Optional, user can swipe, default to true
           data:_OBJECT_ //Optional, a schedule data object
      };
 
