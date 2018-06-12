@@ -34,9 +34,9 @@
 
      swiper.showView(_INT_);
 
-> To get the current displayed panel (int)
+> To get the current displayed panel
 
-     swiper.getView();
+     let current = swiper.getView();
 
 ## Listen
 
