@@ -34,6 +34,10 @@
 
      swiper.showView(_INT_);
 
+> To get the current displayed panel (int)
+
+     swiper.getView();
+
 ## Listen
 
 > You can listen to user interactions over this component by doing
