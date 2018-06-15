@@ -12,6 +12,15 @@
 
 > to do : document map obj methods
 
+## Events
+
+> To check if the map is ready to use, do
+
+      $(document).on(OGX.GeoTools.MAP_LOADED, function(){
+           //map ready
+      });
+      geotools.setMap(map);
+
 ## Geo Methods
 
 > Retrieve latitude and longitude given a partial or complete address
