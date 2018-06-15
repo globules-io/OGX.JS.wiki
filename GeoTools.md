@@ -21,6 +21,8 @@
       });
       geotools.setMap(map);
 
+> to do : document other events
+
 ## Geo Methods
 
 > Retrieve latitude and longitude given a partial or complete address
