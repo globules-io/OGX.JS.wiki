@@ -45,7 +45,7 @@
 
 >In the following example, we create a new property _dage_ that takes and displays the value of the property _age_ if the property _age_hidden_ is not set to true.
 
-     let template = '<span class="name">$name</span><span class="age">{{calc $age_hidden===true?$dage="":$dage=$age}}{{$dage}}</span>';
+     let template = '<span class="name">{{$name}}</span><span class="age">{{calc $age_hidden===true?$dage="":$dage=$age}}{{$dage}}</span>';
 
      let html = OGX.Templater.templatize(array[0], template); 
      //<span class="name">Paul</span><span class="age">20</span>
