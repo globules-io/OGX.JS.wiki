@@ -8,17 +8,17 @@
 
      let html = OGX.Templater.templatize(_OBJECT_, _TEMPLATE_);
 
->To replace the properties in a template with the actual values of an object, do
-
-     let template = '<span>$name</span><span>$age</span><span>$home.state</span>';
-     let html = OGX.Templater.templatize(array[0], template);
-     //<span>Paul</span><span>20</span><span>ON</span>
-
 ## Simple echo
 
 >To simply output the value of a property, do 
 
      {{$property}}
+
+>so, to replace the properties in a template with the actual values of an object, do
+
+     let template = '<span>{{$name}}</span><span>{{$age}}</span><span>{{$home.state}}</span>';
+     let html = OGX.Templater.templatize(array[0], template);
+     //<span>Paul</span><span>20</span><span>ON</span>
 
 
 ## Templating operations
