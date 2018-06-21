@@ -31,6 +31,8 @@
 
       {{calc expression}}
 
+> For instance
+
       {{calc $age>30?$css="grey":$css="blue"}}
 
 > means if the _age_ property of the object is bigger than 30, set (or create) a property _css_ on my object and give it a value of _"grey"_. Then add the value of the property _css_ inside the class attribute. Which would give, once the object is _templatized_:
