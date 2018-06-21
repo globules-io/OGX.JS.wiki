@@ -14,6 +14,12 @@
      let html = OGX.Templater.templatize(array[0], template);
      //<span>Paul</span><span>20</span><span>ON</span>
 
+## Simple echo
+
+>To simply output the value of a property, do 
+
+     {{$property}}
+
 
 ## Templating operations
 
