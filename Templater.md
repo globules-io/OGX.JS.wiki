@@ -21,6 +21,10 @@
      
      let template = ' {{calc @age>30?@css="grey":@css="blue"}}<div class="user $css"><span class="age">$age</span></div>';
 
+> The calc operator works this way
+
+      {{calc expression}}
+
 >_{{calc @age>30?@css="grey":@css="blue"}}_ means if the _age_ property of the object is bigger than 30, set (or create) a property _css_ on my object and give it a value of _"grey"_. Then add the value of the property _css_ inside the class attribute. Which would give, once the object is _templatized_:
 
      let html = OGX.Templater.templatize(array[0], template); 
