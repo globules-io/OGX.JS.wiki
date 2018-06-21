@@ -70,6 +70,10 @@
 
       let template = '<span>$name</span><ul>{{loop $colors <li style="background-color:$colors.$"></li>)$</ul>';
 
+> The loop operator works this way
+
+      {{loop array_to_loop_on template_to_use}}
+
 > The resulting html is the following
 
       <span>blue</span><ul><li style="background-color:#0000FF"></li><li style="background-color:#0011FF"></li><li style="background-color:#0022FF"></li></ul><span>red</span><ul><li style="background-color:#FF0000"></li><li style="background-color:#FF0011"></li><li style="background-color:#FF0022"></li></ul>
@@ -87,10 +91,6 @@ _$colors.$_ means value of the current position in the loop of the color propert
 > Consider the following template
 
       let template = '<span>$name</span><ul>{{loop $images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>}}</ul>';
-
-> The loop operator works this way
-
-      {{loop array_to_loop_on template_to_use}}
 
 > So by doing 
 
