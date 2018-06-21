@@ -49,7 +49,7 @@
      let html = OGX.Templater.templatize(array[1], template); 
      //<span class="name">Gillian</span><span class="age"></span>+
 
-> Note that in this case, we create a new property _dage_ onto our original object. If you wish to keep your original object intact, use @ (see _$ vs @_ bellow)
+> Note that in this case, we create a new property _dage_ onto our original object. If you wish to keep your original object intact, use @ (see _Using $ vs @_ bellow)
 
 >It is also possible to use custom functions within a template to extend the data manipulation capabilities of the component. Consider the following function to add decimal to a number
 
@@ -67,7 +67,7 @@
 
      <span class="price">$10.00</span>
 
-### $ vs @
+### Using $ vs @
 
 > OGX.Templater allows to create on the fly some properties as a result of a _calc_ operation, but there is a difference between _$_ and _@_: _$_ means that the property will be set over the object that you pass, but _@_ will be set over a temporary object, only used for calculations and display.
 
