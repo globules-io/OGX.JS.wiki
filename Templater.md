@@ -25,13 +25,13 @@
 
 >OGX.JS templating system supports operations such as
      
-     let template = ' {{calc $age>30?@css="grey":@css="blue"}}<div class="user {{@css}}"><span class="age">{{$age}}</span></div>';
+     let template = ' {{calc $age>30?$css="grey":$css="blue"}}<div class="user {{$css}}"><span class="age">{{$age}}</span></div>';
 
 > The calc operator works this way
 
       {{calc expression}}
 
->_{{calc $age>30?@css="grey":@css="blue"}}_ means if the _age_ property of the object is bigger than 30, set (or create) a property _css_ on my object and give it a value of _"grey"_. Then add the value of the property _css_ inside the class attribute. Which would give, once the object is _templatized_:
+>_{{calc $age>30?$css="grey":$css="blue"}}_ means if the _age_ property of the object is bigger than 30, set (or create) a property _css_ on my object and give it a value of _"grey"_. Then add the value of the property _css_ inside the class attribute. Which would give, once the object is _templatized_:
 
      let html = OGX.Templater.templatize(array[0], template); 
      //<div class="user blue"><span class="age">20</span></div>;
@@ -41,7 +41,7 @@
 
 >In the following example, we create a new property _dage_ that takes and displays the value of the property _age_ if the property _age_hidden_ is not set to true.
 
-     let template = '<span class="name">$name</span><span class="age">{{calc @age_hidden===true?@dage="":@dage=@age}}{{$dage}}</span>';
+     let template = '<span class="name">$name</span><span class="age">{{calc $age_hidden===true?$dage="":$dage=@age}}{{$dage}}</span>';
 
      let html = OGX.Templater.templatize(array[0], template); 
      //<span class="name">Paul</span><span class="age">20</span>
@@ -59,7 +59,7 @@
  
 
      let array = [{price:10}];
-     let template = '<span class="price">{{calc @price=addDec(@price)}}{{$$price}}</span>';
+     let template = '<span class="price">{{calc $price=addDec($price)}}{{$$price}}</span>';
 
 >Would result in
 
@@ -67,9 +67,9 @@
 
 ### $ vs @
 
-> OGX.Templater allows to create on the fly some properties as a result of a _calc_ operation, but there is a difference between _$_ and _@_: _$_ means that the property will be set over the object that you pass, but _@_ will be set over a temporary object, only used for calculations. 
+> OGX.Templater allows to create on the fly some properties as a result of a _calc_ operation, but there is a difference between _$_ and _@_: _$_ means that the property will be set over the object that you pass, but _@_ will be set over a temporary object, only used for calculations and display.
 
->Consider the following _calc_ operation where we'd like to hide the display of the age of a person if it's higher than 30. But we do not want to alter our source object and overwrite the property, instead, we want to use a temporary object to store the calculated value.
+>Consider the following _calc_ operation where we'd like to hide the display of the age of a person if it's higher than 30, but we do not want to alter our source object and overwrite the property, instead, we want to use a temporary object to store the calculated value.
 
      {{calc $age>30?@age='':@age=$age}}
 
