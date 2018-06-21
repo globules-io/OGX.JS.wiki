@@ -25,7 +25,7 @@
 
 >OGX.JS templating system supports operations such as
      
-     let template = ' {{calc @age>30?@css="grey":@css="blue"}}<div class="user $css"><span class="age">$age</span></div>';
+     let template = ' {{calc @age>30?@css="grey":@css="blue"}}<div class="user {{$css}}"><span class="age">{{$age}}</span></div>';
 
 > The calc operator works this way
 
@@ -42,7 +42,7 @@
 
 >In the following example, we create a new property _dage_ that takes and displays the value of the property _age_ if the property _age_hidden_ is not set to true.
 
-     let template = '<span class="name">$name</span><span class="age">{{calc @age_hidden===true?@dage="":@dage=@age}}$dage</span>';
+     let template = '<span class="name">$name</span><span class="age">{{calc @age_hidden===true?@dage="":@dage=@age}}{{$dage}}</span>';
 
      let html = OGX.Templater.templatize(array[0], template); 
      //<span class="name">Paul</span><span class="age">20</span>
@@ -60,7 +60,7 @@
  
 
      let array = [{price:10}];
-     let template = '<span class="price">{{calc @price=addDec(@price)}}$$price</span>';
+     let template = '<span class="price">{{calc @price=addDec(@price)}}{{$$price}}</span>';
 
 >Would result in
 
@@ -74,7 +74,7 @@
 
 > Consider the following template
 
-      let template = '<span>$name</span><ul>{{loop $colors <li style="background-color:$colors.$"></li>)$</ul>';
+      let template = '<span>{{$name}}</span><ul>{{loop $colors <li style="background-color:$colors.$"></li>)$</ul>';
 
 > The loop operator works this way
 
@@ -96,7 +96,7 @@ _$colors.$_ means value of the current position in the loop of the color propert
 
 > Consider the following template
 
-      let template = '<span>$name</span><ul>{{loop $images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>}}</ul>';
+      let template = '<span>{{$name}}</span><ul>{{loop $images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>}}</ul>';
 
 > So by doing 
 
