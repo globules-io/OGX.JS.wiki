@@ -25,20 +25,19 @@
 
 >OGX.JS templating system supports operations such as
      
-     let template = ' {{calc @age>30?@css="grey":@css="blue"}}<div class="user {{$css}}"><span class="age">{{$age}}</span></div>';
+     let template = ' {{calc $age>30?@css="grey":@css="blue"}}<div class="user {{@css}}"><span class="age">{{$age}}</span></div>';
 
 > The calc operator works this way
 
       {{calc expression}}
 
->_{{calc @age>30?@css="grey":@css="blue"}}_ means if the _age_ property of the object is bigger than 30, set (or create) a property _css_ on my object and give it a value of _"grey"_. Then add the value of the property _css_ inside the class attribute. Which would give, once the object is _templatized_:
+>_{{calc $age>30?@css="grey":@css="blue"}}_ means if the _age_ property of the object is bigger than 30, set (or create) a property _css_ on my object and give it a value of _"grey"_. Then add the value of the property _css_ inside the class attribute. Which would give, once the object is _templatized_:
 
      let html = OGX.Templater.templatize(array[0], template); 
      //<div class="user blue"><span class="age">20</span></div>;
 
      let html = OGX.Templater.templatize(array[0], template); 
      //<div class="user grey"><span class="age">50</span></div>;
-
 
 >In the following example, we create a new property _dage_ that takes and displays the value of the property _age_ if the property _age_hidden_ is not set to true.
 
@@ -65,6 +64,18 @@
 >Would result in
 
      <span class="price">$10.00</span>
+
+### $ vs @
+
+> OGX.Templater allows to create on the fly some properties as a result of a _calc_ operation, but there is a difference between _$_ and _@_: _$_ means that the property will be set over the object that you pass, but _@_ will be set over a temporary object, only used for calculations. 
+
+>Consider the following _calc_ operation where we'd like to hide the display of the age of a person if it's higher than 30. But we do not want to alter our source object and overwrite the property, instead, we want to use a temporary object to store the calculated value.
+
+     {{calc $age>30?@age='':@age=$age}}
+
+>Here we have set over a temporary object, the property age using _@_. This means that we will be echoing this temporary property instead of the real property of the object, by doing
+
+     {{@age}}
 
 ## Loops
 
