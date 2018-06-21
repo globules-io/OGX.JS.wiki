@@ -41,13 +41,15 @@
 
 >In the following example, we create a new property _dage_ that takes and displays the value of the property _age_ if the property _age_hidden_ is not set to true.
 
-     let template = '<span class="name">$name</span><span class="age">{{calc $age_hidden===true?$dage="":$dage=@age}}{{$dage}}</span>';
+     let template = '<span class="name">$name</span><span class="age">{{calc $age_hidden===true?$dage="":$dage=$age}}{{$dage}}</span>';
 
      let html = OGX.Templater.templatize(array[0], template); 
      //<span class="name">Paul</span><span class="age">20</span>
 
      let html = OGX.Templater.templatize(array[1], template); 
      //<span class="name">Gillian</span><span class="age"></span>+
+
+> Note that in this case, we create a new property _dage_ onto our original object. If you wish to keep your original object intact, use @ (see _$ vs @_ bellow)
 
 >It is also possible to use custom functions within a template to extend the data manipulation capabilities of the component. Consider the following function to add decimal to a number
 
