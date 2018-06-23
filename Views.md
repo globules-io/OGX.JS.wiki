@@ -96,9 +96,14 @@
 
      this.showLoading(_BOOL_, _OBJECT_);
 
->To display the default loader popup, do
+>To display the default loader popup (size and image), do
  
      this.showLoading(true);
+
+>To display the loader popup with a custom image, do
+ 
+     this.showLoading(true, {image:_PATH_TO_FILE_});
+
 
 >To display a loader popup of a size of 80x50px, do
 
@@ -108,6 +113,7 @@
 
      this.showLoading(false);
      
+> Note that the configuration is merged with the default one.
 
 ## Custom Events
  
