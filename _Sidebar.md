@@ -18,11 +18,10 @@
    * [[Controllers|Controllers]]
 * Components
    * [[Calendar|Calendar]]
-   * [[ChatRoom|ChatRoom]]
+   * [[ChatRoom|ChatRoom]]   
    * [[ContentIndicator|ContentIndicator]] 
    * [[DisplayList|DisplayList]]
-   * [[DynamicList|DynamicList]]
-   * [[FormTools|FormTools]]
+   * [[DynamicList|DynamicList]]  
    * [[GeoTools|GeoTools]]
    * [[GroupedList|GroupedList]]
    * [[Iceberg|Iceberg]]  
@@ -40,6 +39,9 @@
    * [[TagManager|TagManager]]
    * [[ToolTiper|ToolTiper]]
    * [[ViewSwiper|ViewSwiper]]
+* Helpers
+   * [[ColorTools|ColorTools]]
+   * [[FormTools|FormTools]]
 * Styling
    * [[Views|Styling-Views]]
    * [[Components|Styling-Components]]
