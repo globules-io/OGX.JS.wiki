@@ -1,6 +1,4 @@
-# OGX.Roulette
-
->OGX.Roulette is a component used to display a list in an infinite way like a casino slot machine cylinder where fruits and symbols are displayed.
+> OGX.Roulette is a component used to display a list in an infinite way like a casino slot machine cylinder where fruits and symbols are displayed.
 
 ## Instantiate
    
