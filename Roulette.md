@@ -1,6 +1,6 @@
 # OGX.Roulette
 
->OGX.Roulette is a component used to display a list in an infinite way like a casino slot machine cylinder where fruits and symbols are displayed. Mobile is not specified in its name because it belongs to the SHARED elements of the framework between web and mobile. It is more suitable for mobile though.
+>OGX.Roulette is a component used to display a list in an infinite way like a casino slot machine cylinder where fruits and symbols are displayed.
 
 ## Instantiate
    
