@@ -62,6 +62,11 @@
            ...
       },
 
+## Methods
+
+     calendar.val(_DATE_); //Set or retrieve date 
+
+
 ## Schedule & DataHelper
 
 >If you are going to use the calendar with rendering engines with your own custom time based data set, and won't use the internal scheduling element, you can skip this paragraph.
