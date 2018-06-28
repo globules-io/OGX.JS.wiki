@@ -177,6 +177,14 @@
     app.hidePopup(_NAME_);
     app.showPopup(_NAME_);
 
+## Resize
+
+    app.resizePopup(_NAME_, _WIDTH_, _HEIGHT_);
+
+## Center
+
+    app.centerPopup(_NAME_);
+
 ## Remove
 
      app.removePopup(_NAME_, _ANIMATION_);
