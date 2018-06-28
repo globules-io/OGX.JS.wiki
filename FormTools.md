@@ -81,3 +81,9 @@
      $('#myForm').on('change', function(__e, __data){
            console.log('user wants to send out', __data.obj);
      });
+
+### Additional Methods
+
+> Convert form data to object by using the _name_ property of fields
+
+     let obj = OGX.FormTools.formToObj('#myForm');
