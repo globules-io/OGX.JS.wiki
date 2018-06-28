@@ -28,6 +28,11 @@
      });
 
      switch.el.off(OGX.Switch.TOGGLE);
+
+## Get/Set
+
+     switch.val(); //Retrieve value
+     switch.val(__value); //Set value
      
 
 ## Destroy
