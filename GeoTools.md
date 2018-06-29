@@ -25,6 +25,10 @@
 
 ## Geo Methods
 
+> Get distance in meters between two locations
+
+     let dm = geotools.getDistance(__lat0, __lng0, __lat1, __lng1);
+
 > Retrieve latitude and longitude given a partial or complete address
 
      geotools.addressToLatLng(
