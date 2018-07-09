@@ -52,6 +52,7 @@
 >To a stage
 
      app.addToStage(_SELECTOR_, _VIEW_, _CONFIG_);
+>_to do : update this to use the same view object like popups_
 
 >To a window
 
