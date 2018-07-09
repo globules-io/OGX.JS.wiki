@@ -55,12 +55,12 @@ For something as simple as this, adding a routing would actually be more lines o
      let routing = {
           'stage1/people':{
                'views':{
-                     '#view':{view:'People', html:'<div id="list"></div>'},
+                     '#view':{name:'People', html:'<div id="list"></div>'},
                 }      
           },
           'stage1/people/([0-9]+)':{
                 'views':{
-                     '#view':{view:'Profile', vars:['id']},
+                     '#view':{name:'Profile', vars:['id']},
                 }   
           }
      };
@@ -79,7 +79,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
       'stage1/people':{
                'views':{
-                     '#view':{view:'People', html:'<div id="list"></div>'},
+                     '#view':{name:'People', html:'<div id="list"></div>'},
                 }      
          }
 
@@ -97,7 +97,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
      'stage1/people/([0-9]+)':{
                 'views':{
-                     '#view':{view:'Profile', vars:['id']},
+                     '#view':{name:'Profile', vars:['id']},
                 }   
           }
 
@@ -113,7 +113,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
       'stage1/people/([0-9]+)':{
                 'views':{
-                     '#view':{view:'Profile', vars:['id'], template:'Profile', waypoint:'People'},
+                     '#view':{name:'Profile', vars:['id'], template:'Profile', waypoint:'People'},
                 }   
           }
 
@@ -182,8 +182,8 @@ For something as simple as this, adding a routing would actually be more lines o
 
       'stage1/people':{
                 views:{
-                     '#viewA':{view:'People'},
-                     '#viewB':{view:'Profile'},
+                     '#viewA':{name:'People'},
+                     '#viewB':{name:'Profile'},
                 },
                 stage:{
                      html:'<div id="viewA"></div><div id="viewB"></div>'
@@ -194,8 +194,8 @@ For something as simple as this, adding a routing would actually be more lines o
 
          'stage1/people':{
                views:{
-                     '#viewA':{view:'People'},
-                     '#viewB':{view:'Profile'},
+                     '#viewA':{name:'People'},
+                     '#viewB':{name:'Profile'},
                 },
                 stage:{
                      template:'DualView'
