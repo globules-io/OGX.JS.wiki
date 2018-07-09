@@ -142,7 +142,7 @@
      app.addToPopup(
           {
               name: _POPUP_NAME, //Required, String, name of the popup
-              view: _VIEW_, //Required, String, name of the view, i.e. OGX.Views.Test = 'Test'
+              view: _VIEW_, //Required, Object, config object of the view
               data: _OBJECT_, //Object, the data object for the view, optional
               container: _SELECTOR_ //String, optional. The container where the view is going to be append to, i.e. '#mydiv'. Defaults to '.ogx_popup_body:first'
           }
@@ -153,7 +153,7 @@
      app.addToPopup(
           {
               name:'MyPopup', 
-              view: 'MyView',
+              view: {name:'MyView', scroll:true|false, observe:true|false},
               container:'.my_selector'
           }
       );
