@@ -57,7 +57,7 @@
           height:300,          
           anim:OGX.Popup.POPUP_FADE, 
           listen_overlay:false,
-          view:{view:'MyView', scroll:false, observe:false}, 
+          view:{name:'MyView', scroll:false, observe:false}, 
       });
 
 
@@ -69,7 +69,7 @@
           height:'80%',           
           anim:OGX.App.POPUP_FADE, 
           listen_overlay:false,
-          view:{view:'MyView', scroll:false, observe:false}, 
+          view:{name:'MyView', scroll:false, observe:false}, 
      });
 
 > It is important to remember that HTML content can be injected either at popup level or view level, same remark for scrollers. In the following example, the HTML content and the scroller are at view level inside a popup
@@ -80,7 +80,7 @@
           height:'80%',           
           anim:OGX.App.POPUP_FADE, 
           listen_overlay:false,
-          view:{view:'MyView', template:'SomeTemplate', scroll:true, observe:false}, 
+          view:{name:'MyView', template:'SomeTemplate', scroll:true, observe:false}, 
      });
 
 > But we could also have used the built in scroller and have the template at popup level, it all depends on how your view is architeched.
@@ -93,7 +93,7 @@
           listen_overlay:false,
           template:'SomeTemplate', 
           scroll:true,
-          view:{view:'MyView', scroll:false, observe:false}, 
+          view:{name:'MyView', scroll:false, observe:false}, 
      });
 
 > Note that using scrollers at view level is only useful when you have multiple views in the same popup. Otherwise, if your popup only contains 1 view then you should use the popup scroller instead.
