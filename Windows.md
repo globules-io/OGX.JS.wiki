@@ -69,9 +69,7 @@
     app.addToWindow(
          {
              name: _WINDOW_NAME, //Required, String, name of the window
-             view: _VIEW_, //Required, String, name of the view, i.e. OGX.Views.Test = 'Test'
-             data: _OBJECT_, //Object, the data object for the view, optional
-             container: _SELECTOR_ //String, The container where the view is going to be append to, i.e. '#mydiv'
+             view: _VIEW_, //Required, Object
          }
      );
 
