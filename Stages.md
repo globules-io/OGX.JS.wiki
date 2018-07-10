@@ -25,7 +25,7 @@
 
 > Add a stage to the app
 
-     app.addStage(_STAGE_NAME_, _STAGE_OBJECT, _CONFIG_);
+     app.addStage(_CONFIG_);
 
 > Remove that stage from the app
 
