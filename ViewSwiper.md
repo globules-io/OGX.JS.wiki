@@ -17,9 +17,9 @@
          container:'#home',
          core:app,
          views:[
-              {view:'Login', template:'Login', observe:false},
-              {view:'Register', template:'Register', observe:false},
-              {view:'Recover', template:'Recover', observe:false}
+              {name:'Login', template:'Login', observe:false},
+              {name:'Register', template:'Register', observe:false},
+              {name:'Recover', template:'Recover', observe:false}
          ]
     };
     let swiper = new OGX.ViewSwiper(config);
