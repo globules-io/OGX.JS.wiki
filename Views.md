@@ -49,13 +49,13 @@
 
 ## Instantiate 
 
->To a stage
+>To a stage (current stage)
 
      app.addToStage(_CONFIG_);
 
 >To a window
 
-     app.addToWindow(_CONFIG_);
+     app.addToWindow(_WINDOW_NAME_, _CONFIG_);
 
 ### Configuration
 
