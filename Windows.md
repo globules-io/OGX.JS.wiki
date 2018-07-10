@@ -5,8 +5,7 @@
 >For the following documentation consider _app_ being an instance of [[OGX.Core|Core]]
 
 ## Instantiate 
-     let config = {
-        name:_STRING_, //Required        
+     let config = {  
         width: _WIDTH_% | _WIDTH_px, //Required
         scroll: true|false, //Optional, defaults to false,
         natural_scroll: true|false //Optional, defaults to true,
@@ -22,27 +21,25 @@
                    OGX.Window.ANIM_BOTTOM, //Optional, default to 
         zindex: _INT_ ///Optional
      }; 
-     let win = app.addWindow(config);
+     let win = app.addWindow(_WINDOW_NAME_, config);
 
 >Example - create a window of 50% screen width, with no head and without showing it:
 
-     let config = {
-        name: 'MyWindow',
+     let config = {       
         style: OGX.Window.STYLE_NONE,
         width: '50%'       
      };  
-     let win = app.addWindow(config);
+     let win = app.addWindow('myWindow', config);
 
 >Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
 
     let config = {
-        name: 'MyWindow',
         style: OGX.Window.STYLE_BACK,
         width: '300px',
         anim: OGX.Window.ANIM_LEFT,
         scroll:true     
     };
-    let win = app.addWindow(config);
+    let win = app.addWindow('myWindow', config);
 
 ### Scrolling
 >If the _scroll_ property is set to true, a [[OGX.Scroller|Scroller]] is automatically created in the window, taking the full height of the window. If this case, when using _this.render(_HTML_)_, the content will be rendered inside the scroller.
@@ -66,12 +63,8 @@
 
 > To add a view to a window
 
-    app.addToWindow(
-         {
-             name: _WINDOW_NAME, //Required, String, name of the window
-             view: _VIEW_, //Required, Object
-         }
-     );
+    app.addToWindow(_WINDOW_NAME, _VIEW_OBJ_);      
+    
 
 > To remove a view from a window
 
@@ -111,12 +104,11 @@
 
 ## Open
      //Create and open
-     let win = app.addWindow(_CONFIG_);
+     let win = app.addWindow(_NAME_, _CONFIG_);
      
      //Open existing window
-     app.showWindow(
-          {
-               name:_WINDOW_NAME_, //Required, string
+     app.showWindow(_WINDOW_NAME_, 
+          {               
                anim:_ANIMATION_, //Optional, string or constant
                cb:_CALLBACK_, //Optional, function to be called once the window is fully shown
                params:_CALLBACK_PARAMS_, //Optional, params to apply to the callback
@@ -127,9 +119,8 @@
 
 ## Close
 
-     app.hideWindow(
-          {
-               name:_WINDOW_NAME_, //Required, string
+     app.hideWindow(_WINDOW_NAME_, 
+          {              
                anim:_ANIMATION_, //Optional, string or constant
                cb:_CALLBACK_, //Optional, function to be called once the window is fully shown
                params:_CALLBACK_PARAMS_, //Optional, params to apply to the callback
