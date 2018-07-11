@@ -133,3 +133,9 @@
      app.removeWindow(_WINDOW_NAME_);
 
 >Removing (deleting) a window triggers the destroy method of ALL views embedded in the window.
+
+## Swap
+
+     app.swapWindows(_WINDOW_A_, _WINDOW_B_);
+
+>Swaps the z-index between two windows.
