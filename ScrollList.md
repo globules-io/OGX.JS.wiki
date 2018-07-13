@@ -5,7 +5,7 @@
      let config = {
           container:_SELECTOR_, 
           natural_scroll:true|false, //OGX.Scroller option
-          scroller_zindex:_INT_ //OGX.SCroller option
+          scroller_zindex:_INT_ //OGX.Scroller option
           ... //other options inherited from OGX.DynamicList
      }
      let list = new OGX.SCrollList(config);
