@@ -44,6 +44,21 @@
 
 >The input_cb is fired when the user presses a key (same as 'input' event) if you wish to use this shortcut.
 
+### Restricting Fields
+
+> You can also restrict the input on any element, if you wish, for instance, to allow only certain characters to be typed.  
+
+     OGX.FormTools.restrictField(_SELECTOR_, _OPTIONS_);
+     OGX.FormTools.unrestrictField(_SELECTOR_);
+
+> By default, the _OPTIONS_ object is pre configured to allow standard characters and a max length of 2500. You can change those value by passing them in the _OPTIONS_ object such as
+
+     let options = {allowed:_REGULAR_EXPRESSION_, multiline:_BOOLEAN_, max:_INT_};
+
+> So to restrict to letters only with a max of 100 characters, pass
+
+     let options = {allowed:/^[a-zA-Z]$/_, max:100}; 
+
 ## Forms
 
 > You can also bind a form to OGX.FormTools which will prevent the default _submit_ behavior.
