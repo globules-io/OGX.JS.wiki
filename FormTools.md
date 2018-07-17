@@ -57,7 +57,7 @@
 
 > So to restrict to letters only with a max of 100 characters, pass
 
-     let options = {allowed:/^[a-zA-Z]$/_, max:100}; 
+     let options = {allowed:/^[a-zA-Z]$/g, max:100}; 
 
 ## Forms
 
