@@ -14,7 +14,8 @@
           tags_ascii:_OBJECT_, //Optional, an key store object holding the ascii value of all tags for speed
           image:_URL, //image of the 'remove' icon embeddded in the tag
           mode:OGX.TagManager.MODE_STRING | OGX.TagManager.MODE_OBJECT | OGX.TagManager.MODE_ASCII, //Work with strings, objects or ascii
-          placeholder:_STRING_ //The default text to display in the input field
+          placeholder:_STRING_ //The default text to display in the input field,
+          restrict:_BOOLEAN_ | _OBJECT_ //Optional, input restriction, see restrict
      };
      let tagm = OGX.TagManager(config);
 
@@ -34,7 +35,8 @@
 
       {label:_USER_INPUT_STRING_}
 
-
+### Restrict
+> If you wish to restrict the input to certain characters or length, you can either _TRUE_ (and use the default restrictions) or pass a restriction configuration object. See [[OGX.FormTools.restrictField|OGX.FormTools]] for more information.
 
 ## Get/Set
 
