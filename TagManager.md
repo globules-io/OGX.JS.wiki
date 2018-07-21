@@ -1,6 +1,6 @@
 >_OGX.TagManager_ is a component to display and manage tags. It includes an auto complete mechanism. This component can be used in multiple scenarios, either using strings or objects.
 
->_OGX.TagManager_ requires [[OGX.List|List]].
+>_OGX.TagManager_ requires [[OGX.List|List]] and might also require [[OGX.FormTools|FormTools]] if you wish to restrict the user input (see restrict).
 
 ## Instantiate
 
