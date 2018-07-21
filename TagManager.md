@@ -36,7 +36,7 @@
       {label:_USER_INPUT_STRING_}
 
 ### Restrict
-> If you wish to restrict the input to certain characters or length, you can either _TRUE_ (and use the default restrictions) or pass a restriction configuration object. See [[OGX.FormTools.restrictField|OGX.FormTools]] for more information.
+> If you wish to restrict the input to certain characters or length, you can either _TRUE_ (and use the default restrictions) or pass a restriction configuration object. See [[OGX.FormTools.restrictField|FormTools]] for more information.
 
 ## Get/Set
 
