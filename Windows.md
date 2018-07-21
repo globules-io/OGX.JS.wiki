@@ -139,3 +139,14 @@
      app.swapWindows(_WINDOW_A_, _WINDOW_B_);
 
 >Swaps the z-index between two windows.
+
+## Overlay
+
+     let win = app.getWindow('MyWindow');
+     win.addOverlay(_FADE_BOOLEAN_); //Defaults to true
+
+>Adds an overlay over the view of the window. Optional Boolean parameter to fade the overlay or not.
+
+     win.removeOverlay();
+
+>Removes the overlay
