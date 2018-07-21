@@ -66,6 +66,19 @@
 
      calendar.val(_DATE_); //Set or retrieve date 
 
+## Listening
+
+     calendar.el.on(
+          OGX.Calendar.DAY_CHANGE |
+          OGX.Calendar.SELECT_DATE
+          function(__event, __data){                 
+     });
+
+     calendar.el.off(
+         OGX.Calendar.DAY_CHANGE |
+         OGX.Calendar.SELECT_DATE
+     );
+
 
 ## Schedule & DataHelper
 
