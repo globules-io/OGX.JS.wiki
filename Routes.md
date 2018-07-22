@@ -105,69 +105,6 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Since no template is used for this view, the view is instanced without any markup. It's up to the view to display a loading animation, load/fetch data and render its HTML markup into its own HTML element ('#list'). It is perfectly fine to opt for this method as it keeps things very simple and readable as each and every view is OOP and independent, for smaller projects.
 
-> Now let's pretend that we have so many views and templates that can render the same set of data in a different way, we wouldn't want to duplicate all the loading and rendering mechanism for every view. So, for this purpose, we can use a waypoint.
-
-## Waypoints : removed in favor of controller - to do - rewrite this
-
-> A waypoint is a door the request passes through before reaching the state where views are instantiated. It will be used to load the data, and merge the data and the desired template so the view can be instanced with the proper HTML markup right away. For this we need to modify our 2nd route to add a waypoint that we will also name _People_ and we also will use a _Profile_ HTML template, as having hard coded html templates in the routing is not the best for complex markups.
-
-      'stage1/people/([0-9]+)':{
-                'views':{
-                     '#view':{name:'Profile', vars:['id'], template:'Profile', waypoint:'People'},
-                }   
-          }
-
-> If you are using the CLI, you can create an empty waypoint and a template file by doing 
-
-      ogx create waypoint People
-      ogx create template Profile
-
-> If you are not, here is the skeleton for a waypoint
-
-     OGX.Waypoint.prototype.People = function(){
-          'use strict';
-          let waypoint = this;
-   
-          this.constructor = function(__object, __template){  
-               //__object the captured object, such as {id:12345}      
-          };
-     };
-
-> The template template.Profile.html is a totally empty file, if you are not using the CLI, just create it by hand inthe www/html folder.
-
-> Consider the following HTML template for a User Profile. If you want to learn about templating, please check out [[OGX.Templater|Templater]].
-
-     <div class="profile">
-          <span class="name">$name</span>
-          <span class="name">$age</span>
-     </div>
-
-> Now we're going to use our waypoint to load some data and replace the values in the template with our data. Let's modify our waypoint
-
-      OGX.Waypoint.prototype.People = function(){
-          'use strict';
-          let waypoint = this;
-   
-          this.constructor = function(__object, __template){ 
-               //Here we fetch our data, if you are using our API services you would do something like
-               api.call('getUser', __object, onUserData, __template);  
-            
-          };
-
-          function onUserData(__response, __template){
-              if(response.success){
-                     let html = OGX.templater.templatize(__response.user, __template);
-                     app.routed(waypoint, html, __response.user);
-              }
-         }
-     };
-
-> Our waypoint has called our API and its _onUserData_ function received the data. We then, within that function, templatize the object and tell the app that we are done routing this request and we pass it both the HTML markup and optionally some data.
-
-> A side note on why the data is optional here. If we render the profile and have no controls in this view to change any of the associated data, such as name or age, then we wouldn't really need to pass any data to the view. If the view is just to render the user profile as read only, then rendering the markup would be sufficient. Otherwise, the data is passed into the constructor of the view.
-
-> Now let's get into advanced displays and see how the routing can help us, coupled with controllers.
-
 ## Controllers
 
 > Now let's change things a bit and pretend that the user profile is so small that it doesn't require its own full screen view and that both the list and the profile could displayed in the same screen.
