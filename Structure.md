@@ -7,6 +7,7 @@
      project_root/www/js
      project_root/www/js/controllers
      project_root/www/js/views
+     project_root/www/css
 
 > You can create all of the structure once you've cloned the repo and init your project with the [[CLI|CLI]] by doing
 
