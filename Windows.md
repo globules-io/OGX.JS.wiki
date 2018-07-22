@@ -48,12 +48,16 @@
 
 ## Get/Set
 
+> Get the OGX.Window instance by passing its name
     let win = app.getWindow(_WINDOW_NAME); //Get the OGX.Window instance by passing its name   
+
+> Get the OGX.Window instance by passing an instance of a view running in that window. 
+    let win = app.getWindow(_VIEW_OBJECT_);
 
 > To get the OGX.Window instance of a window in another stage, you have to switch stages first 
 
     app.useStage('Stage2');
-    let win = app.getWindow(_WINDOW_NAME_);
+    let win = app.getWindow(_WINDOW_NAME_|_VIEW_OBJECT_);
 
 > Get the [[OGX.View|views]] instance embedded in a window
 
