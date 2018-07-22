@@ -14,10 +14,11 @@
 
 >OGX.JS Responsive Graphics Engine offers different responsive modes under the form of a CSS class
 
-     .ogx_image_cover //fill on X + Y (full cover) and keep ratio (can get bigger) + center
-     .ogx_image_fit  //fill on X and adapt on Y and keep ratio (can get bigger) + center
-     .ogx_image_scale  //fill on X and keep ratio (can get bigger) + no center
-     .ogx_image_resp /fill on X and keep ratio (stops at max size) + no center 
+     .ogx_image_contain //displays the entire image and is centered
+     .ogx_image_cover //covers the entire container, scaled on X and centered on Y
+     .ogx_image_fit  //scales on X and Y while keeping ratio and centers it
+     .ogx_image_scale  //scales on X and Y while keeping ratio, not centered
+     .ogx_image_resp //scales on X until native width while keeping ratio, not centered
      .ogx_video  //always display the whole video in container, keep aspect ratio, not centered (scale from left)
      .ogx_video_poster  //always display the whole video in container, keep aspect ratio, centered
      .ogx_video_resp  //fill X & Y + keep aspect ratio + center on Y	
