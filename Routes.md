@@ -73,6 +73,10 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Where _STAGE_ is the target stage, route is the virtual url (regex), to be used to display a view onto a stage such as
 
+     app.goto('_STAGE_/_ROUTE_', _ADD_TO_HISTORY_BOOLEAN_, _CUSTOM_DATA_);
+
+> in our case 
+
      app.goto('stage1/people');
 
 > Which basically pushes to history 'index.html#stage1/people'. At this point the app will check in the routes for a matching route and handle that route, will find the matching 'stage1/people'
@@ -104,6 +108,12 @@ For something as simple as this, adding a routing would actually be more lines o
 > and capture the id using the regular expression and maps the 1st group ([0-9]+) to the 1st variable in the vars array ('id') into an object ({id:12345});
 
 > Since no template is used for this view, the view is instanced without any markup. It's up to the view to display a loading animation, load/fetch data and render its HTML markup into its own HTML element ('#list'). It is perfectly fine to opt for this method as it keeps things very simple and readable as each and every view is OOP and independent, for smaller projects.
+
+> Note, we could also have used
+
+    app.goto('stage1/People', true, {id:12345});
+
+> In this case, the data object would be passed in the constructor of the view instead. It's up to you to use what you prefer at this point.
 
 ## Controllers
 
