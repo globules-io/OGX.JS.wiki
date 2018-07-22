@@ -107,7 +107,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now let's pretend that we have so many views and templates that can render the same set of data in a different way, we wouldn't want to duplicate all the loading and rendering mechanism for every view. So, for this purpose, we can use a waypoint.
 
-## Waypoints : removed in favor of controller
+## Waypoints : removed in favor of controller - to do - rewrite this
 
 > A waypoint is a door the request passes through before reaching the state where views are instantiated. It will be used to load the data, and merge the data and the desired template so the view can be instanced with the proper HTML markup right away. For this we need to modify our 2nd route to add a waypoint that we will also name _People_ and we also will use a _Profile_ HTML template, as having hard coded html templates in the routing is not the best for complex markups.
 
