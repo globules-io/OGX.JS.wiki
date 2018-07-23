@@ -10,7 +10,7 @@
           display_mode:_STATIC_, //the display mode to use for users, defaults to initials
           picture_key:_STRING_, //the common property for the picture in picture display mode
           restrict:_BOOLEAN_|_RESTRICT_OBJECT_, //the restriction configuration,
-          date_format:_STRING_, //Moment.js compatible format, defaults to 'YYYY-MM-DD h:mm:ss a'
+          date_format:_STRING_, //Moment.js compatible format, defaults to 'YYYY-MM-DD h:mm:ss A'
           messages:_ARRAY_ //the array of objects representing the messages of the conversation
      };
      let chatroom = new OGX.ChatRoom(config);
