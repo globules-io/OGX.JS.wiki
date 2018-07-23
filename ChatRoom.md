@@ -19,7 +19,7 @@
 
      let config = {
           container:'#mydiv',
-          users:[{_id:1, name:'Jack'}, {_id:2, name:'Diane'}, {_id:3, name:'Roger'} ...]
+          users:[{_id:1, first_name:'Jack', last_name:'Green', image:'img/jack.jpg'}, {_id:2, first_name:'Diane', last_name:'Doe', image:'img/diane.jpg'}, ...]
           key:'_id'
           user:1
      };
@@ -31,7 +31,7 @@
 
       let config = {
           container:'#mydiv',
-          users:[{_id:1, name:'Jack', image:'img/jack.jpg'}, {_id:2, name:'Diane', image:'img/diane.jpg'}]
+          users:[{_id:1, first_name:'Jack', last_name:'Green', image:'img/jack.jpg'}, {_id:2, first_name:'Diane', last_name:'Doe', image:'img/diane.jpg'}]
           key:'_id',
           display_mode:OGX.ChatRoom.DISPLAY_PICTURE,
           picture_key:'image',
