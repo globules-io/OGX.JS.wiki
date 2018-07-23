@@ -37,7 +37,8 @@
           user:1
      };
 
-   
+> Note that OGX.ChatRoom will fallback into displaying a user initials if the picture_key property is not found on a user or if it is set to false
+    
 ## Get/Set
 
      chatroom.setUsers(_ARRAY_);
