@@ -26,7 +26,7 @@
 
 ### Display Modes
 
-> OGX.ChatRoom offers the option to display users by their initials or their picture. By default, OGX.ChatRoom will use initials. If you wish instead to use pictures, you need to change the display mode and set the common property that will hold the picture url per user, such as
+> OGX.ChatRoom offers the option to display users by their initials or their picture. By default, OGX.ChatRoom will use initials. If you wish to use pictures instead, you will need to change the display mode and set the common property that will hold the picture url per user, such as
 
       let config = {
           container:'#mydiv',
@@ -36,6 +36,7 @@
           picture_key:'image',
           user:1
      };
+
    
 ## Get/Set
 
