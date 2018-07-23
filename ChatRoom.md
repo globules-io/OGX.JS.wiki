@@ -42,13 +42,13 @@
     
 ## Get/Set
 
-     chatroom.setUsers(_ARRAY_);
-     chatroom.setUser(_ID_);
-     chatroom.setMessages(_ARRAY_);
-     chatroom.addMessage(_MSG_OBJ_);
-     chatroom.userTyping(_BOOL_, _ID_);
-     chatroom.setCompose(_STRING);
-     chatroom.clear();    
+     chatroom.setUsers(_ARRAY_); //Set users for the chatroom
+     chatroom.setUser(_ID_); //Set current user
+     chatroom.setMessages(_ARRAY_); //Set past conversation messages
+     chatroom.addMessage(_MSG_OBJ_); //Add a new message
+     chatroom.userTyping(_BOOL_, _ID_); //Show a user as currently typing or not
+     chatroom.setCompose(_STRING); //Prefill the body in the composer area
+     chatroom.clear();  //Clear all messages    
 
 ## Listen
 
