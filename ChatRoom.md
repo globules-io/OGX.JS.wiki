@@ -24,16 +24,6 @@
      };
      let chatroom = new OGX.ChatRoom(config);
 
-## Get/Set
-
-     chatroom.setUsers(_ARRAY_);
-     chatroom.setUser(_ID_);
-     chatroom.setMessages(_ARRAY_);
-     chatroom.addMessage(_MSG_OBJ_);
-     chatroom.userTyping(_BOOL_, _ID_);
-     chatroom.setCompose(_STRING);
-     chatroom.clear();    
-
 ### Display Modes
 
 > OGX.ChatRoom offers the option to display users by their initials or their picture. By default, OGX.ChatRoom will use initials. If you wish instead to use pictures, you need to change the display mode and set the common property that will hold the picture url per user, such as
@@ -47,6 +37,16 @@
           user:1
      };
    
+## Get/Set
+
+     chatroom.setUsers(_ARRAY_);
+     chatroom.setUser(_ID_);
+     chatroom.setMessages(_ARRAY_);
+     chatroom.addMessage(_MSG_OBJ_);
+     chatroom.userTyping(_BOOL_, _ID_);
+     chatroom.setCompose(_STRING);
+     chatroom.clear();    
+
 
 ## Destroy
 
