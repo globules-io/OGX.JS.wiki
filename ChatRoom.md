@@ -1,4 +1,4 @@
-> OGX.JS comes with its own _ChatRoom_ component that can be used to create one-on-one or one-to-many chat/messenger interface. _OGX.ChatRoom_ requires both [[OGX.Scroller|Scroller]] and [[OGX.Templater|Templater]].
+> OGX.JS comes with its own _ChatRoom_ component that can be used to create one-on-one or one-to-many chat/messenger interface. _OGX.ChatRoom_ requires both [[OGX.Scroller|Scroller]] and [[OGX.Templater|Templater]]. If you wish to restrict the user input, then OGX.ChatRoom also requires [[OGX.FormTools|FormTools]].
 
 ## Instantiate
 
@@ -9,6 +9,7 @@
           user:_KEY_, //the current user respecting the key property,
           display_mode:_STATIC_, //the display mode to use for users, defaults to initials
           picture_key:_STRING_, //the common property for the picture in picture display mode
+          restrict:_BOOLEAN_|_RESTRICT_OBJECT_, //the restriction configuration
           messages:_ARRAY_ //the array of objects representing the messages of the conversation
      };
      let chatroom = new OGX.ChatRoom(config);
@@ -23,7 +24,7 @@
      };
      let chatroom = new OGX.ChatRoom(config);
 
-### Get/Set
+## Get/Set
 
      chatroom.setUsers(_ARRAY_);
      chatroom.setUser(_ID_);
@@ -32,6 +33,20 @@
      chatroom.userTyping(_BOOL_, _ID_);
      chatroom.setCompose(_STRING);
      chatroom.clear();    
+
+### Display Modes
+
+> OGX.ChatRoom offers the option to display users by their initials or their picture. By default, OGX.ChatRoom will use initials. If you wish instead to use pictures, you need to change the display mode and set the common property that will hold the picture url per user, such as
+
+      let config = {
+          container:'#mydiv',
+          users:[{_id:1, name:'Jack', image:'img/jack.jpg'}, {_id:2, name:'Diane', image:'img/diane.jpg'}]
+          key:'_id',
+          display_mode:OGX.ChatRoom.DISPLAY_PICTURE,
+          picture_key:'image',
+          user:1
+     };
+   
 
 ## Destroy
 
