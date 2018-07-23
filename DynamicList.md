@@ -97,6 +97,10 @@
 
     list.getSelection(); //Return an OGX.list
 
+>Get selected element(s)
+
+    list.getSelection(true); //Return an array of elements
+
 >Reset the selection of this list (unselect all)
 
     list.resetSelection();
