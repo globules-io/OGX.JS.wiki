@@ -50,6 +50,14 @@
      chatroom.setCompose(_STRING);
      chatroom.clear();    
 
+## Listen
+
+     chatroom.el.on(OGX.ChatRoom.SEND_MESSAGE, function(__event, __data){
+          //__data: {from:_USER_ID_, body:_STRING_, date:_STRING_}
+     });
+
+     chatroom.el.off(OGX.ChatRoom.SEND_MESSAGE);
+
 
 ## Destroy
 
