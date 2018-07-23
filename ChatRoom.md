@@ -1,4 +1,4 @@
-> OGX.JS comes with its own _ChatRoom_ component that can be used to create one-on-one or one-to-many chat/messenger interface. _OGX.ChatRoom_ requires both [[OGX.Scroller|Scroller]] and [[OGX.Templater|Templater]]. If you wish to restrict the user input, then OGX.ChatRoom also requires [[OGX.FormTools|FormTools]].
+> OGX.JS comes with its own _ChatRoom_ component that can be used to create one-on-one or one-to-many chat/messenger interface. _OGX.ChatRoom_ requires both [[OGX.Scroller|Scroller]] and [[OGX.Templater|Templater]]. It also requires [[Moment.JS|https://momentjs.com]] If you wish to restrict the user input, then OGX.ChatRoom also requires [[OGX.FormTools|FormTools]].
 
 ## Instantiate
 
@@ -9,7 +9,8 @@
           user:_KEY_, //the current user respecting the key property,
           display_mode:_STATIC_, //the display mode to use for users, defaults to initials
           picture_key:_STRING_, //the common property for the picture in picture display mode
-          restrict:_BOOLEAN_|_RESTRICT_OBJECT_, //the restriction configuration
+          restrict:_BOOLEAN_|_RESTRICT_OBJECT_, //the restriction configuration,
+          date_format:_STRING_, //Moment.js compatible format, defaults to 'YYYY-MM-DD h:mm:ss a'
           messages:_ARRAY_ //the array of objects representing the messages of the conversation
      };
      let chatroom = new OGX.ChatRoom(config);
