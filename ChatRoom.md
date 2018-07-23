@@ -3,11 +3,13 @@
 ## Instantiate
 
      let config = {
-          container:_SELECTOR_, required, the selector for the HTML element
-          users:_ARRAY_, an array of objects representing a list of users
-          key:_STRING_, the unique property such as an id common to the list of users
-          user:_KEY_, the current user respecting the key property
-          messages:_ARRAY_ the array of objects representing the messages of the conversation
+          container:_SELECTOR_, //required, the selector for the HTML element
+          users:_ARRAY_, //an array of objects representing a list of users
+          key:_STRING_, //the unique property such as an id common to the list of users
+          user:_KEY_, //the current user respecting the key property,
+          display_mode:_STATIC_, //the display mode to use for users, defaults to initials
+          picture_key:_STRING_, //the common property for the picture in picture display mode
+          messages:_ARRAY_ //the array of objects representing the messages of the conversation
      };
      let chatroom = new OGX.ChatRoom(config);
 
