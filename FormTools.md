@@ -97,6 +97,16 @@
            console.log('user wants to send out', __data.obj);
      });
 
+### Validate 
+
+> You can also validate a form if the native HTML5 validation is not available (like on iOS Webview at the time this documentation is being written). Note that it still requires the _pattern_ and _required_ attributes.
+
+      var validation = OGX.FormTools.validateForm(_SELECTOR_);
+      
+> Will return an object composed by names of failing fields as properties, such as
+
+      {login:false, password:false, ....}
+
 ### Additional Methods
 
 > Convert form data to object by using the _name_ property of fields
