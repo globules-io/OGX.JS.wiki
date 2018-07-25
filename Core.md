@@ -15,6 +15,12 @@
 
 > The routing for the entire application must be defined in this file. To learn more about the routing system, out the [[page dedicated|Routes]] to this.
 
+> To prevent any navigation including the use of the back button, you can lock (and unlock) the core by doing
+
+     app.lock(); 
+     app.unlock();
+     app.isLocked(); //Returns true or false
+
 ## Stages
 
 > The stages to be added to your app upon start. For instance, if your app is going to have one stage that you have named _stage1_, and will be using the Stage object _Stage1_ and the HTML template _Stage_, then your configuration will look like this 
