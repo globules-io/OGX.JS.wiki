@@ -6,7 +6,7 @@
 
 ## Templating an object
 
-     let html = OGX.Templater.templatize(_OBJECT_, _TEMPLATE_);
+     let html = OGX.Templater.templatize(_OBJECT_, _TEMPLATE_, _DEBUG_);
 
 ## Simple echo
 
@@ -132,10 +132,7 @@ _$colors.$_ means value of the current position in the loop of the color propert
 
 ## Debugging
 
-> _OGX.Templater_ accepts a third parameter that is set to false by default. It's the debug parameter. If you set it to true, the templater will not remove echos, failed operations and loops.
-
-     OGX.Templater.templatize(__obj, __template, __debug);
-
+> _OGX.Templater_ templatize method accepts a third parameter that is set to false by default. If you set it to true, the templater will not remove failed echos, failed operations and failed loops.
 
 ## Preloading and Storing
 
