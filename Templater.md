@@ -130,6 +130,13 @@ _$colors.$_ means value of the current position in the loop of the color propert
 
 > Operations can be inserted anywhere within a template, they are removed from the template once processed. But the loop operators will generate the sub template in its place.
 
+## Debugging
+
+> _OGX.Templater_ accepts a third parameter that is set to false by default. It's the debug parameter. If you set it to true, the templater will not remove echos, failed operations and loops.
+
+     OGX.Templater.templatize(__obj, __template, __debug);
+
+
 ## Preloading and Storing
 
 You can also preload your HTML templates and get them as you need. All templates must be stored by name such as
