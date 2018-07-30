@@ -81,8 +81,8 @@
     list.update(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _LIMIT_); //Finds and updates first match with a partial or complete object, returns number of updated items    
 
 ## Select
-    list.select(_PROPERTY_, _VALUE_);
-    list.unselect(_PROPERTY_, _VALUE_);
+    list.select(_PROPERTY_, _VALUE_); //Adds items to selection array and return it (or object if single mode)
+    list.unselect(_PROPERTY_, _VALUE_); //Remove from select
     list.selectIndex(_INDEX_); //In the displayed list only
     list.unselectIndex(_INDEX_); //In the displayed list only  
     list.getSelection(_BOOLEAN_);  //Get selected objects. If set to true, get selected elements instead. Default false.
