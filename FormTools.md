@@ -46,7 +46,7 @@
 
 ### Restricting Fields
 
-> You can also restrict the input on any element, if you wish, for instance, to allow only certain characters to be typed.  
+> You can also restrict the input on any element (input fields and _contenteditable_ elements), if you wish, for instance, to allow only certain characters to be typed.  
 
      OGX.FormTools.restrictField(_SELECTOR_, _OPTIONS_);
      OGX.FormTools.unrestrictField(_SELECTOR_);
@@ -58,6 +58,8 @@
 > So to restrict to letters only with a max of 100 characters, pass
 
      let options = {allowed:/^[a-zA-Z]$/g, max:100}; 
+
+> You can also use the _pattern_ attribute for input fields, in this case, the regular expression from this attribute super classes the options.
 
 ## Forms
 
