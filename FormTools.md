@@ -53,7 +53,7 @@
 
 > By default, the _OPTIONS_ object is pre configured to allow standard characters and a max length of 2500. You can change those value by passing them in the _OPTIONS_ object such as
 
-     let options = {allowed:_REGULAR_EXPRESSION_, forbidden:_REGULAR_EXPRESSION_, multiline:_BOOLEAN_, max:_INT_};
+     let options = {allowed:_REGULAR_EXPRESSION_, forbidden:_REGULAR_EXPRESSION_, autocorrect:_BOOLEAN_, paste:_BOOLEAN_, multiline:_BOOLEAN_, max:_INT_};
 
 > So to restrict to letters only with a max of 100 characters, pass
 
@@ -66,6 +66,8 @@
 > Note that if _allowed_ if set, forbidden will be ignored.
 
 > You can also use the _pattern_ attribute for input fields, in this case, the regular expression from this attribute super classes the options and the _forbidden_ flag will be ignored.
+
+> Also you can set the parameter _autocorrect_ to true if you want to allow auto correct and _paste_ if you want to allow paste on the field.
 
 ## Forms
 
