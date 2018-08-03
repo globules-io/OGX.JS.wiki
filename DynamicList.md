@@ -76,7 +76,7 @@
     list.insert(_OBJECT_, _INDEX_); //If index is not specified, the object will be added at the end of the list
     list.delete(_INDEX_); //This is the display index here, must be displayed
     list.deleteSelection(); //Delete the selected items
-    list.findDelete(_PROPERTY_, _VALUE_, _LIMIT_); //Find and delete items, returns number of deleted items
+    list.findDelete(_PROPERTY_, _VALUE_, _LIMIT_); //Find and delete items, returns the deleted items
     list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_); //Finds and replace first match, returns true|false
     list.update(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _LIMIT_); //Finds and updates first match with a partial or complete object, returns number of updated items    
 
