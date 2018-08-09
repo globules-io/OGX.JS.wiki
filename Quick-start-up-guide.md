@@ -58,7 +58,19 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 ### Views
 
-> So far, we have created a route to a stage and a view. Note that the property _use_ is set to true for our stage _Stage1_, which means upon start, it's going to be the active stage, and that active stage has a _home_ (default route) set to "Stage1/index", so it will display our _Dummy_ view inside the HTML element _#view_
+> So far, we have created a route to a stage and a view. Note that the property _use_ is set to true for our stage _Stage1_, which means upon start, it's going to be the active stage, and that active stage has a _home_ (default route) set to "Stage1/index", so it will display our _Dummy_ view inside the HTML element _#view_. We still need to create our _Dummy_ view, such as
+
+     OGX.Views.Dummy = function(){
+          'use strict';
+          OGX.BaseView.call(this);     
+    
+          this.constructor = function(){
+
+          };
+     };
+
+> This is the bare bones for a view. Let's save this inside the _views_ folder as class.Dummy.js
+
 
 ### Controllers
 
