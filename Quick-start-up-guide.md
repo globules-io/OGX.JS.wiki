@@ -6,14 +6,14 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 ## The app.json configuration file
 
+### Routing 
+
 > The first step in building your app is establishing how many screens you will have and how to navigate between them.
 
-## Stages
+### Stages
 
-## Views
+### Views
 
-## Popups
-
-## Windows
+### Controllers
 
 
