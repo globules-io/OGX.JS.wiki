@@ -9,10 +9,10 @@
 ## Skeleton
 
     OGX.Views.NAME_OF_YOUR_VIEW = function(){
-           'use strict';
-           //mandatory
-           OGX.BaseView.call(this);
-	   this.constructor = function(){
+          'use strict';
+          //mandatory
+          OGX.BaseView.call(this);
+          this.constructor = function(){
                 
            };
 
