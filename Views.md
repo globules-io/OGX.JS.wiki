@@ -14,10 +14,10 @@
           OGX.BaseView.call(this);
           this.constructor = function(){
                 
-           };
+          };
 
-	   //optional - focus the view
-	   this.focus = function(){
+	  //optional - focus the view
+	  this.focus = function(){
 		//code here is fired when the view is visible (ie. not child of a hidden stage or hidden window)
                 //a good practice is to call that.ux(true); here to turn on listeners on focus
 	   };
