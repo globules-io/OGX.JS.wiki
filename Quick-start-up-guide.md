@@ -79,6 +79,16 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 > We have added a route to _Stage1/whatever_ and our same _Dummy_ view is going to be instanced inside the HTML element _#view_ just like our first route but this time we have a different HTML markup that will be appended.
 
+To write here
+- data passed to view via code
+- data passed to view via static routing
+- data passed to view via dynamic routing
+
+
 ### Controllers
+
+To write here
+- one controller using twice the same view 
+- one controller using two or more views
 
 
