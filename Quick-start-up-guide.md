@@ -69,8 +69,15 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
           };
      };
 
-> This is the bare bones for a view. Let's save this inside the _views_ folder as class.Dummy.js
+> This is the bare bones for a view. Let's save this inside the _views_ folder as class.Dummy.js. For the moment, we won't add any interaction for our view, as we need to learn the basis first. In the beginning of this quick start-up guide, we said that we would have 2 screens. We are going to re-use our _Dummy_ view for now for our second view. We just need to add another route, such as
 
+     "Stage1/whatever":{
+          "views":{
+               "#view":{"name":"Dummy", "html":"<span>Whatever, dude!</span>", "observe":false}
+           } 
+      }
+
+> We have added a route to _Stage1/whatever_ and our same _Dummy_ view is going to be instanced inside the HTML element _#view_ just like our first route but this time we have a different HTML markup that will be appended.
 
 ### Controllers
 
