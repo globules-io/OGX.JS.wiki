@@ -15,7 +15,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
      "routing":{
            "Stage1/index":{
                  "views":{
-                       "#viewA":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false}
+                       "#view":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false}
                  } 
             }
       }
@@ -46,7 +46,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
           "routing":{
                "Stage1/index":{
                      "views":{
-                          "#viewA":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false}
+                          "#view":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false}
                       } 
                 }
            },
@@ -58,7 +58,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 ### Views
 
-> So far, 
+> So far, we have created a route to a stage and a view.
 
 ### Controllers
 
