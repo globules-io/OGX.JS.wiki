@@ -40,7 +40,21 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
         "Stage1":{"html":"<div id='menu'></div><div id='view'></div>", "observe":false, "use":true, "home":"Stage1/index"}
      }
 
-> We used the _html_ property to have some base HTML for this stage but we also could have used a template instead. We'll learn about templates later, let's keep it simple for now
+> We used the _html_ property to have some base HTML for this stage but we also could have used a template instead. We'll learn about templates later, let's keep it simple for now. Our _app.json_ file now looks like this:
+
+     {
+          "routing":{
+               "Stage1/index":{
+                     "views":{
+                          "#viewA":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false}
+                      } 
+                }
+           },
+           "stages":{
+                "Stage1":{"html":"<div id='menu'></div><div id='view'></div>", "observe":false, "use":true, "home":"Stage1/index"}
+           }
+      }
+
 
 ### Views
 
