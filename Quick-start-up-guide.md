@@ -8,7 +8,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 ### Routing 
 
-> The first step in building your app is establishing how many screens you will have and how to navigate between them.
+> The first step in building your app is establishing how many screens you will have and how to navigate between them. The _routing_ is here for that purpose, see it as a simple version of _mod rewrite_ like you'd find on _Apache_ or _IIS_.
 
 ### Stages
 
