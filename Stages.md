@@ -8,8 +8,9 @@
 
 >Due to the architecture of the framework, a stage must use the following skeleton.
 
-     OGX.Stage.prototype.NAME_OF_YOUR_STAGE = function(){
-          'use strict';
+     OGX.Stages.NAME_OF_YOUR_STAGE = function(){
+          'use strict'; 
+           OGX.BaseStage.call(this);
         
           this.constructor = function(){	
           };
