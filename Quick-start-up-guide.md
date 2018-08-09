@@ -10,6 +10,18 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 > The first step in building your app is establishing how many screens you will have and how to navigate between them. The _routing_ is here for that purpose, see it as a simple version of _mod rewrite_ like you'd find on _Apache_ or _IIS_, but with all paths pointing to the same page, your index.html page. All navigation calls pass through the routing module and can be added to the browser history.
 
+> Let's build a very simple app that is going to have 2 screens. Let's start by adding the first url/route, that will be using a view that we are going to name _Dummy_ for now. 
+     
+     "routing":{
+           "Stage1/index":{
+                 "views":{
+                       "#viewA":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false}
+                 } 
+            }
+      }
+
+> We'll come back later to this to add more view, because we need to address what a _stage_ is before we go any further.
+
 ### Stages
 
 ### Views
