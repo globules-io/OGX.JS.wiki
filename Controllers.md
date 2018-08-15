@@ -42,7 +42,12 @@
 
       "html":{"#view":"<div id='viewA'></div><div id='viewB'></div>"}
 
-> In other words, the HTML element _#view_ will get 2 DIV's appended to it (_#viewA_ and _#viewB_). Then 2 views using the _MyView_ class will get instanced, one over _#viewA_ and one over _#viewB_.
+> In other words, the HTML element _#view_ of the stage will get 2 DIV's appended to it (_#viewA_ and _#viewB_). Then 2 views using the _MyView_ class will get instanced, one over _#viewA_ and one over _#viewB_, as defined by
+
+      "views":{
+            "#viewA":{"name":"MyView", "html":"<span>View A</span>", "observe":false, "data":456},
+            "#viewB":{"name":"MyView", "html":"<span>View B</span>", "observe":false, "data":123}
+       }, 
 
 > At this point, you can, from the Controller, interact with both classes, such as
 
