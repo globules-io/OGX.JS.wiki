@@ -164,7 +164,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > If you are not, you can create the controller by hand
 
-     OGX.Controller.prototype.People = function(){
+     OGX.Controllers.People = function(){
          'use strict';
          this.constructor = function(){
     
@@ -184,8 +184,10 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now let's put our data loading mechanism in the controller, set the data to the list view when it's ready
 
-     OGX.Controller.prototype.People = function(){
+     OGX.Controllers.People = function(){
          'use strict';
+         OGX.BaseController.call(this);
+
          this.constructor = function(){
               api.call('getUsers', {}, onUsers);
          };
@@ -201,9 +203,10 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now we would want to listen to the user interaction and display the profile of a user when he clicks one in the list. Let's now consider the People view
 
-     OGX.Views.prototype.People = function(){
+     OGX.Views.People = function(){
           'use strict'; 
-          var list;
+           OGX.BaseView.call(this);
+           var list;
     
           this.constructor = function(){	
                this.observe(false); 
@@ -225,8 +228,9 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Now we can listen to the user interaction on the list and display the profile in the second view. Let's modify the controller.
 
-      OGX.Controller.prototype.People = function(){
+      OGX.Controllers.People = function(){
          'use strict';
+         OGX.BaseController.call(this);
          this.constructor = function(){
               api.call('getUsers', {}, onUsers);
               this.ux(true);
