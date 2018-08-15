@@ -10,7 +10,7 @@
           };
      };
 
-> A Controller, by the time its constructor is called, can access the views it is controlling by calling the _this.views_, such as
+> A Controller, by the time its constructor is called, can access the views it is controlling by calling the _this.views_ method, such as
 
           this.constructor = function(){
                let view = this.views('_SELECTOR_');
