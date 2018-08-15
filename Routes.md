@@ -166,6 +166,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
      OGX.Controllers.People = function(){
          'use strict';
+         OGX.BaseController.call(this);
          this.constructor = function(){
     
          };
