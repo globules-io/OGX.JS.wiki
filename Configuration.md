@@ -6,7 +6,7 @@
           "routing":{},
           "stages":{},
           "views":{
-               delay:30
+               "delay":30
           },
           "popups":{
                "width":300,
