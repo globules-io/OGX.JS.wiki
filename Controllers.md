@@ -42,5 +42,24 @@
 
       "html":{"#view":"<div id='viewA'></div><div id='viewB'></div>"}
 
-> In other words, the HTML element _#view_ will get 2 DIV's appended to it. Then 2 views using the _MyView_ class will get instanced, one over _#viewA_ and one over _#viewB_
+> In other words, the HTML element _#view_ will get 2 DIV's appended to it (_#viewA_ and _#viewB_). Then 2 views using the _MyView_ class will get instanced, one over _#viewA_ and one over _#viewB_.
+
+> At this point, you can, from the Controller, interact with both classes, such as
+
+      this.views('#viewA').someMethod();
+      let somevar = this.views('#viewB').someOtherMethod();
+
+> And you can (and should) also listen to view events occurring on those views by using the _ux_ method of the controller, such as
+
+      this.ux = function(__bool){
+           if(__bool){
+                 this.view('#viewA').el.on(OGX.Views.MyView.SOME_EVENT, function(event, data){
+                 });
+           }else{
+                this.view('#viewA').el.off(OGX.Views.MyView.SOME_EVENT);
+           }
+      };
+
+> Note that it is important to use the built-in method _ux_ across the whole framework (also found in the Stage, View, Window classes) for better memory management.
+
 
