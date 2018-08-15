@@ -38,7 +38,7 @@
      },
      ...
 
-> Where the called route equals to "Stage1/MyControllerTest" (at start - default route for the stage in use), a controller of class MyController is created. Since the _html_ property is declared for that controller, the stage's HTML markup will be updated.
+> Where the called route equals to "Stage1/MyControllerTest" (at start - default route for the stage in use in this case), a controller of class MyController is created. Since the _html_ property is declared for that controller, the stage's HTML markup will be updated.
 
       "html":{"#view":"<div id='viewA'></div><div id='viewB'></div>"}
 
