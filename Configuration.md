@@ -1,0 +1,1 @@
+> OGX.JS works with a JSON configuration file _app.json_ that is located in the www folder of your project. This file is used to define the Routing system, Stages, Views, Controllers but also default configuration for Windows and Popups, and Templates, sounds and images to be preloaded.
