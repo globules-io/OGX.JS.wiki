@@ -53,15 +53,16 @@ For something as simple as this, adding a routing would actually be more lines o
 >Let's define our routes first for the whole app. We need 2 routes, one to display the user list and one to display a user profile.
 
      let routing = {
-          'stage1/people':{
-               'views':{
-                     '#view':{name:'People', html:'<div id="list"></div>'},
+          "stage1/people":{
+               "views":{
+                     "#view":{name:"People", html:"<div id="list"></div>"},
                 }      
           },
-          'stage1/people/([0-9]+)':{
-                'views':{
-                     '#view':{name:'Profile', vars:['id']},
-                }   
+          "stage1/people/([0-9]+)":{
+                "views":{
+                     "#view":{"name":"Profile"},
+                },
+                "properties":["id"]  
           }
      };
 
@@ -81,9 +82,9 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Which basically pushes to history 'index.html#stage1/people'. At this point the app will check in the routes for a matching route and handle that route, will find the matching 'stage1/people'
 
-      'stage1/people':{
-               'views':{
-                     '#view':{name:'People', html:'<div id="list"></div>'},
+      "stage1/people":{
+               "views":{
+                     "#view":{"name":"People", "html":"<div id='list'></div>"},
                 }      
          }
 
@@ -99,10 +100,11 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > Which is going to find the route
 
-     'stage1/people/([0-9]+)':{
-                'views':{
-                     '#view':{name:'Profile', vars:['id']},
-                }   
+     "stage1/people/([0-9]+)":{
+                "views":{
+                     "#view":{"name":"Profile"},
+                },
+                "properties":["id"]   
           }
 
 > and capture the id using the regular expression and maps the 1st group ([0-9]+) to the 1st variable in the vars array ('id') into an object ({id:12345});
@@ -128,25 +130,25 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > If we ever wanted our stage to have dynamic markup, then we would instead pass the markup in the routing such as
 
-      'stage1/people':{
-                views:{
-                     '#viewA':{name:'People'},
-                     '#viewB':{name:'Profile'},
+      "stage1/people":{
+                "views":{
+                     "#viewA":{"name":"People"},
+                     "#viewB":{"name":"Profile"},
                 },
-                stage:{
-                     html:'<div id="viewA"></div><div id="viewB"></div>'
+                "stage":{
+                     "html":"<div id='viewA'></div><div id='viewB'></div>"
                 } 
           }
 
 > If we ever wanted instead to use templates for the stage too, then we would do
 
-         'stage1/people':{
-               views:{
-                     '#viewA':{name:'People'},
-                     '#viewB':{name:'Profile'},
+         "stage1/people":{
+               "views":{
+                     "#viewA":{"name":"People"},
+                     "#viewB":{"name":"Profile"},
                 },
-                stage:{
-                     template:'DualView'
+                "stage":{
+                     "template":"DualView"
                 } 
           }
 
