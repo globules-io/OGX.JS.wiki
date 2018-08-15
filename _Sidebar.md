@@ -1,5 +1,6 @@
 * [[Welcome|Home]]
 * [[Structure|Structure]]
+* [[Configuration|Configuration]]
 * [[Getting started|Quick-start-up-guide]]
 * [[CLI|CLI]]
 * Core
