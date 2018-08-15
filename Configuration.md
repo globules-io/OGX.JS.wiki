@@ -18,7 +18,7 @@
            "windows":{
                 "style":"OGX.Window.STYLE_BACK",
                 "width":"100%",
-                "icons":["img/logo.svg"],
+                "icons":["/img/logo.svg"],
                 "fade":false,
                 "scroll":false
             }, 
