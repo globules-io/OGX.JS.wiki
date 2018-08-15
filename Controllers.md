@@ -49,7 +49,7 @@
             "#viewB":{"name":"MyView", "html":"<span>View B</span>", "observe":false, "data":123}
        }, 
 
-> At this point, you can, from the Controller, interact with both classes, such as
+> At this point, you can, from the Controller, interact with both views which are both instances of the same class MyView, such as
 
       this.views('#viewA').someMethod();
       let somevar = this.views('#viewB').someOtherMethod();
