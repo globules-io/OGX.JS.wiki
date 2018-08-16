@@ -8,7 +8,7 @@
           scroller_zindex:_INT_ //OGX.Scroller option
           ... //other options inherited from OGX.DynamicList
      }
-     let list = new OGX.SCrollList(config);
+     let list = new OGX.ScrollList(config);
 
 ## Get/Set
 
