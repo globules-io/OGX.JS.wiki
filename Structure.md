@@ -2,7 +2,7 @@
 
      project_root/ogx
      project_root/www
-     project_root/www/[app.json|Configuration]
+     project_root/www/[app.json||Configuration]
      project_root/www/css
      project_root/www/html
      project_root/www/html/templates
