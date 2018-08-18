@@ -91,6 +91,8 @@
 
 >A calendar engine is what is used to render what is inside the box. You can see it this way, the simplest engine is the engine that any calendar uses, which renders the date (number) inside a box. Now if you wish to render other information about the day, such as a schedule, a graph, the result of a calculus, whatever, you can use or create your own rendering engine.
 
+* to do: write doc for this
+
 
 
 
