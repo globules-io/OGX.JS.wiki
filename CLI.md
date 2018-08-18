@@ -1,7 +1,5 @@
 > OGX.JS comes with a CLI to facilitate the creation of files and the preparation for debug or release builds (Windows only). 
 
-> The build and test commands are only valid for a [Cordova](http://http://cordova.apache.org) project.
-
 > Available commands
 
      ogx help _COMMAND_ //Display help for a specific command
@@ -16,5 +14,7 @@
      ogx build release //Build release app
      ogx test //Build and deploy debug app
      ogx deploy //Deploy to adb device
+
+> The build and test commands are only valid for a [Cordova](http://http://cordova.apache.org) project.
 
 * to do: finish last CLI bit + doc
