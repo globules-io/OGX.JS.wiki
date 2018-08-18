@@ -14,3 +14,5 @@
      ogx build release //Build release app
      ogx test //Build and deploy debug app
      ogx deploy //Deploy to adb device
+
+* to do: finish last CLI bit + doc
