@@ -130,4 +130,4 @@
 
      let arr = [{_id:'123', date:'2018-08-23', ...}, {...}]
 
->Note that in this example, the component uses a _'mail'_ template and each email will also receive the _'mail'_ css class. For more information, check out [[OGX.DynamicList|DynamicList]]
+>Note that in this example, the component uses a _'mail'_ template and each email will also receive the _'mail'_ css class. So, additional properties are expected in the list of items, such as a title, sender, body etc. It all depends on the template you would be using. For more information, check out [[OGX.DynamicList|DynamicList]].
