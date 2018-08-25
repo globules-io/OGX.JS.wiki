@@ -172,7 +172,7 @@
 
 ## Example
 
->In this example, we are displaying the name and the gender of every element of our list, using straight up HTML as template and the _'user'_ css class to style the template.
+>In this example, we are displaying the name and the gender of every element of our list, using straight up HTML as template and the _'user'_ css class to style the template, inside a _'#list'_ HTML element of a page.
 
      let dlist = new OGX.DynamicList({
           container:'#list',
