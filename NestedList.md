@@ -17,9 +17,11 @@
 
 #### Data Format
 
->OGX.NestedList expects as data an array of array following this format in static mode (MODE_STATIC)
+>OGX.NestedList expects as data an array of array following this format in static mode (MODE_STATIC). Use this mode if you intent to render HTML content.
 
      {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_}
+
+>If the component is used in dynamic mode (MODE_DYNAMIC), a [[OGX.DynamicList|DynamicList]] instance will be created inside each and every nested item. This is the mode [[OGX.GroupedList|GroupedList]] uses to group, display and handle the selection of dynamic items.
 
 ## Enable/Disable
 
