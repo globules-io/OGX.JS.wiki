@@ -2,19 +2,22 @@
 
 >OGX.NestedList is as its name indicates, a nested list component that can shrink or expend its nodes to show their content. It is also scope sensitive, meaning that it can display different containers based on its current scope (see _scoping_ at the bottom).
 
+>OGX.NestedList requires [[OGX.Templater|Templater]] and also requires [[OGX.DynamicList|DynamicList]] is used in _Dynamic Mode_
+
 ## Instantiate
 
      let config = {
-          container:_SELECTOR_,
-          enabled:true|false,
-          scopes:_ARRAY_, //Defaults to ['public']  
-          data:_ARRAY_      
+          container:_SELECTOR_, //requited, the HTML element where to instantiate this component
+          enabled:true|false, //optional, defaults to true
+          mode:OGX.NestedList.MODE_DYNAMIC|OGX.NestedList.MODE_STATIC, //optional, defaults to MODE_STATIC
+          scopes:_ARRAY_, //optional, defaults to ['public']  
+          data:_ARRAY_ //Array of items to display, depends on mode     
      };
      let list = new OGX.NestedList(config);
 
 #### Data Format
 
->OGX.NestedList expects as data an array of array following this format
+>OGX.NestedList expects as data an array of array following this format in static mode (MODE_STATIC)
 
      {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_}
 
