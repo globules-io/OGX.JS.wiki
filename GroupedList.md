@@ -4,7 +4,7 @@
 
 >The stack for this component is [[OGX.GroupedList|GroupedList]] -> [[OGX.NestedList|NestedList]] -> [[OGX.DynamicList|DynamicList]] -> [[OGX.List|List]]
 
->So basically, when you pass it an array of object, it will transform it as a OGX.List, then group it, prepare the configuration for the NestedList which will use DynamicList to render them.
+>So basically, when you pass it an array of object, it will transform it as a OGX.List, then use the group method, and finally prepare the configuration for the NestedList which will use DynamicList to render them.
 
 ## Instantiate
 
