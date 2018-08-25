@@ -169,3 +169,14 @@
 
 ## Destroying
     list.destroy();
+
+## Example
+
+>In this example, we are displaying the name and the gender of every element of our list, using straight up HTML as template and the _'user'_ css class to style the template.
+
+     let dlist = new OGX.DynamicList({
+          container:'#list',
+          key:'id',
+          display:{html:'<span class="name">{{$name}}</span><span class="gender">{{$gender}}</span>', css:'user'},
+          list:array       
+     });
