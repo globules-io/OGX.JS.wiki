@@ -172,11 +172,15 @@
 
 ## Example
 
->In this example, we are displaying the name and the gender of every element of our list, using straight up HTML as template and the _'user'_ css class to style the template, inside a _'#list'_ HTML element of a page.
+>In this example, we are displaying the name and the gender of every element of our list, using straight up HTML as template and the _'user'_ css class to style the template, inside a _'#list'_ HTML element of a page. Then we listen for user interactions over an item of the list.
 
      let dlist = new OGX.DynamicList({
           container:'#list',
           key:'id',
           display:{html:'<span class="name">{{$name}}</span><span class="gender">{{$gender}}</span>', css:'user'},
           list:array       
+     });  
+
+     dlist.el.on(OGX.DynamicList.SELECT, function(__event, __data){
+          //__data is the complete item of the list that was clicked
      });
