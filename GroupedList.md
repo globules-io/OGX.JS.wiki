@@ -110,3 +110,24 @@
 ## Destroy
 
      list.destroy();
+
+## Example
+
+>In this example, the component will display a list of emails, grouped by date
+
+     let glist = new OGX.GroupedList({
+          container:'#mailbox', 
+          group_by:'date', 
+          sort:{unix:-1},
+          group_option:'daterange',
+          group_param:'month', 
+          mode:OGX.NestedList.MODE_DYNAMIC, 
+          key:'_id', 
+          display:{template:'mail', css:'mail'}
+     });	
+
+>It is expecting a list of emails such as
+
+     let arr = [{_id:'123', date:'2018-08-23', ...}, {...}]
+
+>Note that in this example, the component uses a _'mail'_ template and each email will also receive the _'mail'_ css class. For more information, check out [[OGX.DynamicList|DynamicList]]
