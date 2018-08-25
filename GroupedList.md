@@ -2,7 +2,7 @@
 
 >OGX.GroupedList extends [[OGX.NestedList|NestedList]] and requires [[OGX.DynamicList|DynamicList]], [[OGX.Templater|Templater]] and [[OGX.List|List]] so all 4 components are needed to run this one.
 
->The display stack for this component is GroupedList -> NestedList -> DynamicList -> List
+>The stack for this component is [[OGX.GroupedList|GroupedList]] -> [[OGX.NestedList|NestedList]] -> [[OGX.DynamicList|DynamicList]] -> [[OGX.List|List]]
 
 ## Instantiate
 
