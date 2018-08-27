@@ -153,7 +153,8 @@
     list.el.on(
          OGX.DynamicList.SELECT |
          OGX.DynamicList.UNSELECT |
-         OGX.DynamicList.RENDER, //Triggered when the list has rendered. Can also be used to track filtering actions
+         OGX.DynamicList.RENDER | //Triggered when the list has rendered. Can also be used to track filtering actions
+         OGX.DynamicList.READY, //Triggered once when the component is ready
          function(__event, __data){
                 //__data is the object if the event is SELECT
     });
@@ -161,7 +162,9 @@
     list.el.off(
          OGX.DynamicList.SELECT |
          OGX.DynamicList.UNSELECT |
-         OGX.DynamicList.RENDER
+         OGX.DynamicList.RENDER |
+         OGX.DynamicList.READY
+
     );
 
 ## Resetting
