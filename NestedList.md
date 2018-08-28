@@ -49,14 +49,14 @@
           OGX.NestedList.OPENED |  //Triggered the item is done opening
           OGX.NestedList.CLOSE |  //Triggered when the user closes an item
           OGX.NestedList.CLOSED | //Triggered when the item is done closing
-          OGX.NestedList.RENDER ,  //Triggered when the component has rendered
+          OGX.NestedList.READY,  //Triggered when the component has rendered
           function(__event, __data){
      });
 
      list.el.off(
           OGX.NestedList.OPEN |
           OGX.NestedList.CLOSE |
-          OGX.NestedList.RENDER
+          OGX.NestedList.READY
      });
 
      
