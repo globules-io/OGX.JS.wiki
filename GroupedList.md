@@ -121,7 +121,6 @@
           sort:{unix:-1},
           group_option:'daterange',
           group_param:'month', 
-          mode:OGX.NestedList.MODE_DYNAMIC, 
           key:'_id', 
           display:{template:'mail', css:'mail'}
      });	
