@@ -1,0 +1,1 @@
+> OGX.Tree is a component to display and edit trees such as, but not limited to, a folder and file structure. It supports custom icons and separated operating modes, meaning that any type of item can act as a folder. 
