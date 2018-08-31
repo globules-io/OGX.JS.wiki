@@ -45,3 +45,15 @@
           data:*, //Optional data, can be of any type (object, array, number etc.)
           items:[] //An array of nodes representing its children
      }
+
+> Here is a basic example reusing the types declared above
+
+     {type:"folder", label:"root", items:[
+               {type:"folder", label:"images", items:[
+                    {type:"file", label:"forest.png"},
+                    {type:"file", label:"moutain.png"}
+               ]},
+               {type:"folder", label:"videos", items:[
+                    {type:"file", label:"sea.webm"}
+               ]}
+     ]}
