@@ -39,6 +39,7 @@
    * [[Tabs|Tabs]]
    * [[TagManager|TagManager]]
    * [[ToolTiper|ToolTiper]]
+   * [[Tree|Tree]]
    * [[ViewSwiper|ViewSwiper]]
 * Helpers
    * [[ColorTools|ColorTools]]
