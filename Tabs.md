@@ -1,5 +1,4 @@
-# OGX.Tabs
-
+(missing, to be added soon to repo)
 >OGX.Tabs is a simple component to display a list tabs. It is bindable with other components of the OGX.JS framework.
 
 ## Instantiate
