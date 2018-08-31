@@ -57,3 +57,10 @@
                     {type:"file", label:"sea.webm"}
                ]}
      ]}
+
+> You can of course set the types and tree after you have created the instance of OGX.Tree, such as
+
+     let tree = new OGX.Tree({container:'#tree', ...});
+     tree.setTypes(types);
+     tree.setTree(data);
+     
