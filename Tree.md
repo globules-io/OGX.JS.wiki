@@ -19,10 +19,17 @@
 > _OGX.Tree_ can handle a virtually unlimited amount of different icons. The operating modes are dissociated from the display. For instance, you could have a file that act as a folder. The base object structure for a type is as follow:
      
      {  
-          "type":_STRING_, 
-          "mode":_OPERATING_MODE_, //Either _file_ (doesn't have children) or _folder_
-          "icons":{"open":_FILENAME_, "close":_FILENAME_}}, //Either icons or icon, read bellow
-          "icon":_FILENAME_
+          type:_STRING_, 
+          mode:_OPERATING_MODE_, //Either _file_ (doesn't have children) or _folder_
+          icons:{open:_FILENAME_, close:_FILENAME_}}, //Either icons or icon, read bellow
+          icon:_FILENAME_
      }
         
 > If you item is operating as a _folder_, meaning it can have children, you can either use the _icons_ property to store the icons for this item for its two different states, open or close. If you wish to use the same icon, or don't change the icon based on the state, use _icon_ instead. Note that if your operating mode is _file_ then you must use _icon_ and not _icons_ since the _file_ operating mode only has one state.
+
+> Here is a basic _types_ configuration for a simple folder and files tree.
+
+     let types = [
+          {type:"folder", mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png"}},
+          {type:"file", mode:"file", icon:"file.png"}
+     ];
