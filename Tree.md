@@ -33,3 +33,15 @@
           {type:"folder", mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png"}},
           {type:"file", mode:"file", icon:"file.png"}
      ];
+
+### Tree data format
+
+> Here is the data format of a node of tree. If you wish to store custom data, use the data property to do so.
+
+     {
+          type:_STRING_, //The type of node, must be an existing type as declared in _types_ 
+          label:_STRING_, //The label of the node
+          state:_STRING_, //An optional state, either "open" or "close" 
+          data:*, //Optional data, can be of any type (object, array, number etc.)
+          items:[] //An array of nodes representing its children
+     }
