@@ -21,7 +21,7 @@
      
      {  
           type:_STRING_, 
-          mode:_OPERATING_MODE_, //Either _file_ (doesn't have children) or _folder_
+          mode:_OPERATING_MODE_, //Either file (doesn't have children) or folder
           icons:{open:_FILENAME_, close:_FILENAME_}}, //Either icons or icon, read bellow
           icon:_FILENAME_
      }
