@@ -92,6 +92,7 @@
      tree.deleteItemByPath(__path); //Delete the first matching node given a path (path contains target label)
      tree.deleteSelectedItem(); //Delete the selected node
      tree.getTree(); //Get the data tree
+     tree.getSelectedItem(); //Get the selected item
      tree.setTypes(__obj); //Set the types config
      tree.setTree(__obj); //Set the data tree 
      tree.setData(__obj); //Set both data tree and types with the same object
