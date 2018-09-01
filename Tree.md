@@ -26,7 +26,7 @@
           icon:_FILENAME_
      }
         
-> If you item is operating as a _folder_, meaning it can have children, you can either use the _icons_ property to store the icons for this item for its two different states, open or close. If you wish to use the same icon, or don't change the icon based on the state, use _icon_ instead. Note that if your operating mode is _file_ then you must use _icon_ and not _icons_ since the _file_ operating mode only has one state.
+> If your item is operating as a _folder_, meaning it can have children, you can either use the _icons_ property to store the icons for this item for its two different states, open or close. If you wish to use the same icon, or don't change the icon based on the state, use _icon_ instead. Note that if your operating mode is _file_ then you must use _icon_ and not _icons_ since the _file_ operating mode only has one state.
 
 > Here is a basic _types_ configuration for a simple folder and files tree.
 
