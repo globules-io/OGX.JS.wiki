@@ -65,4 +65,36 @@
      let tree = new OGX.Tree({container:'#tree', ...});
      tree.setTypes(types);
      tree.setTree(data);
+
+> Or altogether with a single object
+
+    tree.setData({types:types, tree:tree});
+
+## Methods
+
+     tree.addItem(__obj); //Add item as child to selected node
+     tree.selectItemByPropVal(__prop, __val); //Select item given a property and value to match with the data object
+     tree.selectItemByPath(__path); //Select the first item matching a path (path contains target label)
+     tree.updateSelectedItemDataProperty(__prop, __val); //Update a property of the data object of the selected node
+     tree.updateSelectedItemData(__obj); //Update the whole data object of the selected node
+     tree.updateSelectedItemLabel(__string); //Update the label of the selected node
+     tree.deleteItemByPath(__path); //Delete the first matching node given a path (path contains target label)
+     tree.deleteSelectedItem(); //Delete the selected node
+     tree.getTree(); //Get the data tree
+     tree.setTypes(__obj); //Set the types config
+     tree.setTree(__obj); //Set the data tree 
+     tree.setData(__obj); //Set both data tree and types with the same object
+     tree.newTree(); //Remove/empty previous tree
+   
+## Destroy
+
+     tree.destroy();
      
+## Listen
+
+     tree.el.on|off(
+          OGX.Tree.DRAG //User start dragging
+          OGX.Tree.DROP //User drops
+          OGX.Tree.OPEN //User opens a node
+          OGX.Tree.CLOSE //User closes a node          
+      ) 
