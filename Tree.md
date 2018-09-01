@@ -73,11 +73,11 @@
 
 > The _sort_ property in the config expects an object, which contains the sorting parameters, which is applied when creating or modifying the tree. By default, the sorting parameter is as follow
 
-     {enabled:true, property:'label', way:1}
+     ..., sort:{enabled:true, property:'label', way:1}, ...
 
 > If you wish to sort your tree by object type instead, then use
 
-     {enabled:true, property:'type', way:1}
+     ..., sort:{enabled:true, property:'type', way:1}, ...
 
 > Note that _way_ is the sorting order, either ascending (-1) or descending (1)
 
