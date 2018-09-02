@@ -11,7 +11,7 @@
           toggle:_BOOLEAN_, //Selection mode, if enabled, items can be unselected once selected
           icon_path:_STRING_, //The path to your image folder where icons are stored,
           icon_size:_INT_, //Optional, the icon width, defaults to 30
-          types:_ARRAY_, //Array of icon types, see types subsection,
+          types:_OBJECT_, //Object of icon types, see types subsection,
           tree:_OBJECT_ //Optional, The actual tree data/structure
           show_root:_BOOLEAN_ //Optional, defaults to true
      });
@@ -21,7 +21,6 @@
 > _OGX.Tree_ can handle a virtually unlimited amount of different icons. The operating modes are dissociated from the display. For instance, you could have a file that act as a folder. The base object structure for a type is as follow:
      
      {  
-          type:_STRING_, 
           mode:_OPERATING_MODE_, //Either file (doesn't have children) or folder
           icons:{open:_FILENAME_, close:_FILENAME_}}, //Either icons or icon, read bellow
           icon:_FILENAME_
@@ -31,11 +30,11 @@
 
 > Here is a basic _types_ configuration for a simple folder and files tree.
 
-     let types = [
-          {type:"root", mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png"}},
-          {type:"folder", mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png"}},
-          {type:"file", mode:"file", icon:"file.png"}
-     ];
+     let types = {
+          root:{mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png"}},
+          folder:{mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png"}},
+          file:{mode:"file", icon:"file.png"}
+     };
 
 ### Tree data format
 
