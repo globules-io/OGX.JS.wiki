@@ -51,7 +51,7 @@
 
 > Here is a basic example reusing the types declared above
 
-     {type:"folder", label:"root", items:[
+     {type:"root", label:"root", items:[
                {type:"folder", label:"images", items:[
                     {type:"file", label:"forest.png"},
                     {type:"file", label:"moutain.png"}
