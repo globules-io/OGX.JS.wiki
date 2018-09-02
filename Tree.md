@@ -36,6 +36,10 @@
           file:{mode:"file", icon:"file.png"}
      };
 
+> A third optional icon _empty_ is available for items of _folder_ mode, which can be used to display a closed and empty item. In this case, the icons property is to be defined as follow:
+
+     folder:{mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png", empty:"folder_closed_empty.png"}}
+
 ### Tree data format
 
 > Here is the data format of a node of tree. If you wish to store custom data, use the data property to do so.
