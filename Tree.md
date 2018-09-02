@@ -32,6 +32,7 @@
 > Here is a basic _types_ configuration for a simple folder and files tree.
 
      let types = [
+          {type:"root", mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png"}},
           {type:"folder", mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png"}},
           {type:"file", mode:"file", icon:"file.png"}
      ];
