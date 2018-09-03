@@ -170,6 +170,12 @@
 
      app.removeFromPopup('MyPopup', '.my_selector');
 
+## Exists
+
+> Check if a popup already exists on the stage in use
+
+     app.popupExists(_NAME_);
+
 ## Hide/SHow
 
 > You can also hide and show popups without removing them, in the case you have a workflow with multiple popups and you wish to switch from one to the other.
