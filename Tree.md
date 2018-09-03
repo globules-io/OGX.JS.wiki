@@ -113,5 +113,7 @@
           OGX.Tree.DRAG //User start dragging
           OGX.Tree.DROP //User drops
           OGX.Tree.OPEN //User opens a node
-          OGX.Tree.CLOSE //User closes a node          
+          OGX.Tree.CLOSE //User closes a node        
+          OGX.Tree.SELECT //User selects a node      
+          OGX.Tree.UNSELECT //User unselects a node (toggle mode on)
       ) 
