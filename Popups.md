@@ -183,6 +183,10 @@
     app.hidePopup(_NAME_);
     app.showPopup(_NAME_);
 
+> To retrieves a list of names of visible popups on the current stage, do
+
+    app.getVisiblePopups();
+
 ## Resize
 
     app.resizePopup(_NAME_, _WIDTH_, _HEIGHT_);
