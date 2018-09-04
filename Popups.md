@@ -191,9 +191,10 @@
 
     app.resizePopup(_NAME_, _WIDTH_, _HEIGHT_);
 
-## Center
+## Move
 
     app.centerPopup(_NAME_);
+    app.movePopup(_NAME_, _X_, _Y_);
 
 ## Remove
 
