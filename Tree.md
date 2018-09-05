@@ -88,20 +88,21 @@
 
 ## Methods
 
-     tree.addItem(__obj); //Add item as child to selected node
-     tree.selectItemByPropVal(__prop, __val); //Select item given a property and value to match with the data object
-     tree.selectItemByPath(__path); //Select the first item matching a path (path contains target label)
-     tree.updateSelectedItemDataProperty(__prop, __val); //Update a property of the data object of the selected node
-     tree.updateSelectedItemData(__obj); //Update the whole data object of the selected node
-     tree.updateSelectedItemLabel(__string); //Update the label of the selected node
-     tree.deleteItemByPath(__path); //Delete the first matching node given a path (path contains target label)
+     tree.addItem(_OBBJECT_); //Add item as child to selected node
+     tree.selectItemByPropVal(_STRING_, *); //Select item given a property and value to match with the data object
+     tree.selectItemByPath(_STRING_); //Select the first item matching a path (path contains target label)
+     tree.updateSelectedItemDataProperty(_STRING_, *); //Update a property of the data object of the selected node
+     tree.updateSelectedItemData(_OBBJECT_); //Update the whole data object of the selected node
+     tree.updateSelectedItemLabel(_STRING_); //Update the label of the selected node
+     tree.deleteItemByPath(_STRING_); //Delete the first matching node given a path (path contains target label)
      tree.deleteSelectedItem(); //Delete the selected node
      tree.getTree(); //Get the data tree
      tree.getSelectedItem(); //Get the selected item
-     tree.setTypes(__obj); //Set the types config
-     tree.setTree(__obj); //Set the data tree 
-     tree.setData(__obj); //Set both data tree and types with the same object
+     tree.setTypes(_OBBJECT_); //Set the types config
+     tree.setTree(_OBBJECT_); //Set the data tree 
+     tree.setData(_OBBJECT_); //Set both data tree and types with the same object
      tree.newTree(); //Remove/empty previous tree
+     tree.setIconSize(_NUMBER_); //Change the icon size and the arrow relatively
    
 ## Destroy
 
