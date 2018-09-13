@@ -135,8 +135,6 @@
 
     {property:_STRING_, object:*, mode:_STRING_}
 
->Other properties for this object can be added depending on what type of object you are binding to it. For instance, if you bind a OGX.DynamicList to another OGX.DynamicList, you can specify a _remove_property_ property which is the property used in the 2nd list to filter out the first list.
-
 >In this example, we filter our list by matching the common property _first_name_ via an _input[type=text]_. Every time the user inputs in this field, the list is going to be filtered and rendered
 
     list.bind({property:'first_name', object:'#my_input', mode:'in'});
@@ -149,7 +147,7 @@
 
     list.bind({property:'price', object:'#my_input', mode'lt'});
 
->OGX.DynamicList can be bound to another instance of OGX.DynamicList. The second list doesn't have to have the same properties. In other words, if I want to filter out the objects of _list_1_ by their common property _sex_ by tapping on _list_2_ an object with the matched property _gender_
+>OGX.DynamicList can be bound to another instance of OGX.DynamicList. The second list doesn't have to have the same properties. For instance, if you bind a OGX.DynamicList to another OGX.DynamicList, you can specify a _remote_property_ property which is the property used in the 2nd list to filter out the first list.
 
     list_1.bind({property:'sex', object:list_2, remote_property:'gender', mode:'eq'});
 
