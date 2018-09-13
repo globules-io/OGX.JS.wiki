@@ -81,16 +81,16 @@
 ## Binding
 >OGX.GroupedList can be bound to other elements that can control the filtering of the list. It is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
 
-    list.bind(_PROPERTY_, _OBJECT_, _OPTION_, _MODE_);
+    list.bind(_OBJECT_);
     list.unbind(_PROPERTY_);
 
 >In this example, we filter our list by matching the common property _first_name_ via an _input[type=text]_. Every time the user inputs in this field, the list is going to be filtered and rendered
 
-    list.bind('first_name', '#my_input', null, 'in');
+    list.bind({property:'first_name', object:'#my_input', mode:'in'});
 
 >In this example, we filter our list by matching the common property _price_ via an _input[type=range]_ using the option 'lt' (lesser than) as a price limit
 
-    list.bind('price', '#my_input', null, 'lt');
+    list.bind({property:'price', object:'#my_input', mode:'lt'});
 
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
 
