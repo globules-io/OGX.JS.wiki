@@ -113,6 +113,7 @@
     array.setFilters(_FILTERS_); //Sets the filters
     array.resetFilters(); //Remove all filters
     array.filter(); //Filters the list and returns a new OGX.List
+    array.setFilteringMode(_STRING_); //Either "and" or "or", defaults to "and"
 
 >In the following example, we filter our (sorted now) list by only keeping female(s) older than 25 years old
 
@@ -188,7 +189,13 @@
      list.addFilter('some_property', myCustomFilter, null);
      
 
+### Filtering Modes
 
+>By default, _OGX.List_ filtering will only return the items that match all filters. If you wish to get the items that match at least 1 filter, you can set the filtering mode to "or".
 
+     list.setFilteringMode('or');
 
+>You can at anytime set it back its default 'and' mode
+
+     list.setFilteringMode('and');
 
