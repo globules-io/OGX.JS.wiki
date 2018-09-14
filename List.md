@@ -175,11 +175,11 @@
 
 #### Overall Filtering Mode
 
->By default, _OGX.List_ filtering will only return the items that match all filters. If you wish to get the items that match at least 1 filter, you can set the filtering mode to "or".
+>By default, _OGX.List_ filtering will only return the items that match all filters. If you wish to get the items that match at least 1 filter, you can set the filtering mode to _"or"_.
 
      list.setFilteringMode('or');
 
->You can at anytime set it back its default 'and' mode
+>You can at anytime set it back to its default _"and"_ mode
 
      list.setFilteringMode('and');
 
