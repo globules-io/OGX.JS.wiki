@@ -16,10 +16,19 @@
      };
      let tabs = new OGX.Tabs(config);
 
-## Get/Set
-
+## Methods
+   
+     tabs.enable();
+     tabs.disable();
+     tabs.addTab(_OBJECT_);
+     tabs.addTabAt(_OBJECT_, _INDEX_);
+     tabs.removeCurrentTab();
+     tabs.removeTabAt(_INDEX_);
+     tabs.selectTabAt(_INDEX_);
      tabs.selectTab(_TAB_NAME_);
-     tabs.selectIndex(_TAB_INDEX_);
+     tabs.getTab();
+     tabs.order(_STRING_, _NUMBER_);
+     tabs.destroy();
 
 ## Listen
 
