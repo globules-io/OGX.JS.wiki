@@ -28,17 +28,23 @@
      tabs.selectTab(_TAB_NAME_);
      tabs.getTab();
      tabs.order(_STRING_, _NUMBER_);
-     tabs.destroy();
 
 ## Listen
 
-     tabs.el.on(OGX.Tabs.SELECT, function(__event, __data){
+     tabs.el.on(
+          OGX.Tabs.SELECT |
+          OGX.Tabs.CLOSE,
+          function(__event, __data){
      });
-     tabs.el.off(OGX.Tabs.SELECT);
+
+     tabs.el.off(
+          OGX.Tabs.SELECT |
+          OGX.Tabs.CLOSE
+     );
 
 ## Bind
 
->This component is bindable with _OGX.MobileViewSwiper_ using _OGX.MobileViewSwiper_ as main object (wip)
+>This component is bindable with _OGX.ViewSwiper_ using _OGX.ViewSwiper_ as main object (wip)
 
      swiper.bind(tabs);
      swiper.unbind(tabs);
