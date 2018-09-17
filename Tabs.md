@@ -1,5 +1,9 @@
 >OGX.Tabs is component to display a list tabs. It supports an unlimited amount of tab as its container is draggable on X to reveal out-of-screen tabs. It is bindable with other components of the OGX.JS framework.
 
+>Tabs must respect the following format
+
+      {label:_STRING_, icon:_STRING_}
+
 ## Instantiate
 
      let config = {
