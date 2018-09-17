@@ -4,6 +4,8 @@
 
       {label:_STRING_, icon:_STRING_}
 
+>Note that _icon_ is mandatory is you set _icons_ to _true_ in the config, otherwise, optional.
+
 ## Instantiate
 
      let config = {
