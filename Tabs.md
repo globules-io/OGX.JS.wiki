@@ -6,7 +6,13 @@
      let config = {
           container:_SELECTOR_,
           tabs:_ARRAY_,
-          enabled:true|false, //Defaults to true
+          enabled:_BOOLEAN_, //Defaults to true
+          editable:_BOOLEAN_,  //Defaults to true
+          icons:_BOOLEAN_, //Display icons in tabs, defaults to false
+          icon_path:_STRING_, //Path to icon folder
+          min_width:_NUMBER_, //Min width of tab
+          max_width:_NUMBER_, //Max width of tab,
+          tabs:_ARRAY_ //Array of objects         
      };
      let tabs = new OGX.Tabs(config);
 
