@@ -3,6 +3,7 @@
 ## Instantiate
 
 > _OGX.ViewSwiper_ can be used in different manners. It can be used to automatically add to the stage the views declared in the view array. In this case, _ARRAY_ is an array of view configuration objects. It expects the same object as you would use by adding to the stage using _app.AddToStage()_ method. You must also pass the instance of _OGX.App_ (your app) so it can use its addToStage method to create the views.
+//to do : rewrite this
 
      let config = {
           container: _STRING_, //Required, the HTML element
