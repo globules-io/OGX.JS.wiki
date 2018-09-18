@@ -1,4 +1,4 @@
->OGX.MobileScrollContainer is basically a scrollpane with a slider/button that works both on iOS and Android webviews.
+>OGX.Scroller is basically a vertical scroll pane with a slider/button that works both on iOS and Android webviews.
 
 ## Instantiate
      
