@@ -18,3 +18,4 @@
 > The build and test commands are only valid for a [Cordova](http://http://cordova.apache.org) project.
 
 * to do: finish last CLI bit + doc
+* to do: CLI for MacOS
