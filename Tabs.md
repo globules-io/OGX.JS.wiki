@@ -62,3 +62,7 @@
 ## Destoy
      
      tabs.destroy();
+
+## Example
+
+     let tabs = new OGX.Tabs({container:'#tabs', icons:true, icon_path:'/test/img', icon_default:'file.svg', tabs:[{icon:'file.svg', label:'Globules.io'}, {icon:'file.svg', label:'OGX.JS Framework'}]});                                   
