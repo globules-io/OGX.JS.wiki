@@ -40,12 +40,14 @@
 
      tabs.el.on(
           OGX.Tabs.SELECT |
+          OGX.Tabs.ADD    |
           OGX.Tabs.CLOSE,
           function(__event, __data){
      });
 
      tabs.el.off(
           OGX.Tabs.SELECT |
+          OGX.Tabs.ADD    |
           OGX.Tabs.CLOSE
      );
 
