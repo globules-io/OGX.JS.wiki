@@ -14,9 +14,11 @@
           enabled:_BOOLEAN_, //Defaults to true
           editable:_BOOLEAN_,  //Defaults to true
           icons:_BOOLEAN_, //Display icons in tabs, defaults to false
-          icon_path:_STRING_, //Path to icon folder
+          icon_path:_STRING_, //Path to icon folder,
+          icon_default:_STRING_, //File name of default icon
           min_width:_NUMBER_, //Min width of tab
           max_width:_NUMBER_, //Max width of tab,
+          add_width:_NUMBER_, //Width of the add new tab button
           tabs:_ARRAY_ //Array of objects         
      };
      let tabs = new OGX.Tabs(config);
