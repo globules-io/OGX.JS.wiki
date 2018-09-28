@@ -10,6 +10,8 @@
           height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           title:_STRING_, //Optional, the title of the popup,
           buttons:_ARRAY_, //Optional, an array of strings or objects    
+          icon:_STRING_, //Optional, the path to an image to use for the top left icon
+          icons:_ARRAY_, //Optional, the array of icons to display in the top right corner
           scroller:_BOOL_, //Optional, if the popup contains a scroller     
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
           template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
@@ -134,6 +136,17 @@
 ## Scroll
 
 > Popups can also be scroll-able, just like views. It is recommended to use the scroll component of the popup if the content of your popup will be a simple HTML or a template (without a view to interact with the display). If you need to have a view instanced in the popup, it is then recommended to enable the scroll at view level instead.
+
+## Icons
+
+> Popups can have a multiple icons. The top left corner icon of the popup is set with the property _icon_ of the _config_ (path to icon file). It is optional. You can also add interactive icons in the top right corner of the popup, by passing an array of _icons_ such as:
+
+     let config = {..., icon:'path_to_image', icons:[
+         {icon:'path_to_imageA', callback:_FUNCTION_},
+         {icon:'path_to_imageB', callback:_FUNCTION_},
+     ]};
+
+> The function linked to the callback parameter will be called when the end user hits it.      
 
 ## Add/Remove views
 
