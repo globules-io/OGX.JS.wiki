@@ -29,6 +29,10 @@
 
      let config = {..., views:['<span>View A</span>', '<span>View B</span>', '<span>view C</span>']};
 
+> And if you stored your templates in the templater, then do instead
+  
+     let config = {..., views:[OGX.Templater.getTemplate('myTemplateA'), OGX.Templater.getTemplate('myTemplateB'), OGX.Templater.getTemplate('myTemplateC')]};
+
 ## Methods
 
 > To show/slide to a view, pass its position
