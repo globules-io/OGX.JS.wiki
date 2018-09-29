@@ -33,7 +33,8 @@
      tabs.removeTabAt(_INDEX_);
      tabs.selectTabAt(_INDEX_);
      tabs.selectTab(_TAB_NAME_);
-     tabs.getTab();
+     tabs.getTab(); //Get object of the current/selected tab
+     tabs.getTabIndex(); //Get index of current/selected tab
      tabs.order(_STRING_, _NUMBER_);
 
 ## Listen
