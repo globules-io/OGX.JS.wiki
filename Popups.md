@@ -152,22 +152,26 @@
 
 > To add a view to a popup
 
-     app.addToPopup(
+     app.addToPopup(_NAME_, _VIEW_);
+
+> Example     
+
+     app.addToPopup('myPopup', 
           {
-              name: _POPUP_NAME, //Required, String, name of the popup
-              view: _VIEW_, //Required, Object, config object of the view
-              data: _OBJECT_, //Object, the data object for the view, optional
-              container: _SELECTOR_ //String, optional. The container where the view is going to be append to, i.e. '#mydiv'. Defaults to '.ogx_popup_body:first'
+              name: 'MyView',             
+              data:{id:123},
+              observe:false
           }
       );
 
-> If the container is not set, the default view for the popup will be used. But if your popup was instantiated with HTML content, and you wish to create a view inside the HTML element (corresponding to the selector '.my_selector'), do
+> By default, the view's container will be the body of the popup. If you wish to add a view to a specific element of the popup up, you can specify the container
 
-     app.addToPopup(
+ app.addToPopup('myPopup', 
           {
-              name:'MyPopup', 
-              view: {name:'MyView', scroll:true|false, observe:true|false},
-              container:'.my_selector'
+              name: 'MyView',
+              data:{id:123},               
+              container:'#some_element',
+              observe:false
           }
       );
 
