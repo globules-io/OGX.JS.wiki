@@ -2,8 +2,6 @@
 
 >OGX.List is used by many list components and it is recommended to include it in your project/app.
 
->It also is the perfect companion if you are using our JavaScript document store [MongOGX](https://github.com/globules-io/MongOGX).
-
 ## Instantiate
 
     let array = new OGX.List(1,2,3);  //Standard array, doesn't offer much improvements over Array
@@ -240,5 +238,5 @@
        res.order('age', -1);
 
 
-> Note that query does not support _deep_ paths for properties. If you are interested in querying documents based on deep path (i.e. obj.propA.propAB.propABC), you should check out our other project MongOGX
+> Note that query does not support _deep_ paths for properties. If you are interested in querying documents based on deep path (i.e. obj.propA.propAB.propABC), you should check out our other project [MongOGX](https://github.com/globules-io/MongOGX).
 
