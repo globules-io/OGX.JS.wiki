@@ -218,7 +218,7 @@
 
 > You can also query the list by using the _get_ method, which is basically a shortcut to creating filters one by one, by using a single object, such as 
 
-     let res= array.get({age:[{gte:50}, {ltg:78}], name:[{in:'John'}]});
+     let res= array.get({age:{gte:50, ltg:78}, name:{in:'John'}});
 
 > being the exact same as
 
