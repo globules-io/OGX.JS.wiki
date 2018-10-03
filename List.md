@@ -32,6 +32,7 @@
     array.findUpdate(_PROPERTY_, _VALUE_, _OBJECT_, _BOOL_STRICT_, _LIMIT_); //Find and update partially or totally an element given another object. If _BOOL_STRICT_ is set true, only the existing properties are updated, none are created
     array.findIndex(_PROPERTY_, _VALUE_); //Find index of the first element matching the property/value pair 
     array.find(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Returns a OGX.list with all matched items(s)
+    array.get(_QUERY_); //Returns a OGX.List with all matched items(s) based on a query object
 
 >Note that _find_,  _findDelete_ and _findIndex_ support regular expressions. The following line look for objects with the property _name_ starting with the letter _s_ and delete them and will stop after it has deleted 2 matches
 
@@ -191,11 +192,11 @@
 
 >By default, _OGX.List_ filtering will only return the items that match all filters. If you wish to get the items that match at least 1 filter, you can set the filtering mode to _"or"_.
 
-     list.setFilteringMode('or');
+     array.setFilteringMode('or');
 
 >You can at anytime set it back to its default _"and"_ mode
 
-     list.setFilteringMode('and');
+     array.setFilteringMode('and');
 
 ### Custom filters
 
@@ -210,6 +211,21 @@
      }
 
      //filtering with it
-     list.addFilter('some_property', myCustomFilter, null);
-     
+     array.addFilter('some_property', myCustomFilter, null);
+
+
+## Querying
+
+> You can also query the list by using the _get_ method, which is basically a shortcut to creating filters one by one, by using a single object, such as 
+
+     let res= array.get({age:{gte:50}, {ltg:78}, name:{in:'John'}});
+
+> being the exact same as
+
+       array.addFilter('age', 'gte', 50);
+       array.addFilter('age', 'ltg', 78);
+       array.addFilter('name', 'in', 'John');
+       let res = array.filter();
+
+> Note that query does not support _deep_ paths for properties. If you are interested in querying documents based on deep path (i.e. obj.propA.propAB.propABC), you should check out our other project MongOGX
 
