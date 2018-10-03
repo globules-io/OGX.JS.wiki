@@ -218,14 +218,27 @@
 
 > You can also query the list by using the _get_ method, which is basically a shortcut to creating filters one by one, by using a single object, such as 
 
-     let res= array.get({age:{gte:50, lte:78}, name:{in:'John'}});
+     let res = array.get({age:{gte:50, lte:78}, name:{in:'John'}});
 
 > being the exact same as
 
        array.addFilter('age', 'gte', 50);
        array.addFilter('age', 'lte', 78);
-       array.addFilter('name', 'in', 'John');
+       array.addFilter('name', 'in', 'Chad');
        let res = array.filter();
+
+> And you can also add a sort object and a limit, such as
+
+       let res = array.get({age:{gte:50, lte:78}, name:{in:'Chad'}}, {age:-1}, 5);
+
+> Which equates
+
+       array.addFilter('age', 'gte', 50);
+       array.addFilter('age', 'lte', 78);
+       array.addFilter('name', 'in', 'Chad');
+       let res = array.filter(5);
+       res.order('age', -1);
+
 
 > Note that query does not support _deep_ paths for properties. If you are interested in querying documents based on deep path (i.e. obj.propA.propAB.propABC), you should check out our other project MongOGX
 
