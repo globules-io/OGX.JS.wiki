@@ -2,7 +2,7 @@
 
 >OGX.List is used by many list components and it is recommended to include it in your project/app.
 
->OGX.List does not support _deep paths_. If you are interested in querying entire json documents (and not only a simple list of objects), you should check out our other project [MongOGX](https://github.com/globules-io/MongOGX).
+>OGX.List does not support _deep paths_. If you are interested in querying entire json documents (and not only a simple list of objects), you should check out our other project [MongOGX](https://github.com/globules-io/mongogx/wiki).
 
 
 ## Instantiate
