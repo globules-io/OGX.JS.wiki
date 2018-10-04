@@ -241,4 +241,6 @@
 
        let res = array.get({"travel.start":{eq:"2018-10-10"}});
 
+> If you are looking for a more complete solution to interact with a JSON database in the front end, check out our mongodb inspired database for the front end MongOGX
+
 
