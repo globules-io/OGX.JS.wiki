@@ -2,9 +2,6 @@
 
 >OGX.List is used by many list components and it is recommended to include it in your project/app.
 
->OGX.List does not support _deep paths_. If you are interested in querying entire json documents (and not only a simple list of objects with no depth), you should check out our other project [MongOGX](https://github.com/globules-io/mongogx/wiki).
-
-
 ## Instantiate
 
     let array = new OGX.List(1,2,3);  //Standard array, doesn't offer much improvements over Array
@@ -239,4 +236,9 @@
        array.addFilter('name', 'in', 'Chad');
        let res = array.filter(5);
        res.order('age', -1);
+
+> You can also use the get function for _deep path queries_, such as
+
+       let res = array.get({"travel.start":{eq:"2018-10-10"}});
+
 
