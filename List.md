@@ -127,19 +127,7 @@
     let filters = array.getFilters();
     some_other_array.setFilters(filters);
 
-> You can also take a shortcut to adding filters and use the get method, which expects a query object such as 
-
-    let query = {start:{gte:'2010-01-01'}, end:{lte:'2012-01-01'}}
-    let result = array.get(query);
-
-> which is the same as
-
-    array.addFilter('start', 'gte', '2010-01-01');
-    array.addFilter('end', 'lte', '2010-01-01');
-    let result = array.filter();    
-
-> Note that the get method ignore existing filters and do not accept functions
-
+> You can also take a shortcut to adding filters and use the get method, see _querying_
 
 #### Filtering modes
 
