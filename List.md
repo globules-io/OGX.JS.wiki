@@ -104,7 +104,7 @@
 
 ## Filtering
 
->OGX.List supports combined filters, one filter per property and also provides filtering operations inspired by [[mongodb|https://www.mongodb.com]]. In order to filter the list, you must add filters to the _super array_ then filter it. You can also remove filters.
+>OGX.List provides filtering operations inspired by [[mongodb|https://www.mongodb.com]]. In order to filter the list, you must add filters to the _super array_ then filter it. You can also remove filters.
 
     array.addFilter(_PROPERTY_, _MODE_, _VALUE_); //Add a filter
     array.removeFilter(_PROPERTY_); //Remove a filter
@@ -229,7 +229,7 @@
 
        let res = array.get({age:{gte:50, lte:78}, name:{in:'Chad'}}, {age:-1}, 5);
 
-> Which equates
+> Which equates to
 
        array.addFilter('age', 'gte', 50);
        array.addFilter('age', 'lte', 78);
