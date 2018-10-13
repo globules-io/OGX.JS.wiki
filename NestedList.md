@@ -11,7 +11,8 @@
           enabled:true|false, //optional, defaults to true
           mode:OGX.NestedList.MODE_DYNAMIC|OGX.NestedList.MODE_STATIC, //optional, defaults to MODE_STATIC
           scopes:_ARRAY_, //optional, defaults to ['public']  
-          data:_ARRAY_ //Array of items to display, depends on mode     
+          data:_ARRAY_ //Array of items to display, depends on mode,
+          core:_APP_ //Optional, instance of OGX.App
      };
      let list = new OGX.NestedList(config);
 
@@ -28,6 +29,29 @@
 >Note that, since it will use OGX.DynamicList to handle items, some additional properties belonging to OGX.DynamicList are needed in the config of this component, such as
 
      display:_DISPLAY_OBJECT_, key:_STRING_, list_mode:_DYNAMIC_LIST_SELECTION_MODE_
+
+## Views
+
+> If _OGX.NestedList_ is used within an OGX.App, you can pass a reference to the later by specifying a _core_ property in the config, such as
+
+     {... core:myApp, ...}
+
+> In this case, you can pass views as content of a nest. Keep in mind that a nest needs content to calculate the animation when it is initiated. For that reason, any views passed as content need to have a _template_ or _html_ property set, such as
+
+     {
+          title:_STRING_, 
+          body:_HTML_STRING_, 
+          scopes:_ARRAY_, 
+          open:_BOOL_, 
+          view:{
+            name:_STRING_,
+            template:_STRING_ //OR
+            html:_STRING_,
+            data:_OBJECT_,
+            ...
+         }
+    }
+
 
 ## Enable/Disable
 
