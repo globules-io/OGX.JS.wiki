@@ -38,7 +38,11 @@
 
 > Get the current stage (name) in use
 
-    app.getStage();
+    app.getCurrentStage();
+
+> Get the stage instance
+
+    app.getStage(_STAGE_NAME_);
 
 > Snooze a stage (all views, windows of this stage)
 
