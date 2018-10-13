@@ -30,6 +30,10 @@
 
      roulette.val(_VALUE_, _ANIMATE_); //Animate is a boolean, defaults to true
 
+>Set and render 
+
+     roulette.setData(_OBJECT);
+
 ## Listening
 
      roulette.el.on(OGX.Roulette.CHANGE, function(__event, __value){
