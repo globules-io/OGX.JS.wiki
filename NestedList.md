@@ -32,7 +32,7 @@
 
 > If _OGX.NestedList_ is used within an OGX.App, you can pass a reference to the later by specifying a _core_ property in the config, such as
 
-     {... core:myApp, ...}
+     let config = {core:myApp, ...}
 
 > In this case, you can pass views as content of a nest. Keep in mind that a nest needs content to calculate the animation when it is initiated. For that reason, any views passed as content need to have a _template_ or _html_ property set, such as
 
