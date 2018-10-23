@@ -17,7 +17,7 @@
 
 >The _mode_ option defines the selection mode. _'single'_ stands for only one item selected at a time, _'multi'_ for multiple selection and _'toggle'_ to only have one item at a time that you can unselect as well.
 
->You should provide a _key_ every time your objects have a unique value (such as an id). If no unique key is not provided, the list auto assign a unique id that is removed if you retrieve the list. For instance, if your list of objects is a list of users with unique property _id_, you should set your list this way
+>You should provide a _key_ every time your objects have a unique value (such as an id). If no unique key is not provided, the list auto assigns a unique id that is removed if you retrieve the list. For instance, if your list of objects is a list of users with unique property _id_, you should set your list this way
 
      key:'id'
 
