@@ -33,12 +33,13 @@
 >Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
 
     let config = {
+        name:'myWindow',
         style: OGX.Window.STYLE_BACK,
         width: '300px',
         anim: OGX.Window.ANIM_LEFT,
         scroll:true     
     };
-    let win = app.addWindow('myWindow', config);
+    let win = app.addWindow(config);
 
 ### Scrolling
 >If the _scroll_ property is set to true, a [[OGX.Scroller|Scroller]] is automatically created in the window, taking the full height of the window. If this case, when using _this.render(_HTML_)_, the content will be rendered inside the scroller.
