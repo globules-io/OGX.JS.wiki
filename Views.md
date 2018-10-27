@@ -94,24 +94,24 @@
 
 >You can add a small loader popup in the middle of a view as you need, from within the view
 
-     this.showLoading(_BOOL_, _OBJECT_);
+     this.addLoading(_OBJECT_);
 
 >To display the default loader popup (size and image), do
  
-     this.showLoading(true);
+     this.addLoading();
 
 >To display the loader popup with a custom image, do
  
-     this.showLoading(true, {image:_PATH_TO_FILE_});
+     this.addLoading({image:_PATH_TO_FILE_});
 
 
 >To display a loader popup of a size of 80x50px, do
 
-     this.showLoading(true, {width:80, height:50});
+     this.addLoading({width:80, height:50});
 
 >To hide it once you're done loading stuff
 
-     this.showLoading(false);
+     this.removeLoading();
      
 > Note that the configuration is merged with the default one.
 
