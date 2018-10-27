@@ -10,7 +10,7 @@ The concept of view in OGX.JS is basically a zone in the display (an html elemen
 
 >If you need to segment your work because of the size of the application, you can use additional controllers to control views or groups of views.
   
-> _OGX.JS_ is also scope based, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them.
+> _OGX.JS_ is also scope based, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them (ie. user, admin, support...).
   
 > _OGX.JS_ is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires [[jQuery|https://github.com/jquery/jquery]] while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript.
 
