@@ -7,6 +7,8 @@
   
 > _OGX.JS_ is stage based. An app can have more than one stage. Each stage holds "views" and windows which also holds "views".
 The concept of view in OGX.JS is basically a zone in the display (an html element, mainly but non restricted to DIV) that is going to have its own behavior (OOP). As everything is event based, you can use the stage as a main controller to orchestrate the bevahior of every view.
+
+>If you need to segment your work because of the size of the application, you can use additional controllers to control views or groups of views.
   
 > _OGX.JS_ is also scope based, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them.
   
