@@ -10,7 +10,7 @@
 
     OGX.Views.NAME_OF_YOUR_VIEW = function(){
           'use strict';
-          //mandatory
+          //mandatory, this extends the base view
           OGX.BaseView.call(this);
           this.constructor = function(){
                 
