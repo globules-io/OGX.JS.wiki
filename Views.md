@@ -45,9 +45,6 @@
 	   };	
      };	
 
-     //optional - scope for your view - defaults to public
-     OGX.Views.NAME_OF_YOUR_VIEW = {scopes:['public']};
-
 ## Instantiate 
 
 >To a stage (current stage)
