@@ -22,8 +22,7 @@
    * [[ChatRoom|ChatRoom]]   
    * [[ContentIndicator|ContentIndicator]] 
    * [[DisplayList|DisplayList]]
-   * [[DynamicList|DynamicList]]  
-   * [[GeoTools|GeoTools]]
+   * [[DynamicList|DynamicList]]    
    * [[GroupedList|GroupedList]]
    * [[Iceberg|Iceberg]]  
    * [[NestedList|NestedList]]
@@ -44,6 +43,7 @@
 * Helpers
    * [[ColorTools|ColorTools]]
    * [[FormTools|FormTools]]
+   * [[GeoTools|GeoTools]]
 * Styling
    * [[Views|Styling-Views]]
    * [[Components|Styling-Components]]
