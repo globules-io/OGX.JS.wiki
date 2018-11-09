@@ -34,6 +34,11 @@
 
      roulette.setData(_OBJECT);
 
+>Previous or next
+
+     roulette.prev();
+     roulette.next();
+
 ## Listening
 
      roulette.el.on(OGX.Roulette.CHANGE, function(__event, __value){
