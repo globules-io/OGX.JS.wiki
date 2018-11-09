@@ -43,6 +43,14 @@
 
      let current = swiper.getView();
 
+> To add a view
+
+     swiper.addView(_OBJECT_OR_STRING);
+
+> To remove a view
+ 
+     swiper.removeView(_INDEX_);
+
 > To get the current view object (if views are OGX.Views)
 
      let view = swiper.getViewView();
