@@ -43,6 +43,10 @@
 
      let current = swiper.getView();
 
+> To get the current view object (if views are OGX.Views)
+
+     let view = swiper.getViewView();
+
 ## Listen
 
 > You can listen to user interactions over this component by doing
