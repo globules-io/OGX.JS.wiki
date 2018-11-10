@@ -138,6 +138,30 @@
 
 > Popups can also be scroll-able, just like views. It is recommended to use the scroll component of the popup if the content of your popup will be a simple HTML or a template (without a view to interact with the display). If you need to have a view instanced in the popup, it is then recommended to enable the scroll at view level instead.
 
+## Tabs
+
+> Popups can also be tabbed and hold multiple views. It uses OGX.Tabs and OGX.ViewSwiper to create tabs and containers, and binds them together. If you wish to use tabs, you must pass a _tabs_ array as well as a _views_ array, such as
+
+     app.addPopup({
+          name:'popup',
+          //... 
+          tabs:[{label:'Profile'}, {label:'Security'}],
+          views:[
+               {name:'Profile', template:'Profile', observe:false},
+               {name:'Security', template:'Security', observe:false}
+          ]
+
+> If you then want to get the instance of the current/displayed view, do
+
+     app.getPopupView('popup');
+
+> To get the instances of all views
+
+     app.getPopupViews('popup');
+
+> If you desi
+   
+
 ## Icons
 
 > Popups can have a multiple icons. The top left corner icon of the popup is set with the property _icon_ of the _config_ (path to icon file). It is optional. You can also add interactive icons in the top right corner of the popup, by passing an array of _icons_ such as:
