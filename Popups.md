@@ -1,4 +1,4 @@
->In _OGX.JS_, Popups are floating boxes with a view in them, they can be draggable, have and icon and buttons. A popup is what would be commonly called in an operating system environment, a window.
+>In _OGX.JS_, Popups are floating boxes with a view in them, they can be draggable, have and icon and buttons. They also can hold one or multiple views and can have tabs. A popup is what would be commonly called in an operating system environment, a window.
 
 >Popups are parts of the core, have a size and a view. For the following documentation consider _app_ being an instance of _Core_. 
 
@@ -10,6 +10,7 @@
           height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           title:_STRING_, //Optional, the title of the popup,
           buttons:_ARRAY_, //Optional, an array of strings or objects    
+          tabs:_ARRAY_, //Optional, an array of objects as required for OGX.Tabs
           icon:_STRING_, //Optional, the path to an image to use for the top left icon
           icons:_ARRAY_, //Optional, the array of icons to display in the top right corner
           scroller:_BOOL_, //Optional, if the popup contains a scroller     
