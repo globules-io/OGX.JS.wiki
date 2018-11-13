@@ -111,6 +111,12 @@
 
 > The callback or event is going to also be fired when a field of the form changes (via bindField)
 
+### Popuplate
+
+> You can also populate a form given an object. Note that all input elements of the form must have a name attribute declared that matches a property of the given object.
+
+     OGX.FormTools.populateForm('#myForm', obj);   
+
 ### Validate 
 
 > You can also validate a form if the native HTML5 validation is not available (like on iOS Webview at the time this documentation is being written). Note that it still requires the _pattern_ and _required_ attributes.
