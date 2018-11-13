@@ -107,6 +107,10 @@
            console.log('user wants to send out', __data.obj);
      });
 
+### Fields
+
+> The callback or event is going to also be fired when a field of the form changes (via bindField)
+
 ### Validate 
 
 > You can also validate a form if the native HTML5 validation is not available (like on iOS Webview at the time this documentation is being written). Note that it still requires the _pattern_ and _required_ attributes.
