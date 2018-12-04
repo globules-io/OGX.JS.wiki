@@ -38,7 +38,10 @@
           } 
      }
 
-     OGX.FormTools.bindField('input[name="title"]', {input_cb:null, change_cb:onFieldChange, wait:1500});
+     OGX.FormTools.bindField({
+          container:'input[name="title"]',           
+          change_cb:onFieldChange, wait:1500
+     });
 
 >If you don't want to use callbacks, you can listen to your field as usual and the "change" event will be replaced by OGX.FormTools "change" event and will fire after 1500ms or by pressing the return key.
 
