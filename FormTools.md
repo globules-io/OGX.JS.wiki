@@ -47,7 +47,7 @@
      }
 
      OGX.FormTools.bindField({
-          container:'input[name="title"]',           
+          container:'input[name="first_name"]',           
           change_cb:onFieldChange, 
           wait:1500
      });
