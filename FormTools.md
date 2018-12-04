@@ -16,12 +16,13 @@
           allowed:/^[a-z0-9\\!\\.\\?\\#\\@\\$\\-\\:\\(\\)\\/_,;%'"’ ]$/gi, //Optional, allowed chars
           forbidden:false, //Optional, forbidden chars 
           paste:true, //Optional, allow paste
-          autocomplete:null, //Optional, allow autocomplete
+          autocomplete:true, //Optional, allow autocomplete
           multiline:false, //Optional, multiline
           input_cb:false, //Optional, the callback to call upon input change 
           change_cb:false, //Optional, the callback to call upon field value change 
           wait:1000, //Optional, the delay before a change is considered a change         
           max:2500, //Optional, the max length for the value
+          type:'string|number|int|bool', //Optional, forces a type
           params:null, //Optional extra parameters
      }
 
