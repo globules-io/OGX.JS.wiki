@@ -70,17 +70,13 @@
      OGX.FormTools.restrictField(_CONFIG_);
      OGX.FormTools.unrestrictField(_SELECTOR_);
 
-> By default, the _OPTIONS_ object is pre configured to allow standard characters and a max length of 2500. You can change those value by passing them in the _OPTIONS_ object such as
-
-     let options = {allowed:_REGULAR_EXPRESSION_, forbidden:_REGULAR_EXPRESSION_, autocomplete:_BOOLEAN_, paste:_BOOLEAN_, multiline:_BOOLEAN_, max:_INT_};
-
 > So to restrict to letters only with a max of 100 characters, pass
 
-     let options = {allowed:/^[a-zA-Z]$/g, max:100}; 
+     let config = {container:'input[name="first_name"]', allowed:/^[a-zA-Z]$/g, max:100}; 
 
 > If you'd rather work with forbidden chars, use the forbidden parameter instead and omit the allowed parameter
 
-     let options = {allowed:false, forbidden:/^[<>]$/g, max:100}; 
+     let config = {container:'input[name="first_name"]', forbidden:/^[<>]$/g, max:100}; 
 
 > Note that if _allowed_ if set, forbidden will be ignored.
 
