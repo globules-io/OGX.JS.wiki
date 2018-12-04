@@ -4,21 +4,26 @@
 
 > Binding a <b>text</b> field (and variants such as tel, email, password...) is generally used if you want to save the information that was entered by the end user, without requiring to tap/click on a button or any other step to save the data.
 
-     OGX.FormTools.bindField(_SELECTOR_, _OPTIONS_, _EXTRA_PARAM_);
+     OGX.FormTools.bindField(_CONFIG_);
      OGX.FormTools.unbindField(_SELECTOR_);
 
 ### Options
 
-> The expected _OPTIONS_ object is as follow
+> The expected _CONFIG_ object is as follow
 
      {
-          input_cb:_FUNCTION_, // callback function when the user types in, defaults to null
-          change_cb:_FUNCTION_, // callback function when the value of the field is considered "final"
-          wait:_INT_ //Int, Time in MS after a user input to consider the value as "final",
-          multiline:_BOOL //Boolean, if the field should be treated as multiline (return keypress doesn't trigger change)
+          container:false, //Mandatory, the selector
+          allowed:/^[a-z0-9\\!\\.\\?\\#\\@\\$\\-\\:\\(\\)\\/_,;%'"’ ]$/gi, //Optional, allowed chars
+          forbidden:false, //Optional, forbidden chars 
+          paste:true, //Optional, allow paste
+          autocomplete:null, //Optional, allow autocomplete
+          multiline:false, //Optional, multiline
+          input_cb:false, //Optional, the callback to call upon input change 
+          change_cb:false, //Optional, the callback to call upon field value change 
+          wait:1000, //Optional, the delay before a change is considered a change         
+          max:2500, //Optional, the max length for the value
+          params:null, //Optional extra parameters
      }
-
-> _EXTRA_PARAM_ is an optional parameter that will be passed to the callback
 
 > Binding a field listens to its changes and broadcasts (or calls a callback) the change after a certain time. It also broadcasts (or calls a callback) if the key enter is pressed.
 
