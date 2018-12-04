@@ -63,9 +63,11 @@
 
 ### Restricting Fields
 
+> There are two ways to restrict inputs on fields. You either pass the _allowed_ or _ forbidden_ flags in the config of a bind while binding a field, or you can use the _restrictField_ method. It is recommended to always use the _bindField_ method but if you only want to restrict and not listen to this field, you can use the (smaller) _restrictField_ method.
+
 > You can also restrict the input on any element (input fields and _contenteditable_ elements), if you wish, for instance, to allow only certain characters to be typed.  
 
-     OGX.FormTools.restrictField(_SELECTOR_, _OPTIONS_);
+     OGX.FormTools.restrictField(_CONFIG_);
      OGX.FormTools.unrestrictField(_SELECTOR_);
 
 > By default, the _OPTIONS_ object is pre configured to allow standard characters and a max length of 2500. You can change those value by passing them in the _OPTIONS_ object such as
