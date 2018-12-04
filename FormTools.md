@@ -55,7 +55,7 @@
 >If you don't want to use callbacks, you can listen to your field as usual and the "change" event will be replaced by OGX.FormTools "change" event and will fire after 1500ms or by pressing the return key.
 
 
-     $('input[name="title"]').on('change', function(__e){
+     $('input[name="first_name"]').on('change', function(__e){
           console.log($(this).val()); //The value of the field
      });
 
