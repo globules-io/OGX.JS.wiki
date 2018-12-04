@@ -88,8 +88,24 @@
 
 > You can also bind a form to OGX.FormTools which will prevent the default _submit_ behavior.
 
-     OGX.FormTools.bindForm(_SELECTOR_, _CALLBACK_, _EXTRA_PARAM_); //callback is optional
+     OGX.FormTools.bindForm(_CONFIG_);
      OGX.FormTools.unbindForm(_SELECTOR_);
+
+> In this case, config is an general configuration object that overrides fields settings unless specified, such as
+
+     OGX.FormTools.bindForm({
+          container:'#myForm', 
+          forbidden:/<>/, 
+          wait:500,
+          change_cb:onChange,
+          fields:{
+               body:{
+                    wait:50
+               }
+          }         
+     });
+
+> This configuration will listen to all fields of the form '#myForm', forbid entry of _<>_ chars on all fields, wait 500ms to consider that a field has changed after user last input for all fields BUT the field that has 'body' as name, which only waits 50 ms after last user input to trigger a change.
 
 > OGX.FormTools will return a JSON object composed by the names of the fields as properties and their value such as
 
