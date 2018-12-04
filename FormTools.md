@@ -43,11 +43,7 @@
                property:'first_name',
                value:'Jack',
                el:_HTML_ELEMENT_
-          } 
-
-   
-          
-          
+          }          
      }
 
      OGX.FormTools.bindField({
