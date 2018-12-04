@@ -30,12 +30,24 @@
 >In the following example, we listen to a field that will call a function once the value of the field is considered final either by waiting 1500ms after the last input or by pressing return
 
      function onFieldChange(__obj, __extra_param){
-          console.log(__obj); //An object such as 
+          //passes
           {
-               obj:{field_name:value}, 
+               obj:{property:value}, 
+               property:value
                value:value,
                el:_HTML_ELEMENT_
           } 
+          //such as, for a field named "first_name"
+          {
+               obj:{first_name:'Jack'}, 
+               property:'first_name',
+               value:'Jack',
+               el:_HTML_ELEMENT_
+          } 
+
+   
+          
+          
      }
 
      OGX.FormTools.bindField({
