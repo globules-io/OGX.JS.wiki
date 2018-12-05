@@ -39,9 +39,7 @@
             
            //mandatory
 	   this.destroy = function(){
-               //code here is fired by the core - destroy everything 
-               //if your view uses listeners, it's good practice to turn them off at destroy
-               this.ux(false);		
+               //code here is fired by the core - destroy everything               
 	   };	
      };	
 
