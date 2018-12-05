@@ -18,3 +18,4 @@
 
 * to do: fix Windows CLI deploy + doc
 * to do: CLI for MacOS
+* note : CLI not pushed
