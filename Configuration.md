@@ -36,6 +36,7 @@
                  },
                  "sounds":{
                       "path":"/snd/",
+                      "files":[]
                  }
             },
             "scope":["public"] 
