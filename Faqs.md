@@ -7,7 +7,7 @@
 
 
 ## Why is this framework still a pre-release?
-> We have learnt a lot from other frameworks' mistakes that we do not want to reproduce with OGX.JS. While it is getting more and more stable, there might there be a few changes still happening before the release. We do not wish to release yet another framework that will have to be rebuilt again because we did not think it though first. So we built a bunch of very different apps and tweaked it until it could handle all situations.
+> We have learnt a lot from other frameworks' mistakes that we do not want to reproduce with OGX.JS. While it is getting more and more stable, there might there be a few changes still happening before the release. We do not wish to release yet another framework that will have to be rebuilt again because we did not think it throughout first. So we built a bunch of very different apps and tweaked it until it could handle all situations.
 
 ## When you do expect a final release?
 > At the time I am writing this FAQs, we have just moved into the v0.8 branch. Final release will be of course v1.0. We expect a final release spring 2019.
