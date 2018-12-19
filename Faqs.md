@@ -19,5 +19,5 @@
 > When we started building this framework, we took on building a bunch of apps with it so we had case studies. Since many apps were developed in parallel, and without going into too much details here, we needed for our production pipeline to be set a certain way that somewhat forced us to push minified code. Depending on its success and where we want to take that project, this might change in the close future.
 
 ## Is there ever going to be a MacOS CLI? And where is the Windows one anyway?
-> The CLI that we have built for windows is not yet available due to some bugs that we were so far unable (time wise) to fix. It is at the bottom of our todo list and below it is the MacOS CLI... 
+> The CLI that we have built for windows is not yet available due to some bugs that we were so far unable (time wise) to fix. It is at the bottom of our todo list and below it is the MacOS CLI... If you can't get to that part fast enough, the CLI might become fully open source.
 
