@@ -1,13 +1,12 @@
 ## Why is this framework ES5 only?
-
 > This framework is very oriented webview and thus ES5 is the way to go. Moreover, you can actually do some live debugging with it since it does not have to be converted from ES6 to ES5 (unlike all other frameworks). It also prevents additional bugs since the stack to build apps with OGX.JS is very small. We do not wish to pretend that JavaScript is something it is not. If you are more worried about what revision of JavaScript this is built on, please do not use our framework. We care about products not revisions.
 
 
 ## Is there any app made with OGX.JS yet?
-
 > Yes, there is actually more than a dozen of apps out in the app stores made with OGX.JS. We are working on putting up a list of all the apps made with OGX.JS for our website. No ETA yet.
 
 
 ## Why is this framework still a pre-release?
+> We have learnt a lot from other frameworks' mistakes that we do not want to reproduce with OGX.JS. While it is getting more and more stable, there might there be a few changes still happening before the release. We do not wish to release yet another framework that will have to be rebuilt again because we did not think it though first. So we built a bunch of very different apps and tweaked it until it could handle all situations.
 
-> We have learnt a lot from other frameworks' mistakes that we do not want to reproduce with OGX.JS. While it is getting more and more stable, there might there be a few changes still happening before the release. We do not wish to release yet another framework that will not be backward compatible because we did not think it though first. So we built a bunch of very different apps and tweaked it until it could handle all situations.
+
