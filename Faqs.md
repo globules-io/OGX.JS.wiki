@@ -5,7 +5,7 @@
 
 **Is there any app made with OGX.JS yet?**
 
-> Yes, there is actually more than a dozen of apps out in the app stores made with OGX.JS.
+> Yes, there is actually more than a dozen of apps out in the app stores made with OGX.JS. We are working on putting up a list of all the apps made with OGX.JS for our website. No ETA yet.
 
 
 **Why is this framework still a pre-release?**
