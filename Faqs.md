@@ -15,4 +15,7 @@
 ## Should I start to use/learn it anyway?
 > Most of what has been built won't change much anymore we believe, with a few exceptions. Some advanced components such as the Calendar with custom rendering engines will still change a bit. But the core of the app itself, such as windows, popups, views... are pretty much final already so you shouldn't have any surprises. But as always, use at your own risk.
 
+## Why is the source minified?
+> When we started building this framework, we took on building a bunch of apps with it so we had case studies. Since many apps were developed in parallel, and without going into too much details here, we needed for our production pipeline to be set a certain way that somewhat forced us to push minified code. Depending on its success and where we want to take that project, this might change in the close future.
+
 
