@@ -10,4 +10,4 @@
 
 ## Why is this framework still a pre-release?
 
-> We have learnt a lot from other frameworks' mistakes that we do not want to reproduce with OGX.JS. While it is getting more and more stable, there might there be a few changes still happening.
+> We have learnt a lot from other frameworks' mistakes that we do not want to reproduce with OGX.JS. While it is getting more and more stable, there might there be a few changes still happening before the release. We do not wish to release yet another framework that will not be backward compatible because we did not think it though first. So we built a bunch of very different apps and tweaked it until it could handle all situations.
