@@ -12,5 +12,8 @@
 ## When you do expect a final release?
 > At the time I am writing this FAQs, we have just moved into the v0.8 branch. Final release will be of course v1.0. We expect a final release spring 2019.
 
+## Should I start to use/learn it anyway?
+> Most of what has been built won't change anymore so you can start learning and using now if you want, but keep in mind a few things might still change so it's up to you. Most of the core, windows, popups, views is stable, but a few components will still change a bit (mainly Calendar).
+
 
 
