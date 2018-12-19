@@ -2,7 +2,7 @@
 > This framework is very oriented webview and thus ES5 is the way to go. Moreover, you can actually do some live debugging with it since it does not have to be converted from ES6 to ES5 (unlike all other frameworks). It also prevents additional bugs since the stack to build apps with OGX.JS is very small. We do not wish to pretend that JavaScript is something it is not. If you are more worried about what revision of JavaScript this is built on, please do not use our framework. We care about products not revisions.
 
 
-## Is there any app made with OGX.JS yet?
+## Are there any apps made with OGX.JS yet?
 > Yes, there is actually more than a dozen of apps out in the app stores made with OGX.JS. We are working on putting up a list of all the apps made with OGX.JS for our website. No ETA yet.
 
 
