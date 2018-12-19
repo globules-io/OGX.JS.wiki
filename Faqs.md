@@ -13,7 +13,6 @@
 > At the time I am writing this FAQs, we have just moved into the v0.8 branch. Final release will be of course v1.0. We expect a final release spring 2019.
 
 ## Should I start to use/learn it anyway?
-> Most of what has been built won't change anymore so you can start learning and using now if you want, but keep in mind a few things might still change so it's up to you. Most of the core, windows, popups, views is stable, but a few components will still change a bit (mainly Calendar).
-
+> Most of what has been built won't change much anymore we believe, with a few exceptions. Some advanced components such as the Calendar with custom rendering engines will still change a bit but for what it comes down to the core of the app, such as windows, popups, views are pretty final already so you shouldn't have any surprises.
 
 
