@@ -3,6 +3,7 @@
 * [[Configuration|Configuration]]
 * [[Getting started|Quick-start-up-guide]]
 * [[CLI|CLI]]
+* [[Faqs|Faqs]]
 * Core
    * [[Core|Core]]
    * [[Stages|Stages]]
@@ -47,7 +48,6 @@
 * Styling
    * [[Views|Styling-Views]]
    * [[Components|Styling-Components]]
-* [[Faqs|Faqs]]
 * Tutorials
    * [[Create a grouped list|https://github.com/globules-io/OGX.JS-tutorials/tree/master/grouped-list]]
    * [[Create a dynamic list with filters|https://github.com/globules-io/OGX.JS-tutorials/tree/master/list-filter]]
