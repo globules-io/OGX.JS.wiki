@@ -13,7 +13,9 @@
           tabs:_ARRAY_, //Optional, an array of objects as required for OGX.Tabs
           icon:_STRING_, //Optional, the path to an image to use for the top left icon
           icons:_ARRAY_, //Optional, the array of icons to display in the top right corner
-          scroller:_BOOL_, //Optional, if the popup contains a scroller     
+          scroll:_BOOL_, //Optional, if the popup body is scroll-able,
+          drag:_BOOL_, //Optional, if the popup is drag-able, 
+          resize:_BOOL_, //Optional, if the popup is resize-able, 
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
           template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
           anim:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
