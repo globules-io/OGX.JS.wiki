@@ -140,6 +140,10 @@
 
 > Popups can also be scroll-able, just like views. It is recommended to use the scroll component of the popup if the content of your popup will be a simple HTML or a template (without a view to interact with the display). If you need to have a view instanced in the popup, it is then recommended to enable the scroll at view level instead.
 
+## Resize
+
+> Popups can be resized with 2 anchors at the bottom of the popup, one of the bottom-left side and one on the bottom right side.
+
 ## Tabs
 
 > Popups can also be tabbed and hold multiple views. It uses OGX.Tabs and OGX.ViewSwiper to create tabs and containers, and binds them together. If you wish to use tabs, you must pass a _tabs_ array as well as a _views_ array, such as
