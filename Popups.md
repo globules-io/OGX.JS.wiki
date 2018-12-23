@@ -142,7 +142,7 @@
 
 ## Resize
 
-> Popups can be resized with 2 anchors at the bottom of the popup, one of the bottom-left side and one on the bottom right side. They can also be resized with code
+> Popups can be resized with 2 anchors at the bottom of the popup, one of the bottom-left side and one on the bottom right side. They can also be resized with code (the _resize:true_ flag is not needed to resize by code):
 
     app.resizePopup(_NAME_, _WIDTH_, _HEIGHT_);
 
