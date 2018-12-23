@@ -142,7 +142,9 @@
 
 ## Resize
 
-> Popups can be resized with 2 anchors at the bottom of the popup, one of the bottom-left side and one on the bottom right side.
+> Popups can be resized with 2 anchors at the bottom of the popup, one of the bottom-left side and one on the bottom right side. They can also be resized with code
+
+    app.resizePopup(_NAME_, _WIDTH_, _HEIGHT_);
 
 ## Tabs
 
@@ -231,10 +233,6 @@
 > To retrieves a list of names of visible popups on the current stage, do
 
     app.getVisiblePopups();
-
-## Resize
-
-    app.resizePopup(_NAME_, _WIDTH_, _HEIGHT_);
 
 ## Move
 
