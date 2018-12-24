@@ -27,7 +27,7 @@
 
      {
          ...
-         "stage1":{"stage":"Stage1", "template":"Stage", "observe":false, "use":true, "home":"stage1/news"}
+         "Stage1":{"stage":"Stage1", "template":"Stage", "observe":false, "use":true, "home":"stage1/news"}
          ...
      }
 
