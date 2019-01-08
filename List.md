@@ -96,7 +96,7 @@
 
     array.group('name', 'substr', [0, 1]);
 
->Simple grouping
+>Simple grouping (same age)
 
     array.group('age');
 
