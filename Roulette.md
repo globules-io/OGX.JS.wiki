@@ -30,6 +30,10 @@
 
      roulette.val(_VALUE_, _ANIMATE_); //Animate is a boolean, defaults to true
 
+>Make the component loop x times before displaying (and setting) the new value (like a slot machine)
+
+     roulette.loopval(_LOOPS_, _VAL_);
+
 >Set and render 
 
      roulette.setData(_OBJECT);
