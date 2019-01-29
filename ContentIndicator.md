@@ -1,5 +1,16 @@
 > OGX.ContentIndicator is a very simple object to display the number of slides/panels/views and to indicate which slide/panel/view is currently displayed, and is bindable with some other components.
 
+## Instantiate 
+
+     let config = {
+          container:_STRING_, //selector
+          current:_INT_, //the current active light
+          total:_INT_, //the total of lights to display
+          clickable:_BOOL_ //if the lights are clickable
+     };
+    
+     let indic = new OGX.ContentIndicator(config);
+
 
 
 
