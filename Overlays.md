@@ -10,11 +10,11 @@
 
 > Example - Adding an overlay with a fade and expecting it to disappears if the user taps on it
      
-     app.addOverlay(true, OGX.Overlay.ANIM_FADE);
+     app.addOverlay(true, OGX.App.OVERLAY_FADE);
 
 >Example - Adding an overlay with no animation and ignore if the user taps on it
      
-     app.addOverlay(false, OGX.Overlay.NOANIM);
+     app.addOverlay(false, false);
 
 > Special note on the _delay_ parameter: if you animate other elements on top of a fading overlay (such as a popup, a menu), depending on the platform (Android or iOS), you might need to adjust the delay so the animation starts a bit after another animation. iOS is very sensitive to this. The value defaults to 350 (ms).
 
