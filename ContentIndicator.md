@@ -11,6 +11,10 @@
     
      let indic = new OGX.ContentIndicator(config);
 
+## Set
+
+    indic.select(_INDEX_);
+
 ## Bind
 
      indic.bind(_UNIQUE_NAME_, _COMPONENT_);
