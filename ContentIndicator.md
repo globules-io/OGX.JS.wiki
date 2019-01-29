@@ -19,6 +19,10 @@
 
      indic.bind('whatever', swiper);
 
+## Destroy
+
+     indic.destroy();
+
 
 
 
