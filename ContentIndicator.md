@@ -11,6 +11,13 @@
     
      let indic = new OGX.ContentIndicator(config);
 
+## Bind
+
+     indic.bind(_UNIQUE_NAME_, _COMPONENT_);
+
+> To bind this component and have it change the active light by swiping over a swiper
+
+     indic.bind('whatever', swiper);
 
 
 
