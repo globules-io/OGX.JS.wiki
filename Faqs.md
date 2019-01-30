@@ -1,5 +1,5 @@
 ## Why is this framework ES5 only?
-> This framework is very oriented webview and thus ES5 is still the way to go in 2018-19. Moreover, you can actually do some live debugging with it since it does not have to be converted from ES6 or TS to ES5 (unlike all other frameworks). It also prevents additional bugs since the stack to build apps with OGX.JS is very small. We do not wish to pretend that JavaScript is something it is not. If you are more worried about what revision of JavaScript this is built on, please do not use our framework. We care about products not revisions.
+> This framework is very oriented webview and thus ES5 is still the way to go in 2018-19. Moreover, you can actually do some live debugging with it since it does not have to be converted from ES6+ or TS to ES5 (unlike all other frameworks). It also prevents additional bugs since the stack to build apps with OGX.JS is very small. We do not wish to pretend that JavaScript is something it is not. If you are more worried about what revision of JavaScript this is built on, please do not use our framework. We care about products not revisions.
 
 
 ## Are there any apps made with OGX.JS yet?
