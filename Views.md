@@ -62,6 +62,8 @@
           container:_SELECTOR_, //String
           observe:_BOOL_, //If the mutation observe is active for the view
           scroll:_BOOL_, //If the view contains a scroller
+          overlay:_BOOL_, //If the view has an overlay at start
+          loading:_BOOL_, //If the view has a loading at start
           html:_STRING_, //HTML to be rendered in the view
           template:_STRING_, //Name of a template preloaded in OGX.Templater,
           data:* //Data to be passed to the view's constructor
