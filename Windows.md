@@ -152,6 +152,8 @@
 
 ## Overlay
 
+> You can also add an INNER overlay, for instance, if you need to display a loading effect.
+
      let win = app.getWindow('MyWindow');
      win.addOverlay(_FADE_BOOLEAN_); //Defaults to true
 
