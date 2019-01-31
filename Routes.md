@@ -17,12 +17,12 @@
 For something as simple as this, adding a routing would actually be more lines of code than not using it at all. In this case you would simply load a view into an HTML element of the stage (from the Stage itself), in our case, the element _#view_ and from the view itself, handle the click and the loading on the other view in place, such as
 
      //add view View1 into #view element
-     app.addToStage('#view', 'View1', {html:'<div id="view1"></div>});	
+     app.addToStage({container:'#view', name:'View1', html:'<div id="view1"></div>});	
 
 > Then from the View1 itself, replace View1 by View2
 
      $('#my_button').on('click', function(){
-          app.addToStage('#view', 'View2', {html:'<div id="view2"></div>});
+          app.addToStage({container:'#view', name:'View2', html:'<div id="view2"></div>});
           //....	
 
 > In this case, we bypass the routing by coding in directly into the view what screen/view we load where and it is perfectly fine. This also means using this method, you are more likely, from this view, to display a loading animation, load and display HTML and data without using any external mechanism.
@@ -32,7 +32,7 @@ For something as simple as this, adding a routing would actually be more lines o
 > Now let's pretend that our 2nd view is a "dynamic view", meaning that the information that will be displayed in it is influenced by an action. Let's keep the same example, but this time, we're going to use a template to display the 2nd screen, still without using the routing system
 
      //add view People into #view element
-     app.addToStage('#view', 'People', {html:'<div id="list"></div>});	
+     app.addToStage({container:'#view', name:'People', html:'<div id="list"></div>});	
 
 > Then from the People view itself, replace People by Profile using a template
 
@@ -44,7 +44,7 @@ For something as simple as this, adding a routing would actually be more lines o
           let data = {id:'13245', name:'Tom', age:12};
           let html = OGX.Templater.templatize(data, template);
           //replace the view with our dynamic data
-          app.addToStage('#view', 'Profile', {html:html, data:data});
+          app.addToStage({container:'#view', name:Profile', html:html, data:data});
 
 > Now we could achieve the same result using the routing system. 
 
@@ -90,7 +90,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > and will instantiate the view People (_view.People.js_) into the #view element of _stage1_. This route replaced this line of code
 
-     app.addToStage('#view', 'People', {html:'<div id="list"></div>});
+     app.addToStage({container:'#view', name:'People', html:'<div id="list"></div>});
 
 > Well that didn't save too many lines of code... for now. 
 
