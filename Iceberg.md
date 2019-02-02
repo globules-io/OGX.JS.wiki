@@ -3,12 +3,23 @@
 ## Instantiate
      let config = {
           container:_SELECTOR_, 
-          left:_WIDTH_, //in % or px
-          right:_WIDTH_ //in % or px
+          left:_WIDTH_ or _OBJECT_, //Optional
+          main:_OBJECT_, //Optional
+          right:_WIDTH_ or _OBJECT_, //Optional
      };
      let iceberg = new OGX.Iceberg(config);
 
-> You can use _left_ or _right_ or both. If the _WIDTH_ is in pixels, the expected value is an int/number. If you wish to use percentage, you have to pass the % symbol and the expected value is a string, such as "30%". If you are using this component as stand alone, you do not need to pass a _main_ value, since the main view is always created by default.
+> If you wish to create simple panels and deal with adding content later, simply pass a percentage or a width in pixels -('40%' or '40px') for _left_ or/and _right_. The main prorperty is not required.
+
+      let config = {..., left:'50%', right:'100px'};
+
+> If you wish to create panels and add html content, then _left_ and/or _right_ must be defined as follow:
+   
+      let config = {..., left:{width:'50%', html:'<span>My Content</span>' ...}};
+
+> If you use HTML templates and your templates are stored in the templater, you can do
+
+      let config = {..., left:{width:'50%', html:OGX.Templater.getTemplate('whatever') ...}};
 
 > If you wish to auto instantiate views within the components, pass the view configuration object for each view instead, such as
 
@@ -16,7 +27,7 @@
           container:_SELECTOR_, 
           left:{width:'50%', name:'MyView', template:'MyTemplate', observe:false},
           main:{name:'SomeView', template:'SomeTemplate', observe:false},
-          right:{width:200, name:'MyOtherView', html:'<div class="myclass"></div>', observe:false},
+          right:{width:'200px', name:'MyOtherView', html:'<div class="myclass"></div>', observe:false},
           core:app
      };
      let iceberg = new OGX.Iceberg(config);
