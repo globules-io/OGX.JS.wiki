@@ -1,5 +1,10 @@
 > _OGX.JS_ provides another swipe component, _OGX.ViewSwiper_. Unlike [[OGX.QuadSwiper|QuadSwiper]], _OGX.ViewSwiper_ expects a limited number of panels (or views) and is only swipeable horizontally. 
 
+![OGX.JS ContentIndicator](https://drive.google.com/uc?id=1KW_SC86boFZ_-WTxOB2UAXdCwdvR0gTs)
+
+_ViewSwiper bound to ContentIndicator_
+
+
 ## Instantiate
 
 > _OGX.ViewSwiper_ can be used in different manners. It can be used to automatically add to the stage the views declared in the view array. In this case, _ARRAY_ is an array of view configuration objects. It expects the same object as you would use by adding to the stage using _app.AddToStage()_ method. You must also pass the instance of _OGX.App_ (your app) so it can use its addToStage method to create the views.
