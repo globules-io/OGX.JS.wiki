@@ -2,6 +2,8 @@
 
 ![OGX.JS ContentIndicator](https://drive.google.com/uc?id=1KW_SC86boFZ_-WTxOB2UAXdCwdvR0gTs)
 
+_ContentIndicator bound to Swiper_
+
 ## Instantiate 
 
      let config = {
