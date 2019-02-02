@@ -2,7 +2,7 @@
 
 ![OGX.JS ContentIndicator](https://drive.google.com/uc?id=1KW_SC86boFZ_-WTxOB2UAXdCwdvR0gTs)
 
-_ViewSwiper bound to ContentIndicator_
+_ViewSwiper + ContentIndicator_
 
 
 ## Instantiate
