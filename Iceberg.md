@@ -14,9 +14,9 @@
 
      let config = {
           container:_SELECTOR_, 
-          left:{width:'50%', view:'MyView', template:'MyTemplate', observe:false},
-          main:{view:'SomeView', template:'SomeTemplate', observe:false},
-          right:{width:200, view:'MyOtherView', html:'<div class="myclass"></div>', observe:false},
+          left:{width:'50%', name:'MyView', template:'MyTemplate', observe:false},
+          main:{name:'SomeView', template:'SomeTemplate', observe:false},
+          right:{width:200, name:'MyOtherView', html:'<div class="myclass"></div>', observe:false},
           core:app
      };
      let iceberg = new OGX.Iceberg(config);
