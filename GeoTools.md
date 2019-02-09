@@ -4,8 +4,6 @@
 
      <script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?key=_YOUR_KEY_&libraries=places"></script>
 
-> For now most of the methods provided only deal with **north american addresses**. Some might work for other countries, some might not, this will be extended in the future.
-
 ## Instantiate
 
      var geotools = OGX.GeoTools();
