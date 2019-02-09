@@ -95,7 +95,8 @@
           __params, //Object, optional, optional obj that will be returned in the callback 
      );
 
-   
+> The returned object to the callback is an object with the following format
 
+     {country:_2_letter_code_, state:_string_, city:_string_, zip:_string_, number:_string_, lat:_number_, lng:_number_}
 
 
