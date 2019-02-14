@@ -109,6 +109,7 @@
           forbidden:/<>/, 
           wait:500,
           change_cb:onChange,
+          submit_cb:onSubmit,
           fields:{
                body:{
                     wait:50
