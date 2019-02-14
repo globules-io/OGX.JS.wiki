@@ -66,7 +66,7 @@
 
 ### Restricting Fields
 
-> There are two ways to restrict inputs on fields. You either pass the _allowed_ or _ forbidden_ flags in the config of a bind while binding a field, or you can use the _restrictField_ method. It is recommended to always use the _bindField_ method but if you only want to restrict and not listen to this field, you can use the (smaller) _restrictField_ method.
+> There are two ways to restrict inputs on fields. You either pass the _allowed_ and/or _ forbidden_ flags in the config of a bind while binding a field, or you can use the _restrictField_ method. It is recommended to always use the _bindField_ method but if you only want to restrict and not listen to this field, you can use the (smaller) _restrictField_ method.
 
 > You can also restrict the input on any element (input fields and _contenteditable_ elements), if you wish, for instance, to allow only certain characters to be typed.  
 
