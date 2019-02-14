@@ -14,7 +14,9 @@
      {
           container:false, //Mandatory, the selector
           allowed:/^[a-z0-9\\!\\.\\?\\#\\@\\$\\-\\:\\(\\)\\/_,;%'"’ ]$/gi, //Optional, allowed chars
-          forbidden:false, //Optional, forbidden chars 
+          forbidden:false, //Optional, regex, forbidden chars 
+          mask:false, //Optional, see masking
+          mask_char:_STRING_, //Optional, the char to use for the masking, see masking
           paste:true, //Optional, allow paste
           autocomplete:true, //Optional, allow autocomplete
           multiline:false, //Optional, multiline
@@ -84,6 +86,14 @@
 > You can also use the _pattern_ attribute for input fields, in this case, the regular expression from this attribute super classes the options and the _forbidden_ flag will be ignored.
 
 > Also you can set the parameter _autocomplete_ to true if you want to allow auto complete and _paste_ if you want to allow paste on the field.
+
+### Masking
+
+> You also mask a field by setting a mask such as (in case of a North American phone number)
+
+     {..., mask:'%%%-%%%-%%%%', mask_char:'%', ...}
+
+> Note that the default _mask_char_ is already set to '%' but you can change it to whatever you want.
 
 ## Forms
 
