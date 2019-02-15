@@ -197,6 +197,14 @@
 
       {login:false, password:false, ....}
 
+> If you wish to have an automatic validation upon submit, you can set the flag _validate_ to true in the form config. In this case, a property is added to the object passed to your submit call back, such as
+
+      {
+          obj:{first_name:"John", last_name:"Green"}, 
+          el:_HTML_ELEMENT_,
+          valid:true|validation_object
+      }
+
 ### Additional Methods
 
 > Convert form data to object by using the _name_ property of fields
