@@ -7,7 +7,7 @@
      OGX.FormTools.bindField(_CONFIG_);
      OGX.FormTools.unbindField(_SELECTOR_);
 
-### Options
+### Config
 
 > The expected _CONFIG_ object is as follow
 
@@ -101,6 +101,17 @@
 
      OGX.FormTools.bindForm(_CONFIG_);
      OGX.FormTools.unbindForm(_SELECTOR_);
+
+### Config
+
+      {
+          container:_SELECTOR_, //Mandatory, the selector
+          allowed:false, //Optional, see fields
+          forbidden:false, //Optional, see fields
+          change_cb:_FUNCTION_, //Optional, callback fired upon change
+          submit_cb:_FUNCTION_ //Optional, callback fired upon submit,
+          validate:_BOOL_, //Optional, validates the form on submit
+      }
 
 > In this case, config is an general configuration object that overrides fields settings unless specified, such as
 
