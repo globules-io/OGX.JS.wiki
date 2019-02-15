@@ -27,7 +27,15 @@
 
      {
          ...
-         "Stage1":{"stage":"Stage1", "template":"Stage", "observe":false, "use":true, "home":"stage1/news"}
+         "_NAME_OF_STAGE_":{"template":_TEMPLATE_NAME_, "observe":false, "use":true, "home":_DEFAULT_URL_}
+         ...
+     }
+
+    
+
+     {
+         ...
+         "Stage1":{"template":"Stage", "observe":false, "use":true, "home":"stage1/news"}
          ...
      }
 
