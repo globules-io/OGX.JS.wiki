@@ -7,6 +7,7 @@
      project_root/www/html
      project_root/www/html/templates
      project_root/www/js
+     project_root/www/js/bin
      project_root/www/js/controllers
      project_root/www/js/views
      project_root/www/js/stages
