@@ -151,13 +151,12 @@
           el:_HTML_ELEMENT_
      }
 
-> by either going the callback route
+> by either going the callback route in the form config 
 
      function onSubmit(__data, __extra_param){
          console.log('user wants to send out', __data.obj);
      }
 
-     OGX.FormTools.bindForm('#myForm', onSubmit);
 
 > or by listening for a change
 
@@ -171,7 +170,7 @@
 
 > The callback or event is going to also be fired when a field of the form changes (via bindField)
 
-### Popuplate
+### Populate
 
 > You can also populate a form given an object. Note that all input elements of the form must have a name attribute declared that matches a property of the given object.
 
