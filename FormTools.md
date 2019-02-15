@@ -203,7 +203,7 @@
           obj:{first_name:"John", last_name:"Green"}, 
           el:_HTML_ELEMENT_,
           valid:true|false,
-          validation_error:_OBJECT_ //only id valid === false
+          error:_OBJECT_ //only id !valid
       }
 
 ### Additional Methods
