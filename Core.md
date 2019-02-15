@@ -35,7 +35,7 @@
 
      {
          ...
-         "_NAME_OF_STAGE_":{"template":_TEMPLATE_NAME_, "observe":_BOOL_, "use":_BOOL_, "home":_DEFAULT_URL_}
+         _NAME_OF_STAGE_:{"template":_TEMPLATE_NAME_, "observe":_BOOL_, "use":_BOOL_, "home":_DEFAULT_URL_}
          ...
      }
 
