@@ -23,19 +23,19 @@
 
 ## Stages
 
-> The stages to be added to your app upon start. For instance, if your app is going to have one stage that you have named _stage1_, and will be using the Stage object _Stage1_ and the HTML template _Stage_, then your configuration will look like this 
-
-     {
-         ...
-         "_NAME_OF_STAGE_":{"template":_TEMPLATE_NAME_, "observe":false, "use":true, "home":_DEFAULT_URL_}
-         ...
-     }
-
-    
+> The stages to be added to your app upon start. For instance, if your app is going to have one stage that you have named _stage1_, and will be using the Stage object _Stage1_ and the HTML template _Stage_, then your configuration will look like this     
 
      {
          ...
          "Stage1":{"template":"Stage", "observe":false, "use":true, "home":"stage1/news"}
+         ...
+     }
+
+> Or if you prefer
+
+     {
+         ...
+         "_NAME_OF_STAGE_":{"template":_TEMPLATE_NAME_, "observe":_BOOL_, "use":_BOOL_, "home":_DEFAULT_URL_}
          ...
      }
 
