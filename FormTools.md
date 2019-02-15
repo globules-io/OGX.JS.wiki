@@ -202,7 +202,7 @@
       {
           obj:{first_name:"John", last_name:"Green"}, 
           el:_HTML_ELEMENT_,
-          valid:true|validation_object
+          valid:true|validation_error_object
       }
 
 ### Additional Methods
