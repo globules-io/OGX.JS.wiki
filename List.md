@@ -31,6 +31,7 @@
     array.findIndex(_PROPERTY_, _VALUE_); //Find index of the first element matching the property/value pair 
     array.find(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Returns a OGX.list with all matched items(s)
     array.get(_QUERY_); //Returns a OGX.List with all matched items(s) based on a query object
+    array.swap(_INDEX0_, _INDEX1_); //Swaps 2 items
 
 >Note that _find_,  _findDelete_ and _findIndex_ support regular expressions. The following line look for objects with the property _name_ starting with the letter _s_ and delete them and will stop after it has deleted 2 matches
 
