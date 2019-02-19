@@ -8,7 +8,8 @@
     let config = {
         container:_SELECTOR_,  //mandatory
         display:_OBJECT_,  //mandatory, the display object to use, see Display Object
-        mode:'single|multi|toggle',  //optional, defaults to 'single'
+        mode:'single|multi|toggle',  //optional, defaults to 'single',
+        reorder:_BOOLEAN_, //if the user can tap-hold an item and drag it to change its position, defaults to false
         trigger:true|false,  //optional, triggers on rendering, defaults to false
         key:'_UNIQUE_OBJ_KEY_'  //optional but recommended,
         list:_ARRAY_, //optional , the data as array as objects
