@@ -177,6 +177,11 @@
            console.log('user wants to send out', __data.obj);
      });
 
+> Do not forget to unbind your form when/if you destroy your view
+
+    OGX.FormTools.unbindForm('#myForm');
+
+
 ### Fields
 
 > The callback or event is going to also be fired when a field of the form changes (via bindField)
