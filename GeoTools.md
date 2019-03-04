@@ -99,4 +99,8 @@
 
      {country:_2_letter_code_, state:_string_, city:_string_, zip:_string_, number:_string_, lat:_number_, lng:_number_}
 
+> To clean an address object and keep certain properties only (_city_, _state_ in this example), do
+
+     let address = geotools.clean(address, ['city', 'state']);
+
 
