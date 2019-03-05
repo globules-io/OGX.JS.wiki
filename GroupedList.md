@@ -9,9 +9,8 @@
 ## Instantiate
 
      let config = {
-          container:_SELECTOR_,
-          css:_STRING_, //Optional, a css class to add to each item,
-          template:_STRING_, //The template to use for the items of the list
+          container:_SELECTOR_, //selector, required
+          display:_OBJECT_, //display object, required
           group_by:_STRING_, //The common property to group with
           group_option:_STRING_,  //Optional, The optional operation (substr, numrange, date)
           group_param:*  //Optional, The optional value to match to the result of the operation 
