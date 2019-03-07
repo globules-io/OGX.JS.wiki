@@ -22,7 +22,7 @@
                    OGX.Window.ANIM_BOTTOM, //Optional, default to 
         zindex: _INT_ ///Optional
      }; 
-     let win = app.addWindow(_WINDOW_NAME_, config);
+     let win = app.addWindow(config);
 
 >Example - create a window of 50% screen width, with no head and without showing it:
 
