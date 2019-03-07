@@ -50,7 +50,7 @@
           template:{bind:_PROPERTY_}, //Property to bind to link the template name to a property of each item OR
           html:_HTML_STRING_, //A shared HTML template
           css:_CSS_STRING_, //Optional CSS class to add to each item OR
-          css:{bind:_PROPERTY_} //Optional, property to bind to link css classes to a property of each item
+          css:{bind:_PROPERTY_, add:_CSS_STRING_} //Optional, property to bind to link css classes to a property of each item, and additional css class(es) to be applied
      };
 
 >The property _bind_ represents the common property of every object of the list that will hold the template name. In other words, if your list have 2 different types of items to be rendered with 2 different templates, you must set your template object this way:
