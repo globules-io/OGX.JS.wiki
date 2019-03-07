@@ -8,7 +8,7 @@
     let config = {
         container:_SELECTOR_,  //mandatory
         display:_OBJECT_,  //mandatory, the display object to use, see Display Object
-        mode:'single|multi|toggle',  //optional, defaults to 'single',
+        mode:'single|multi|toggle|hit',  //optional, defaults to 'single',
         reorder:_BOOLEAN_, //if the user can tap-hold an item and drag it to change its position, defaults to false
         trigger:true|false,  //optional, triggers on rendering, defaults to false
         key:'_UNIQUE_OBJ_KEY_'  //optional but recommended,
@@ -16,7 +16,7 @@
     };
     let list = new OGX.DynamicList(config);
 
->The _mode_ option defines the selection mode. _'single'_ stands for only one item selected at a time, _'multi'_ for multiple selection and _'toggle'_ to only have one item at a time that you can unselect as well.
+> The _mode_ option defines the selection mode. _'single'_ stands for only one item selected at a time, _'multi'_ for multiple selection and _'toggle'_ to only have one item at a time that you can unselect as well. _hit_ triggers the event and returns data but never selects the item in the list.
 
 >You should provide a _key_ every time your objects have a unique value (such as an id). If no unique key is not provided, the list auto assigns a unique id that is removed if you retrieve the list. For instance, if your list of objects is a list of users with unique property _id_, you should set your list this way
 
