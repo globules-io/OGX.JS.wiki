@@ -55,10 +55,10 @@
 
 >The property _bind_ represents the common property of every object of the list that will hold the template name. In other words, if your list have 2 different types of items to be rendered with 2 different templates, you must set your template object this way:
 
-    //Our list would look like: [{name:'John', type:'styleA'}, {name:'Rachelle', type:'styleB'}, ...]
+    //Our list would look like: [{name:'John', type:'templateA'}, {name:'Rachelle', type:'templateB'}, ...]
     let display = {template:{bind:'type'}}};
 
->In this case, _'type'_ is a common property on every object and this property holds the name of the template to use for this object. It should have a value of _'styleA'_ or _'styleB'_. You can name your templates the way you want. If the property _'type'_ is not found in the object, the object won't have a template and won't render. Note that in this case, templates must be stored in the templater.
+>In this case, _'type'_ is a common property on every object and this property holds the name of the template to use for this object. It should have a value of _'templateA'_ or _'templateB'_. You can name your templates the way you want. If the property _'type'_ is not found in the object, the object won't have a template and won't render. Note that in this case, templates must be stored in the templater.
 
 
 ## Sort
