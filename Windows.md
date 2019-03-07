@@ -6,6 +6,7 @@
 
 ## Instantiate 
      let config = {  
+        name:_UNIQUE_STRING_, //Required, name of window
         width: _WIDTH_% | _WIDTH_px, //Required
         scroll: true|false, //Optional, defaults to false,       
         overlay: true|false, //Optional, if the window has an INNER overlay at start, defaults to false
