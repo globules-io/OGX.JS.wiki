@@ -67,7 +67,7 @@
 
 > You can also add additional css classes if you use bind with the css, such as
 
-    let display = {template:{bind:'type', add:'classA classB'}}};
+    let display = {template:{bind:'type'}, css:{bind:'style', add:'classA classB'}};
 
 > which results in, for _John_: '_templateA_' as template and '_styleA classA classB_' as css
 
