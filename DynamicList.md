@@ -69,7 +69,7 @@
 
     let display = {template:{bind:'type', add:'classA classB'}}};
 
-> which results in, for _John, '_templateA_' as template and '_styleA classA classB_' as css
+> which results in, for _John_: '_templateA_' as template and '_styleA classA classB_' as css
 
 
 ## Sort
