@@ -60,6 +60,17 @@
 
 >In this case, _'type'_ is a common property on every object and this property holds the name of the template to use for this object. It should have a value of _'templateA'_ or _'templateB'_. You can name your templates the way you want. If the property _'type'_ is not found in the object, the object won't have a template and won't render. Note that in this case, templates must be stored in the templater.
 
+> The css bind works the same way, if we wanted to bind the css class to a property, we would have
+
+    //Our list would look like: [{name:'John', type:'templateA', style:'styleA'}, {name:'Rachelle', type:'templateB', style:'styleB'}, ...]
+    let display = {template:{bind:'type'}, css:{bind:'style'}};
+
+> You can also add additional css classes if you use bind with the css, such as
+
+   let display = {template:{bind:'type', add:'classA classB'}}};
+
+> which results in, for _John, '_templateA_' as template and '_styleA classA classB_' as css
+
 
 ## Sort
     list.order(_PROPERTY_, _WAY_);
