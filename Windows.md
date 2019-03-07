@@ -115,7 +115,7 @@
 
 ## Open
      //Create and open
-     let win = app.addWindow(_NAME_, _CONFIG_);
+     let win = app.addWindow(_CONFIG_);
      
      //Open existing window
      app.showWindow(_WINDOW_NAME_, 
