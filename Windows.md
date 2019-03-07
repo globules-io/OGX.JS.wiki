@@ -28,10 +28,11 @@
 >Example - create a window of 50% screen width, with no head and without showing it:
 
      let config = {       
+        name:'myWindow',
         style: OGX.Window.STYLE_NONE,
         width: '50%'       
      };  
-     let win = app.addWindow('myWindow', config);
+     let win = app.addWindow(config);
 
 >Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
 
