@@ -40,6 +40,19 @@
           ]
      }
 
+### Scopes
+
+> OGX.StackedTree supports scoping, meaning that, depending on your user class once, you can chose to hide certain nodes of the tree. For instance, if you wish to display a bigger tree with more information if a user is logged, such as
+
+     {
+          container:'#myDiv',
+          scopes:['public'],
+          data:[
+              {label:'Meat', icon:'meat', scopes:['public', 'user']}, 
+              {label:'Fish', icon:'meat', scopes:['public']}
+          ]
+     }
+
 ## Get/Set
 
      tree.setScopes(_ARRAY_);
