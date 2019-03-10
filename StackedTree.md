@@ -49,9 +49,21 @@
           scopes:['public'],
           data:[
               {label:'Meat', icon:'meat', scopes:['public', 'user']}, 
-              {label:'Fish', icon:'meat', scopes:['public']}
+              {label:'Fish', icon:'meat', scopes:['user']}
           ]
      }
+
+> In this case, the component is initiated with only one scope in its scopes array, the _public_ scope, so it will only display the nodes that have at least _public_ in its scopes array. In this example, only the _Meat_ node will be displayed.
+
+> Now if your visitor logs in and you now wish to display the _Meat_ node, you can update the scopes of the component to reflect that, such as
+
+     tree.setScopes(['user']);
+
+> The component will display all nodes with the _user_ scope in its scopes array, or even do
+
+     tree.setScopes(['public', 'user']);
+
+> Now the component will display all nodes with _public_ and/or _user_ scopes
 
 ## Get/Set
 
