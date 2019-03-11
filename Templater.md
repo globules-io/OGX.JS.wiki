@@ -74,6 +74,7 @@
 ### Using $ vs @
 
 > OGX.Templater allows to create on the fly some properties as a result of a _calc_ operation, but there is a difference between _$_ and _@_: 
+
 >_$_ means that the property will be set over the original object that you pass, but _@_ will be set over a temporary object, only used for calculations and display.
 
 >Consider the following _calc_ operation where we'd like to hide the display of the age of a person if it's higher than 30, but we do not want to alter our source object and overwrite the property, instead, we want to use a temporary object to store the calculated value.
