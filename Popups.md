@@ -196,7 +196,7 @@
 
 > By default, the view's container will be the body of the popup. If you wish to add a view to a specific element of the popup up, you can specify the container
 
- app.addToPopup('myPopup', 
+      app.addToPopup('myPopup', 
           {
               name: 'MyView',
               data:{id:123},               
