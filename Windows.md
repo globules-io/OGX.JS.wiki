@@ -145,9 +145,19 @@
 > The callback is optional and expect a function to be called once the window is fully hidden. If no animation is passed, the animation used to show the window will be reused.
 
 ## Remove
+
      app.removeWindow(_WINDOW_NAME_);
+     app.removeWindows(_ARRAY_OF_WINDOW_NAME_);
 
 >Removing (deleting) a window triggers the destroy method of ALL views embedded in the window.
+
+>You can also remove all windows form a stage
+
+     app.removeAllWindows();
+
+>And also remove all windows but some
+
+     app.removeAllWindows(['myWindow']);
 
 ## Swap
 
