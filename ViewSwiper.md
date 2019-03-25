@@ -30,6 +30,8 @@ _ViewSwiper + ContentIndicator_
     };
     let swiper = new OGX.ViewSwiper(config);
 
+> Note that the views instantiated within this component will receive a blur/focus call when the user swipes.
+
 > If you simply want to render HTML content instead of adding views, simply pass the content as string.
 
      let config = {..., views:['<span>View A</span>', '<span>View B</span>', '<span>view C</span>']};
