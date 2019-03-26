@@ -9,6 +9,7 @@
         name:_UNIQUE_STRING_, //Required, name of window
         width: _WIDTH_% | _WIDTH_px, //Required
         scroll: true|false, //Optional, defaults to false,       
+        blur: true|false, //Optional, defaults to true, if the Window handles views blur/focus
         overlay: true|false, //Optional, if the window has an INNER overlay at start, defaults to false
         html: _STRING_, //Optional, HTML string to append to the view of the window
         template: _STRING_, //Optional, HTML template to append to the view of the window
