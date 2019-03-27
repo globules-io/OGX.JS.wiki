@@ -172,8 +172,11 @@
 > OGX.DynamicList supports reordering. If you set the reorder flag to _true_, the end user will have the possibility to tap and hold an item of the list, to make it float, then drag and drop the item at a new position.
 
      {...,
-          reorder:true
+          reorder:true,
+          hold_time:2000 //Optional
      }
+
+> By default, the _hold_time_ (touching/pressing down time to be elapsed before the item becomes drag-able) is set at 2000ms but you can adjust it as you want.
 
 ## Swipe
 
