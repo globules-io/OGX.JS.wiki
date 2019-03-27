@@ -16,8 +16,8 @@
 
 ## Methods
 
-     OGX.Theater.show(); //Show the theater
-     OGX.Theater.hide(); //Hide the theater    
+     OGX.Theater.show(_ANIM_); //Show the theater, _ANIM_ is optional
+     OGX.Theater.hide(_ANIM_); //Hide the theater, _ANIM_ is optional    
 
 ## Constants
 
