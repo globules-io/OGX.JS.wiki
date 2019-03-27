@@ -8,14 +8,12 @@
 > _OGX.JS_ is stage based. An app can have more than one stage. Each stage holds _views_, _windows_ and _popups_, which also holds _views_ (virtually unlimited).
 
 > A view in _OGX.JS_ is an object that has its own behavior and is link to a HTML element as display. Each view is its own controller, though you can use optional _controllers_ if you wish to have a proxy to control multiple views.
-
->If you need to segment your work because of the size of the application, you can use additional controllers to control views or groups of views.
   
 > _OGX.JS_ is also scope based, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them (ie. user, admin, support...).
   
 > _OGX.JS_ is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires [[jQuery|https://github.com/jquery/jquery]] while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript, in an efficient way.
 
-> _OGX.JS_ is fast and light weight! It's around 190KB minified while including all the components (at version 0.8.10)!
+> _OGX.JS_ is fast and light weight! It's around 190KB minified while including all the components (at version 0.8.10)! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app!
 
 > _OGX.JS_ also requires [[moment.js|https://github.com/moment/moment]] as mainly components require it to manipulate objects with dates and times as properties.
 
