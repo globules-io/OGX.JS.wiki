@@ -12,6 +12,7 @@
    * [[Popups|Popups]]
    * [[Overlays|Overlays]]
    * [[List|list]]
+   * [[StageExplorer|StageExplorer]]
 * Templating
    * [[Templater|Templater]]
 * Routing
