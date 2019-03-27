@@ -14,6 +14,8 @@ The concept of view in OGX.JS is basically a zone in the display (an html elemen
   
 > _OGX.JS_ is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires [[jQuery|https://github.com/jquery/jquery]] while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript, in an efficient way.
 
+> _OGX.JS_ is fast and light weight! It's under 200KB (at version 0.8.10)!
+
 > _OGX.JS_ also requires [[moment.js|https://github.com/moment/moment]] as mainly components require it to manipulate objects with dates and times as properties.
 
 > _OGX.JS_ is heavily developed at the time I'm creating this article so I don't have time for pull requests. It might change in the future but for now we have to stick to this because of our production flow. There might also be some inconsistencies here and there when it comes to variable naming that will be fixed as I go so use at your own risks until an official release.
