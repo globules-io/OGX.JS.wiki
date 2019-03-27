@@ -4,7 +4,8 @@
 
 ## Instantiate
 
-     let theater = new OGX.Theater(app);
+     let config = {core:app};
+     let theater = new OGX.Theater(config);
 
 ## Methods
 
