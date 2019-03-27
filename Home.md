@@ -6,7 +6,8 @@
 > _OGX.JS_ (or **OrganixJS**) is a JavaScript framework to rapidly create web and mobile (webview) applications.
   
 > _OGX.JS_ is stage based. An app can have more than one stage. Each stage holds _views_, _windows_ and _popups_, which also holds _views_ (virtually unlimited).
-The concept of view in OGX.JS is basically a zone in the display (an html element, mainly but non restricted to DIV) that is going to have its own behavior (OOP). As everything is event based, you can use the stage as a main controller to orchestrate the bevahior of every view.
+
+> A view in _OGX.JS_ is an object that has its own behavior and is link to a HTML element as display. Each view is its own controller, though you can use optional _controllers_ if you wish to have a proxy to control multiple views.
 
 >If you need to segment your work because of the size of the application, you can use additional controllers to control views or groups of views.
   
