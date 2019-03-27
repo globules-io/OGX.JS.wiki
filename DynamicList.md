@@ -23,47 +23,6 @@
 
      key:'id'
 
-### Reorder
-
-> OGX.DynamicList supports reordering. If you set the reorder flag to _true_, the end user will have the possibility to tap and hold an item of the list, to make it float, then drag and drop the item at a new position.
-
-### Swipe
-
-> This component also supports swipe. You can set the swipe flag to _true_ to allow the end user to swipe-to-delete an item of the list.
-
-     {...,
-          swipe:true
-     }
-
-#### Swipe modes
-
-> There are two swipe modes supported so far: _DELETE_ and _CUSTOM_. The default mode is _DELETE_. Use the _DELETE_ mode if the only result of the swipe action is to delete from the list. You can use the _CUSTOM_ mode, if you wish, for instance, to reveal some icons in the back of the swiped item to allow more controls that just _DELETE_.
-
->By default, the configuration that will be used when you turn swipe on is:
-
-     {
-          mode:OGX.DynamicList.SWIPE_MODE_DELETE,
-          template:false,
-          html:''
-     }
-
-> You can overwrite that configuration by passing an object to swipe instead. In this case, the content of the background item is stored in OGX.Templater
-
-     {...,
-          swipe:{
-               mode:OGX.DynamicList.SWIPE_MODE_DELETE,
-               template:_NAME_OF_YOUR_TEMPLATE_
-          }
-     }
-
-> You can use a custom HTML instead of using the templater
-
-     {...,
-          swipe:{
-               mode:OGX.DynamicList.SWIPE_MODE_DELETE,
-               html:'<span>This item was deleted</span>'
-          }
-     }
 
 
 >For the rest of the documentation, please consider the following _super array_ (simple array acceptable too)
@@ -74,7 +33,6 @@
         {id:3, name:'Tyrone', age:25, gender:'male',  registered:'2017-01-03'},
         {id:4, name:'Stacy', age:40, gender:'female',  registered:'2017-01-04'}
     );
-
 
 ## Get/Set
     list.val(_ARRAY_);
@@ -208,6 +166,49 @@
     list_1.bind({property:'sex', object:list_2, remote_property:'gender', mode:'eq'});
 
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
+
+### Reorder
+
+> OGX.DynamicList supports reordering. If you set the reorder flag to _true_, the end user will have the possibility to tap and hold an item of the list, to make it float, then drag and drop the item at a new position.
+
+### Swipe
+
+> This component also supports swipe. You can set the swipe flag to _true_ to allow the end user to swipe-to-delete an item of the list.
+
+     {...,
+          swipe:true
+     }
+
+#### Swipe modes
+
+> There are two swipe modes supported so far: _DELETE_ and _CUSTOM_. The default mode is _DELETE_. Use the _DELETE_ mode if the only result of the swipe action is to delete from the list. You can use the _CUSTOM_ mode, if you wish, for instance, to reveal some icons in the back of the swiped item to allow more controls that just _DELETE_.
+
+>By default, the configuration that will be used when you turn swipe on is:
+
+     {
+          mode:OGX.DynamicList.SWIPE_MODE_DELETE,
+          template:false,
+          html:''
+     }
+
+> You can overwrite that configuration by passing an object to swipe instead. In this case, the content of the background item is stored in OGX.Templater
+
+     {...,
+          swipe:{
+               mode:OGX.DynamicList.SWIPE_MODE_DELETE,
+               template:_NAME_OF_YOUR_TEMPLATE_
+          }
+     }
+
+> You can use a custom HTML instead of using the templater
+
+     {...,
+          swipe:{
+               mode:OGX.DynamicList.SWIPE_MODE_DELETE,
+               html:'<span>This item was deleted</span>'
+          }
+     }
+
 
 ## Listening
     list.el.on(
