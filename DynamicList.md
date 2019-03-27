@@ -23,6 +23,10 @@
 
      key:'id'
 
+### Reorder
+
+### Swipe
+
 >For the rest of the documentation, please consider the following _super array_ (simple array acceptable too)
 
     let array = new OGX.List(
