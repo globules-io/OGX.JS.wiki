@@ -7,7 +7,7 @@
 * Core
    * [[Core|Core]]
    * [[Stages|Stages]]
-   * [[StageExplorer|StageExplorer]]
+   * [[Theater|Theater]]
    * [[Views|Views]]
    * [[Windows|Windows]]
    * [[Popups|Popups]]
