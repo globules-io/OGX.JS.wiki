@@ -167,11 +167,11 @@
 
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
 
-### Reorder
+## Reorder
 
 > OGX.DynamicList supports reordering. If you set the reorder flag to _true_, the end user will have the possibility to tap and hold an item of the list, to make it float, then drag and drop the item at a new position.
 
-### Swipe
+## Swipe
 
 > This component also supports swipe. You can set the swipe flag to _true_ to allow the end user to swipe-to-delete an item of the list.
 
@@ -179,7 +179,7 @@
           swipe:true
      }
 
-#### Swipe modes
+### Swipe modes
 
 > There are two swipe modes supported so far: _DELETE_ and _CUSTOM_. The default mode is _DELETE_. Use the _DELETE_ mode if the only result of the swipe action is to delete from the list. You can use the _CUSTOM_ mode, if you wish, for instance, to reveal some icons in the back of the swiped item to allow more controls that just _DELETE_.
 
