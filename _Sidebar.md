@@ -7,12 +7,12 @@
 * Core
    * [[Core|Core]]
    * [[Stages|Stages]]
+   * [[StageExplorer|StageExplorer]]
    * [[Views|Views]]
    * [[Windows|Windows]]
    * [[Popups|Popups]]
    * [[Overlays|Overlays]]
-   * [[List|list]]
-   * [[StageExplorer|StageExplorer]]
+   * [[List|list]]   
 * Templating
    * [[Templater|Templater]]
 * Routing
