@@ -218,6 +218,9 @@
     list.el.on(
          OGX.DynamicList.SELECT |
          OGX.DynamicList.UNSELECT |
+         OGX.DynamicList.DELETE |
+         OGX.DynamicList.SWIPE_LEFT |
+         OGX.DynamicList.SWIPE_RIGHT |
          OGX.DynamicList.HOLD | //Triggered when the end user inits a drag after tap holding an item for 2 sec
          OGX.DynamicList.DROP | //Triggered when the end user ends a drag/reorders the list
          OGX.DynamicList.RENDER | //Triggered when the list has rendered. Can also be used to track filtering actions
@@ -229,6 +232,9 @@
     list.el.off(
          OGX.DynamicList.SELECT |
          OGX.DynamicList.UNSELECT |
+         OGX.DynamicList.DELETE |
+         OGX.DynamicList.SWIPE_LEFT |
+         OGX.DynamicList.SWIPE_RIGHT |
          OGX.DynamicList.HOLD | 
          OGX.DynamicList.DROP | 
          OGX.DynamicList.RENDER |
