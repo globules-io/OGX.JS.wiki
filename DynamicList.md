@@ -245,10 +245,10 @@
 
     );
 
-## Resetting
+## Reset
     list.reset();   
 
-## Destroying
+## Destroy
     list.destroy();
 
 ## Example
