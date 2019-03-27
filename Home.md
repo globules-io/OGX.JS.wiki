@@ -11,7 +11,7 @@
   
 > _OGX.JS_ is also scope based, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them (ie. user, admin, support...).
   
-> _OGX.JS_ is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires [[jQuery|https://github.com/jquery/jquery]] while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript, in an efficient way.
+> _OGX.JS_ is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires [[jQuery|https://github.com/jquery/jquery]] while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript, in an efficient way, and also due to the popularity of the tool, which ends up more than not, mixed with other _frameworks_ from real world experiences.
 
 > _OGX.JS_ is fast and light weight! It's around 190KB minified while including all the components (at version 0.8.10)! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app!
 
