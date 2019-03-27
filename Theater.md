@@ -18,3 +18,7 @@
 
      OGX.Theater.show(); //Show the theater
      OGX.Theater.hide(); //Hide the theater    
+
+## Constants
+
+     OGX.Theater.ANIM_ZOOM
