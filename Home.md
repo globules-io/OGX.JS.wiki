@@ -5,7 +5,7 @@
 ## Overvall Concept
 > _OGX.JS_ (or **OrganixJS**) is a JavaScript framework to rapidly create web and mobile (webview) applications.
   
-> _OGX.JS_ is stage based. An app can have more than one stage. Each stage holds _views_, _windows_ and _popups_, which also holds _views_ (virtually unlimited).
+> _OGX.JS_ is stage based. An app can have more than one stage. Each stage holds _views_, _windows_ and _popups_, which also holds _views_ (virtually unlimited). A stage, in other words, is a virtual app inside your app. Every app has at least one stage (one virtual app).
 
 > A view in _OGX.JS_ is an object that has its own behavior and is link to a HTML element as display. Each view is its own controller, though you can use optional _controllers_ if you wish to have a proxy to control multiple views.
   
