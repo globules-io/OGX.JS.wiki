@@ -171,6 +171,10 @@
 
 > OGX.DynamicList supports reordering. If you set the reorder flag to _true_, the end user will have the possibility to tap and hold an item of the list, to make it float, then drag and drop the item at a new position.
 
+     {...,
+          reorder:true
+     }
+
 ## Swipe
 
 > This component also supports swipe. You can set the swipe flag to _true_ to allow the end user to swipe-to-delete an item of the list.
