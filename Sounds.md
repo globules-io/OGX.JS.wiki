@@ -1,3 +1,5 @@
+## Preload
+
 > OGX.JS provides a mechanism to preload and store sounds. Add references to the sounds to be preload in the _app.json_ configuration such as
 
      {...,
