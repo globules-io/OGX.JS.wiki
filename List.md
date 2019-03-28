@@ -33,7 +33,7 @@
     array.get(_QUERY_); //Returns a OGX.List with all matched items(s) based on a query object
     array.swap(_INDEX0_, _INDEX1_); //Swaps 2 items
 
->All _find_ methods return a single object if the _limit_ is set to 1. Otherwise, they return a OGX.List with the matched documents
+>All _find_ methods return a single object if the _limit_ is set to 1. Otherwise, they return a OGX.List with the matched documents.
 
 >Note that _find_,  _findDelete_ and _findIndex_ support regular expressions. The following line look for objects with the property _name_ starting with the letter _s_ and delete them and will stop after it has deleted 2 matches
 
