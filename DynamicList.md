@@ -6,6 +6,8 @@
 
 ![OGX.JS DynamicList](https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r)
 
+<div style="text-align:center"><img src="https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r" /></div>
+
 ## Instantiate
     let config = {
         container:_SELECTOR_,  //mandatory
