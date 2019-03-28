@@ -25,13 +25,15 @@
 
     array.insert(_*_, _INDEX_);  //Insert item at position
     array.delete(_INDEX_); //Delete item at position   
-    array.findDelete(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Delete item(s) matching the property/value pair, returns the deleted items (if _LIMIT_ is set to 1, the object is returned instead of array
+    array.findDelete(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Delete item(s) matching the property/value pair, returns the deleted item(s)
     array.findReplace(_PROPERTY_, _VALUE_, _OBJECT_, _LIMIT_); //Find and replace all matching elements by a new element, returns an array of found elements before they were replaced
     array.findUpdate(_PROPERTY_, _VALUE_, _OBJECT_, _BOOL_STRICT_, _LIMIT_); //Find and update partially or totally an element given another object. If _BOOL_STRICT_ is set true, only the existing properties are updated, none are created
     array.findIndex(_PROPERTY_, _VALUE_); //Find index of the first element matching the property/value pair 
     array.find(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Returns a OGX.list with all matched items(s)
     array.get(_QUERY_); //Returns a OGX.List with all matched items(s) based on a query object
     array.swap(_INDEX0_, _INDEX1_); //Swaps 2 items
+
+>All _find_ methods return a single object if the _limit_ is set to 1. Otherwise, they return a OGX.List with the matched documents
 
 >Note that _find_,  _findDelete_ and _findIndex_ support regular expressions. The following line look for objects with the property _name_ starting with the letter _s_ and delete them and will stop after it has deleted 2 matches
 
