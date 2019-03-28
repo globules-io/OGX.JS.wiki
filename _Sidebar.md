@@ -12,6 +12,7 @@
    * [[Windows|Windows]]
    * [[Popups|Popups]]
    * [[Overlays|Overlays]]
+   * [[Sounds|Sounds]]
    * [[List|list]]   
 * Templating
    * [[Templater|Templater]]
