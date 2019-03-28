@@ -4,7 +4,7 @@
 
 >If you just want to render a list of objects with a template, you should use [[OGX.DisplayList|DisplayList]] instead.
 
-<div style="text-align:center"><img src="https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r" style="display:inline-block; margin:auto;"/></div>
+<p align="center"><img src="https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r" style="display:inline-block; margin:auto;"/></p>
 
 ## Instantiate
     let config = {
