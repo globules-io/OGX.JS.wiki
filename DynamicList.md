@@ -4,6 +4,8 @@
 
 >If you just want to render a list of objects with a template, you should use [[OGX.DisplayList|DisplayList]] instead.
 
+![OGX.JS DynamicList](https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r)
+
 ## Instantiate
     let config = {
         container:_SELECTOR_,  //mandatory
