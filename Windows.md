@@ -62,6 +62,10 @@
 
     let win = app.getWindow(_WINDOW_NAME); //Get the OGX.Window instance by passing its name   
 
+> Get an array of names of all existing windows (for the stage in use)
+
+    let names = app.getWindows();
+
 > Get the OGX.Window instance by passing an instance of a view running in that window. 
 
     let win = app.getWindow(_VIEW_OBJECT_);
