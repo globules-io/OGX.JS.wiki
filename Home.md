@@ -15,7 +15,7 @@
   
 > _OGX.JS_ is oriented ease of use and maximum compatibility so might not support all the latest bells and whistles of the latest revisions of Javascript (remember this is mainly built for webviews). It also requires [[jQuery|https://github.com/jquery/jquery]] while not being jQuery plugin oriented at all. It is mainly used as a shortcut to manipulating the DOM instead of raw Javascript, in an efficient way, and also due to the popularity of the tool, which ends up more than not, mixed with other _frameworks_ from real world experiences.
 
-> _OGX.JS_ is fast and light weight! It's around 190KB minified while including all the components (at version 0.8.10)! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app! It is also thoroughly tested on both **Android and iOS webviews**. And of course, it work just as fine in any browser (except IE, who are we kidding)!
+> _OGX.JS_ is fast and light weight! It's around 190KB minified while including all the components (at version 0.8.10)! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app! It is also thoroughly tested on both **Android and iOS webviews**. And of course, it work just as fine in any browser!
 
 > _OGX.JS_ is all about data! It's built to display and manipulate objects in a light and efficient way through out many of its built in components! It also requires [[moment.js|https://github.com/moment/moment]] as mainy components require it to manipulate objects with dates and times as properties.
 
