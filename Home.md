@@ -19,7 +19,7 @@
 
 > _OGX.JS_ is all about data! It's built to display and manipulate objects in a light and efficient way through out many of its built in components! It also requires [[moment.js|https://github.com/moment/moment]] as mainy components require it to manipulate objects with dates and times as properties.
 
-> _OGX.JS_ is heavily developed at the time I'm creating this article so I don't have time for pull requests. It might change in the future but for now we have to stick to this because of our production flow. There might also be some inconsistencies here and there when it comes to variable naming that will be fixed as I go so use at your own risks until an official release.
+> **_OGX.JS_ is heavily developed** at the time I'm creating this article so I don't have time for pull requests. It might change in the future but for now we have to stick to this because of our production flow. There might also be some inconsistencies here and there when it comes to variable naming that will be fixed as I go so use at your own risks until an official release.
 
 ## Getting started
 >The easiest way to get started with _OGX.JS_ is to follow the getting started guide to build your first app, located [[here|Quick-start-up-guide]].
