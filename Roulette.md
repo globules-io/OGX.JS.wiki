@@ -5,8 +5,10 @@
      let config = {
           container:_SELECTOR_,
           enabled:true|false, //default to true
-          list:_ARRAY_,
-          value:_CURRENT_VALUE_
+          list:_ARRAY_, //Required, an array of strings or objects
+          key:_STRING_, //Optional
+          display:_DISPLAY_OBJECT_ //Optional
+          value:_CURRENT_VALUE_ //Optional
      };
      let roulette = new OGX.Roulette(config);
 
