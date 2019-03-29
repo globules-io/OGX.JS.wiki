@@ -14,9 +14,9 @@
    * [[Overlays|Overlays]]
    * [[Sounds|Sounds]]
    * [[List|list]]   
-   * [[DisplayObject|DisplayObject]]
 * Templating
    * [[Templater|Templater]]
+   * [[DisplayObject|DisplayObject]]
 * Routing
    * [[Routes|Routes]]
 * Controllers
