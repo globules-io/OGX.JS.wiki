@@ -14,11 +14,6 @@
      };
      let roulette = new OGX.Roulette(config);
 
->To create an infinite looping roulette that display numbers from 1 to 10 and display 5
-
-     let config = {container:'#myDIV', list:[{label:'01', value:1}, {label:'02', value:2}, ...], value:5);
-     let roulette = new OGX.Roulette(config);
-
 ## Enable/Disable
 
      roulette.disable();
@@ -58,3 +53,11 @@
 ## Destroy
 
      roulette.destroy();
+
+## Example
+
+> To create an infinite looping roulette that display numbers from 1 to 10 and display 5
+
+     let config = {container:'#myDIV', list:[{label:'01', value:1}, {label:'02', value:2}, ...], value:5);
+     let roulette = new OGX.Roulette(config);
+
