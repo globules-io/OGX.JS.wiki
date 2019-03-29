@@ -24,7 +24,7 @@
           }
       }
 
-> This tells the _DisplayObject_ to use a specific template stored in _OGX.Templater_, and that the name of the template will be found as a property of an object.
+> This tells the _DisplayObject_ to use a specific template stored in _OGX.Templater_, and that the name of the template will be found in the value of the property of the object.
 
 > For instance, if we have a list of object, and each object has a _type_ property, and that we base the name of the template to use over this property (provided each template is already stored in the templater), our configuration would look like this
 
