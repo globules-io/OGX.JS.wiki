@@ -7,3 +7,19 @@
           html:_STRING_ or false, //Optional, defaults to false
           css:_STRING_ or _OBJECT_ or false, //Optional, defaults to false
      }
+
+## Templates
+
+> By logic, template supersedes html as it would make no sense to set the display markup twice. If template is set to a string, such as
+
+      {
+          template:'MyTemplate'
+      }
+
+> Then the _DisplayObject_ will fetch the template named 'MyTemplate' in [[OGX.Templater|Templater]]. Now, if the template is set to be bound to a property of an object, in this case, _template_ expects the following format
+
+      {
+          template:{
+               bind:_PROPERTY_
+          }
+      }
