@@ -1,6 +1,8 @@
 > _OGX.DisplayObject_ is a component used by many classes, including [[OGX.DisplayList|DisplayList]], [[OGX.DynamicList|DynamicList]], [[OGX.Roulette|Roulette]] (...) that is used to compute the rendering of an object. It requires [[OGX.Templater|Templater]].
 
-> By default, components that use a _DisplayObject_, will convert any standard configuration object (coming from a JSON configuration for instance) to a DisplayObject. The structure of the _DisplayObject_ goes as follow:
+> By default, components that use a _DisplayObject_, will convert any standard configuration object (coming from a JSON configuration for instance) to a DisplayObject. for instance, if you use a _DynamicList_ and pass it a standard object for the configuration of the display, _DynamicList_ will automatically convert it to a _DisplayObject_.
+
+> The structure of the _DisplayObject_ goes as follow:
 
      {
           template:_STRING_ or _OBJECT_ or false, //Optional, defaults to false
