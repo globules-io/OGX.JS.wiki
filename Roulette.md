@@ -43,6 +43,7 @@
           list:[{description:'My house', value:'home', zip:'12345'}, {description:'Soul beater', value:'work', zip:'66666'}]
       }
 
+> Now if we wanted to display one that one field, we should use a display object to tell the component what to render and where to render it
 
 
 
