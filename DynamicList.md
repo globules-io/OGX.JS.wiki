@@ -45,36 +45,8 @@
     list.disable();
 
 ## Display Object
->_OGX.DynamicList_ uses [[OGX.Templater|Templater]] to _templatize_ the items of the list. It is recommended you check it out now if you haven't done so yet. But this component brings a few advantages, such as multiple templates.
 
->_OGX.DynamicList_ expects a display object that holds the information on how to render each item.
-
-     let display = {
-          template:_TEMPLATE_NAME_, //Name of the template stored in the templater OR
-          template:{bind:_PROPERTY_}, //Property to bind to link the template name to a property of each item OR
-          html:_HTML_STRING_, //A shared HTML template
-          css:_CSS_STRING_, //Optional CSS class to add to each item OR
-          css:{bind:_PROPERTY_, add:_CSS_STRING_} //Optional, property to bind to link css classes to a property of each item, and additional css class(es) to be applied
-     };
-
->The property _bind_ represents the common property of every object of the list that will hold the template name. In other words, if your list have 2 different types of items to be rendered with 2 different templates, you must set your template object this way:
-
-    //Our list would look like: [{name:'John', type:'templateA'}, {name:'Rachelle', type:'templateB'}, ...]
-    let display = {template:{bind:'type'}}};
-
->In this case, _'type'_ is a common property on every object and this property holds the name of the template to use for this object. It should have a value of _'templateA'_ or _'templateB'_. You can name your templates the way you want. If the property _'type'_ is not found in the object, the object won't have a template and won't render. Note that in this case, templates must be stored in the templater.
-
-> The css bind works the same way, if we wanted to bind the css class to a property, we would have
-
-    //Our list would look like: [{name:'John', type:'templateA', style:'styleA'}, {name:'Rachelle', type:'templateB', style:'styleB'}, ...]
-    let display = {template:{bind:'type'}, css:{bind:'style'}};
-
-> You can also add additional css classes if you use bind with the css, such as
-
-    let display = {template:{bind:'type'}, css:{bind:'style', add:'classA classB'}};
-
-> which results in, for _John_: '_templateA_' as template and '_styleA classA classB_' as css
-
+>_OGX.DynamicList_ uses [[OGX.Templater|Templater]] to _templatize_ the items of the list via a [[OGX.DisplayObject|DisplayObject]]. It is recommended you check it out both components in depth if you haven't done so yet. But this component brings a few advantages over a simple list, such as multiple templates.
 
 ## Sort
     list.order(_PROPERTY_, _WAY_);
