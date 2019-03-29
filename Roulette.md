@@ -30,6 +30,21 @@
 
 > In this case, only the label is rendered in the default template. Now, if you wish to display other information than the label of an object, you can use a custom display object, like the one used in [[OGX.DynamicList|DynamicList]].
 
+> Let's pretend our list of objects look like this, and that we want to use the description field instead,
+
+      {...,
+          list:[{description:'My house', value:'home', zip:'12345'}, {description:'Soul beater', value:'work', zip:'66666'}]
+      }
+
+> We need to set the key to _description_ in the config, such as
+
+      {...,
+          key:'description',
+          list:[{description:'My house', value:'home', zip:'12345'}, {description:'Soul beater', value:'work', zip:'66666'}]
+      }
+
+
+
 
 ## Enable/Disable
 
