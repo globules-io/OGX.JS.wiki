@@ -5,14 +5,14 @@
      let config = {
           container:_SELECTOR_,
           enabled:true|false, //default to true
-          data:_ARRAY_,
+          list:_ARRAY_,
           value:_CURRENT_VALUE_
      };
      let roulette = new OGX.Roulette(config);
 
 >To create an infinite looping roulette that display numbers from 1 to 10 and display 5
 
-     let config = {container:'#myDIV', data:[{label:'01', value:1}, {label:'02', value:2}, ...], value:5);
+     let config = {container:'#myDIV', list:[{label:'01', value:1}, {label:'02', value:2}, ...], value:5);
      let roulette = new OGX.Roulette(config);
 
 ## Enable/Disable
