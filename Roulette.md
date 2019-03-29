@@ -6,9 +6,9 @@
           container:_SELECTOR_,
           enabled:true|false, //default to true
           list:_ARRAY_, //Required, an array of strings or objects
+          value:_CURRENT_VALUE_ //Required, the value to display at start
           key:_STRING_, //Optional
-          display:_DISPLAY_OBJECT_ //Optional
-          value:_CURRENT_VALUE_ //Optional
+          display:_DISPLAY_OBJECT_ //Optional          
      };
      let roulette = new OGX.Roulette(config);
 
