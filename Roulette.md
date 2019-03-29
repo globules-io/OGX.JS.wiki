@@ -22,7 +22,7 @@
           list:['HOME', 'WORK']
      }
 
-> but you can also use objects. In this case, the default property to display for each object is the _label_ property. While the value if the _value_ property, such as
+> but you can also use objects. In this case, the default property to display for each object is the _label_ property. While the value is the _value_ property, such as
 
      {...,
           list:[{label:'My house', value:'home'}, {label:'Soul beater', value:'work'}]
