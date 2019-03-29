@@ -17,7 +17,7 @@
 
 > _OGX.JS_ is fast and light weight! It's around 190KB minified while including all the components (at version 0.8.10)! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app!
 
-> _OGX.JS_ also requires [[moment.js|https://github.com/moment/moment]] as mainy components require it to manipulate objects with dates and times as properties.
+> _OGX.JS_ is all about data! It's built to display and manipulate objects in a light and efficient way through out many of its built in components! It also requires [[moment.js|https://github.com/moment/moment]] as mainy components require it to manipulate objects with dates and times as properties.
 
 > _OGX.JS_ is heavily developed at the time I'm creating this article so I don't have time for pull requests. It might change in the future but for now we have to stick to this because of our production flow. There might also be some inconsistencies here and there when it comes to variable naming that will be fixed as I go so use at your own risks until an official release.
 
