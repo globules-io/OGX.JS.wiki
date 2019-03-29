@@ -14,6 +14,23 @@
      };
      let roulette = new OGX.Roulette(config);
 
+## Data and Display
+
+> _OGX.Roulette_ supports multiple data modes. You can pass a simple array of strings, such as
+
+     {...,
+          list:['HOME', 'WORK']
+     }
+
+> but you can also use objects. In this case, the default property to display for each object is the _label_ property. While the value if the _value_ property, such as
+
+     {...,
+          list:[{label:'My house', value:'home'}, {label:'Soul beater', value:'work'}]
+     }
+
+> In this case, only the label is rendered in the default template. Now, if you wish to display other information than the label of an object, you can use a custom display object, like the one used in [[OGX.DynamicList|DynamicList]].
+
+
 ## Enable/Disable
 
      roulette.disable();
