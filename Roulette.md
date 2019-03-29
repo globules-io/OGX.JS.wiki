@@ -68,7 +68,7 @@
 
 >Set and render 
 
-     roulette.setData(_OBJECT);
+     roulette.setData(_LIST_);
 
 >Previous or next
 
