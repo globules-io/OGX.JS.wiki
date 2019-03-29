@@ -35,7 +35,7 @@
           }
      }
 
-## Html
+## HTML
 
 > If you'd rather use the same HTML markup for every item and not store anything in the templater, you can use the _html_ property instead, such as
 
@@ -43,7 +43,9 @@
           html:'<span class="name">{{$name}}</span>'
      }
 
-## Css
+> If you wish to know more about how to create dynamic markup, check out the page dedicated to [[OGX.Templater|Templater]]
+
+## CSS
 
 > Some components also offer to add a css class to the HTML markup representing each object. It works the exact same way as the _template_ property, in the sense that you can use a _string_ as the class
 
