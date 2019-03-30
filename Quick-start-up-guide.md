@@ -73,6 +73,37 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
            }
       }
 
+> If you feel this is already getting messy, and wish to not have HTML markup embedded in the routing, create a new file _template.Stage1.html_ in _www/html/templates_ and add the markup in it
+
+     <div id='menu'></div><div id='view'></div>
+
+> Then add that template to be preload when the app starts
+
+     {...,
+          "templates":{
+          "path":"html/templates/",
+          "files":{  
+            "Stage1":"template.Stage1.html"
+           }  
+      }
+
+> Now you can remove the markup from the routing and use the template property instead
+
+     {
+          "routing":{
+               "Stage1/index":{
+                     "views":{
+                          "#view":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false}
+                      } 
+                }
+           },
+           "stages":{
+                "Stage1":{"template":"Stage1", "observe":false, "use":true, "home":"Stage1/index"}
+           }
+      }
+
+> You can also do the same for any view.
+
 
 ### Views
 
