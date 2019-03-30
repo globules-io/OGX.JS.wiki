@@ -6,10 +6,19 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 > Go to the [[release page|https://github.com/globules-io/OGX.JS/releases]] and download the latest release. **You only need ogx.min.js**, the rest of the .js files are the components that are already inside ogx.min.js. You will need the css files as well. Some components can be used single-handedly out of the framework, hence provided also via their own files.
 
-> Inside you root folder (www), create the necessary structure as defined [[here|Structure]]
-
 > Go to [[moment.js|http://momentjs.com]] and download the latest release. Then head over to [[jQuery|https://github.com/jquery/jquery/releases]] and download any of the 3.x releases.
 
+> Inside you root folder (www), create the necessary structure as defined [[here|Structure]]
+
+> Add links to the JavaScript files in the head of your index page and the CSS files that you need (at least ogx.Core.css)
+
+     <script type="text/javascript" src="js/lib/globules/ogx.min.js"></script>
+     <script type="text/javascript" src="js/lib/jquery/jquery.min.js"></script>
+     <script type="text/javascript" src="js/lib/momentjs/meoment.min.js"></script>
+
+     <link href="css/lib/globules/ogx.Core.css" rel="stylesheet" type="text/css"> 
+     <link href="css/lib/globules/ogx.DynamicList.css" rel="stylesheet" type="text/css"> 
+     ...
 
 ## The app.json configuration file
 
