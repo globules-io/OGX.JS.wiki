@@ -87,7 +87,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
            }  
       }
 
-> Now you can remove the markup from the routing and use the template property instead
+> Now you can remove the markup from the routing and use the _template_ property instead
 
      {
           "routing":{
