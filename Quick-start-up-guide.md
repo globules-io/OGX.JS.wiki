@@ -6,7 +6,9 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 > Go to the [[release page|https://github.com/globules-io/OGX.JS/releases]] and download the latest release. **You only need ogx.min.js**, the rest of the .js files are the components that are already inside ogx.min.js. You will need the css files as well. Some components can be used single-handedly out of the framework, hence provided also via their own files.
 
-> Go to [[moment.js|http://momentjs.com]] and download the latest release. Then head over to [[jQuery|https://github.com/jquery/jquery/releases]] and download any of the 3.x releases
+> Inside you root folder (www), create the necessary structure as defined [[here|Structure]]
+
+> Go to [[moment.js|http://momentjs.com]] and download the latest release. Then head over to [[jQuery|https://github.com/jquery/jquery/releases]] and download any of the 3.x releases.
 
 
 ## The app.json configuration file
