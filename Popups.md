@@ -144,6 +144,14 @@
 
      app.getPopup(_POPUP_NAME_).setButtons(_ARRAY_);
 
+#### Enable/Disable
+
+> You can enable/disable the buttons of the popup by doing
+
+     app.getPopup(_POPUP_NAME_).enableButtons();
+     app.getPopup(_POPUP_NAME_).disableButtons();
+      
+
 ## Scroll
 
 > Popups can also be scroll-able, just like views. It is recommended to use the scroll component of the popup if the content of your popup will be a simple HTML or a template (without a view to interact with the display). If you need to have a view instanced in the popup, it is then recommended to enable the scroll at view level instead.
