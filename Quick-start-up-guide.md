@@ -14,7 +14,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
      <script type="text/javascript" src="js/lib/globules/ogx.min.js"></script>
      <script type="text/javascript" src="js/lib/jquery/jquery.min.js"></script>
-     <script type="text/javascript" src="js/lib/momentjs/meoment.min.js"></script>
+     <script type="text/javascript" src="js/lib/momentjs/moment.min.js"></script>
 
      <link href="css/lib/globules/ogx.Core.css" rel="stylesheet" type="text/css"> 
      <link href="css/lib/globules/ogx.DynamicList.css" rel="stylesheet" type="text/css"> 
