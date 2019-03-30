@@ -20,7 +20,7 @@
 
 > The build and test commands are only valid for a [Cordova](http://http://cordova.apache.org) project.
 
-> The compress and restore command require npm/node.js and uglify-folder.
+> The compress and restore commands require npm/node.js and uglify-folder.
 
 * to do: fix Windows CLI deploy + doc
 * to do: CLI for MacOS
