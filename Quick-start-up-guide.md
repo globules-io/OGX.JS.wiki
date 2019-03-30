@@ -75,7 +75,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 > If you feel this is already getting messy, and wish to not have HTML markup embedded in the routing, create a new file _template.Stage1.html_ in _www/html/templates_ and add the markup in it
 
-     <div id='menu'></div><div id='view'></div>
+     <div id="menu"></div><div id="view"></div>
 
 > Then add that template to be preload when the app starts
 
