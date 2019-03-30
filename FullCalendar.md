@@ -1,3 +1,0 @@
-# FullCalendar
-
-to do
