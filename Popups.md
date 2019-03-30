@@ -105,6 +105,8 @@
 
 ## Buttons
 
+#### Set Buttons
+
 > You can add buttons to your popup either by passing an array of strings (labels of buttons) or an array of objects. If you use strings, you will need to listen to the events of the popup, such as
 
       app.addPopup({
@@ -136,7 +138,7 @@
 
 > A click on the _OK_ button of the popup will call _myFunction_ and pass it _true_
 
-### Update Buttons
+#### Update Buttons
 
 > You can at any time update the buttons of your popup by doing
 
