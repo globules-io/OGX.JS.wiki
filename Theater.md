@@ -2,7 +2,7 @@
 
 >If you have multiple stages and want to display through an interface a list of stage, where the end user can select and open another _stage_ (virtual app), you should use the _Theater_. 
 
-> See it as the home screen of your phone OS, but icons represent stages (virtual apps) and not apps per se.
+> See it as the home screen of your phone OS, but the icons represent stages (virtual apps) and not apps per se.
 
 ## Instantiate
 
