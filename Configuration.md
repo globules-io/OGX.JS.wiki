@@ -37,6 +37,10 @@
                  "sounds":{
                       "path":"/snd/",
                       "files":[]
+                 },
+                 "fonts":{
+                      "path":"/fonts/",
+                      "files":[]
                  }
             },
             "scope":["public"] 
