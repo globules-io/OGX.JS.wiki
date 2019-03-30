@@ -14,6 +14,7 @@
      ogx build release //Build release app
      ogx test //Build and deploy debug app
      ogx deploy //Deploy to adb device
+     ogx version //CLI version
 
 > The key command requires keytool
 
