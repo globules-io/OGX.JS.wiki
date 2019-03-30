@@ -109,4 +109,14 @@ To write here
 - one controller using twice the same view 
 - one controller using two or more views
 
+## instantiate
+
+     $(document).on(OGX.App.READY, function(){
+          //App is ready!
+     });
+
+     let app = new OGX.App();
+
+
+
 
