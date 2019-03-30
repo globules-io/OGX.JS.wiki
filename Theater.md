@@ -1,4 +1,4 @@
-> In OGX.JS, the _Theater_ is the  object that manages stages (or virtual apps). If your app has only one _stage_, there is no need to use the _theater_. 
+> In OGX.JS, the _Theater_ is the  object that manages stages (or virtual apps). If your app has only one _stage_, there is no need to use the _Theater_. 
 
 >If you have multiple stages and want to display through an interface a list of stage, where the end user can select and open another _stage_ (virtual app), you should use the _Theater_. 
 
