@@ -52,7 +52,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
            };
      }
 
-> This is the bare minimum we need to have to create a stage. Let's save this into a file that name "class.Stage1.js" into the _stages_ folder. We also need to add this stage to our _app.json_ file, under the _stages_ node
+> This is the bare minimum we need to have to create a stage. Let's save this into a file _class.Stage1.js_ into the _stages_ folder. We also need to add this stage to our _app.json_ file, under the _stages_ node
 
      "stages":{
         "Stage1":{"html":"<div id='menu'></div><div id='view'></div>", "observe":false, "use":true, "home":"Stage1/index"}
