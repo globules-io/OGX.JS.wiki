@@ -102,7 +102,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
            }
       }
 
-> You can also do the same for any view.
+> You can also do the same for any stage or view.
 
 
 ### Views
