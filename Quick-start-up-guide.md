@@ -4,7 +4,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 # Creating your first app
 
-> Go to the [[release page|https://github.com/globules-io/OGX.JS/releases]] and download the latest release. **You only need ogx.min.js**, the rest of the .js files are the components that are already inside ogx.min.js. You will need the css files as well.
+> Go to the [[release page|https://github.com/globules-io/OGX.JS/releases]] and download the latest release. **You only need ogx.min.js**, the rest of the .js files are the components that are already inside ogx.min.js. You will need the css files as well. Some components can be used single-handedly out of the framework, hence provided also via their own files.
 
 
 ## The app.json configuration file
