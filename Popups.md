@@ -136,6 +136,12 @@
 
 > A click on the _OK_ button of the popup will call _myFunction_ and pass it _true_
 
+### Update Buttons
+
+> You can at any time update the buttons of your popup by doing
+
+     app.getPopup(_POPUP_NAME_).setButton(_ARRAY_);
+
 ## Scroll
 
 > Popups can also be scroll-able, just like views. It is recommended to use the scroll component of the popup if the content of your popup will be a simple HTML or a template (without a view to interact with the display). If you need to have a view instanced in the popup, it is then recommended to enable the scroll at view level instead.
