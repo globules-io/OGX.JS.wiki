@@ -107,7 +107,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 ### Views
 
-> So far, we have created a route to a stage and a view. Note that the property _use_ is set to true for our stage _Stage1_, which means upon start, it's going to be the active stage, and that active stage has a _home_ (default route) set to "Stage1/index", so it will display our _Dummy_ view inside the HTML element _#view_. We still need to create our _Dummy_ view, such as
+> So far, we have created a route to a stage and a view. Note that the property _use_ is set to true for our stage _Stage1_, which means upon start, it's going to be the active stage, and that active stage has a _home_ (default route) set to _Stage1/index_, so it will display our _Dummy_ view inside the HTML element _#view_. We still need to create our _Dummy_ view, such as
 
      OGX.Views.Dummy = function(){
           'use strict';
@@ -118,7 +118,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
           };
      };
 
-> This is the bare bones for a view. Let's save this inside the _views_ folder as class.Dummy.js. For the moment, we won't add any interaction for our view, as we need to learn the basis first. In the beginning of this quick start-up guide, we said that we would have 2 screens. We are going to re-use our _Dummy_ view for now for our second view. We just need to add another route, such as
+> This is the bare bones for a view. Let's save this inside the _views_ folder as _class.Dummy.js_. For the moment, we won't add any interaction for our view, as we need to learn the basis first. In the beginning of this quick start-up guide, we said that we would have 2 screens. We are going to re-use our _Dummy_ view for now for our second view. We just need to add another route, such as
 
      "Stage1/whatever":{
           "views":{
