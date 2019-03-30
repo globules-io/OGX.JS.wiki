@@ -24,3 +24,5 @@
 ## Constants
 
      OGX.Theater.ANIM_ZOOM
+     OGX.Theater.ANIM_SWAP
+     OGX.Theater.ANIM_FLIP
