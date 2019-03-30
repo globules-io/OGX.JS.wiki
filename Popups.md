@@ -140,7 +140,7 @@
 
 > You can at any time update the buttons of your popup by doing
 
-     app.getPopup(_POPUP_NAME_).setButton(_ARRAY_);
+     app.getPopup(_POPUP_NAME_).setButtons(_ARRAY_);
 
 ## Scroll
 
