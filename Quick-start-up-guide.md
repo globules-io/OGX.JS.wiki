@@ -1,6 +1,6 @@
 Some refactoring is still going on. This guide is also being rewritten. If this message is still up, it is still relevant.
 
-> Welcome to this quick start-up guide. Here you will find the base info needed to build your first (basic) app. Prior to getting started, make sure you have cloned the repo and added jQuery and moment.js to your project.
+> Welcome to this quick start-up guide. Here you will find the base info needed to build your first (basic) app.
 
 # Creating your first app
 
