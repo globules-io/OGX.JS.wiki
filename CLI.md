@@ -4,6 +4,7 @@
 
      ogx help _COMMAND_ //Display help for a specific command
      ogx init //Creates the default files/structure
+     ogx key //Creates Android publishing key
      ogx create view _VIEW_NAME_  //creates a view skeleton
      ogx create controller _CONTROLLER_NAME_ //creates a controller skeleton
      ogx create template _TEMPLATE_NAME_ //creates an empty file
