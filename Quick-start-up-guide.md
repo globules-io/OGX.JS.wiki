@@ -42,7 +42,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
 ### Stages
 
-> Stages are the base component onto which views are added. For now we're only going to use 1 stage. When we created our first route, we declared that it would be directed towards _Stage1_. So let's create our first stage before we're going to create and add views on it.
+> Stages are the base component onto which views are added. They are virtual apps. For now we're only going to use 1 stage. When we created our first route, we declared that it would be directed towards _Stage1_. So let's create our first stage before we're going to create and add views on it.
 
      OGX.Stages.Stage1 = function(){
           'use strict';
