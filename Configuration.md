@@ -41,6 +41,10 @@
                  "fonts":{
                       "path":"/fonts/",
                       "files":[]
+                 },
+                 "json":{
+                      "path":"/json/",
+                      "files":[]
                  }
             },
             "scope":["public"] 
