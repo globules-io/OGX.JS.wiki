@@ -60,7 +60,7 @@
 
 ## Sounds
 
-> Add sounds to be preloaded
+> Sounds have their on page, go [[here|Sounds]]
 
 ## JSON
 
