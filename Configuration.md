@@ -1,5 +1,7 @@
 > OGX.JS works with a JSON configuration file _app.json_ that is located in the www folder of your project. This file is used to define the Routing system, Stages, Views, Controllers but also default configuration for Windows and Popups, and Templates, sounds, images, fonts and _json_ to be preloaded.
 
+> Out of fonts, images, json and sounds, only json and sounds are retrieve-able through the core (or you app). Images and fonts are preload to be put in the cache, so templates with images and fonts render directly properly. Check out [[this page|Core]] to know more about using sounds or json.
+
 > Its default structure is as follow:
 
      {
