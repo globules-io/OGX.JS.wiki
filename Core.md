@@ -64,9 +64,21 @@
 
 ## JSON
 
-> You can also preload JSON data and directly access the JSON object by doing
+> You can also preload JSON data by including a path and file names in the config. The path is relative to the root (www) folder.
+
+      {...,
+           preload:{
+                json:{
+                     path:"json/",
+                     files:["my.json"]
+                }
+           }, ...
+     }
+
+> Then access the data directly
 
      app.getJSON('my.json');
+
 
 ## Scopes
 
