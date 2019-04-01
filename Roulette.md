@@ -72,8 +72,8 @@
 
 >Previous or next
 
-     roulette.prev();
-     roulette.next();
+     roulette.prev(_BOOLEAN_); //Defaults to false, set to true if you want to trigger a OGX.Roulette.CHANGE event
+     roulette.next(_BOOLEAN_); //Defaults to false, set to true if you want to trigger a OGX.Roulette.CHANGE event
 
 ## Listening
 
