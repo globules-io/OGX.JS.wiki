@@ -1,5 +1,6 @@
 # Welcome to the OGX.JS wiki!
-<p align="center"><img src="https://drive.google.com/uc?id=1NYWktWlilxIxjvXs65iYGsrLMGkW44di" style="display:inline-block; margin:auto; margin-top:40px;"/></p>
+<p></p>
+<p align="center"><img src="https://drive.google.com/uc?id=1NYWktWlilxIxjvXs65iYGsrLMGkW44di" style="display:inline-block; margin:auto;"/></p>
 
 
 
