@@ -162,7 +162,17 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
            }
       }
 
-> We've used the same _View_ and used different HTML markup for each while passing different data for each as well. 
+> We've used the same _View_ and used different HTML markup for each while passing different data for each as well.  Let's now change the _"Stage1/whatever_ route so it can display some dynamic data instead of always displaying _dude_.
+
+     "Stage1/whatever/[a-z]+":{
+          "views":{
+                "#view":{"name":"Dummy", "html":"<span>Whatever, {{$person}}!</span>", "observe":false, "data":
+                    {"person":"dude"}
+               } 
+           }
+      }
+
+
 
 
 To write here
