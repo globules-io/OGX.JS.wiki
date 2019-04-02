@@ -234,8 +234,13 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
           };
      };
 
+> Now when the app starts, it displays
 
+     My awesome car
 
+> Then after 3 seconds, redirects to display
+
+     Whatever, despicable dude!
 
 
 *to write:
