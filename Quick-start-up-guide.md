@@ -200,6 +200,31 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
      app.goto('Stage1/whatever/despicable/dude');
 
+> Let's do just that, still by reusing the same _Dummy_ view and by adding a property in the routing to index, so we know to only redirect to _Stage1/whatever/despicable/dude_ from _Stage1/index_ and not from _Stage1/whatever/despicable/dude_ otherwise we would create an infinite loop. Our routing should now look like this
+
+     {
+          "routing":{
+               "Stage1/index":{
+                   "views":{
+                        "#view":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false, "data":{"redirect_to":"Stage1/whatever/despicable/dude", "timeout":3000}
+                    } 
+               },
+               "Stage1/whatever/([a-zA-Z]+)/([a-zA-Z]+)":{
+                    "views":{
+                         "#view":{"name":"Dummy", "html":"<span>Whatever, {{$adj}} {{$person}}!</span>", "observe":false} 
+                     },
+                     "properties":["adj", "person"]
+                }
+          },
+          "stages":{
+               "Stage1":{"template":"Stage1", "observe":false, "use":true, "home":"Stage1/index"}
+          }
+     }
+
+
+
+
+
 
 *to write:
 - nav from index to whatever/dude
