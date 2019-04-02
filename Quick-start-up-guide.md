@@ -168,10 +168,10 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
           "views":{
                 "#view":{"name":"Dummy", "html":"<span>Whatever, {{$person}}!</span>", "observe":false} 
            },
-           "property":"person"
+           "property":["person"]
       }
 
-
+> Now the route has changed to capture a matching string 
 
 
 To write here
