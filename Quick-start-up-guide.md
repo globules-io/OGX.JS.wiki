@@ -162,7 +162,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
            }
       }
 
-> We've used the same _View_ and used different HTML markup for each while passing different data for each as well.
+> We've used the same _View_ and used different HTML markup for each while passing different data for each as well. 
 
 
 To write here
