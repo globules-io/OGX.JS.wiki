@@ -178,10 +178,10 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 > So now to display exactly the same thing, instead of navigating to _Stage1/whatever_, we would go to _Stage1/whatever/dude_
 
 
-To write here
-- data passed to view via code
-- data passed to view via static routing
-- data passed to view via dynamic routing
+*to write:
+- nav from index to whatever/dude
+- use _id as property and load data from within the view
+
 
 
 ### Controllers
