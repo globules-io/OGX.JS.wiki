@@ -10,7 +10,8 @@
           list:_ARRAY_, //Required, an array of strings or objects
           value:_CURRENT_VALUE_ //Required, the value to display at start
           key:_STRING_, //Optional
-          display:_DISPLAY_OBJECT_ //Optional          
+          display:_DISPLAY_OBJECT_ //Optional,
+          mode:_CONSTANT_ //Optional  
      };
      let roulette = new OGX.Roulette(config);
 
@@ -45,6 +46,11 @@
 
 > Now if we wanted to display one that one field, we should use a display object to tell the component what to render and where to render it
 
+## Modes
+
+> _OGX.Roulette_ offers two _roll_ modes, _MODE_REWIND_ and _MODE_CLOSEST_. 
+
+> _MODE_REWIND_ will make the component roll up/rewind if the new set value is lower in index in the list, no matter how far down the list is. Whereas, in _MODE_CLOSEST_, the component would scroll down completely to reach the beginning of the list again and then down to the value.
 
 
 ## Enable/Disable
