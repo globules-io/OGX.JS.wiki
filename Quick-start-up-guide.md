@@ -126,7 +126,26 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
            } 
       }
 
-> We have added a route to _Stage1/whatever_ and our same _Dummy_ view is going to be instanced inside the HTML element _#view_ just like our first route but this time we have a different HTML markup that will be appended.
+> We have added a route to _Stage1/whatever_ and our same _Dummy_ view is going to be instanced inside the HTML element _#view_ just like our first route but this time we have a different HTML markup that will be appended. Our routing now looks like this
+
+     {
+          "routing":{
+               "Stage1/index":{
+                   "#views":{
+                        "#view":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false}
+                    } 
+               },
+               "Stage1/whatever":{
+                    "views":{
+                        "#view":{"name":"Dummy", "html":"<span>Whatever, dude!</span>", "observe":false}
+                   } 
+               }
+          },
+          "stages":{
+               "Stage1":{"template":"Stage1", "observe":false, "use":true, "home":"Stage1/index"}
+          }
+     }
+
 
 To write here
 - data passed to view via code
