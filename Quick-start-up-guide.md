@@ -131,7 +131,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
      {
           "routing":{
                "Stage1/index":{
-                   "#views":{
+                   "views":{
                         "#view":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false}
                     } 
                },
