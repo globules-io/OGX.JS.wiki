@@ -188,7 +188,11 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
            "properties":["adj", "person"]
       }
 
-> Now we've added the _adj_ property and we can how display _Whatever, despicable dude_ by navigating to 
+> Now we've added the _adj_ property and we can how display _
+
+     Whatever, despicable dude! 
+
+> by navigating to 
 
      Stage1/whatever/despicable/dude
 
