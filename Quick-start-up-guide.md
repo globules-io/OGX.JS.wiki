@@ -221,6 +221,18 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
           }
      }
 
+> Let modify the _Dummy_ view
+
+     OGX.Views.Dummy = function(){
+          'use strict';
+          OGX.BaseView.call(this);     
+    
+          this.constructor = function(__data){
+               if(__data && __data.hasOwnProperty('redirect_to')){
+                   setTimeout(function(){app.goto(__data.redirect_to);}, __data.timeout);
+               }
+          };
+     };
 
 
 
