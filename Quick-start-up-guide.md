@@ -146,7 +146,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
           }
      }
 
-> Now it would be fun to display some data. Let's change the markup a little bit so it can display data. For now, we're just going to hardcode some data to display within the routing. Let's start with _Stage1/index_ and let's have the markup display a name, such as
+> Now it would be fun to display some data. Let's change the markup a little bit so it can display data. For now, we're just going to hard-code some data to display within the two routes of our routing. 
 
      "Stage1/index":{
           "views":{
