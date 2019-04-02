@@ -190,7 +190,7 @@
 
 ### Populate
 
-> You can also populate a form given an object. Note that all input elements of the form must have a name attribute declared that matches a property of the given object.
+> You can also populate a form given an object. Note that all _input_ elements of the form must have a name attribute declared that matches a property of the given object. Also note that _select_ isn't supported mainly because it is replaced by _OGX.Roulette_.
 
      OGX.FormTools.populateForm('#myForm', obj);   
 
