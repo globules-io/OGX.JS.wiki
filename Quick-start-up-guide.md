@@ -206,7 +206,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
           "routing":{
                "Stage1/index":{
                    "views":{
-                        "#view":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false, "data":{"redirect_to":"Stage1/whatever/despicable/dude", "timeout":3000}
+                        "#view":{"name":"Dummy", "html":"<span>My Awesome View</span>", "observe":false, "data":{"redirect_to":"Stage1/whatever/despicable/dude", "timeout":3000}}
                     } 
                },
                "Stage1/whatever/([a-zA-Z]+)/([a-zA-Z]+)":{
