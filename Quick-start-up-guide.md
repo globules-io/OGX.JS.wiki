@@ -175,7 +175,9 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
      {"person":_CAPTURED_STRING_}
 
-> So now to display exactly the same thing, instead of navigating to _Stage1/whatever_, we would go to _Stage1/whatever/dude_
+> So now to display exactly the same thing, instead of navigating to _Stage1/whatever_, we would go to _Stage1/whatever/dude_ which would pass the captured string as
+   
+      {"person":"dude"}
 
 
 *to write:
