@@ -179,6 +179,19 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
    
       {"person":"dude"}
 
+> We could also have passed multiple properties, such as
+
+     "Stage1/whatever/([a-zA-Z]+)/([a-zA-Z]+)":{
+          "views":{
+                "#view":{"name":"Dummy", "html":"<span>Whatever, {{$adj $person}}!</span>", "observe":false} 
+           },
+           "properties":["adj", "person"]
+      }
+
+> Now we've added the _adj_ property and we can how display _Whatever, despicable dude_ by navigating to 
+
+     Stage1/whatever/despicable/dude
+
 
 *to write:
 - nav from index to whatever/dude
