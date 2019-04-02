@@ -4,6 +4,8 @@
 
 <p align="center"><img src="https://drive.google.com/uc?id=1uHeyZhdp3Xy3eJJ1Dp5VQKrf5ZA8ZwE3" style="display:inline-block; margin:auto;"/></p>
 
+<p align="center">Group of Roulettes used in REWIND_MODE to make a vehicle selector</p>
+
 ## Instantiate
    
      let config = {
