@@ -183,7 +183,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
      "Stage1/whatever/([a-zA-Z]+)/([a-zA-Z]+)":{
           "views":{
-                "#view":{"name":"Dummy", "html":"<span>Whatever, {{$adj $person}}!</span>", "observe":false} 
+                "#view":{"name":"Dummy", "html":"<span>Whatever, {{$adj}} {{$person}}!</span>", "observe":false} 
            },
            "properties":["adj", "person"]
       }
