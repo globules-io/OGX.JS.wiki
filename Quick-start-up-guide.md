@@ -146,6 +146,17 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
           }
      }
 
+> Now it would be fun to display some data. Let's change the markup a little bit so it can display data. For now, we're just going to hardcode some data to display within the routing. Let's start with _Stage1/index_ and let's have the markup display a name, such as
+
+     "Stage1/index":{
+          "views":{
+               "#view":{"name":"Dummy", "html":"<span>Welcome, {{$first_name}} {{$last_name}}!/span>", "observe":false, "data":{"first_name":"Sarah", "last_name":"Conor"}
+           } 
+      }
+
+> Now upon start of the app, the first screen will display _Welcome, Sarah Conor_.
+
+
 
 To write here
 - data passed to view via code
