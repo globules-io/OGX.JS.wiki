@@ -196,6 +196,10 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
 
      Stage1/whatever/despicable/dude
 
+> by doing from any view
+
+     app.goto('Stage1/whatever/despicable/dude');
+
 
 *to write:
 - nav from index to whatever/dude
