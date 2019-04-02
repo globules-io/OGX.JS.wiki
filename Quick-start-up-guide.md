@@ -188,7 +188,7 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
            "properties":["adj", "person"]
       }
 
-> Now we've added the _adj_ property and we can how display _
+> Now we've added the _adj_ property and we can now display
 
      Whatever, despicable dude! 
 
