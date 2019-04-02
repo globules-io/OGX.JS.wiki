@@ -171,7 +171,11 @@ Some refactoring is still going on. This guide is also being rewritten. If this 
            "properties":["person"]
       }
 
-> Now the route has changed to capture a matching string 
+> Now the route has changed to capture a string matching ([a-zA-Z]+) and pass it to the _Dummy_ view as 
+
+     {"person":_CAPTURED_STRING_}
+
+> So now to display exactly the same thing, instead of navigating to _Stage1/whatever_, we would go to _Stage1/whatever/dude_
 
 
 To write here
