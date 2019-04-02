@@ -48,7 +48,7 @@
 
 ## Modes
 
-> _OGX.Roulette_ offers two _roll_ modes, _MODE_REWIND_ and _MODE_CLOSEST_. 
+> _OGX.Roulette_ offers two _roll_ modes, _MODE_REWIND_ and _MODE_CLOSEST_. These modes only affect when setting the value through the _val()_ method. The _prev_ and _next_ methods are unaffected.
 
 > _MODE_REWIND_ will make the component roll up/rewind if the new set value is lower in index in the list, no matter how far down the list is. Whereas, in _MODE_CLOSEST_, the component would scroll down completely to reach the beginning of the list again and then down to the value.
 
