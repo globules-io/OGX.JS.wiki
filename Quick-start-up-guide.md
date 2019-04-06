@@ -1,4 +1,6 @@
 Some refactoring is still going on. This guide is also being rewritten. If this message is still up, it is still relevant.
+to do : move/merge that to routing page
+to do : quick guide with app with 2 screens, 1 window, 1 popup etc to get around the whole thing
 
 > Welcome to this quick start-up guide. Here you will find the base info needed to build your first (basic) app.
 
