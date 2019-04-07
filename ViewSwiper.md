@@ -1,7 +1,7 @@
 > _OGX.JS_ provides another swipe component, _OGX.ViewSwiper_. Unlike [[OGX.QuadSwiper|QuadSwiper]], _OGX.ViewSwiper_ expects a limited number of panels (or views) and is only swipeable horizontally. 
 
 <p align="center"><img src="https://drive.google.com/uc?id=1KW_SC86boFZ_-WTxOB2UAXdCwdvR0gTs" style="display:inline-block; margin:auto;"/><p>
-<p align="center">_ViewSwiper + ContentIndicator_</p>
+<p align="center"><i>ViewSwiper + ContentIndicator</i></p>
 
 ## Instantiate
 
