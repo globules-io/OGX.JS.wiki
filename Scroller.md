@@ -15,8 +15,8 @@
 
 > Now if you decide to use a _scroller_, in many cases, you'd want to wait for the component to be ready before you can add content to it. This component as an embedded process that fires an event when it is ready to run. 
 
-    $('#myDiv').el.on(OGX.Scroller.READY, function(__e, __data){
-        $('#myDiv').el.off(OGX.Scroller.READY);  //Turn it off right away
+    $('#myDiv').on(OGX.Scroller.READY, function(__e, __data){
+        $('#myDiv').off(OGX.Scroller.READY);  //Turn it off right away
         //now you can add content to scroller.getInner() which is the inner HTML element of the scrollpane
         let inner = scroller.getInner();
         $(inner).append(_SOME_HTML_CONTENT);
