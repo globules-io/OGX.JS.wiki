@@ -4,13 +4,13 @@
      
      let config = {
           container:_SELECTOR_,
-          natural_scroll:true|false  //defaults to true,
+          auto_scroll:true|false  //defaults to true,
           zindex:_INT_, //defaults to 9999
-          observe:true|false //defaults to true
+          observe:_BOOL_, //defaults to true,
+          trigger:_BOOL_ //defaults to true
      };
      let scroller = new OGX.Scroller(config);
 
->In most case, it is recommended to use the _natural_scroll_ option, which provides a smoother scrolling. On iOS webview, depending on the z ordering and positioning, in some race cases, the _natural_scroll_ might not work. To prevent this issue, you can turn off _natural_scroll_ and use the built in simulated scroll/throw.
 
 >In many cases, you'd want to wait for the component to be ready before you can add content to it. This component as an embedded process that fires an event when it is ready to run. Unfortunately, you cannot listen to the HTML element of this component before it is created, and listening to it after its creation might miss the event. Instead you should listen for that event from within the view and not the component element.
 
