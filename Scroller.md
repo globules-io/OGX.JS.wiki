@@ -52,6 +52,13 @@
 
 >By default, via the _observe_ config parameter, the scroller will watch for added or removed elements in its inner container and will redraw the scroll bar accordingly. There is no need to use the update method if _observe_ is set to true.
 
+## Muting
+
+> If _trigger_ is set to _true_ in the _config_, you can temporarily mute the component (no triggering of events) without changing _config.trigger_ to false, by calling the _mute_ method. Then restore it by using the _vocal_ method
+
+     scroller.mute();
+     scroller.val();
+
 ## Listening
 
      scroller.el.on(
