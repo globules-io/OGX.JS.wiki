@@ -47,7 +47,7 @@
 > If _trigger_ is set to _true_ in the _config_, you can temporarily mute the component (no triggering of events) without changing _config.trigger_ to false, by calling the _mute_ method. Then restore it by using the _vocal_ method
 
      scroller.mute();
-     scroller.val();
+     scroller.vocal();
 
 ## Listening
 
