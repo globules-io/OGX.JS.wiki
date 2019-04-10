@@ -11,7 +11,7 @@
      };
      let scroller = new OGX.Scroller(config);
 
-> OGX.JS already handles instantiating _scrollers_ in _views_, _windows_, _popups_ and most of the components that would require a scroll. If for some reason you still need to use a _scroller_ for a part of a view, keep reading. Otherwise, use the _scroll_ flag.
+> OGX.JS already handles instantiating _scrollers_ in _views_, _windows_, _popups_ and most of the components that would require a scroll. If for some reason you still need to use a _scroller_ for a part of a view, keep reading. Otherwise, use the _scroll_ flag of the _view/component/etc._.
 
 > Now if you decide to use a _scroller_, in many cases, you'd want to wait for the component to be ready before you can add content to it. This component as an embedded process that fires an event when it is ready to run. 
 
