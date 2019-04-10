@@ -97,6 +97,9 @@
 
     app.windowExists(_WINDOW_NAME_);
 
+> Check if a window is open
+
+    app.windowOpen(_WINDOW_NAME_);
 
 ## Blur/Focus
     app.blurWindow(_WINDOW_NAME);
