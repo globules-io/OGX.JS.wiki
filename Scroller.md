@@ -4,7 +4,7 @@
      
      let config = {
           container:_SELECTOR_,
-          auto_scroll:true|false  //defaults to true,
+          auto_scroll:true|false  //defaults to true, scrolls down when new content is added
           zindex:_INT_, //defaults to 9999
           observe:_BOOL_, //defaults to true,
           trigger:_BOOL_ //defaults to true
