@@ -70,7 +70,7 @@
           data:* //Data to be passed to the view's constructor
      };
 
-> Quick note on the _css_ property here. If your view is going to be instanced into a component, such as a [[OGX.Scroller|Scroller]] if your view scrolls, or if you instantiate it within a component such as [[OGX.ViewSwiper|ViewSwiper]], it is recommended to not add additional css classes that change the _display_ so the components don't break.
+> Quick note on the _css_ property here. If your view is going to be instanced into a component, such as a [[OGX.Scroller|Scroller]] (if your view has _scroll:true_), or if you instantiate it within a component such as [[OGX.ViewSwiper|ViewSwiper]], it is recommended to not add additional css classes that change the _display_ so the components don't break.
 
 ### Scrolling
 > If the scroll property is set to true, a [[OGX.Scroller|Scroller]] is automatically created in the view, taking the full height of the view HTML element.
