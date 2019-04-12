@@ -66,7 +66,8 @@
           loading:_BOOL_, ///Optional, if the view has a loading at start, defaults to false
           html:_STRING_, //HTML to be rendered in the view OR
           template:_STRING_, //Name of a template preloaded in OGX.Templater,
-          css:_STRING_, //Optional, css class to add to view element
+          css:_STRING_, //Optional, css class to add to view element,
+          id:_STRING_, //Optional, a unique id
           data:* //Data to be passed to the view's constructor
      };
 
