@@ -18,7 +18,7 @@
      ogx deploy //Deploy to adb device
      ogx version //CLI version
 
-> The key command requires keytool
+> The key command requires keytool, the csr tool requires openssl
 
 > The build and test commands are only valid for a [Cordova](http://http://cordova.apache.org) project.
 
