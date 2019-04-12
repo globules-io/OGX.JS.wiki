@@ -74,21 +74,25 @@
 
 ## Get/Set
 
->Get view on a stage
+> Get view on a stage
 
      let view = app.getView(_STAGE_, _SELECTOR_);
 
->Get view in a window
+> Get view in a window
 
      let view = app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
 
->Check if a stage has a view of a certain class
+> Check if a stage has a view of a certain _view_ class
 
      let bool = app.hasView(_STAGE_NAME_, _VIEW_CLASS_NAME_);
 
->Get class of view given a stage and container
+> Get class of view given a stage and container
 
      let className = app.getViewClass(_STAGE_NAME_, _SELECTOR_);
+
+> Get unique id of current view, from the view
+ 
+     let id = this._uid();
 
 ## Loader
 
