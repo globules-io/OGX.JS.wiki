@@ -51,3 +51,8 @@
             },
             "scope":["public"] 
      }
+
+> You can also list the files inside the www/img folder as a JSON array if you are using the CLI by doing
+
+     ogx images
+
