@@ -71,7 +71,13 @@
           data:* //Data to be passed to the view's constructor
      };
 
+### CSS
+
 > Quick note on the _css_ property here. If your view is going to be instanced into a component, such as a [[OGX.Scroller|Scroller]] (if your view has _scroll:true_), or if you instantiate it within a component such as [[OGX.ViewSwiper|ViewSwiper]], it is recommended to not add additional css classes that change the _display_ so the components don't break.
+
+### id
+
+> By default, if no _id_ is set in the config, _OGX.JS_ will generate a pseudo unique id and add it to the view's HTML element as _data-ogx-id_. You can however force an _id_ for a _view_ by setting it in the _config_. If your _id_ starts with _#_ (i.e #mydiv), in this case, the HTML element will get the _id_ attribute set to your id, (i.e id="mydiv"). Keep this in mind when binding forms and fields that require a unique selector, or if you want your dynamic views to have a specific id.
 
 ### Scrolling
 > If the scroll property is set to true, a [[OGX.Scroller|Scroller]] is automatically created in the view, taking the full height of the view HTML element.
