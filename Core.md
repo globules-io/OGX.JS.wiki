@@ -1,4 +1,6 @@
-> _OGX.App_ is the core of the application. It can hold multi stages, windows, popups and an overlay per stage. It requires to function properly at least _OGX.Templater_, _OGX.DisplayObject_, _OGX.Scroller_, _OGX.BaseView_, _OGX.BaseController_, _OGX.BaseStage_, _OGX.Window_ and _OGX.Popup_.
+> _OGX.App_ is the core of the application. It can hold multi stages, windows, popups and an overlay per stage. 
+
+> It requires to function properly at least _OGX.Templater_, _OGX.DisplayObject_, _OGX.Scroller_, _OGX.BaseView_, _OGX.BaseController_, _OGX.BaseStage_, _OGX.Window_ and _OGX.Popup_. 
 
 > Note that if you use a release build _ogx.min.js_, you do not have to worry about including any other file (but the css).
 
