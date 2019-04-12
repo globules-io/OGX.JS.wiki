@@ -60,14 +60,17 @@
      let config = {
           name:_STRING_, //Name of the view
           container:_SELECTOR_, //String
-          observe:_BOOL_, //If the mutation observe is active for the view
-          scroll:_BOOL_, //If the view contains a scroller
-          overlay:_BOOL_, //If the view has an overlay at start
-          loading:_BOOL_, //If the view has a loading at start
-          html:_STRING_, //HTML to be rendered in the view
+          observe:_BOOL_, //Optional, if the mutation observe is active for the view, defaults to false
+          scroll:_BOOL_, ///Optional, if the view contains a scroller, defaults to false
+          overlay:_BOOL_, ///Optional, if the view has an overlay at start, defaults to false
+          loading:_BOOL_, ///Optional, if the view has a loading at start, defaults to false
+          html:_STRING_, //HTML to be rendered in the view OR
           template:_STRING_, //Name of a template preloaded in OGX.Templater,
+          css:_STRING_, //Optional, css class to add to view element
           data:* //Data to be passed to the view's constructor
      };
+
+> Quick note on the _css_ property here. If your view is going to be instanced into a component, such as a _scroller_ if your view scrolls, or if you instantiate it within a component such as [OGX.ViewSwiper|ViewSwiper], it is recommended to not add additional css classes that change the _display_ so the components don't break.
 
 ### Scrolling
 > If the scroll property is set to true, a [[OGX.Scroller|Scroller]] is automatically created in the view, taking the full height of the view HTML element.
