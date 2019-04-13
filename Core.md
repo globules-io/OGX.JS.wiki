@@ -103,6 +103,8 @@
 
      app.removeStage(_STAGE_NAME_);
 
+> Note that if you declare your stages in the _app.json_ config, you do not need to add stages by code, but know that the methods are available
+
 > Use another stage (to add/remove views for instance)
 
      app.useStage(_STAGE_NAME_);
