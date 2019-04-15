@@ -60,6 +60,8 @@
 
      list.setData(_ARRAY_); //Set data
      list.getData(); //Retrieve data
+     list.addData(_ARRAY_); //Add data
+     list.removeNest(_INDEX_); //Remove a nest and destroy its content
      list.setScopes(_ARRAY_); //Change the current scope
      list.updateItem(_INDEX_, _HTML_STRING_); //Replace content given index
      list.updateHeight(_INDEX_); //Recalculate the height of a nested item given index
