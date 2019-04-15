@@ -93,6 +93,23 @@
 
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
 
+## Other methods
+
+> Add an item to the list of a specific group
+
+     list.addToGroup(__group, __item);
+
+> Remove item from specific group given a prop/val search combo
+
+     list.removeFromGroup(__group, __prop, __val);
+
+> Update item from specific group given a prop/val search combo 
+
+     list.updateGroupItem(__group, __prop, __val, __obj);
+
+> Replace item from specific group given a prop/val search combo
+
+     list.replaceGroupItem(__group, __prop, __val, __item); 
 
 ## Listen
 
