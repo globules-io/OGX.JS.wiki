@@ -93,7 +93,7 @@
 
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
 
-## Other methods
+## Group editing
 
 > Add an item to the list of a specific group
 
