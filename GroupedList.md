@@ -95,6 +95,14 @@
 
 ## Group editing
 
+> Add an item with auto grouping
+
+     list.addItem(__item);
+
+> Remove an item with auto degrouping passing a prop/val search combo
+
+     list.removeItem(__prop, __val);
+
 > Add an item to the list of a specific group
 
      list.addToGroup(__group, __item);
@@ -102,6 +110,10 @@
 > Remove item from specific group given a prop/val search combo
 
      list.removeFromGroup(__group, __prop, __val);
+
+> Remove all items from a specific group
+
+     list.removeGroup(__group);
 
 > Update item from specific group given a prop/val search combo 
 
