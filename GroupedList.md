@@ -111,6 +111,10 @@
 
      list.replaceGroupItem(__group, __prop, __val, __item); 
 
+> Get the [[OGX.DynamicList|DynamicList]] from a specific group
+
+     list.getGroupList(__group);
+
 ## Listen
 
      list.el.on(OGX.GroupedList.SELECT, function(__event, __data){
