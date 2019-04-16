@@ -133,11 +133,11 @@
 
      list.replaceItem(__prop, __val, __obj);
 
-
 > Get the [[OGX.DynamicList|DynamicList]] from a specific group
 
      list.getGroupList(__group);
 
+> Note that editing an item (either update or replace) will automatically change the item's group (or nest) if the value that the list is grouped by, is changed for the item. In other words, if your list is grouped by _age_ and the updated or replaced item has a different value for _age_, then it will be removed from its current nest and added to the proper nest or create it if not existing.
 
 ## Listen
 
