@@ -95,6 +95,8 @@
 
 ## Group editing
 
+> All of the lists in the nests of OGX.NestedList created by OGX.GroupedList are instances of OGX.DynamicList. So some of the methods are mirrored to edit the items of each list.
+
 > Add an item with auto grouping
 
      list.addItem(__item);
@@ -119,13 +121,23 @@
 
      list.updateGroupItem(__group, __prop, __val, __obj);
 
+> Update a single item given a prop/val search combo. Group will be looked up
+
+     list.updateItem(__prop, __val, __obj);
+
 > Replace item from specific group given a prop/val search combo
 
      list.replaceGroupItem(__group, __prop, __val, __item); 
 
+> Replace a single item given a prop/val search combo. Group will be looked up
+
+     list.replaceItem(__prop, __val, __obj);
+
+
 > Get the [[OGX.DynamicList|DynamicList]] from a specific group
 
      list.getGroupList(__group);
+
 
 ## Listen
 
