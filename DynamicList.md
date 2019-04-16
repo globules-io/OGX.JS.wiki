@@ -162,9 +162,13 @@
 
 ### Swipe modes
 
-> There are two swipe modes supported so far: _DELETE_ and _CUSTOM_. The default mode is _DELETE_. Use the _DELETE_ mode if the only result of the swipe action is to delete from the list. You can use the _CUSTOM_ mode, if you wish, for instance, to reveal some icons in the back of the swiped item to allow more controls that just _DELETE_.
+> There are two swipe modes supported so far: _OGX.DynamicList.SWIPE_MODE_DELETE_ and _OGX.DynamicList.SWIPE_MODE_SIDE_. 
 
->By default, the configuration that will be used when you turn swipe on is:
+> The default mode is _SWIPE_MODE_DELETE_. Use this mode if the only result of the swipe action is to delete from the list. 
+
+> The _SWIPE_MODE_SIDE_ mode will reveal two different backgrounds depending on the side of the swipe. These backgrounds are editable via CSS.
+
+> By default, the configuration that will be used when you turn swipe on is:
 
      {
           mode:OGX.DynamicList.SWIPE_MODE_DELETE,
@@ -189,6 +193,10 @@
                html:'<span>This item was deleted</span>'
           }
      }
+
+> For the _SWIPE_MODE_SIDE_ mode, once an item has been _sided_, the component will trigger _OGX.DynamicList.SIDED_ and will pass along an object containing the side and the item. You can restore a sided item by calling _restore_ and passing a combo property/value to find the item in the list.
+
+     list.restore(__prop, __val);
 
 
 ## Listening
