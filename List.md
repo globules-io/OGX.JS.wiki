@@ -193,7 +193,7 @@
 
 > And also multiple levels of grouping
 
-       let res = array.get({age:{gte:50, lte:78}, name:{in:'Chad'}}, {age:-1}, [['age', 'salary], [null, 'numrange'], [null, [10000, '$', 'pre']], 5);
+       let res = array.get({age:{gte:50, lte:78}, name:{in:'Chad'}}, {age:-1}, [['age', 'salary], [null, 'numrange'], [null, [10000, '$', 'pre']]], 5);
 
 > For more information about grouping, keep scrolling.
 
