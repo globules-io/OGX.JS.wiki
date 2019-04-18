@@ -52,7 +52,7 @@
 
 ### Ordering
 
-> _OGX.NestedList_ support order preference. What this means it that you set an array of preferred order of the nest titles and the component will enforce the index position of that nest. For instance, if your _nested_ data is as follow
+> _OGX.NestedList_ support order preference. Despite the fact that you can declare your data as a _OGX.List_ and then sort it the way you want before you pass it to _NestedList_, that order might become broken by adding/removing items to the _NestedList_. So to make sure some _nests_ always appear at the same position, you can enforce that positioning. For instance, if you data looks like this
 
      [
           {title:'NestA', body:'Some stuff', ...},
@@ -63,7 +63,7 @@
 
      {..., order:['NestB'], ...}
 
-> Even if you manipulate the list and at some point there is no _NestB_ but then you add by code a new _NestB_, that _nest_ will always be on top. The _nests_ that aren't defined in the _order_ flag are added to the bottom of the list.
+> So even if you manipulate the list and remove _NestB_ (which makes _NestA_ the top one), then re-add by code a new _NestB_, that _nest_ will always be on top. The _nests_ that aren't defined in the _order_ flag are added to the bottom of the list.
 
 ## Enable/Disable
 
