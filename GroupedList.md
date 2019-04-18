@@ -13,7 +13,8 @@
           display:_OBJECT_, //display object, required
           group_by:_STRING_, //The common property to group with
           group_option:_STRING_,  //Optional, The optional operation (substr, numrange, date)
-          group_param:*  //Optional, The optional value to match to the result of the operation 
+          group_param:*,  //Optional, The optional value to match to the result of the operation 
+          group_order:_ARRAY_ //Optional, see ordering in OGX.NestedList
      };
      let list = new OGX.GroupedList(config);
 
