@@ -186,9 +186,21 @@
        let res = array.filter(5);
        res.order('age', -1);
 
+
+> And you can also group your _get_ result by passing a grouping such as
+
+       let res = array.get({age:{gte:50, lte:78}, name:{in:'Chad'}}, {age:-1}, ['age'], 5);
+
+> And also multiple levels of grouping
+
+       let res = array.get({age:{gte:50, lte:78}, name:{in:'Chad'}}, {age:-1}, [['age', 'salary], [null, 'numrange'], [null, [10000, '$', 'pre']], 5);
+
+> For more information about grouping, keep scrolling.
+
 > You can also use the get function for _deep path queries_, such as
 
        let res = array.get({"travel.start":{eq:"2018-10-10"}});
+    
 
 ## Grouping
 
