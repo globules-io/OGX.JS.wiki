@@ -16,7 +16,7 @@
 
 #### Data Format
 
-> OGX.NestedList expects as data, an array of objects following this format in static mode (MODE_STATIC). Use this mode if you intent to render HTML content.
+> _OGX.NestedList_ expects as data, an array of objects following this format in static mode (MODE_STATIC). Use this mode if you intent to render HTML content.
 
      {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_}
 
@@ -43,7 +43,7 @@
 
 ### Lists
 
-> OGX.NestedList also support displaying list of objects in its nests and to do so it uses OGX.DynamicList. To use a nest as a DynamicList, the format must be as follow:
+> _OGX.NestedList_ also support displaying list of objects in its nests and to do so it uses _OGX.DynamicList_. To use a nest as a _OGX.DynamicList_, the format must be as follow:
 
      {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_, display:_DISPLAY_OBJECT_, list:_ARRAY_ ,... more options as desired for OGX.DynamicList}
  
