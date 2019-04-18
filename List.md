@@ -1,6 +1,6 @@
->OGX.JS provides a _SuperArray_ named OGX.List which extends the natural Javascript _Array_ by adding methods without tempering any of the native ones. However, its power is found using array of objects, as it supports filtering and sorting by properties. It also converts properly to JSON using _JSON.stringify_.
+>OGX.JS provides a _SuperArray_ named OGX.List which extends the natural Javascript _Array_ by adding methods without tempering any of the native ones. However, its power is found using array of objects, as it supports filtering, sorting and grouping by properties. It also converts properly to JSON using _JSON.stringify_.
 
->OGX.List is used by many components of the framework and it is recommended to include it in your project/app.
+> OGX.List is used by many components of the framework and it is recommended to include it in your project/app.
 
 ## Instantiate
 
@@ -62,48 +62,6 @@
 >For instance, to sort by name descending
 
     array.order('name', -1);
-
-## Grouping
-
->OGX.List can also return a grouped list by one property (one level of grouping only). 
-
-    array.group(
-        _BY_,   //Common property to group by
-       _MODE_,  //The grouping mode, substr, numrange, date or a numeric value in days to group by
-       _MODE_VALUE_  //The value to use for the grouping mode
-    );
-
->To group our array by _age_ of groups of 10 years, do
-
-    array.group('age', 'numrange', 10);
-
->_numrange_ accepts up to 3 parameters, such as
-
-     array.group('salary', 'numrange', [_VALUE_, _UNIT_, _POSITION_]);
-
->Which is very useful to group by number and display a unit (dollars, meters, etc.). To group by salary with groups of $10,000 and display it as _$low-high_ such as _$10000-$20000_, do
-
-    array.group('salary', 'numrange', [10000, '$', 'pre']);
-   
->_POSITION_ only accepts _'pre'_ or _'post'_
-
->To group by month (year-month)
- 
-    array.group('registered', 'date', 'month');
-
->The supported _mode_values_ for a grouping by _date_ are _'year'_, _'month'_ and '_week_'. You can also pass a numeric value instead representing the numbers of days. To group by groups of 80 days, do
-
-    array.group('registered', 'date', 80);
-
->To group by the first letter of the name
-
-    array.group('name', 'substr', [0, 1]);
-
->Simple grouping (same age)
-
-    array.group('age');
-
-
 
 ## Filtering
 
@@ -231,6 +189,79 @@
 > You can also use the get function for _deep path queries_, such as
 
        let res = array.get({"travel.start":{eq:"2018-10-10"}});
+
+## Grouping
+
+> OGX.List can also return a grouped list by one property per group level
+
+    array.group(
+        _BY_,   //Array or String, Common property to group by, 
+       _MODE_,  //Array or String, The grouping mode, substr, numrange, date or a numeric value in days to group by
+       _MODE_VALUE_  //Array or String, The value to use for the grouping mode
+    );
+
+> To group our array by _age_ of groups of 10 years, do
+
+    array.group('age', 'numrange', 10);
+
+> _numrange_ accepts up to 3 parameters, such as
+
+     array.group('salary', 'numrange', [_VALUE_, _UNIT_, _POSITION_]);
+
+> Which is very useful to group by number and display a unit (dollars, meters, etc.). To group by salary with groups of $10,000 and display it as _$low-high_ such as _$10000-$20000_, do
+
+    array.group('salary', 'numrange', [10000, '$', 'pre']);
+   
+> _POSITION_ only accepts _'pre'_ or _'post'_
+
+>To group by month (year-month)
+ 
+    array.group('registered', 'date', 'month');
+
+> The supported _mode_values_ for a grouping by _date_ are _'year'_, _'month'_ and '_week_'. You can also pass a numeric value instead representing the numbers of days. To group by groups of 80 days, do
+
+    array.group('registered', 'date', 80);
+
+> To group by the first letter of the name
+
+    array.group('name', 'substr', [0, 1]);
+
+> Simple grouping (same age)
+
+    array.group('age');
+
+> You can also group a list with virtually unlimited sub groups or properties. Take note that all items must have all the grouping properties. _MODE_ in this case can be an array of _modes_ to be used per group, but if defined as a string, it will be common to all groups.
+
+> For instance, you can do a simple multi level grouping like this
+
+     array.group(['gender', 'salary']);
+
+> But in the case of the salary, we would want a different _mode_ and _mode_value_, in this case, we have to pass them both as array
+
+     let data = array.group(['gender', 'salary'], [null, 'numrange'], [null, [10000, '$', 'pre']]);
+
+> Now the list is going to be grouped first by gender (simple grouping) and then it's going to group its sub items by salary ranges of $10000
+
+> The final result is a JSON tree as deep as groups that you pass, with the elements of the array at the deepest level of the grouping
+
+     //console.log(data);
+     {
+          "male":{
+               "$0-10000":[items],
+               "$10000-2000":[items],
+                ...
+          },
+          "female":{
+               "$0-10000":[items],
+               "$10000-2000":[items],
+                ...
+          }
+     }
+
+> Note that the _array.group()_ method uses _array.groupm()_ method if the first parameters is an array. As a safe net, always use _array.group()_ as _array.groupm()_ requires the first parameter as array.
+
+
+
 
 > If you are looking for a more complete solution to interact with a JSON database in the front end, check out our mongodb inspired database for the front end [MongOGX](https://github.com/globules-io/MongOGX)
 
