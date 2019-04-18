@@ -52,7 +52,7 @@
 
 ### Ordering
 
-> _OGX.NestedList_ support order preference. Despite the fact that you can declare your data as a _OGX.List_ and then sort it the way you want before you pass it to _NestedList_, that order might become broken by adding/removing items to the _NestedList_. So to make sure some _nests_ always appear at the same position, you can enforce that positioning. For instance, if you data looks like this
+> _OGX.NestedList_ support order preference. Despite the fact that you can declare your data as a _OGX.List_ and then sort it the way you want before you pass it to _NestedList_, that order might become broken by adding/removing items to the _NestedList_. So to make sure some _nests_ always appear at the same position, you can enforce that positioning. For instance, if your data looks like this
 
      [
           {title:'NestA', body:'Some stuff', ...},
