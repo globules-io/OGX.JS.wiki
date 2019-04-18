@@ -1,6 +1,6 @@
 > _OGX.NestedList_ is as its name indicates, a nested list component that can shrink or expend its nodes to show their content. It is also scope sensitive, meaning that it can display different containers based on its current scope (see _scoping_ at the bottom).
 
->OGX.NestedList requires [[OGX.Templater|Templater]] and also requires [[OGX.DynamicList|DynamicList]] if used in _Dynamic Mode_
+> _OGX.NestedList_ requires [[OGX.Templater|Templater]] and also requires [[OGX.DynamicList|DynamicList]] if used in _Dynamic Mode_
 
 ## Instantiate
 
