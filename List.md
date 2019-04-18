@@ -236,7 +236,7 @@
 
      array.group(['gender', 'salary']);
 
-> But in the case of the salary, we would want a different _mode_ and _mode_value_, in this case, we have to pass them both as array
+> But in the case of the salary, we would want a different _mode_ and _mode_value_, so we have to pass them both as array
 
      let data = array.group(['gender', 'salary'], [null, 'numrange'], [null, [10000, '$', 'pre']]);
 
