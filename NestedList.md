@@ -10,6 +10,7 @@
           mode:OGX.NestedList.MODE_DYNAMIC|OGX.NestedList.MODE_STATIC, //optional, defaults to MODE_STATIC
           scopes:_ARRAY_, //optional, defaults to ['public']  
           list:_ARRAY_ //Array of items to display, depends on mode,
+          order:_ARRAY_ //Optional, a partial or complete list for ordering nests,
           core:_APP_ //Optional, instance of OGX.App
      };
      let list = new OGX.NestedList(config);
@@ -48,7 +49,21 @@
 > _OGX.NestedList_ also support displaying list of objects in its nests and to do so it uses _OGX.DynamicList_. To use a nest as a _OGX.DynamicList_, the format must be as follow:
 
      {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_, display:_DISPLAY_OBJECT_, list:_ARRAY_ ,... more options as desired for OGX.DynamicList}
- 
+
+### Ordering
+
+> _OGX.NestedList_ support order preference. What this means it that you set an array of preferred order of the nest titles and the component will enforce the index position of that nest. For instance, if your _nested_ data is as follow
+
+     [
+          {title:'NestA', body:'Some stuff', ...},
+          {title:'NestB', body:'Some other stuff', ...}
+     ]
+
+> but you want your _NestedList_ to always display _NestsB_ on top, you can set the _order_ flag in the _config_ to
+
+     {..., order:['NestB'], ...}
+
+> Even if you manipulate the list and at some point there is no _NestB_ but then you add by code a new _NestB_, that _nest_ will always be on top. The _nests_ that aren't defined in the _order_ flag are added to the bottom of the list.
 
 ## Enable/Disable
 
