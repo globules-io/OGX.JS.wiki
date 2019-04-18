@@ -9,18 +9,18 @@
           enabled:true|false, //optional, defaults to true
           mode:OGX.NestedList.MODE_DYNAMIC|OGX.NestedList.MODE_STATIC, //optional, defaults to MODE_STATIC
           scopes:_ARRAY_, //optional, defaults to ['public']  
-          data:_ARRAY_ //Array of items to display, depends on mode,
+          list:_ARRAY_ //Array of items to display, depends on mode,
           core:_APP_ //Optional, instance of OGX.App
      };
      let list = new OGX.NestedList(config);
 
 #### Data Format
 
->OGX.NestedList expects as data, an array of objects following this format in static mode (MODE_STATIC). Use this mode if you intent to render HTML content.
+> OGX.NestedList expects as data, an array of objects following this format in static mode (MODE_STATIC). Use this mode if you intent to render HTML content.
 
      {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_}
 
->If the component is used in dynamic mode (MODE_DYNAMIC), a [[OGX.DynamicList|DynamicList]] instance will be created inside each and every nested item. This is the mode [[OGX.GroupedList|GroupedList]] uses to group, display and handle the selection of dynamic items. In this case, the data format is as follow:
+> If the component is used in dynamic mode (MODE_DYNAMIC), a [[OGX.DynamicList|DynamicList]] instance will be created inside each and every nested item. This is the mode [[OGX.GroupedList|GroupedList]] uses to group, display and handle the selection of dynamic items. In this case, the data format is as follow:
 
      {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_, items:_ARRAY_}
 
@@ -43,8 +43,7 @@
           open:_BOOL_, 
           view:{
             name:_STRING_,
-            template:_STRING_ //OR
-            html:_STRING_,
+            display:_DISPLAY_OBJECT_
             data:_OBJECT_,
             ...
          }
@@ -60,15 +59,20 @@
 
      list.setData(_ARRAY_); //Set data
      list.getData(); //Retrieve data
-     list.addData(_ARRAY_); //Add data
-     list.removeNest(_INDEX_); //Remove a nest and destroy its content
+     list.addItem(_OBJECT_); //Add a nest
+     list.addItems(_ARRAY_); //Add nests
+     list.replaceItem(_NEST_TITLE_, _NEW_OBJECT_)
+     list.removeItem(_NEST_TITLE_); //Remove a nest and destroy its content
+     list.updateItemHeight(_NEST_TITLE_); //Recompute the internal height of nest
+     list.getView(_NEST_TITLE_); //Returns the OGX.View instantiated in a nest
+     list.getList(_NEST_TITLE_); //Returns the OGX.Dynamic instantiated in a nest
      list.setScopes(_ARRAY_); //Change the current scope
      list.updateItem(_INDEX_, _HTML_STRING_); //Replace content given index
      list.updateHeight(_INDEX_); //Recalculate the height of a nested item given index
 
 ## Listen
 
-     list.el.on(
+     list.el.[on|off](
           OGX.NestedList.OPEN |  //Triggered when the user opens an item
           OGX.NestedList.OPENED |  //Triggered the item is done opening
           OGX.NestedList.CLOSE |  //Triggered when the user closes an item
@@ -76,13 +80,6 @@
           OGX.NestedList.READY,  //Triggered when the component has rendered
           function(__event, __data){
      });
-
-     list.el.off(
-          OGX.NestedList.OPEN |
-          OGX.NestedList.CLOSE |
-          OGX.NestedList.READY
-     });
-
      
 ## Destroy
 
