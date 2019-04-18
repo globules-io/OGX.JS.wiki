@@ -14,13 +14,15 @@
      };
      let list = new OGX.NestedList(config);
 
-#### Data Format
+### Data Format
+
+#### Simple HTML content
 
 > _OGX.NestedList_ expects as data, an array of objects following this format in static mode (MODE_STATIC). Use this mode if you intent to render HTML content.
 
      {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_}
 
-#### Views
+#### View as content
 
 > If _OGX.NestedList_ is used within an OGX.App, you can pass a reference to the later by specifying a _core_ property in the config, such as
 
@@ -41,7 +43,7 @@
          }
     }
 
-#### Lists
+#### List as content
 
 > _OGX.NestedList_ also support displaying list of objects in its nests and to do so it uses _OGX.DynamicList_. To use a nest as a _OGX.DynamicList_, the format must be as follow:
 
