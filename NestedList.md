@@ -20,15 +20,7 @@
 
      {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_}
 
-> If the component is used in dynamic mode (MODE_DYNAMIC), a [[OGX.DynamicList|DynamicList]] instance will be created inside each and every nested item. This is the mode [[OGX.GroupedList|GroupedList]] uses to group, display and handle the selection of dynamic items. In this case, the data format is as follow:
-
-     {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_, list:_ARRAY_}
-
->Note that, since it will use OGX.DynamicList to handle items, some additional properties belonging to OGX.DynamicList are needed in the config of this component, such as
-
-     display:_DISPLAY_OBJECT_, key:_STRING_, mode:_DYNAMIC_LIST_SELECTION_MODE_
-
-## Views
+### Views
 
 > If _OGX.NestedList_ is used within an OGX.App, you can pass a reference to the later by specifying a _core_ property in the config, such as
 
@@ -49,6 +41,12 @@
          }
     }
 
+### Lists
+
+> OGX.NestedList also support displaying list of objects in its nests and to do so it uses OGX.DynamicList. To use a nest as a DynamicList, the format must be as follow:
+
+     {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_, display:_DISPLAY_OBJECT_, list:_ARRAY_ ,... more options as desired for OGX.DynamicList}
+ 
 
 ## Enable/Disable
 
