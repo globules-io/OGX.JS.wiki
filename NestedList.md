@@ -22,11 +22,11 @@
 
 > If the component is used in dynamic mode (MODE_DYNAMIC), a [[OGX.DynamicList|DynamicList]] instance will be created inside each and every nested item. This is the mode [[OGX.GroupedList|GroupedList]] uses to group, display and handle the selection of dynamic items. In this case, the data format is as follow:
 
-     {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_, items:_ARRAY_}
+     {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_, list:_ARRAY_}
 
 >Note that, since it will use OGX.DynamicList to handle items, some additional properties belonging to OGX.DynamicList are needed in the config of this component, such as
 
-     display:_DISPLAY_OBJECT_, key:_STRING_, list_mode:_DYNAMIC_LIST_SELECTION_MODE_
+     display:_DISPLAY_OBJECT_, key:_STRING_, mode:_DYNAMIC_LIST_SELECTION_MODE_
 
 ## Views
 
