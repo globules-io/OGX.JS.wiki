@@ -260,9 +260,6 @@
 
 > Note that the _array.group()_ method uses _array.groupm()_ method if the first parameters is an array. As a safe net, always use _array.group()_ as _array.groupm()_ requires the first parameter as array.
 
-
-
-
 > If you are looking for a more complete solution to interact with a JSON database in the front end, check out our mongodb inspired database for the front end [MongOGX](https://github.com/globules-io/MongOGX)
 
 
