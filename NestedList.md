@@ -20,7 +20,7 @@
 
      {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_}
 
-### Views
+#### Views
 
 > If _OGX.NestedList_ is used within an OGX.App, you can pass a reference to the later by specifying a _core_ property in the config, such as
 
@@ -41,7 +41,7 @@
          }
     }
 
-### Lists
+#### Lists
 
 > _OGX.NestedList_ also support displaying list of objects in its nests and to do so it uses _OGX.DynamicList_. To use a nest as a _OGX.DynamicList_, the format must be as follow:
 
