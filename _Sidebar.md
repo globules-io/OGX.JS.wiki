@@ -51,7 +51,3 @@
 * Styling
    * [[Views|Styling-Views]]
    * [[Components|Styling-Components]]
-* Tutorials
-   * [[Create a grouped list|https://github.com/globules-io/OGX.JS-tutorials/tree/master/grouped-list]]
-   * [[Create a dynamic list with filters|https://github.com/globules-io/OGX.JS-tutorials/tree/master/list-filter]]
-   * [[Create a mobile list with filters|https://github.com/globules-io/OGX.JS-tutorials/tree/master/mobile-list-filter]]
