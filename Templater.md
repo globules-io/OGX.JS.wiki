@@ -51,7 +51,7 @@
      //<span class="name">Paul</span><span class="age">20</span>
 
      let html = OGX.Templater.templatize(array[1], template); 
-     //<span class="name">Gillian</span><span class="age"></span>+
+     //<span class="name">Gillian</span><span class="age"></span>
 
 > Note that in this case, we create a new property _dage_ onto our original object. If you wish to keep your original object intact, use @ (see _Using $ vs @_ bellow)
 
