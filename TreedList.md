@@ -1,5 +1,7 @@
 > _OGX.TreedList_ is a proxy object that converts a list (array) by grouping it into a data tree. It requires [[OGX.List|List]] and [[OGX.Tree|Tree]].
 
+> **This component is still Alpha**
+
 ## Instantiate
 
      let treed = new OGX.TreedList({
