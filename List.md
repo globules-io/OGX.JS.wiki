@@ -284,7 +284,8 @@
 
 > Render _List_ as [[OGX.TreedList|TreedList]] (grouped list as tree)
 
-## MongOGX
+
+
 
 > If you are looking for a more complete solution to interact with a JSON database in the front end, check out our mongodb inspired database for the front end [MongOGX](https://github.com/globules-io/MongOGX)
 
