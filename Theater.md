@@ -4,6 +4,8 @@
 
 > See it as the home screen of your phone OS, but the icons represent stages (virtual apps) and not apps per se.
 
+> **This component is still Alpha**
+
 ## Instantiate
 
      let config = {core:app};
