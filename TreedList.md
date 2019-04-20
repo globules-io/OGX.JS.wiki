@@ -6,7 +6,7 @@
 
      let treed = new OGX.TreedList({
           container:_STRING_,  //Required, selector
-          types:_ARRAY_ //Required, types as expected by OGX.Tree
+          types:_OBJECT_ //Required, types as expected by OGX.Tree
           list:_ARRAY_ //Optional, OGX.List prefered,         
           group_by:_ARRAY_, //Optional, array of properties to group by
           group_mode:_STRING_, //Optional, grouping mode
