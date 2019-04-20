@@ -2,7 +2,7 @@
 
 > _OGX.DynamicList_ requires [[OGX.Templater|Templater]] and [[OGX.List|List]].
 
->If you just want to render a list of objects with a template, you should use [[OGX.DisplayList|DisplayList]] instead.
+>If you just want to render a list of objects with a template without manipulating the list, you should consider [[OGX.DisplayList|DisplayList]] instead.
 
 <p align="center"><img src="https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r" style="display:inline-block; margin:auto;"/></p>
 
