@@ -272,9 +272,9 @@
 
 > Note that the _array.group()_ method uses _array.groupm()_ method if the first parameters is an array. As a safe net, always use _array.group()_.
 
-## Display
+## Displaying
 
-> _OGX.JS_ also provides the ability to render a list via many different components.
+> _OGX.JS_ also provides the ability to render a _List_ via many different components.
 
 > Render list as [[OGX.DisplayList|DisplayList]] (static list)
 
