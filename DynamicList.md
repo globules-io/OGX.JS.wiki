@@ -1,6 +1,6 @@
->OGX.DynamicList as its name indicates, is an object to manipulate and  display a list of objects based on a template.
+> _OGX.DynamicList_ as its name indicates, is an object to manipulate and  display a list of objects based on a template.
 
->OGX.DynamicList requires [[OGX.Templater|Templater]] and [[OGX.List|List]].
+> _OGX.DynamicList_ requires [[OGX.Templater|Templater]] and [[OGX.List|List]].
 
 >If you just want to render a list of objects with a template, you should use [[OGX.DisplayList|DisplayList]] instead.
 
