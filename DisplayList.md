@@ -1,7 +1,6 @@
-# OGX.DisplayList
+> _OGX.DisplayList_ is a component to render list of object in the same fashion as [[OGX.DynamicList|DynamicList]] does but without any methods to manipulate the list other than render it.
 
->OGX.DisplayList is a component to render list of object in the same fashion as [[OGX.DynamicList|DynamicList]] does but without any methods to manipulate the list other than render it.
-OGX.DisplayList uses [[OGX.Templater|Templater]] and is built as a static class/object.
+> _OGX.DisplayList_ uses [[OGX.Templater|Templater]] and is built as a static class/object.
 
 >Consider this markup
 
