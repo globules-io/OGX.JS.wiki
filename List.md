@@ -272,6 +272,15 @@
 
 > Note that the _array.group()_ method uses _array.groupm()_ method if the first parameters is an array. As a safe net, always use _array.group()_.
 
+## Display
+
+> _OGX.JS_ also provides the ability to render a list via many different components.
+
+    * Render list as DynamicList (simple list)
+    * Render list as GroupedList (nested list)
+    * Render list as TreedList (tree)
+
+
 > If you are looking for a more complete solution to interact with a JSON database in the front end, check out our mongodb inspired database for the front end [MongOGX](https://github.com/globules-io/MongOGX)
 
 
