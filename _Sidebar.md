@@ -30,7 +30,6 @@
    * [[GroupedList|GroupedList]]
    * [[Iceberg|Iceberg]]  
    * [[NestedList|NestedList]]
-   * [[NestedTree|NestedTree]]
    * [[QuadSwiper|QuadSwiper]]
    * [[ResponsiveGraphics|ResponsiveGraphics]]
    * [[Roulette|Roulette]]
