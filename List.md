@@ -248,13 +248,13 @@
 
      array.group(['gender', 'salary']);
 
-> But in the case of the salary, we would want a different _mode_ and _mode_value_, so we have to pass them both as array
+> But in the case of the salary, we would want a different _mode_ and _mode_value_ to display the groups of salary properly, so we have to pass them both as array
 
      let data = array.group(['gender', 'salary'], [null, 'numrange'], [null, [10000, '$', 'pre']]);
 
 > Now the list is going to be grouped first by gender (simple grouping) and then it's going to group its sub items by salary ranges of $10000
 
-> The final result is a JSON tree as deep as groups that you pass, with the elements of the array at the deepest level of the grouping
+> The final result is a JSON tree as deep as many groups that you pass to it, with the elements of the array at the deepest level of the grouping
 
      //console.log(data);
      {
@@ -280,7 +280,7 @@
 
 > Render _List_ as [[OGX.DynamicList|DynamicList]] (editable list)
 
-> Render _List_ as [[OGX.ScrollList|ScrollList]] (editable scrollable list)
+> Render _List_ as [[OGX.ScrollList|ScrollList]] (editable scroll-able list)
 
 > Render _List_ as [[OGX.GroupedList|GroupedList]] (editable grouped list as nested list)
 
