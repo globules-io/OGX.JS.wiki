@@ -274,7 +274,7 @@
 
 ## Displaying
 
-> _OGX.JS_ also provides the ability to render a _List_ via many different components.
+> _OGX.JS_ also provides the ability to render a _List_ via many different components, with more often than not, a single line of code.
 
 > Render _List_ as [[OGX.DisplayList|DisplayList]] (static list)
 
