@@ -14,6 +14,10 @@
           group_param:*, //Optional, grouping options, array or string
      });
 
+## Grouping
+
+> Please check out [[OGX.List|List]] to know more about grouping a list/array.
+
 ## Renderer
 
 > The data tree obtained from the transformation of a List is then passed to a component for rendering. So far, you can select between [[OGX.StackedTree|StackedTree]] and [[OGX.Tree|Tree]], by setting the _renderer_ to either "StackedTree" or "Tree", "Tree" being the default.
