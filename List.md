@@ -276,13 +276,13 @@
 
 > _OGX.JS_ also provides the ability to render a _List_ via many different components.
 
-> Render list as [[OGX.DisplayList|DisplayList]] (static list)
+> Render _List_ as [[OGX.DisplayList|DisplayList]] (static list)
 
-> Render list as [[OGX.DynamicList|DynamicList]] (editable list)
+> Render _List_ as [[OGX.DynamicList|DynamicList]] (editable list)
 
-> Render list as [[OGX.GroupedList|GroupedList]] (grouped list as nested list)
+> Render _List_ as [[OGX.GroupedList|GroupedList]] (grouped list as nested list)
 
-> Render list as [[OGX.TreedList|TreedList]] (grouped list as tree)
+> Render _List_ as [[OGX.TreedList|TreedList]] (grouped list as tree)
 
 
 > If you are looking for a more complete solution to interact with a JSON database in the front end, check out our mongodb inspired database for the front end [MongOGX](https://github.com/globules-io/MongOGX)
