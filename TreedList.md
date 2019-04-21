@@ -14,6 +14,12 @@
           group_param:*, //Optional, grouping options, array or string
      });
 
+## Methods
+
+     treed.getComponent() //Returns the internal OGX component, OGX.Tree or OGX.StackedTree
+     treed.destroy() //Destroys itself and the internal component
+
+
 ## Grouping
 
 > Please check out [[OGX.List|List]] to know more about grouping a list/array.
