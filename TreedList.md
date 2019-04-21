@@ -1,4 +1,4 @@
-> _OGX.TreedList_ is a proxy object that converts a list (array) by grouping it into a data tree. It requires [[OGX.List|List]]. It the renders the data tree through one of his _tree capable_ components, [[OGX.Tree|Tree]] and [[OGX.StackedTree|StackedTree]]
+> _OGX.TreedList_ is a proxy object that converts a list (array) by grouping it into a data tree. It requires [[OGX.List|List]]. It then renders the data tree through one of his _tree capable_ components, [[OGX.Tree|Tree]] and [[OGX.StackedTree|StackedTree]]
 
 > **This component is still Alpha**
 
