@@ -16,7 +16,7 @@
 
 ## Methods
 
-     treed.getComponent() //Returns the internal OGX component, OGX.Tree or OGX.StackedTree
+     treed.getRenderer() //Returns the internal OGX component, OGX.Tree or OGX.StackedTree
      treed.destroy() //Destroys itself and the internal component
      treed.getTree() //Returns the list converted to data tree
 
