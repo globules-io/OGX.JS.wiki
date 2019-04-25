@@ -151,7 +151,13 @@
 
      app.getPopup(_POPUP_NAME_).enableButtons();
      app.getPopup(_POPUP_NAME_).disableButtons();
-      
+
+## Style
+
+> If you want to have a head-less popup
+
+     {.., style:OGX.Popup.STYLE_NONE, ...}
+         
 
 ## Scroll
 
@@ -261,5 +267,6 @@
      app.removePopup(_NAME_, _ANIMATION_);
 
 > Deleting a popup will also call the _destroy_ method of any view embedded inside the popup.
-    
+
+
 
