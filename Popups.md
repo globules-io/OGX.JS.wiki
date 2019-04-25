@@ -23,7 +23,8 @@
           listen_overlay:_BOOLEAN_, //Optional, defaults to false, if the core should listen for clicks on the overlay and hide it
           zindex:_INT_ //Optional, the z-index of the popup,
           css:_STRING_ //Optional, an css class to be added to the body of the popup,
-          view:_OBJECT_, //Optional, a view configuration object
+          view:_OBJECT_, //Optional, a view configuration object,
+          style:_CONSTANT_, //Optional, the style of popup
      };
 
      app.addPopup(config);
