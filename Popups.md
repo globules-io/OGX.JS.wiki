@@ -16,6 +16,7 @@
           scroll:_BOOL_, //Optional, if the popup body is scroll-able,
           drag:_BOOL_, //Optional, if the popup is drag-able, 
           resize:_BOOL_, //Optional, if the popup is resize-able, 
+          center:_BOOL_, //Optional, if the popup is always centered,
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
           template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
           anim:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
