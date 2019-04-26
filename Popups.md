@@ -263,6 +263,8 @@
     app.centerPopup(_NAME_);
     app.movePopup(_NAME_, _X_, _Y_);
 
+> Note that is your popup has _center_ set to _true_, the popup will always recenter on its own. Also note that if the popup size was initially defined as a relative value (%), then the popup will also resize when the interface resizes.
+
 ## Remove
 
      app.removePopup(_NAME_, _ANIMATION_);
