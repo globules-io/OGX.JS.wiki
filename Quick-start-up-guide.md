@@ -248,6 +248,7 @@ to do : quick guide with app with 2 screens, 1 window, 1 popup etc to get around
 
 
 *to write:
+- pass data as global object (@user)
 - nav from index to whatever/dude
 - use _id as property and load data from within the view
 
