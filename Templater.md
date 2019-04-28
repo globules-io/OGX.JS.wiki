@@ -71,7 +71,7 @@
 
      <span class="price">$10.00</span>
 
-### Using $ vs @
+### Using $ vs @ 
 
 > OGX.Templater allows to create on the fly some properties as a result of a _calc_ operation, but there is a difference between _$_ and _@_: 
 
@@ -84,6 +84,13 @@
 >Here we have set over a temporary object, the property age using _@_. This means that we will be echoing this temporary property instead of the real property of the object, by doing
 
      {{@age}}
+
+### Using #
+
+> You can also reference global variables, in the case, you must use #. For instance, if you have a globally declared user, and want to output the first_name, you would use
+
+    {{#user.first_name}}
+
 
 ## Loops
 
