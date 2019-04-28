@@ -85,7 +85,7 @@
 
      {{@age}}
 
-### Using #
+### Using `#`
 
 > You can also reference global variables, in the case, you must use #. For instance, if you have a globally declared user, and want to output the first_name, you would use
 
