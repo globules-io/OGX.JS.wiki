@@ -71,7 +71,7 @@
 
      <span class="price">$10.00</span>
 
-### Using $ vs @ 
+### Using `$` vs `@` 
 
 > OGX.Templater allows to create on the fly some properties as a result of a _calc_ operation, but there is a difference between _$_ and _@_: 
 
