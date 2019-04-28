@@ -117,6 +117,10 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > In this case, the data object would be passed in the constructor of the view instead. It's up to you to use what you prefer at this point.
 
+> You can also pass a reference to a globally declared variable, in this case we pass an entire user object
+
+   app.goto('stage1/people', true, '@user');
+
 
 ## Controllers
 
