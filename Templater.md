@@ -87,7 +87,7 @@
 
 ### Using `#`
 
-> You can also reference global variables, in the case, you must use #. For instance, if you have a globally declared user, and want to output the first_name, you would use
+> You can also reference global variables, in the case, you must put _#_ in front of your object. For instance, if you have a globally declared _user_, and want to output _first_name_, you would do
 
     {{#user.first_name}}
 
