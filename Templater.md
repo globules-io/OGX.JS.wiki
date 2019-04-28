@@ -43,7 +43,7 @@
      let html = OGX.Templater.templatize(array[0], template); 
      //<div class="user grey"><span class="age">50</span></div>;
 
->In the following example, we create a new property _dage_ that takes and displays the value of the property _age_ if the property _age_hidden_ is not set to true.
+> In the following example, we create a new property _dage_ that takes and displays the value of the property _age_ if the property _age_hidden_ is not set to true.
 
      let template = '<span class="name">{{$name}}</span><span class="age">{{calc $age_hidden===true?$dage="":$dage=$age}}{{$dage}}</span>';
 
@@ -73,15 +73,15 @@
 
 ### Using `$` vs `@` 
 
-> OGX.Templater allows to create on the fly some properties as a result of a _calc_ operation, but there is a difference between _$_ and _@_: 
+> _OGX.Templater_ allows to create on the fly some properties as a result of a _calc_ operation, but there is a difference between _$_ and _@_: 
 
->_$_ means that the property will be set over the original object that you pass, but _@_ will be set over a temporary object, only used for calculations and display.
+> _$_ means that the property will be set over the original object that you pass, but _@_ will be set over a temporary object, only used for calculations and display.
 
->Consider the following _calc_ operation where we'd like to hide the display of the age of a person if it's higher than 30, but we do not want to alter our source object and overwrite the property, instead, we want to use a temporary object to store the calculated value.
+> Consider the following _calc_ operation where we'd like to hide the display of the age of a person if it's higher than 30, but we do not want to alter our source object and overwrite the property, instead, we want to use a temporary object to store the calculated value.
 
      {{calc $age>30?@age='':@age=$age}}
 
->Here we have set over a temporary object, the property age using _@_. This means that we will be echoing this temporary property instead of the real property of the object, by doing
+> Here we have set over a temporary object, the property age using _@_. This means that we will be echoing this temporary property instead of the real property of the object, by doing
 
      {{@age}}
 
@@ -94,7 +94,7 @@
 
 ## Loops
 
-> OGX.Templater supports loops based on a property of type array. Please consider the following dataset.
+> _OGX.Templater_ supports loops based on a property of type array. Please consider the following dataset.
 
      let array = [{name:'blue', colors:['#0000FF', '#0011FF', '#0022FF']}, {name:'red', colors:['#FF0000', '#FF0011', '#FF0022']}];
 
@@ -112,7 +112,7 @@
 
 _$colors.$_ means value of the current position in the loop of the color property (array[i].colors[j])    
 
-> OGX.Templater also supports loops based on a property of an object inside an array. Please consider the following dataset
+> _OGX.Templater_ also supports loops based on a property of an object inside an array. Please consider the following dataset
 
       let array = [
            {name:'Lemon', images:[{src:'a.jpg', width:100, height:100}, {src:'b.jpg', width:100, height:100}]},
