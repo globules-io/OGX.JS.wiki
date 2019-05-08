@@ -94,7 +94,11 @@
 
 > Check if a stage has a view of a certain _view_ class
 
-     let bool = app.hasView(_STAGE_NAME_, _VIEW_CLASS_NAME_);
+     let bool = app.hasView(_STAGE_NAME_, _VIEW_NAME_);
+
+> Get views by name. If limit is set to 1, a view is returned other wise an array of views. Stage is optional, defaults to current stage
+
+     let res = app.getViewByName(_VIEW_NAME_, _LIMIT_, _STAGE_);
 
 > Get class of view given a stage and container
 
