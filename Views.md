@@ -86,7 +86,7 @@
 
 > Get view on a stage. If _stage_ is not specified, the stage is the stage in use.
 
-     let view = app.getView(_SELECTOR_, _STAGE_);
+     let view = app.getView(_SELECTOR_, _STAGE_NAME_);
 
 > Get view in a window
 
@@ -98,7 +98,7 @@
 
 > Get views by name. If limit is set to 1, a view is returned other wise an array of views. Stage is optional, defaults to current stage
 
-     let res = app.getViewByName(_VIEW_NAME_, _LIMIT_, _STAGE_);
+     let res = app.getViewByName(_VIEW_NAME_, _LIMIT_, _STAGE_NAME_);
 
 > Get class of view given a stage and container
 
