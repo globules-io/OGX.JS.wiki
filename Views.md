@@ -84,17 +84,17 @@
 
 ## Get/Set
 
-> Get view on a stage
+> Get view on a stage. If _stage_ is not specified, the stage is the stage in use.
 
-     let view = app.getView(_STAGE_, _SELECTOR_);
+     let view = app.getView(_SELECTOR_, _STAGE_);
 
 > Get view in a window
 
      let view = app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
 
-> Check if a stage has a view of a certain _view_ class
+> Check if a stage has a view of a certain _view_ class. If _stage_ is not specified, the stage is the stage in use.
 
-     let bool = app.hasView(_STAGE_NAME_, _VIEW_NAME_);
+     let bool = app.hasView(_VIEW_NAME_, _STAGE_NAME_);
 
 > Get views by name. If limit is set to 1, a view is returned other wise an array of views. Stage is optional, defaults to current stage
 
