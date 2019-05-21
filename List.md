@@ -289,6 +289,6 @@
 
 ## Considerations
 
-> If you are looking for a more complete solution to interact with a JSON database in the front end, check out our mongodb inspired database for the front end [MongOGX](https://github.com/globules-io/MongOGX)
+> If you are looking for a more complete solution to interact with a JSON database in the front end (and feed data to _List_), check out our mongodb inspired database for the front end [MongOGX](https://github.com/globules-io/MongOGX)
 
 
