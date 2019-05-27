@@ -79,6 +79,7 @@
     list.unselectIndex(_INDEX_); //In the displayed list only  
     list.getSelection(_BOOLEAN_);  //Get selected objects. If set to true, get selected elements instead. Default false.
     list.resetSelection();
+    list.getElement(_PROPERTY_, _VALUE_); //Return HTML element of first found property/value combo
 
 >Matches a property/value pair to select item(s), to select a user based on his id equal to 100, do
 
