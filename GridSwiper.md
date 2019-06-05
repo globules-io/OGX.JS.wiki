@@ -1,0 +1,1 @@
+> GridSwiper is a dual axis infinite swiper
