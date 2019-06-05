@@ -46,7 +46,11 @@
 
 > If you are using _views_, your map would look like this
 
-     {..., map:[{name:'MyView', template:'MyTemplate', data:SomeDataA}, {name:'MyView', template:'MyTemplate', data:SomeDataB}, {name:'OtherView', template:'OtherTemplate', data:SomeData}, ...]};
+     {..., map:[
+          {name:'MyView', template:'MyTemplate', data:SomeDataA}, 
+          {name:'MyView', template:'MyTemplate', data:SomeDataB}, 
+          {name:'OtherView', template:'OtherTemplate', data:SomeData}
+     ]};
 
 ## Events
 
