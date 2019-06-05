@@ -15,7 +15,7 @@
 
 ### Map
 
-> In order to tell the component what to render at start and then what to render as the end user swipes the grid, you need to work with a map.
+> In order to tell the component what to render at start and then what to render as the end user swipes the grid, you need to work with a map. **A map must be at least a simple array with a length of 3**.
 
 > If a simple array is passed (1 dimension), then the depth.y (or the numbers of rows of the grid) is set to 0, meaning, no vertical swipe allowed. Upon start, the component would display _content B_ and would only allow one swipe right or left.
 
