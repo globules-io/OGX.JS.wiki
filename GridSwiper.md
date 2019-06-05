@@ -38,6 +38,8 @@
            swiper.setContent({x:-2, y:0}, 'some html content');    
      });
 
+> Understand that **you are passing content that is not yet visible**, around the visible cell.
+
 #### Views
 
 > You can of course use _views_ instead of html content. In this case, the views will receive a call to their focus/blur method depending on their individual position. If a view, due to the result of a swipe, is not displayed anymore, it will receive a call to its blur method. If the view if outside of the surroundings of the displayed cell, that view will get destroyed.
