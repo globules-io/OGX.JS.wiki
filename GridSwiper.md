@@ -37,6 +37,12 @@
            swiper.set({x:-2, y:0}, 'some html content');    
      });
 
+## Events
+
+     OGX.GridSwiper.SWIPE_RIGHT
+     OGX.GridSwiper.SWIPE_LEFT
+     OGX.GridSwiper.SWIPE_UP
+     OGX.GridSwiper.SWIPE_DOWN
 
 #### Views
 
