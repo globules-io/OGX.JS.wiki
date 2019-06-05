@@ -16,9 +16,9 @@
 
 > In order to tell the component what to render at start and then what to render as the end user swipes the grid, you need to work with a map.
 
-> If a simple array is passed (1 dimension), then the depthY (or the numbers of rows of the grid) is set to 0, meaning, no vertical swipe allowed.
+> If a simple array is passed (1 dimension), then the depthY (or the numbers of rows of the grid) is set to 0, meaning, no vertical swipe allowed. Upon start, the component would display _content B_ and would only allow one swipe right or left.
 
-     let config = {..., map:['some html', 'some html', 'some html']};
+     let config = {..., map:['content A', 'content B', 'content C']};
 
 > If a 2D array is passed then the depth restriction is based on the length of the series around its starting point. In other words, the component will display _content BB_ upon start, a swipe down would display _content BA_ and disable further swiping down. Then swiping right would display _content AA_ and disable further swiping right.
 
