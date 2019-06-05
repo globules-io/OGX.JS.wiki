@@ -37,13 +37,6 @@
            swiper.set({x:-2, y:0}, 'some html content');    
      });
 
-## Events
-
-     OGX.GridSwiper.SWIPE_RIGHT
-     OGX.GridSwiper.SWIPE_LEFT
-     OGX.GridSwiper.SWIPE_UP
-     OGX.GridSwiper.SWIPE_DOWN
-
 #### Views
 
 > You can of course use _views_ instead of html content. In this case, the views will receive a call to their focus/blur method depending on their individual position. If a view, due to the result of a swipe, is not displayed anymore, it will receive a call to its blur method. If the view if outside of the surroundings of the displayed cell, that view will get destroyed.
@@ -51,6 +44,13 @@
 > If you are using _views_, your map would look like this
 
      {..., map:[{name:'MyView', template:'MyTemplate', data:SomeDataA}, {name:'MyView', template:'MyTemplate', data:SomeDataB}, {name:'OtherView', template:'OtherTemplate', data:SomeData}, ...]};
+
+## Events
+
+     OGX.GridSwiper.SWIPE_RIGHT
+     OGX.GridSwiper.SWIPE_LEFT
+     OGX.GridSwiper.SWIPE_UP
+     OGX.GridSwiper.SWIPE_DOWN
 
 ## Enable/Disable
 
