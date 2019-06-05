@@ -29,6 +29,15 @@
           ['content AC', 'content BC', 'content CC'],
      ]};
 
+> If you want to work in a true unlimited grid without passing all of the content in a map, you can add content to the map on the fly. For instance, you could be using this component to render an unlimited amount of cells, based on time, past and future. In this case, you would need to only pass a simple array of a length of 3 at start, and then as the user swipes, add content to the cells surrounding the currently displayed cell.
+
+     swiper.el.on(OGX.GridSwiper.SWIPE_RIGHT, function(__e, __coordinates){
+           //__coordinates is an object representing the current cell, ex: {x:-1, y:0}   
+           //set some content for the cell on the left
+           swiper.set({x:-2, y:0}, 'some html content');    
+     });
+
+
 
 ## Enable/Disable
 
