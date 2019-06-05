@@ -8,7 +8,8 @@
           container:_SELECTOR_, //Required, the HTML element         
           map:_ARRAY_ //Required,
           start:_POINT_, //Optional, a 2D point coordinates of the grid cell to show at start, defaults to center of map
-          depth:_OBJECT_ //Optional, a 2D point expressing the depth over 2 axis
+          depth:_OBJECT_ //Optional, a 2D point expressing the depth over 2 axis,
+          chromeos:_BOOL_ //Optional, set to true if used on ChromeOS app
      };
      let swiper = new OGX.Gridswiper(config);
 
