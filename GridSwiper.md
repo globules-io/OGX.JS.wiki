@@ -34,7 +34,7 @@
      swiper.el.on(OGX.GridSwiper.SWIPE_RIGHT, function(__e, __coordinates){
            //__coordinates is an object representing the current cell, ex: {x:-1, y:0}   
            //set some content for the cell on the left
-           swiper.set({x:-2, y:0}, 'some html content');    
+           swiper.setContent({x:-2, y:0}, 'some html content');    
      });
 
 #### Views
