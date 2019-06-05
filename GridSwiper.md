@@ -5,9 +5,10 @@
 ## Instantiate
 
      let config = {
-          container:_SELECTOR_, //Required, the HTML element
+          container:_SELECTOR_, //Required, the HTML element         
           map:_ARRAY_ //Required,
-          depth:_OBJECT_ //Optional
+          start:_POINT_, //Optional, a 2D point coordinates of the grid cell to show at start, defaults to center of map
+          depth:_OBJECT_ //Optional, a 2D point expressing the depth over 2 axis
      };
      let swiper = new OGX.Gridswiper(config);
 
