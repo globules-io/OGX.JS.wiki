@@ -2,5 +2,20 @@
 
 > GridSwiper can render content in its virtual grid based on a map (and limited to that map's depth/size), or based on content added every time a swipe has completed.
 
+## Instantiate
+
+     let config = {
+          container:_SELECTOR_, //Required, the HTML element
+          map:_ARRAY_ //Required,
+          depth:_OBJECT_ //Optional
+     };
+     let swiper = new OGX.Gridswiper(config);
+
+## Enable/Disable
+
+     swiper.enable();
+     swiper.disable();
+
+
 
 
