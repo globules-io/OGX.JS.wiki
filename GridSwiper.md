@@ -38,7 +38,7 @@
            swiper.setContent({x:-2, y:0}, 'some html content');    
      });
 
-> Understand that **you are passing content that is not yet visible**, around the visible cell.
+> Understand that **you are passing content that is not yet visible**, around the visible cell, based on the direction of a swipe.
 
 #### Views
 
