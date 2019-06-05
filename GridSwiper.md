@@ -1,4 +1,4 @@
-> GridSwiper is a dual axis infinite (or limited to depthX/depthY) swiper. This component re-uses its 5 grid cells rendered in a star pattern and moves them around depending on the direction of the swipe for performance rendering in mind, just like a tile engine.
+> GridSwiper is a dual axis infinite (or limited to depth.x/depth.x) swiper. This component re-uses its 5 grid cells rendered in a star pattern and moves them around depending on the direction of the swipe for performance rendering in mind, just like a tile engine.
 
 > GridSwiper can render content in its virtual grid based on a map (and limited to that map's depth/size), or based on content added every time a swipe has completed.
 
@@ -17,7 +17,7 @@
 
 > In order to tell the component what to render at start and then what to render as the end user swipes the grid, you need to work with a map.
 
-> If a simple array is passed (1 dimension), then the depthY (or the numbers of rows of the grid) is set to 0, meaning, no vertical swipe allowed. Upon start, the component would display _content B_ and would only allow one swipe right or left.
+> If a simple array is passed (1 dimension), then the depth.y (or the numbers of rows of the grid) is set to 0, meaning, no vertical swipe allowed. Upon start, the component would display _content B_ and would only allow one swipe right or left.
 
      let config = {..., map:['content A', 'content B', 'content C']};
 
