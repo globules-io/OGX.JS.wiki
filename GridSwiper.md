@@ -51,7 +51,7 @@
      swiper.enable();
      swiper.disable();
 
-# Destroy
+## Destroy
  
      swiper.destroy();
 
