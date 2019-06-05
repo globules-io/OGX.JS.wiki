@@ -27,6 +27,7 @@
    * [[ContentIndicator|ContentIndicator]] 
    * [[DisplayList|DisplayList]]
    * [[DynamicList|DynamicList]]    
+   * [[GridSwiper|GridSwiper]]
    * [[GroupedList|GroupedList]]
    * [[Iceberg|Iceberg]]  
    * [[NestedList|NestedList]]
