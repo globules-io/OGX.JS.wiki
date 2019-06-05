@@ -16,6 +16,10 @@
      swiper.enable();
      swiper.disable();
 
+# Destroy
+ 
+     swiper.destroy();
+
 
 
 
