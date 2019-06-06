@@ -8,7 +8,7 @@
 
      let config = {
           container:_SELECTOR_, //Required, the HTML element  
-          core:_OGX_APP_, //OGX.App instance, required if used within app
+          core:_OGX_APP_, //OGX.App instance, required if used within app with views
           map:_ARRAY_, //Optional, data map         
           start:_POINT_, //Optional, a 2D point coordinates of the grid cell to show at start, defaults to center of map
           loop:_BOOL_, //Optional, infinite loop
