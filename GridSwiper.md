@@ -2,6 +2,8 @@
 
 > GridSwiper can render content in its virtual grid based on a map (and limited to that map's depth/size), or based on content added every time a swipe has completed.
 
+> _**This component is still alpha**_
+
 ## Instantiate
 
      let config = {
