@@ -51,6 +51,10 @@
           {name:'OtherView', template:'OtherTemplate', data:SomeData}
      ]};
 
+### Loop
+
+> If you wish to have a the grid infinitely displaying your content in a loop, set the _loop_ flag to _true_ in the config. If set to false, the component will prevent from swiping in a direction outside of the map bounds.
+
 ## Events
 
      OGX.GridSwiper.SWIPE_RIGHT
