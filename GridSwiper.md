@@ -104,6 +104,12 @@
      swiper.enable();
      swiper.disable();
 
+## Get/Set
+
+     swiper.setContent(__point, __content); //set map content at given point
+     swiper.getContent(__point); //get map content at given point
+     swiper.getCell(__point); //get cell content HTML element given a point
+
 ## Destroy
  
      swiper.destroy();
