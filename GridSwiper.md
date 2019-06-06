@@ -42,7 +42,7 @@
 
 > Understand that **you are passing content that is not yet visible**, around the visible cell, based on the direction of a swipe.
 
-#### Views
+#### Content as Views
 
 > You can of course use _views_ instead of html content. In this case, the views will receive a call to their focus/blur method depending on their individual position. If a view, due to the result of a swipe, is not displayed anymore, it will receive a call to its blur method. If the view if outside of the surroundings of the displayed cell, that view will get destroyed.
 
@@ -53,6 +53,26 @@
           {name:'MyView', template:'MyTemplate', data:SomeDataB}, 
           {name:'OtherView', template:'OtherTemplate', data:SomeData}
      ]};
+
+
+#### Content as custom function
+
+> You can also render cells content using custom functions. Custom functions receive the grid point coordinates. Consider the following custom function
+
+     function renderStuff(__point){
+          var html = 'My custom content for grid cell at '+__point.x+','+__point.y;
+          return html;
+     }
+
+> This is a very simple function that will return a html string with the passed coordinates. Up to you to make your own calculations based on the given point, to return a html string that would vary on the coordinates of the point. Then to use it, simply add it to your map
+
+     let config = {..., map:[
+          [renderStuff, 'content BA', 'content CA'],
+          ['content AB', 'content BB', 'content CB'],
+          ['content AC', 'content BC', renderStuff],
+     ]};
+
+> In this configuration, the custom function will be called when displaying the top left of the map or the bottom right.
 
 ## Events
 
