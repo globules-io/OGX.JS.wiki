@@ -48,12 +48,30 @@
 
 > If you are using _views_, your map would look like this
 
-     {..., map:[
+     {..., map:[[
           {name:'MyView', template:'MyTemplate', data:SomeDataA}, 
           {name:'MyView', template:'MyTemplate', data:SomeDataB}, 
           {name:'OtherView', template:'OtherTemplate', data:SomeData}
-     ]};
+     ]]};
 
+> You can also pass dynamic data based on the cell position by using a custom function. Consider this simple function that will return a different object based on the value of the passed cell point
+
+     function customData(__point){
+           if(__point.x > 5){
+                 return {whatever:'whatever'};
+           }
+           return {whatever:'breh'};
+     }
+
+> Now you can use this function to generate custom data for a view by settings it in the map, such as
+
+      {..., map:[[
+          {name:'MyView', template:'MyTemplate', data:customData}, 
+          {name:'MyView', template:'MyTemplate', data:customData}, 
+          {name:'OtherView', template:'OtherTemplate', data:SomeData}
+     ]]};
+
+> In this case, the view _MyView_ will be passed the result of _customData_ as it is instanced in a cell of the grid
 
 #### Content as custom function
 
