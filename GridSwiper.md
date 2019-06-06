@@ -16,6 +16,13 @@
      };
      let swiper = new OGX.Gridswiper(config);
 
+### Start
+
+> If a start point is not passed, the component will calculate and use the center of the map as the starting point. If you wish to start to a specific location, pass a start point corresponding to the coordinates of the cell to display, such as
+
+     let config = {..., start:{x:0, y:0} ..}
+
+
 ### Loop
 
 > If you wish to have a the grid infinitely displaying your content in a loop, set the _loop_ flag to _true_ in the config. If set to false, the component will prevent from swiping in a direction outside of the map bounds.
