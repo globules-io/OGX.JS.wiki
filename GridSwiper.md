@@ -102,7 +102,6 @@
 > Then you would listen to a swipe event and then from that event, update the map content, such as
 
      swiper.el.on(OGX.GridSwiper.SWIPE_RIGHT, function(__e, __data){
-           //__data is an object containing the relative and absolute coordinates
            //__data.cell = the relative map cell
            //__data.point = the absolute map point
 
@@ -110,7 +109,11 @@
            swiper.setContent({x:-2, y:0}, 'some html content');    
      });
 
-> Understand that **you are passing content that is not yet visible**, around the visible cell, based on the direction of a swipe.
+> The data object that is passed upon a swipe contains the relative and absolute coordinates. The _cell_ property holds the relative map cell, meaning that no matter how many times you have looped, you will get coordinates within the map range. 
+
+> The _point_ property holds the absolute point, which can be negative. For instance, if the end user swipes right enough time to loop, the x coordinate might be negative.
+
+> Now, if you use this method, understand that **you must be passing content that is not yet visible**, around the visible cell, based on the direction of a swipe.
 
 
 ### Loop
