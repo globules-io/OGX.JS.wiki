@@ -28,6 +28,16 @@
           ['content AC', 'content BC', 'content CC'],
      ]};
 
+#### Disabled cell
+
+> If you wish to prevent the end user to land on a particular cell, set the map data to _false_ for that cell. For instance, if we change the map to the following, the end user will be restricted from reaching the top left cell
+
+     let config = {..., map:[
+          [false, 'content BA', 'content CA'],
+          ['content AB', 'content BB', 'content CB'],
+          ['content AC', 'content BC', 'content CC'],
+     ]};
+
 > If you want to work in a true unlimited grid without passing all of the content in a map, you can add content on the fly. For instance, you could be using this component to render an unlimited amount of cells, based on time, past and future. In this case, you would need to only pass a simple array of a length of 3 at start, and then as the user swipes, add content to the cells surrounding the currently displayed cell.
 
      swiper.el.on(OGX.GridSwiper.SWIPE_RIGHT, function(__e, __coordinates){
@@ -88,16 +98,15 @@
 
 > In this configuration, the custom function will be called when displaying the top left of the map or the bottom right.
 
+### Loop
+
+> If you wish to have a the grid infinitely displaying your content in a loop, set the _loop_ flag to _true_ in the config. If set to false, the component will prevent from swiping in a direction outside of the map bounds.
+
 ### Start
 
 > If a start point is not passed, the component will calculate and use the center of the map as the starting point. If you wish to start to a specific location, pass a start point corresponding to the coordinates of the cell to display, such as
 
      let config = {..., start:{x:0, y:0} ..}
-
-
-### Loop
-
-> If you wish to have a the grid infinitely displaying your content in a loop, set the _loop_ flag to _true_ in the config. If set to false, the component will prevent from swiping in a direction outside of the map bounds.
 
 ## Events
 
