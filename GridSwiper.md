@@ -101,8 +101,10 @@
 
 > Then you would listen to a swipe event and then from that event, update the map content, such as
 
-     swiper.el.on(OGX.GridSwiper.SWIPE_RIGHT, function(__e, __coordinates){
-           //__coordinates is an object representing the current cell, ex: {x:-1, y:0}   
+     swiper.el.on(OGX.GridSwiper.SWIPE_RIGHT, function(__e, __data){
+           //__data is an object containing the relative and absolute coordinates
+           //__data.cell = the relative map cell
+           //__data.point = the absolute map point
 
            //set some content for the cell on the left
            swiper.setContent({x:-2, y:0}, 'some html content');    
