@@ -1,4 +1,4 @@
-> GridSwiper is a dual axis infinite (or limited) swiper. This component re-uses its 5 grid cells rendered in a star pattern and moves them around depending on the direction of the swipe for performance rendering in mind, just like a tile engine.
+> GridSwiper is a dual axis infinite (or limited) swiper. This component re-uses its 5 grid cells rendered in a cross pattern and moves them around depending on the direction of the swipe for performance rendering in mind, just like a tile engine.
 
 > GridSwiper renders content in its virtual grid based on a map (and limited to that map's depth/size), or based on content added every time a swipe has completed.
 
@@ -37,16 +37,6 @@
           ['content AB', 'content BB', 'content CB'],
           ['content AC', 'content BC', 'content CC'],
      ]};
-
-> If you want to work in a true unlimited grid without passing all of the content in a map, you can add content on the fly. For instance, you could be using this component to render an unlimited amount of cells, based on time, past and future. In this case, you would need to only pass a simple array of a length of 3 at start, and then as the user swipes, add content to the cells surrounding the currently displayed cell.
-
-     swiper.el.on(OGX.GridSwiper.SWIPE_RIGHT, function(__e, __coordinates){
-           //__coordinates is an object representing the current cell, ex: {x:-1, y:0}   
-           //set some content for the cell on the left
-           swiper.setContent({x:-2, y:0}, 'some html content');    
-     });
-
-> Understand that **you are passing content that is not yet visible**, around the visible cell, based on the direction of a swipe.
 
 #### Content as Views
 
@@ -97,6 +87,29 @@
      ]};
 
 > In this configuration, the custom function will be called when displaying the top left of the map or the bottom right.
+
+#### Content on-the-fly
+
+> If you want to work in a true unlimited grid without passing all of the content in a map, you can add content on the fly. In this case, you would set your map to display the initial cells (start cell and the cells around it in a cross pattern), and then update the map after every swipe.
+
+
+     let config = {..., map:[
+          ['', 'content BA', ''],
+          ['content AB', 'content BB', 'content CB'],
+          ['', 'content BC', ''],
+     ]};
+
+> Then you would listen to a swipe event and then from that event, update the map content, such as
+
+     swiper.el.on(OGX.GridSwiper.SWIPE_RIGHT, function(__e, __coordinates){
+           //__coordinates is an object representing the current cell, ex: {x:-1, y:0}   
+
+           //set some content for the cell on the left
+           swiper.setContent({x:-2, y:0}, 'some html content');    
+     });
+
+> Understand that **you are passing content that is not yet visible**, around the visible cell, based on the direction of a swipe.
+
 
 ### Loop
 
