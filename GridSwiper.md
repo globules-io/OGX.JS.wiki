@@ -124,7 +124,8 @@
 
      swiper.setContent(__point, __content); //set map content at given point
      swiper.getContent(__point); //get map content at given point
-     swiper.getCell(__point); //get cell content HTML element given a point
+     swiper.getCellContent(__point); //get cell content HTML element given a point
+     swiper.getCell(); //get current cell as point
 
 ## Destroy
  
