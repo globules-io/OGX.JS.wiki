@@ -71,14 +71,14 @@
 
 #### Content as custom function
 
-> You can also render cells content using custom functions. Custom functions receive the grid point coordinates. Consider the following custom function
+> You can also render cells content using custom functions. Custom functions receive the relative and absolute grid point coordinates. Consider the following custom function
 
-     function renderStuff(__point){
-          var html = 'My custom content for grid cell at '+__point.x+','+__point.y;
+     function renderStuff(__pt_rel, __pt_abs){
+          var html = 'My custom content for grid cell at '+__pt_rel.x+','+__pt_rel.y;
           return html;
      }
 
-> This is a very simple function that will return a html string with the passed coordinates. Up to you to make your own calculations based on the given point, to return a html string that would vary on the coordinates of the point. Then to use it, simply add it to your map
+> This is a very simple function that will return a html string with the passed coordinates. Up to you to make your own calculations based on the given points, to return a html string that would vary on the coordinates of the points. Then to use it, simply add it to your map
 
      let config = {..., map:[
           [renderStuff, 'content BA', 'content CA'],
