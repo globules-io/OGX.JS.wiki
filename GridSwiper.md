@@ -105,8 +105,9 @@
            //__data.cell = the relative map cell
            //__data.point = the absolute map point
 
-           //set some content for the cell on the left
-           swiper.setContent({x:-2, y:0}, 'some html content');    
+           //set some content on the fly for the cell on the left
+           swiper.setLeftCell('some html content');    
+
      });
 
 > The data object that is passed upon a swipe contains the relative and absolute coordinates. The _cell_ property holds the relative map cell, meaning that no matter how many times you have looped, you will get coordinates within the map range. 
