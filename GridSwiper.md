@@ -140,10 +140,15 @@
 
 ## Get/Set
 
-     swiper.setContent(__point, __content); //set map content at given point
-     swiper.getContent(__point); //get map content at given point
-     swiper.getCellContent(__point); //get cell content HTML element given a point
-     swiper.getCell(); //get current cell as point
+     swiper.setMap(_2DArray_); //Set the map
+     swiper.setCell(_point_, _content_); //Set map cell given absolute point
+     swiper.getCell(_point_); //Get map cell given absolute point
+     swiper.setRelCell(_point_, _content_); //Set map cell given a relative point
+     swiper.getRelCell(_point_); //Get map cell given a relative point
+     swiper.setTopCell(_content_); //Set the content for cell top to current cell
+     swiper.setBottomCell(_content_); //Set the content for cell bottom to current cell
+     swiper.setLeftCell(_content_); //Set the content for the cell left to current cell
+     swiper.celRightCell(_content_); //Set the content for the cell right to current cell
 
 ## Destroy
  
