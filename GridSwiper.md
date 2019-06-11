@@ -50,10 +50,10 @@
           {name:'OtherView', template:'OtherTemplate', data:SomeData}
      ]]};
 
-> You can also pass dynamic data based on the cell position by using a custom function. Consider this simple function that will return a different object based on the value of the passed cell point
+> You can also pass dynamic data based on the cell position by using a custom function. Consider this simple function that will return a different object based on the value of the passed relative cell point
 
-     function customData(__point){
-           if(__point.x > 5){
+     function customData(relative_point, absolute_point, element){
+           if(relative_point.x > 5){
                  return {whatever:'whatever'};
            }
            return {whatever:'breh'};
