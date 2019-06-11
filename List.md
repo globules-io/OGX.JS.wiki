@@ -271,7 +271,7 @@
           }
      }
 
-> Note that the _array.group()_ method uses _array.groupm()_ method if the first parameters is an array. As a safe net, always use _array.group()_.
+> Note that the _array.group()_ method uses _array.groupm()_ method if the first parameters is an array. As a safe net, always use _array.group()_. Also note that items are also held into an OGX.List.
 
 ## Displaying
 
