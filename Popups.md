@@ -247,7 +247,7 @@
 
      app.popupExists(_NAME_);
 
-## Hide/SHow
+## Hide/Show
 
 > You can also hide and show popups without removing them, in the case you have a workflow with multiple popups and you wish to switch from one to the other.
 
@@ -269,7 +269,7 @@
 
      app.removePopup(_NAME_, _ANIMATION_);
 
-> Deleting a popup will also call the _destroy_ method of any view embedded inside the popup. Note that if you desire to remove a popup with no animation, you can pass _false_ or _OGX.Popup.NOANIM_
+> Deleting a popup will also call the _destroy_ method of any view embedded inside the popup. Note that if you want to remove a popup with no animation, you can pass _false_ or _OGX.Popup.NOANIM_. If no _animation_ value is passed, the popup will be removed reusing the animation used to show that popup. 
 
 
 
