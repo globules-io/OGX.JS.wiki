@@ -269,7 +269,7 @@
 
      app.removePopup(_NAME_, _ANIMATION_);
 
-> Deleting a popup will also call the _destroy_ method of any view embedded inside the popup.
+> Deleting a popup will also call the _destroy_ method of any view embedded inside the popup. Note that if you desire to remove a popup with no animation, you can pass _false_ or _OGX.Popup.NOANIM_
 
 
 
