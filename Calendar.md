@@ -19,15 +19,15 @@
 > Out of the box, OGX.Calendar comes with a bunch of predefined layouts.
 
      OGX.CalendarLayout.CENTURY_DECADES  //Displays decades per century
-     OGX.CalendarLayout.CENTURY_YEARS   //Displays years per century
-     OGX.CalendarLayout.DECADE_YEARS    //Displays years per decade
-     OGX.CalendarLayout.DECADE_MONTHS   //Displays months per decade
-     OGX.CalendarLayout.YEAR_MONTHS     //Displays months per year
-     OGX.CalendarLayout.YEAR_WEEKS      //Displays weeks per year
-     OGX.CalendarLayout.YEAR_DAYS       //Displays days per year
-     OGX.CalendarLayout.MONTH_WEEKS     //Displays weeks per month
-     OGX.CalendarLayout.MONTH_DAYS      //Displays days per month
-     OGX.CalendarLayout.DAY_HOURS       //Displays hours per day
+     OGX.CalendarLayout.CENTURY_YEARS    //Displays years per century
+     OGX.CalendarLayout.DECADE_YEARS     //Displays years per decade
+     OGX.CalendarLayout.DECADE_MONTHS    //Displays months per decade
+     OGX.CalendarLayout.YEAR_MONTHS      //Displays months per year
+     OGX.CalendarLayout.YEAR_WEEKS       //Displays weeks per year
+     OGX.CalendarLayout.YEAR_DAYS        //Displays days per year
+     OGX.CalendarLayout.MONTH_WEEKS      //Displays weeks per month
+     OGX.CalendarLayout.MONTH_DAYS       //Displays days per month
+     OGX.CalendarLayout.DAY_HOURS        //Displays hours per day
 
 > For instance, the _OGX.CalendarLayout.CENTURY_DECADES_ layout will display 10 zones, each representing a decade. Then on a right swipe, the century will be increased by 1. In other words, if you start with 1900, the layout will be composed of 10 zones, each representing 10 years and a swipe right would display the decades for 2000's.
 
