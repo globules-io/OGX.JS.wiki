@@ -1,5 +1,3 @@
-# OGX.Calendar
-
 **- This module is being updated -**
 
 >OGX.Calendar is an infinite multi function, multi layout calendar, that can render time periods, such as and not limited to centuries, decades, years, months, days (...) and custom data within each period.
