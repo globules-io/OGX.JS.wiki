@@ -31,6 +31,12 @@
 
 > For instance, the _OGX.CalendarLayout.CENTURY_DECADES_ layout will display 10 zones, each representing a decade. Then on a right swipe, the century will be increased by 1. In other words, if you start with 1900, the layout will be composed of 10 zones, each representing 10 years and a swipe right would display the decades for 2000's.
 
+### Custom Layout
+
+> You can also use your own custom layout using 
+
+     OGX.CalendarLayout.CUSTOM
+
 ## Engines
 
 
