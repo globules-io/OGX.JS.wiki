@@ -1,6 +1,6 @@
 **- This module is being updated -**
 
->OGX.Calendar is an infinite multi function, multi layout calendar, that can render time periods, such as and not limited to centuries, decades, years, months, weeks, days (...) and custom data within each period. Time periods can also be customized, if, for instance, you need to render 2 weeks at a time, or any time period that suits your needs.
+>OGX.Calendar is an infinite multi function, multi layout calendar, that can render time periods, such as (and not limited to) centuries, decades, years, months, weeks, days (...) and custom data within each period. Time periods can also be customized, if, for instance, you need to render 2 weeks at a time, or any time period that suits your needs.
 
 >OGX.Calendar uses [[OGX.GridSwiper|GridSwiper]] so it must be added to your project as well.
 
