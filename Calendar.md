@@ -16,6 +16,19 @@
 
 ## Layouts
 
+> Out of the box, OGX.Calendar comes with a bunch of predefined layout.
+
+     OGX.CalendarLayout.CENTURY_DECADE
+     OGX.CalendarLayout.CENTURY_YEARS
+     OGX.CalendarLayout.DECADE_YEARS
+     OGX.CalendarLayout.DECADE_MONTHS
+     OGX.CalendarLayout.YEAR_MONTHS
+     OGX.CalendarLayout.YEAR_WEEKS
+     OGX.CalendarLayout.YEAR_DAYS
+     OGX.CalendarLayout.MONTH_WEEKS
+     OGX.CalendarLayout.MONTH_DAYS 
+     OGX.CalendarLayout.DAY_HOURS
+
 ## Engines
 
 
