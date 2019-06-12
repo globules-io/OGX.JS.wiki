@@ -4,7 +4,7 @@
 
 > Time periods can also be customized, if, for instance, you need to render 2 weeks at a time, or any time period that suits your needs.
 
-> OGX.Calendar uses [[OGX.GridSwiper|GridSwiper]] and [[OGX.List|List]] so they must be added to your project as well if you are using independent files instead of the whole framework.
+> OGX.Calendar uses [[OGX.GridSwiper|GridSwiper]] and [[OGX.List|List]] so they must be added to your project as well if you are using independent files instead of the framework file.
 
 ## Instantiate
 
