@@ -65,9 +65,8 @@
                return '';
           };
 
-          //Required, a value method that return an object containing the increment value
-          this.value = function(){
-                //In this example, our layout will increase/decrease the current date by 1 month
+          //Optional, a value method that return an object containing the increment value, default to the following
+          this.value = function(){                
                 return {value:1, unit:'months'};
           };
         
