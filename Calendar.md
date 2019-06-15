@@ -1,6 +1,6 @@
 **- This module is being updated -**
 
-> OGX.Calendar is an infinite multi function, multi layout calendar, that can render time periods, such as (and not limited to) centuries, decades, years, months, weeks, days (...) and custom data within each period. 
+> OGX.Calendar is locale aware, infinite multi function, multi layout calendar, that can render time periods, such as (and not limited to) centuries, decades, years, months, weeks, days (...) and custom data within each period. 
 
 > Time periods can also be customized, if, for instance, you need to render 2 weeks at a time, or any time period that suits your needs.
 
@@ -13,6 +13,8 @@
      };
 
      let calendar = new OGX.Calendar(config);
+
+> By default, OGX.Calendar uses a single layout, _MONTH_DAYS_ paired with the _DATE_DAY_NUMBER_ engine, which results in a standard calendar displaying days per month.
 
 ## Layouts
 
