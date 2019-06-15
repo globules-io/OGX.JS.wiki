@@ -52,15 +52,17 @@
 > You can also create custom layouts respecting a few rules. A layout needs a few public methods so the calendar knows what to do when a user swipes left/right.
 
      OGX.CalendarLayout.MY_CUSTOM_LAYOUT = function(){
-          
+          'use strict';
+           OGX.CalendarLayout.BASE_LAYOUT.call(this);
+
           //Optional, a labels method that returns an HTML string to render as top labels
           this.labels = function(){
-
+               return '';
           };
 
           //Optional, a html method that returns the layout an HTML string, defaults to empty string
           this.html = function(__date, __engine, __options){
-
+               return '';
           };
 
           //Required, a value method that return an object containing the increment value
@@ -71,7 +73,7 @@
         
           //Optional, a format used to display the current date with this layout, defaults to YYYY-MM
           this.format = function(){
-          
+                return 'YYYY-MM';
           };
 
      };
