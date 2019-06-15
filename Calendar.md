@@ -58,7 +58,7 @@
 
           };
 
-          //Required, a html method that returns the layout an HTML string
+          //Optional, a html method that returns the layout an HTML string, defaults to empty string
           this.html = function(__date, __engine, __options){
 
           };
@@ -67,6 +67,11 @@
           this.value = function(){
                 //In this example, our layout will increase/decrease the current date by 1 month
                 return {value:1, unit:'months'};
+          };
+        
+          //Optional, a format used to display the current date with this layout, defaults to YYYY-MM
+          this.format = function(){
+          
           };
 
      };
