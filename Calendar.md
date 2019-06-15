@@ -55,6 +55,7 @@
 
 ## Engines
 
+> An engine is used to render the content of a layout element. For instance, if you use the _MONTH_DAYS_ layout paired with the _DATE_DAY_NUMBER_, that engine will render in each and every layout element, the day of the given date.
 
 
 
