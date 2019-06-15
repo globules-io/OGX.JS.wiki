@@ -49,9 +49,39 @@
 
 ### Custom Layout
 
-> You can also use your own custom layout using 
+> You can also create custom layouts respecting a few rules. A layout needs a few public methods so the calendar knows what to do when a user swipes left/right.
 
-     OGX.CalendarLayout.CUSTOM
+     OGX.CalendarLayout.MY_CUSTOM_LAYOUT = function(){
+          
+          //Optional, a labels method that returns an HTML string to render as top labels
+          this.labels = function(){
+
+          };
+
+          //Required, a html method that returns the layout an HTML string
+          this.html = function(__date, __engine, __options){
+
+          };
+
+          //Required, a value method that return an object containing the increment value
+          this.value = function(){
+                //In this example, our layout will increase/decrease the current date by 1 month
+                return {value:1, unit:'months'};
+          };
+
+     };
+
+> Available units are
+
+     years
+     months
+     days
+     hours
+     minutes
+     seconds
+     milliseconds
+
+
 
 ## Engines
 
