@@ -96,9 +96,11 @@
 > Out of the box, only _DATE_DAY_NUMBER_ is available but you can easily create an engine for your calendar needs. For instance, if you wish to render custom data based on the date of each and every element, simply create a custom engine as follow
 
      OGX.CalendarEngine.MyCustomEngine = function(__date){
+
            //do some calculation here based on the date
            var myresult = 'some html content based on the date';
            return '<span class="someCSS">'+myresult +'</span>';
+
      };
 
 > This way, you can render any type of content inside your layout elements, such as graphs, stats, images, whatever you need.
