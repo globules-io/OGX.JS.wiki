@@ -65,6 +65,7 @@
            return '<span class="someCSS">'+myresult +'</span>';
      };
 
+> This way, you can render any type of content inside your layout elements, such as graphs, stats, images, whatever you need.
 
 
 
