@@ -93,6 +93,8 @@
 
 > An engine is used to render the content of a layout element. For instance, if you use the _MONTH_DAYS_ layout paired with the _DATE_DAY_NUMBER_, that engine will render in each and every layout element, the day of the given date.
 
+### Custom Engines
+
 > Out of the box, only _DATE_DAY_NUMBER_ is available but you can easily create an engine for your calendar needs. For instance, if you wish to render custom data based on the date of each and every element, simply create a custom engine as follow
 
      OGX.CalendarEngine.MyCustomEngine = function(__date){
