@@ -10,7 +10,8 @@
 
      let config = {
           container:_SELECTOR_ , //Required, The selector for the target HTML element   
-          date:_DATE_  //Optional, the current date, either a parse-able date or JS Date object    
+          date:_DATE_ ,  //Optional, the current date, either a parse-able date or JS Date object    
+          layouts:_ARRAY_ //Optional, an array of layout
      };
 
      let calendar = new OGX.Calendar(config);
