@@ -16,6 +16,20 @@
 
 > By default, OGX.Calendar uses a single layout, _MONTH_DAYS_, paired with the _DATE_DAY_NUMBER_ engine, which results in a standard calendar displaying days per month. Swiping left or right decrements/increments the month.
 
+### Multiple layouts
+
+> You can also declare multiple layouts and switch from one another by swiping up/down. Then swiping left/right will increment the date based on the unit and value of the layout. The following configuration displays the days of a months. Swiping down switches the layout to rendering days of the current week.
+
+     let config = {
+          container:_SELECTOR_,
+          layouts:[
+               {layout:'MONTH_DAYS', engine:'DATE_DAY_NUMBER'},
+               {layout:'WEEK_DAYS', engine:'DATE_DAY_NUMBER'}
+          ]
+     };
+
+> You can have as many layout/engine pairs as you want.
+
 ## Layouts
 
 > Out of the box, OGX.Calendar comes with a bunch of predefined layouts.
