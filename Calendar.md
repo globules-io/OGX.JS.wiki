@@ -115,6 +115,7 @@
         let id = __date.format('YYYY-MM-DD')+Math.round(Math.random()*10000);
         let el = '<div class="my_graph_engine" data-id="'+id+'"></div>';
 
+        //generic graph, ideally, you would get your data for your graph from another object
         function graph(){
              new Chartist.Line('.my_graph_engine[data-id="'+id+'"]', {
                   series: [
