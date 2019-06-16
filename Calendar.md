@@ -111,8 +111,8 @@
 
      OGX.CalendarEngine.MyGraphEngine = function(__date){
        
-        var d = __date.format('YYYY-MM-DD');
-        var el = '<div class="my_graph_engine" data-date="'+d+'"></div>';
+        let d = __date.format('YYYY-MM-DD');
+        let el = '<div class="my_graph_engine" data-date="'+d+'"></div>';
 
         function graph(){
              new Chartist.Line('.my_graph_engine[data-date="'+d+'"]', {
