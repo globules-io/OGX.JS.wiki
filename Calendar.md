@@ -16,7 +16,7 @@
 
      let calendar = new OGX.Calendar(config);
 
-> By default, OGX.Calendar uses a single layout, _MONTH_DAYS_, paired with the _DATE_DAY_NUMBER_ engine, which results in a standard calendar displaying days per month. Swiping left or right decrements/increments the month.
+> By default, OGX.Calendar uses a single layout, _MONTH_DAYS_, paired with the _DAY_NUMBER_ engine, which results in a standard calendar displaying days per month. Swiping left or right decrements/increments the month.
 
 ### Multiple layouts
 
