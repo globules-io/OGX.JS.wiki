@@ -107,7 +107,29 @@
 
      };
 
-> This way, you can render any type of content inside your layout elements, such as graphs, stats, images, whatever you need.
+> This way, you can render any type of content inside your layout elements, such as graphs, stats, images, whatever you need. The following engine renders a graph using [[chartist.js|https://github.com/gionkunz/chartist-js]].
+
+     OGX.CalendarEngine.MyGraphEngine = function(__date){
+       
+        var d = __date.format('YYYY-MM-DD');
+        var el = '<div class="my_graph_engine" data-date="'+d+'"></div>';
+
+        function graph(){
+             new Chartist.Line('.my_graph_engine[data-date="'+d+'"]', {
+                  labels: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+                  series: [
+                      [12, 9, 7, 8, 5]           
+                  ]
+                  }, {
+                  fullWidth: true,
+                  chartPadding: {
+                       right: 40
+                  }
+             });
+         }
+         setTimeout(graph, 0);
+         return el;   
+     };
 
 
 
