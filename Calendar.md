@@ -111,11 +111,12 @@
 
      OGX.CalendarEngine.MyGraphEngine = function(__date){
        
-        let d = __date.format('YYYY-MM-DD');
-        let el = '<div class="my_graph_engine" data-date="'+d+'"></div>';
+        //must gen an id for unique selector
+        let id = __date.format('YYYY-MM-DD')+Math.round(Math.random()*10000);
+        let el = '<div class="my_graph_engine" data-id="'+id+'"></div>';
 
         function graph(){
-             new Chartist.Line('.my_graph_engine[data-date="'+d+'"]', {
+             new Chartist.Line('.my_graph_engine[data-id="'+id+'"]', {
                   series: [
                       [12, 9, 7, 8, 5]           
                   ]
