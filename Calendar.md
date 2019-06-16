@@ -116,15 +116,11 @@
 
         function graph(){
              new Chartist.Line('.my_graph_engine[data-date="'+d+'"]', {
-                  labels: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
                   series: [
                       [12, 9, 7, 8, 5]           
                   ]
                   }, {
-                  fullWidth: true,
-                  chartPadding: {
-                       right: 40
-                  }
+                  fullWidth: true                  
              });
          }
          setTimeout(graph, 0);
