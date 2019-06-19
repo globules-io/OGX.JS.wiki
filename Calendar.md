@@ -25,12 +25,12 @@
      let config = {
           container:_SELECTOR_,
           layouts:[
-               {layout:'MONTH_DAYS', engine:'DAY_NUMBER'},
-               {layout:'WEEK_DAYS', engine:'DAY_NUMBER'}
+               {layout:'MONTH_DAYS', engine:'DAY_NUMBER', config:false},
+               {layout:'WEEK_DAYS', engine:'DAY_NUMBER', config:false}
           ]
      };
 
-> You can have as many layout/engine pairs as you want.
+> You can have as many layout/engine pairs as you want. Note that config is an extra object passed to the engine.
 
 ## Layouts
 
@@ -94,6 +94,15 @@
 ## Engines
 
 > An engine is used to render the content of a layout element. For instance, if you use the _MONTH_DAYS_ layout paired with the _DAY_NUMBER_, that engine will render in each and every layout element, the day of the given date.
+
+> Available engines out of the box are
+
+     DAY_NUMBER
+     CELL_VALUE
+
+> Note that _CELL_VALUE_ requires a format passed in the config object. _DAY_NUMBER_ is an actual shortcut to using _CELL_VALUE_ with config object as
+
+     {format:'DD'}
 
 ### Custom Engines
 
