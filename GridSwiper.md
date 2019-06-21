@@ -73,7 +73,7 @@
 
 > You can also render cells content using custom functions. Custom functions receive the relative and absolute grid point coordinates and the HTML element representing the content of the cell. Consider the following custom function
 
-     function renderStuff(relative_point, absolute_point, element){
+     function renderStuff(relative_point, absolute_point, direction_point, element){
           var html = 'My custom content for grid cell at '+relative_point.x+','+relative_point.y;
           return html;
      }
