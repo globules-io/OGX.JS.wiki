@@ -94,7 +94,7 @@
 
 > **absolute_point** is the overall offset based on the grid system.
 
-> **offset_point** is used to indicate the position of a cell around the centered cell, such as `{x:-1, y:0}` to indicate that the cell is left of the centered cell.
+> **offset_point** is used to indicate the position of a cell around the centered cell, such as `{x:-1, y:0}` to indicate that the cell is left of the centered cell, `{x:0, y:1}` would indicate the cell is below the centered cell.
 
 #### Content on-the-fly
 
