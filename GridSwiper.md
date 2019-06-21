@@ -52,7 +52,7 @@
 
 > You can also pass dynamic data based on the cell position by using a custom function. Consider this simple function that will return a different object based on the value of the passed relative cell point
 
-     function customData(relative_point, absolute_point){
+     function customData(relative_point, absolute_point, direction_point){
            if(relative_point.x > 5){
                  return {whatever:'whatever'};
            }
