@@ -52,7 +52,7 @@
 
 > You can also pass dynamic data based on the cell position by using a custom function. Consider this simple function that will return a different object based on the value of the passed relative cell point
 
-     function customData(relative_point, absolute_point, direction_point){
+     function customData(relative_point, absolute_point, offset_point){
            if(relative_point.x > 5){
                  return {whatever:'whatever'};
            }
@@ -73,7 +73,7 @@
 
 > You can also render cells content using custom functions. Custom functions receive the relative and absolute grid point coordinates and the HTML element representing the content of the cell. Consider the following custom function
 
-     function renderStuff(relative_point, absolute_point, direction_point, element){
+     function renderStuff(relative_point, absolute_point, offset_point, element){
           var html = 'My custom content for grid cell at '+relative_point.x+','+relative_point.y;
           return html;
      }
@@ -87,6 +87,14 @@
      ]};
 
 > In this configuration, the custom function will be called when displaying the top left of the map or the bottom right.
+
+#### Difference between points
+
+> **relative_point** is the point relative to your map. Loops are ignored here and the point will always be relative to your map length.
+
+> **absolute_point** is the overall offset based on the grid system.
+
+> **offset_point** is used to indicate which cells around the displayed cells have been rendered, depending on the direction of the swipe.
 
 #### Content on-the-fly
 
