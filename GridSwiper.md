@@ -90,9 +90,9 @@
 
 #### Difference between points
 
-> **relative_point** is the point relative to your map. Loops are ignored here and the point will always be relative to your map length.
+> **relative_point** is the point relative to your map. Loops are ignored here and the point will always be relative to your map length. This point will never pass the width/height of the map.
 
-> **absolute_point** is the overall offset based on the grid system.
+> **absolute_point** is the overall offset based on the grid system. Depending on your map, that point might be the same as the _relative_point_ at start, but in a _loop_ situation, the _absolute_point_ will keep increasing/decreasing passed the width/height of the map.
 
 > **offset_point** is used to indicate the position of a cell around the centered cell, such as `{x:-1, y:0}` to indicate that the cell is left of the centered cell, `{x:0, y:1}` would indicate the cell is below the centered cell.
 
