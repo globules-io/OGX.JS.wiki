@@ -45,6 +45,7 @@
      OGX.CalendarLayout.YEAR_DAYS        //Displays days per year
      OGX.CalendarLayout.MONTH_WEEKS      //Displays weeks per month
      OGX.CalendarLayout.MONTH_DAYS       //Displays days per month
+     OGX.CalendarLayout.WEEK_DAYS        //Displays days per week
      OGX.CalendarLayout.DAY_HOURS        //Displays hours per day
 
 > For instance, the _OGX.CalendarLayout.CENTURY_DECADES_ layout will display 10 zones, each representing a decade. Then on a right swipe, the century will be increased by 1. In other words, if you start with 1900, the layout will be composed of 10 zones, each representing 10 years and a swipe right would display the first decade of the 2000's.
