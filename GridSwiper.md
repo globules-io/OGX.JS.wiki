@@ -12,6 +12,7 @@
           map:_ARRAY_, //Optional, data map         
           start:_POINT_, //Optional, a 2D point coordinates of the grid cell to show at start, defaults to center of map
           loop:_BOOL_, //Optional, infinite loop
+          axis:_OBJECT_, //Optional, object to enable/disable axis, defaults to {x:true, y:true}
           chromeos:_BOOL_ //Optional, set to true if used on ChromeOS app
      };
      let swiper = new OGX.Gridswiper(config);
