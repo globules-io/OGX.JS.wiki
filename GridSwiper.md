@@ -134,7 +134,13 @@
 
 > If a start point is not passed, the component will calculate and use the center of the map as the starting point. If you wish to start to a specific location, pass a start point corresponding to the coordinates of the cell to display, such as
 
-     let config = {..., start:{x:0, y:0} ..}
+     let config = {..., start:{x:0, y:0}, ...}
+
+### Axis
+
+> You can also force an axis to be disabled by using the axis flag. The following disables swipping vertically, no matter if the map has multiple rows. Note that using a map with only 1 row automatically disables the vertical axis
+
+     let config = {..., axis:{x:true, y:false}, ...}
 
 ## Events
 
