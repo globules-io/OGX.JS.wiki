@@ -151,6 +151,10 @@
      swiper.setMap(__map, __start_pt); //Set map (2DArray) and optional start point
      swiper.setMapCell(__point, __data); //Set or update data in map
      swiper.getCells(); //Return rendered cells as {abs:point, abs:point, offset:abs:point, element:HTMelement}
+     swiper.setTopCell(_content_); //Set the content for cell top to current cell
+     swiper.setBottomCell(_content_); //Set the content for cell bottom to current cell
+     swiper.setLeftCell(_content_); //Set the content for the cell left to current cell
+     swiper.setRightCell(_content_); //Set the content for the cell right to current cell
 
 ## Events
 
@@ -164,17 +168,6 @@
      swiper.enable();
      swiper.disable();
 
-## Get/Set
-
-     swiper.setMap(_2DArray_); //Set the map
-     swiper.setCell(_point_, _content_); //Set map cell given absolute point
-     swiper.getCell(_point_); //Get map cell given absolute point
-     swiper.setRelCell(_point_, _content_); //Set map cell given a relative point
-     swiper.getRelCell(_point_); //Get map cell given a relative point
-     swiper.setTopCell(_content_); //Set the content for cell top to current cell
-     swiper.setBottomCell(_content_); //Set the content for cell bottom to current cell
-     swiper.setLeftCell(_content_); //Set the content for the cell left to current cell
-     swiper.celRightCell(_content_); //Set the content for the cell right to current cell
 
 ## Destroy
  
