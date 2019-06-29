@@ -142,6 +142,16 @@
 
      let config = {..., axis:{x:true, y:false}, ...}
 
+## Methods
+
+     swiper.swipeRight();
+     swiper.swipeLeft();
+     swiper.swipeUp();
+     swiper.swipeDown();
+     swiper.setMap(__map, __start_pt); //Set map (2DArray) and optional start point
+     swiper.setMapCell(__point, __data); //Set or update data in map
+     swiper.getCells(); //Return rendered cells as {abs:point, abs:point, offset:abs:point, element:HTMelement}
+
 ## Events
 
      OGX.GridSwiper.SWIPE_RIGHT
