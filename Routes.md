@@ -130,7 +130,7 @@ For something as simple as this, adding a routing would actually be more lines o
 
 > For that we will need to change our Stage markup to have 2 elements where we can instantiate views. If our Stage markup is never going to change, we can just pass it when we instantiate the stage.
 
-      app.addStage('stage1', 'Stage', {scopes:['public'], routing:routing, observe:false, html:'<div id="viewA"></div><div id="viewB"></div>'});  
+      app.addStage('stage1', 'Stage', {scope:['public'], routing:routing, observe:false, html:'<div id="viewA"></div><div id="viewB"></div>'});  
 
 > If we ever wanted our stage to have dynamic markup, then we would instead pass the markup in the routing such as
 
