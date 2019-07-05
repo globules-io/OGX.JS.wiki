@@ -4,7 +4,7 @@
 
      let config = {
           container:_SELECTOR_, //Required, selector
-          scopes:_ARRAY_, //Optional, array of scopes
+          scope:_ARRAY_, //Optional, array of scope
           enabled:true|false, //Optional, defaults to true
           speed:_INT_ //Optional, Transition speed, defaults to 200,
           data:_ARRAY_ //See below
@@ -18,7 +18,7 @@
      {
           label:_STRING_, //Required, the label of the node,
           icon:_STRING_, //Optional, a CSS icon class
-          scopes:_ARRAY, //Optional, The array of scopes for which this node is visible
+          scope:_ARRAY, //Optional, The array of scope for which this node is visible
           items:_ARRAY_ //Optional, sub nodes
      }
 
@@ -40,34 +40,34 @@
           ]
      }
 
-### Scopes
+### Scope
 
 > OGX.StackedTree supports scoping, meaning that, depending on your user class, you can chose to hide certain nodes of the tree. For instance, if you wish to display a bigger tree with more information if a user is logged, such as
 
      {
           container:'#myDiv',
-          scopes:['public'],
+          scope:['public'],
           data:[
-              {label:'Meat', icon:'meat', scopes:['public', 'user']}, 
-              {label:'Fish', icon:'meat', scopes:['user']}
+              {label:'Meat', icon:'meat', scope:['public', 'user']}, 
+              {label:'Fish', icon:'meat', scope:['user']}
           ]
      }
 
-> In this case, the component is initiated with only one scope in its scopes array, the _public_ scope, so it will only display the nodes that have at least _public_ in its scopes array. In this example, only the _Meat_ node will be displayed.
+> In this case, the component is initiated with only one scope in its scope array, the _public_ scope, so it will only display the nodes that have at least _public_ in its scope array. In this example, only the _Meat_ node will be displayed.
 
-> Now if your visitor logs in and you now wish to display the _Meat_ node, you can update the scopes of the component to reflect that, such as
+> Now if your visitor logs in and you now wish to display the _Meat_ node, you can update the scope of the component to reflect that, such as
 
-     tree.setScopes(['user']);
+     tree.setScope(['user']);
 
-> The component will display all nodes with the _user_ scope in its scopes array, or even do
+> The component will display all nodes with the _user_ scope in its scope array, or even do
 
-     tree.setScopes(['public', 'user']);
+     tree.setScope(['public', 'user']);
 
-> Now the component will display all nodes with _public_ and/or _user_ scopes
+> Now the component will display all nodes with _public_ and/or _user_ scope
 
 ## Get/Set
 
-     tree.setScopes(_ARRAY_);
+     tree.setScope(_ARRAY_);
      tree.setPath(_ARRAY_);
 
 ## Enable/Disable
