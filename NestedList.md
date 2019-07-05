@@ -8,7 +8,7 @@
           container:_SELECTOR_, //requited, the HTML element where to instantiate this component
           enabled:true|false, //optional, defaults to true
           mode:OGX.NestedList.MODE_DYNAMIC|OGX.NestedList.MODE_STATIC, //optional, defaults to MODE_STATIC
-          scopes:_ARRAY_, //optional, defaults to ['public']  
+          scope:_ARRAY_, //optional, defaults to ['public']  
           list:_ARRAY_ //Array of items to display, depends on mode,
           order:_ARRAY_ //Optional, a partial or complete list for ordering nests,
           core:_APP_ //Optional, instance of OGX.App
@@ -21,7 +21,7 @@
 
 > _OGX.NestedList_ expects as data, an array of objects following this format in static mode (MODE_STATIC). Use this mode if you intent to render HTML content.
 
-     {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_}
+     {title:_STRING_, body:_HTML_STRING_, scope:_ARRAY_, open:_BOOL_}
 
 #### View as content
 
@@ -34,7 +34,7 @@
      {
           title:_STRING_, 
           body:_HTML_STRING_, 
-          scopes:_ARRAY_, 
+          scope:_ARRAY_, 
           open:_BOOL_, 
           view:{
             name:_STRING_,
@@ -48,7 +48,7 @@
 
 > _OGX.NestedList_ also support displaying list of objects in its nests and to do so it uses _OGX.DynamicList_. To use a nest as a _OGX.DynamicList_, the format must be as follow:
 
-     {title:_STRING_, body:_HTML_STRING_, scopes:_ARRAY_, open:_BOOL_, display:_DISPLAY_OBJECT_, list:_ARRAY_ ,... more options as desired for OGX.DynamicList}
+     {title:_STRING_, body:_HTML_STRING_, scope:_ARRAY_, open:_BOOL_, display:_DISPLAY_OBJECT_, list:_ARRAY_ ,... more options as desired for OGX.DynamicList}
 
 ### Ordering
 
@@ -81,7 +81,7 @@
      list.updateItemHeight(_NEST_TITLE_); //Recompute the internal height of nest
      list.getView(_NEST_TITLE_); //Returns the OGX.View instantiated in a nest
      list.getList(_NEST_TITLE_); //Returns the OGX.Dynamic instantiated in a nest
-     list.setScopes(_ARRAY_); //Change the current scope
+     list.setScope(_ARRAY_); //Change the current scope
      list.updateItem(_INDEX_, _HTML_STRING_); //Replace content given index
      list.updateHeight(_INDEX_); //Recalculate the height of a nested item given index
 
@@ -102,25 +102,25 @@
 
 ## Scoping
 
-The component can display different containers based on scopes. To use scoping, you must set the current scopes of the component in its config
+The component can display different containers based on scopes. To use scoping, you must set the current scope of the component in its config
 
-     scopes:['admin', 'finance']
+     scope:['admin', 'finance']
 
-meaning the component will display all containers that match the _admin_ OR _finance_ scope. If a node or container does not possess any of the scopes, it won't display. You can of course update the scopes of the component on the fly using _setScopes_
+meaning the component will display all containers that match the _admin_ OR _finance_ scope. If a node or container does not possess any of the scope, it won't display. You can of course update the scope of the component on the fly using _setScope_
 
 ## Example
 Here is an example of a configuration for the component.
 
      let config = {
           container:'#mydiv', 
-          scopes:['admin', 'finance'],
+          scope:['admin', 'finance'],
           data:[
-               {title:'Permissions', body:'some html', scopes:['admin'], open:false},
-               {title:'Details', body:'some html', scopes:['admin', 'hr'], open:true},
-               {title:'Profile', body:'some html', scopes:['admin', 'hr'], open:true}, 
-               {title:'Rate', body:'some html', scopes:['admin', 'finance'], open:true},              
-               {title:'Stats', body:'some html', scopes:['admin', 'hr'], open:true}, 
-               {title:'Notes', body:'some html', scopes:['admoin', 'hr'], open:false}
+               {title:'Permissions', body:'some html', scope:['admin'], open:false},
+               {title:'Details', body:'some html', scope:['admin', 'hr'], open:true},
+               {title:'Profile', body:'some html', scope:['admin', 'hr'], open:true}, 
+               {title:'Rate', body:'some html', scope:['admin', 'finance'], open:true},              
+               {title:'Stats', body:'some html', scope:['admin', 'hr'], open:true}, 
+               {title:'Notes', body:'some html', scope:['admoin', 'hr'], open:false}
           ]
       }
 
