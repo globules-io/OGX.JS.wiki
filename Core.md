@@ -12,7 +12,7 @@
          "routing":{},
          "stages":{},
          "templates":{},
-         "scopes":["public"]         
+         "scope":["public"]         
      }
 
 ## Routing
@@ -84,9 +84,9 @@
      app.getJSON('my.json');
 
 
-## Scopes
+## Scope
 
-> An array of available scopes for the entire application. If your application doesn't handle multiple types of users with different permissions, leave it to _["public"]_
+> An array of available scope for the entire application. If your application doesn't handle multiple types of users with different permissions, leave it to _["public"]_
      
 
 ## Instantiate
