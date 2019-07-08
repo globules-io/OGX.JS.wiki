@@ -33,9 +33,6 @@
     array.get(_QUERY_); //Returns a OGX.List with all matched items(s) based on a query object
     array.last(); //Returns the last item of the list
     array.swap(_INDEX0_, _INDEX1_); //Swaps 2 items
-    array.cache(_PROPERTY_); //Caches objects given a property
-    array.uncache(_PROPERTY_); //Destroy cache given a property
-    array.read((_PROPERTY_, _VALUE_); //Get object from cache given property/value pair
 
 >All _find_ methods return a single object if the _limit_ is set to 1. Otherwise, they return a OGX.List with the matched document(s).
 
@@ -203,23 +200,7 @@
 
 > You can also use the get function for _deep path queries_, such as
 
-       let res = array.get({"travel.start":{eq:"2018-10-10"}});
-
-## Caching
-
-> You can also cache your list of objects given a property. For instance, if you have a long list of objects that all have a unique _id_ and that you often need to retrieve some objects by _id's_, it would be recommended to not have to cycle the entire list to get to your object. It would be better to cache the list first and then read the cache.
-
-> To cache a list by _id_
-
-      array.cache('id');
-
-> Then to access quickly, for instance, an object with _id_ = 100
-
-      let o = array.read('id', 100);
-
-> Keep in mind that if you add or remove elements to the list, you need to re-cache this property of the list. The purpose of the caching is solely to access a big list that doesn't change (often).
-
-    
+       let res = array.get({"travel.start":{eq:"2018-10-10"}});   
 
 ## Grouping
 
