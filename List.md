@@ -204,6 +204,21 @@
 > You can also use the get function for _deep path queries_, such as
 
        let res = array.get({"travel.start":{eq:"2018-10-10"}});
+
+## Caching
+
+> You can also cache your list of objects given a property. For instance, if you have a long list of objects that all have a unique _id_ and that you often need to retrieve some objects by _id's_, it would be recommended to not have to cycle the entire list to get to your object. It would be better to cache the list first and then read the cache.
+
+> To cache a list by _id_
+
+      array.cache('id');
+
+> Then to access quickly, for instance, an object with _id_ = 100
+
+      let o = array.read('id', 100);
+
+> Keep in mind that if you add or remove elements to the list, you need to re-cache this property of the list. The purpose of the caching is solely to access a big list that doesn't change (often).
+
     
 
 ## Grouping
