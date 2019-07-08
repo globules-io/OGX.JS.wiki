@@ -33,6 +33,9 @@
     array.get(_QUERY_); //Returns a OGX.List with all matched items(s) based on a query object
     array.last(); //Returns the last item of the list
     array.swap(_INDEX0_, _INDEX1_); //Swaps 2 items
+    array.cache(_PROPERTY_); //Caches objects given a property
+    array.uncache(_PROPERTY_); //Destroy cache given a property
+    array.read((_PROPERTY_, _VALUE_); //Get object from cache given property/value pair
 
 >All _find_ methods return a single object if the _limit_ is set to 1. Otherwise, they return a OGX.List with the matched document(s).
 
