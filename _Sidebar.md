@@ -4,8 +4,9 @@
 * [[Getting started|Quick-start-up-guide]]
 * [[CLI|CLI]]
 * [[FAQs|Faqs]]
+* [[OML|OML]]
 * Core
-   * [[Core|Core]]
+   * [[App|Core]]
    * [[Stages|Stages]]
    * [[Theater|Theater]]
    * [[Views|Views]]
