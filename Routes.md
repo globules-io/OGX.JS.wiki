@@ -1,9 +1,18 @@
 > _OGX.JS_ provides a routing system that is also linked to the browser history. In _OGX.JS_, a route defines a set of [[OML|OML]] nodes to be instanced into a stage.
 
+> Routes have similarities with back-end routes using Mod Rewrite, that you might be familiar with if you use Apache or IIS. They use regular expression to direct the request to the proper node.
+
+## Format
+
+> The format for a route is the following
+
+     {"stage/url":[OML Node]}
 
 
 
-# OBSOLETE - REWRITE IN PROGRESS - V1.0
+
+
+# OBSOLETE BELOW - REWRITE IN PROGRESS - V1.0
 ## Simple static application with one main view
 
 > Let's pretend we want to build a very simple app that has 2 screens and each screen will take the entire screen. We first display one view and on click on a button in that view, we display the 2nd screen/view. Our very basic app stack would look like this
