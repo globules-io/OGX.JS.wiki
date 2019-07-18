@@ -38,6 +38,7 @@ Here are some OML selectors you will encounter across the framework
       .someClass:someObject      
       default:someObject
       someObjectid:someObject
+      break:Point
       node:OML
 
           
