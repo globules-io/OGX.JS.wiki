@@ -17,12 +17,12 @@
 
           'use strict';
       
-           this.constructor = function(){
+           this.construct = function(){
                 
            };       
 	
 	   this.destroy = function(){
-               //code here is fired by the core - destroy everything               
+               //destroy anything here that is not a Uxi node           
 	   };	
      };	
 
