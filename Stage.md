@@ -23,7 +23,7 @@
 
           'use strict'; 
         
-          this.constructor = function(){	
+          this.construct = function(){	
 
           };
      };
