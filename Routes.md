@@ -2,13 +2,13 @@
 
 > Routes have similarities with back-end routes using Mod Rewrite, that you might be familiar with if you use Apache or IIS. They use regular expression to direct the request to the proper node.
 
-## Format
+### Format
 
 > The format for a route is the following
 
      {"stage/url":[OML Node]}
 
-## Static Route
+### Static Route
 
 > Let's write a very simple route without worrying about the OML part for now
 
@@ -18,7 +18,9 @@
 
      {"stage1/home/promo":[OML Node]}
 
-  
+### Dynamic Route  
+
+> You can also generate data from a route, using a dynamic route
 
 
 
