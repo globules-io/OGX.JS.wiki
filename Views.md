@@ -9,8 +9,11 @@
 ## Skeleton
 
     require('Views.NAME_OF_YOUR_VIEW', 'View');
+
     OGX.Views.NAME_OF_YOUR_VIEW = function(){
+
           construct(this, 'Views.NAME_OF_YOUR_VIEW');
+
           'use strict';
       
            this.constructor = function(){
