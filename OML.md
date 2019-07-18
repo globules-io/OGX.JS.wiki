@@ -56,7 +56,7 @@ Here are some OML selectors you will encounter across the framework
 
      {"myPopup:Popup":{
           "width":"50%", "height":"50%", "title":"Popup", "drag":true, "resize":true,
-           "node:OML":[
+          "node:OML":[
                  {"default:Template":{"id":"MyTemplate"}}
            ]
      }}
@@ -65,7 +65,7 @@ Here are some OML selectors you will encounter across the framework
 
      {"myPopup:Popup":{
           "width":"50%", "height":"50%", "title":"Popup", "drag":true, "resize":true,
-           "node:OML":[
+          "node:OML":[
                  {"default:Container":{
                       "id":"someid", "tabs":true,
                        "node:OML":[
