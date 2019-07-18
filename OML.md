@@ -80,6 +80,11 @@ Here are some OML selectors you will encounter across the framework
 
 > With OML you can create a virtually unlimited tree of Objects.
 
+### Creation
+
+> OML nodes can be added at anytime, not only to create a base interface! Every Object in OGX.JS extends the [[Uxi|Uxi]] Class. To create a tree an objects from, for instance, a [[View|OGX.View]]
+
+      this.create([OML node]);
 
 
 
