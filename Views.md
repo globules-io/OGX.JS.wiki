@@ -29,13 +29,13 @@
 
 ## Instantiate 
 
-> From any Uxi
+> From any Object extending Uxi
 
      this.create(__Class, __config);
 
->To a window
+> Creating an adding to the node stack later on
 
-     app.addToWindow(_WINDOW_NAME_, _CONFIG_);
+     let o = OGX.Object.create(__Class, __config);
 
 ### Configuration
 
