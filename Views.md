@@ -26,16 +26,27 @@
 	   };	
      };	
 
+## OML
+
+> The OML node of a View 
+
+     {"selector:Views.NAME_OF_MY_VIEW':__config}
+  
 
 ## Instantiate 
 
-> From any Object extending Uxi
+> To create an object and add it to the node stack, from any [[UXi|Uxi]], do
 
      this.create(__Class, __config);
 
 > Creating an adding to the node stack later on
 
      let o = OGX.Object.create(__Class, __config);
+
+> Creating using OML
+
+     OGX.OML.addNode([OML Node]);
+
 
 ### Configuration
 
