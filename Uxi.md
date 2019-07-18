@@ -1,38 +1,81 @@
 > _Uxi_ is the base object that all other UI classes extend. It manages the base state of an object, such as active or inactive, sleeping or awake, and some capacities over its own nodes. It is an important part of the framework.
 
+
 ## Methods
 
 ### enable
+> Overwrite use this method to enable whatever you need that you have created in your Object that is **NOT** another Uxi object. 
+
+     instance.enable();
+
 
 ### disable
+> Overwrite use this method to disable whatever you need that you have created in your Object that is **NOT** another Uxi object and that you want your own control over
+
+     instance.enable();
 
 ### ux
+> This method is like the enable/disable duo except it is passed true or false. It is also linked to the focus/blur methods. When the object is blurred, this method receives false, when it is focused, it receives true
 
-### blur 
-
-### focus
-
-### blurNodes
-
-### focusNodes
+     instance.ux(boolean);
 
 ### create
+> This method creates an Object and adds it to its tree
+
+     instance.create(class, config);
 
 ### find
+> This method retrieves a list of nodes from the object's tree
+
+     let array = instance.find(class, id); 
 
 ### gather
+> This method retrieves a list of nodes given one or more types/classes, from the object's tree
+
+     let array = instance.gather(string|array);
 
 ### add 
+> This method adds a node to the object's own tree
+
+     instance.add(object);
 
 ### remove
+> This method removes a node from the object's own tree
+
+     instance.remove(id, class);
 
 ### clear
+> This method destroys and delete all nodes off of the object's own tree
+
+     instance.clear();
 
 ### show 
+> Override this method to create your own show behavior. The default behavior is `display:none`
+
+     instance.show();
+
 
 ### hide
 
 ### resize
 
 ### resizeNodes
+
+### blur 
+> This is an internal method that you should not override. It disables/blur itself and of all the nodes of its tree. Blur/focus is automatic and you do not have to worry about this method.
+
+     instance.blur();
+
+### focus
+> This is an internal method that you should not override. It enables/focus itself and all the nodes of its tree. Blur/focus is automatic and you do not have to worry about this method.
+
+     instance.blur();
+
+### blurNodes
+> This is an internal method that you should not override. It enables/focus all the nodes of its tree. Blur/focus is automatic and you do not have to worry about this method.
+
+### focusNodes
+> This is an internal method that you should not override. It disables/blurs all the nodes of its tree. Blur/focus is automatic and you do not have to worry about this method.
+
+
 
