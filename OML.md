@@ -28,7 +28,7 @@
           ]
      }}
 
-#### Selectors 
+### Selectors 
 
 > Most of the time, a selector is a standard selector such as #myDiv or .myClass but there are also reserved selectors. Some objects do not require a selector, such as Popups and Windows because they are added by default to the object creating them.
 
@@ -40,7 +40,7 @@ Here are some OML selectors you will encounter across the framework
       default:someObject
           
 
-#### Placeholders
+### Placeholders
 
 > Also, some components will generate placeholders on their own, as they have their own mechanic to deal with placeholders. Let's take the example of a _Popup_. It will generate a single placeholder that is the body of himself. Now it would be very tedious to have to write the name of the default selector per class, to put anything in it. For this reason, the _default_ selector exists.
 
