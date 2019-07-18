@@ -24,6 +24,7 @@
    * [[Controllers|Controllers]]
 * Components
    * [[Calendar|Calendar]]
+   * [[Carousel|Carousel]]
    * [[ChatRoom|ChatRoom]]   
    * [[ContentIndicator|ContentIndicator]] 
    * [[DisplayList|DisplayList]]
@@ -44,7 +45,7 @@
    * [[ToolTiper|ToolTiper]]
    * [[Tree|Tree]]
    * [[TreedList|TreedList]]
-   * [[ViewSwiper|ViewSwiper]]
+   
 * Helpers
    * [[ColorTools|ColorTools]]
    * [[FormTools|FormTools]]
