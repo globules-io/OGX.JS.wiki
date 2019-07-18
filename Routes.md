@@ -20,7 +20,9 @@
 
 ### Dynamic Route  
 
-> You can also generate data from a route, using a dynamic route
+> You can also generate data from a route, using a dynamic route.
+
+     
 
 
 
