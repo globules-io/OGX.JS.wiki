@@ -1,11 +1,11 @@
-> _OGX.JS_ provides another swipe component, _OGX.ViewSwiper_. Unlike [[OGX.GridSwiper|GridSwiper]], _OGX.ViewSwiper_ expects a limited number of panels (or views) and is only swipeable horizontally. 
+> _OGX.JS_ provides another swipe component, _OGX.Carousel_. Unlike [[OGX.GridSwiper|GridSwiper]], _OGX.Carousel_ expects a limited number of panels (or views) and is only swipeable horizontally. 
 
 <p align="center"><img src="https://drive.google.com/uc?id=1KW_SC86boFZ_-WTxOB2UAXdCwdvR0gTs" style="display:inline-block; margin:auto;"/><p>
-<p align="center"><i>ViewSwiper + ContentIndicator</i></p>
+<p align="center"><i>Carousel + ContentIndicator</i></p>
 
 ## Instantiate
 
-> _OGX.ViewSwiper_ can be used in different manners. It can be used to automatically add to the stage the views declared in the view array. In this case, _ARRAY_ is an array of view configuration objects. It expects the same object as you would use by adding to the stage using _app.AddToStage()_ method. You must also pass the instance of _OGX.App_ (your app) so it can use its addToStage method to create the views.
+> _OGX.Carousel_ can be used in different manners. It can be used to automatically add to the stage the views declared in the view array. In this case, _ARRAY_ is an array of view configuration objects. It expects the same object as you would use by adding to the stage using _app.AddToStage()_ method. You must also pass the instance of _OGX.App_ (your app) so it can use its addToStage method to create the views.
 //to do : rewrite this
 
      let config = {
@@ -14,7 +14,7 @@
           core: _OGX.App_ //(Required if intent to addToStage), the instance of OGX.App (your app),
           blur:_BOOL_ //Optional, defaults to true, if the component should blur views out of display
      };
-     let swiper = new OGX.ViewSwiper(config);
+     let swiper = new OGX.Carousel(config);
 
 > For instance, we could use this component for a home view, which would display 3 sub views, such as Login, Register and Recover. In this case, we would do
 
@@ -27,7 +27,7 @@
               {name:'Recover', template:'Recover', observe:false}
          ]
     };
-    let swiper = new OGX.ViewSwiper(config);
+    let swiper = new OGX.Carousel(config);
 
 > Note that the views instantiated within this component will receive a blur/focus call when the user swipes.
 
@@ -66,10 +66,10 @@
 > You can listen to user interactions over this component by doing
 
      swiper.el.on(
-          OGX.ViewSwiper.READY | //Fires when the component is ready
-          OGX.ViewSwiper.SWIPE | //Fires when the user has swiped
-          OGX.ViewSwiper.DRAG  | //Fires when the user starts a drag (before it is transformed to a swipe)
-          OGX.ViewSwiper.RESTORE, //Fires if DRAG isn't converted to SWIPE and restores the positions
+          OGX.Carousel.READY | //Fires when the component is ready
+          OGX.Carousel.SWIPE | //Fires when the user has swiped
+          OGX.Carousel.DRAG  | //Fires when the user starts a drag (before it is transformed to a swipe)
+          OGX.Carousel.RESTORE, //Fires if DRAG isn't converted to SWIPE and restores the positions
           function(__event, __data){
           }
       );
@@ -77,10 +77,10 @@
 > To stop listening
 
     swiper.el.off(
-          OGX.ViewSwiper.READY | //Fires when the component is ready
-          OGX.ViewSwiper.SWIPE | //Fires when the user has swiped
-          OGX.ViewSwiper.DRAG  | //Fires when the user starts a drag (before it is transformed to a swipe)
-          OGX.ViewSwiper.RESTORE //Fires if DRAG isn't converted to SWIPE and restores the positions
+          OGX.Carousel.READY | //Fires when the component is ready
+          OGX.Carousel.SWIPE | //Fires when the user has swiped
+          OGX.Carousel.DRAG  | //Fires when the user starts a drag (before it is transformed to a swipe)
+          OGX.Carousel.RESTORE //Fires if DRAG isn't converted to SWIPE and restores the positions
       );
 
 ## Destroy
