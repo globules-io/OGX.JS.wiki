@@ -14,7 +14,7 @@
           "id":"myTemplate"
      }}    
 
-> Now let's pretend that the template created other placeholders (other _DIV's_) and that we want to add other templates inside each of them, we could do
+> Now let's pretend that the HTML template holds other placeholders (other _DIV's_) and that we want to add other templates inside each of them, we could do
 
      {"#myDiv:Template":{
           "id":"myTemplate",
