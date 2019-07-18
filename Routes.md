@@ -27,6 +27,15 @@
            ...
      }
 
+### Navigation
+
+> Navigating is done by calling
+
+     app.goto(route);
+
+> A practical example
+
+     app.goto("stage1/users/123456/profile", {additional:'data'});
 
 
 
