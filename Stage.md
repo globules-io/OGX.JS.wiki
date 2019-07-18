@@ -4,6 +4,13 @@
 
 >Stages that are put in the background are offloaded off the screen and most of their components (windows, overlays, popups) are snoozed (in a sleep state) but you can still interact with views.
 
+## Stack
+
+> Views by default extend 
+
+      Uxi, Overlay, Touch;
+
+
 ## Skeleton
 
 > Due to the architecture of the framework, a stage must use the following skeleton.
