@@ -3,7 +3,7 @@
 
 
 
-#OBSOLETE - REWRITE IN PROGRESS - V1.0
+# OBSOLETE - REWRITE IN PROGRESS - V1.0
 ## Simple static application with one main view
 
 > Let's pretend we want to build a very simple app that has 2 screens and each screen will take the entire screen. We first display one view and on click on a button in that view, we display the 2nd screen/view. Our very basic app stack would look like this
