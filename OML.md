@@ -35,9 +35,11 @@
 Here are some OML selectors you will encounter across the framework
  
       #someDiv:someObject
-      .someClass:someObject
-      node:OML
+      .someClass:someObject      
       default:someObject
+      someObjectid:someObject
+      node:OML
+
           
 
 ### Placeholders
