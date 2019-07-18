@@ -1,6 +1,4 @@
-## Organix Markup Language
-
-> OML is a JSON based markup language to create complex UI interfaces with OGX.JS. 
+> OML, short for _Organix Markup Language_, is a JSON based markup language to create complex UI interfaces with OGX.JS. 
 
 ### Nodes
 > OML is composed of JSON Nodes identified by a name of format _selector:Class_. A complete node looks like this
