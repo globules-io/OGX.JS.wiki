@@ -6,6 +6,7 @@
 * [[FAQs|Faqs]]
 * [[OML|OML]]
 * Core
+   * [[Uxi|Uxi]]
    * [[App|Core]]
    * [[Stages|Stages]]
    * [[Theater|Theater]]
@@ -44,8 +45,7 @@
    * [[TagManager|TagManager]]
    * [[ToolTiper|ToolTiper]]
    * [[Tree|Tree]]
-   * [[TreedList|TreedList]]
-   
+   * [[TreedList|TreedList]]   
 * Helpers
    * [[ColorTools|ColorTools]]
    * [[FormTools|FormTools]]
