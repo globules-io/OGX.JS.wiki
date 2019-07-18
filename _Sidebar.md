@@ -21,6 +21,7 @@
    * [[Templater|Templater]]
    * [[DisplayObject|DisplayObject]]
 * Routing
+   * [[Options|RouteOptions]]
    * [[Routes|Routes]]
 * Controllers
    * [[Controllers|Controllers]]
