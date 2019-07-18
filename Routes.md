@@ -8,6 +8,18 @@
 
      {"stage/url":[OML Node]}
 
+## Static Route
+
+> Let's write a very simple route without worrying about the OML part for now
+
+     {"stage1/home":[OML Node]}
+
+> This route will redirect the end user to the _home_ node of the application. You can of course have depth in your url, such as
+
+     {"stage1/home/promo":[OML Node]}
+
+  
+
 
 
 
