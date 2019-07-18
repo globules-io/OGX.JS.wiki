@@ -8,7 +8,7 @@
 * Core
    * [[Uxi|Uxi]]
    * [[App|Core]]
-   * [[Stages|Stages]]
+   * [[Stage|Stage]]
    * [[Theater|Theater]]
    * [[Views|Views]]
    * [[Windows|Windows]]
