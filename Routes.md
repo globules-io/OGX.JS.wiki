@@ -20,7 +20,15 @@
 
 ### Dynamic Route  
 
-> You can also generate data from a route, using a dynamic route.
+> You can also generate data from a route, using a dynamic route and and OML node. If the following example, the possible elements of node receive "id":[capture id]
+ 
+     {"stage1/users/([0-9]+)/profile":{
+          "properties:Route":["id"],
+           ...
+     }
+
+
+
 
      
 
