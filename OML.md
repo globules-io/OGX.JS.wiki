@@ -39,6 +39,7 @@ Here are some OML selectors you will encounter across the framework
       default:someObject
       someObjectid:someObject
       break:Point
+      properties:Route
       node:OML
 
           
