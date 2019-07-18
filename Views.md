@@ -8,27 +8,15 @@
 
 ## Skeleton
 
+    require('Views.NAME_OF_YOUR_VIEW', 'View');
     OGX.Views.NAME_OF_YOUR_VIEW = function(){
+          construct(this, 'Views.NAME_OF_YOUR_VIEW');
           'use strict';
-          //mandatory, this extends the base view
-          OGX.BaseView.call(this);
-          this.constructor = function(){
+      
+           this.constructor = function(){
                 
-          };
-
-	  //optional - focus the view
-	  this.focus = function(){
-		//code here is fired when the view is visible (ie. not child of a hidden stage or hidden window)
-                //a good practice is to call that.ux(true); here to turn on listeners on focus
-	   };
-
-	   //optional - blur the view
-	   this.blur = function(){
-               //code here is fired when the view becomes invisible (ie. part of a hidding stage or window)
-               //a good practice is to call that.ux(false); here to turn off listeners on blur
-	   };
-
-	   //optional - turn on off listeners
+           };       
+	
 	   this.ux = function(__bool){
                if(__bool){
 		  //code here is fired by the core - this is where to turn on listeners	
@@ -42,6 +30,8 @@
                //code here is fired by the core - destroy everything               
 	   };	
      };	
+
+
 
 ## Instantiate 
 
