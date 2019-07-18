@@ -8,12 +8,12 @@
 * Core
    * [[Uxi|Uxi]]
    * [[App|Core]]
-   * [[Stage|Stage]]
-   * [[Theater|Theater]]
-   * [[Views|Views]]
+   * [[Stage|Stage]]   
+   * [[View|View]]
    * [[Windows|Windows]]
    * [[Popups|Popups]]
    * [[Overlays|Overlays]]
+   * [[Theater|Theater]]
    * [[Sounds|Sounds]]
    * [[List|list]]   
 * Templating
