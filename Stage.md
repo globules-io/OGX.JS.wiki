@@ -8,11 +8,16 @@
 
 > Due to the architecture of the framework, a stage must use the following skeleton.
 
+     require('NAME_OF_YOUR_STAGE', 'Stage');
+
      OGX.Stages.NAME_OF_YOUR_STAGE = function(){
+      
+          construct(this, 'NAME_OF_YOUR_STAGE');
+
           'use strict'; 
-           OGX.BaseStage.call(this);
         
           this.constructor = function(){	
+
           };
      };
 
@@ -21,45 +26,3 @@
 >If you are using the [[CLI|CLI]], you can create a new stage by doing
 
      ogx create stage MyStage
-
-## Methods
-
-> Add a stage to the app
-
-     app.addStage(_CONFIG_);
-
-> Remove that stage from the app
-
-    app.removeStage(_STAGE_NAME_);
-
-> Use another stage (to add/remove views for instance)
-
-    app.useStage(_STAGE_NAME_);
-
-> Get the current stage (name) in use
-
-    app.getCurrentStage();
-
-> Get the stage instance
-
-    app.getStage(_STAGE_NAME_);
-
-> Snooze a stage (all views, windows of this stage)
-
-    app.snoozeStage(_STAGE_NAME_);
-
-> Wake a stage (all views, windows of this stage)
-
-    app.wakeStage(_STAGE_NAME_);
-
-> Show a stage (and hide the current one if any)
-
-    app.showStage(_STAGE_NAME_, _ANIMATION_);
-
-> Add a view to the stage in use
-
-    app.addToStage(_CONFIG_);
-
-> Remove a view from the stage in use
-
-    app.removeFromStage(_SELECTOR_);
