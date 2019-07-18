@@ -61,7 +61,7 @@ Here are some OML selectors you will encounter across the framework
            ]
      }}
 
-> Popups and Windows only generate 1 placeholder. But it's also possible to have multiple objects in a single location using a Container to create a popup with tabs
+> Popups and Windows only generate 1 placeholder. But it's also possible to have multiple objects in a single location using a Container, to create, for instance, a popup with tabs
 
      {"myPopup:Popup":{
           "width":"50%", "height":"50%", "title":"Popup", "drag":true, "resize":true,
