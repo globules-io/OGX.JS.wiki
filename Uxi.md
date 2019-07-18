@@ -54,12 +54,21 @@
 
      instance.show();
 
-
 ### hide
+> Override this method to create your own hide behavior. The default behavior is `display:[previously set]`
+
+     instance.show();
 
 ### resize
+> Override this method to create your resize hide behavior. This method is called by the parent node holding the instance, and then upon all nodes of the tree.
+
+     instance.resize();
+
 
 ### resizeNodes
+> This is an internal method that you should not override, internal method to call resize the entire node tree.
+
+     instance.resizeNodes();
 
 ### blur 
 > This is an internal method that you should not override. It disables/blur itself and of all the nodes of its tree. Blur/focus is automatic and you do not have to worry about this method.
