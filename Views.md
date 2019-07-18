@@ -53,7 +53,7 @@
 > Views require a configuration object such as
 
      let config = {
-          name:_STRING_, //Name of the view
+          id:_STRING_, //id of the view
           container:_SELECTOR_, //String
           observe:_BOOL_, //Optional, if the mutation observe is active for the view, defaults to false
           scroll:_BOOL_, ///Optional, if the view contains a scroller, defaults to false
