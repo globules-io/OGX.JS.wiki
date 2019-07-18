@@ -1,5 +1,12 @@
 > A view in _OGX.JS_ is an interactive object linked to an HTML element (usually - but not limited to - a DIV). It is a controller in the way that it handles users interactions and its own display.
 
+## Stack
+
+> Views by default extend 
+
+      Uxi, Overlay, Touch;
+
+
 ## Skeleton
 
     require('Views.NAME_OF_YOUR_VIEW', 'View');
@@ -18,13 +25,6 @@
                //code here is fired by the core - destroy everything               
 	   };	
      };	
-
-## Stack
-
-> Views by default extend 
-
-      Uxi, Overlay, Touch;
-
 
 
 ## Instantiate 
