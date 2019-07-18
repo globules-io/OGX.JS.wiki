@@ -4,5 +4,6 @@
 
 ### Format
 > OML is composed of JSON Nodes identified by a string of format
-     selector:Class
+
+      selector:Class
 
