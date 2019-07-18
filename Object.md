@@ -18,7 +18,7 @@
      OGX.Whatever.MyCustomObject = function(){
            construct(this, 'MyCustomObject');
            this.construct = function(__obj){
-                  //the actual constructor
+                  //the actual constructor that receives {data:'somedata'}
            }
      };
 
