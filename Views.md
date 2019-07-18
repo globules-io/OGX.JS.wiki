@@ -20,15 +20,6 @@
                 
            };       
 	
-	   this.ux = function(__bool){
-               if(__bool){
-		  //code here is fired by the core - this is where to turn on listeners	
-		}else{
-		  //code here is fired by the core - this is where to turn off listeners	
-		}
-	   };	
-            
-           //mandatory
 	   this.destroy = function(){
                //code here is fired by the core - destroy everything               
 	   };	
