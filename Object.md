@@ -15,8 +15,11 @@
 > Altogether, if an object extends multiple classes
 
      require('MyCustomObject', 'classA', 'classB', 'classC');
+
      OGX.Whatever.MyCustomObject = function(){
+
            construct(this, 'MyCustomObject');
+
            this.construct = function(__obj){
                   //the actual constructor that receives {data:'somedata'}
            }
