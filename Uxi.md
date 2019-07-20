@@ -77,6 +77,13 @@
 
      instance.clear();
 
+#### reveal
+> This method call the show method on its sub nodes by passing the intended object
+
+     instance.reveal(
+          class:string|regex|false, //Optional, faster if provided
+          id:string  //Required, id of the object
+     );
 
 #### resize
 > Override this method to create your resize hide behavior. This method is called by the parent node holding the instance, and then upon all nodes of the tree.
