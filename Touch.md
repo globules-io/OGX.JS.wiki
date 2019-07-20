@@ -17,9 +17,20 @@
 > You must enable or disable these methods from the 'enable' and 'disable' methods of your object. There methods require different configurations.
 
 #### Swipe
+> Default configuration for swipe
+
+     {
+        speed:10, //interval speed
+        x:true, //X axis
+        y:false, //Y axis
+        cb_down:false, //Function, callback
+        cb_drag:false, //Function, callback
+        cb_up:false //Function, callback
+    };
 
 #### Drag
+> Default configuration for drag
 
 #### Hold
-
+> Default configuration for hold
      
