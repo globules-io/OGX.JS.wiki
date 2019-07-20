@@ -27,14 +27,19 @@
      instance.create(class, config);
 
 ### find
-> This method retrieves a list of nodes from the object's tree
+> This method retrieves a list of nodes from the object's tree.
 
-     let array = instance.find(class, id); 
+     let array = instance.find(
+          class:string|regex|false, //Optional, the class of the object, will be faster if provided
+          id:string //Requires, the id of the object
+     ); 
 
 ### gather
 > This method retrieves a list of nodes given one or more types/classes, from the object's tree
 
-     let array = instance.gather(string|array);
+     let array = instance.gather(
+          class:string|regex|array
+     );
 
 ### add 
 > This method adds a node to the object's own tree
