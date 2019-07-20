@@ -30,7 +30,7 @@
 
      instance.show();
 
-> Side note for the show method. The internal _reveal_ method will call the show method, so if you do override it, understand this first: If you are creating a custom object extending some core classes, and that your object is going to generate **[[OML|OML]] placeholders**, your object then by default will get passed 2 parameters when calling its show method:
+> Side note for the show method. The internal _reveal_ method will call the show method, so if you do override it, understand this first: If you are creating a custom object extending some core classes, and that your object is going to generate **[[OML placeholders|OML]] **, your object then by default will get passed 2 parameters when calling its show method:
 
      instance.show(__type, __id);
 
