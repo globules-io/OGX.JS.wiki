@@ -68,7 +68,7 @@
 
 ### CSS
 
-> Quick note on the _css_ property here. If your view is going to be instanced into a component, such as a [[OGX.Scroller|Scroller]] (if your view has _scroll:true_), or if you instantiate it within a component such as [[OGX.ViewSwiper|ViewSwiper]], it is recommended to not add additional css classes that change the _display_ so the components don't break.
+> Quick note on the _css_ property here. If your view is going to be instanced into a component, such as a [[OGX.Scroller|Scroller]] (if your view has _scroll:true_), or if you instantiate it within a component such as [[OGX.Carousel|Carousel]], it is recommended to not add additional css classes that change the _display_ so the components don't break.
 
 ### id
 
