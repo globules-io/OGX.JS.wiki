@@ -17,8 +17,7 @@
    * [[Theater|Theater]]
    * [[Touch|Touch]]   
    * [[Uxi|Uxi]]
-   * [[Window|Windows]] 
-   
+   * [[Window|Windows]]    
 * Templating
    * [[Templater|Templater]]
    * [[DisplayObject|DisplayObject]]
