@@ -1,8 +1,15 @@
 > _App_ is the core of the application. It can hold multi stages, windows, popups and an overlay per stage. 
 
-### Stack
+## Stack
 
-> It requires [[Templater|Templater]], [[Display|Display]]
+> App by default extend 
+
+      Uxi, Overlay, Touch;
+
+
+> And requires 
+
+     Templater, Display
 
 
 > Note that if you use a release build _ogx.min.js_, you do not have to worry about including any other file (but the css).
