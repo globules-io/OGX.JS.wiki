@@ -14,7 +14,7 @@
 
 > Altogether, if an object extends multiple classes
 
-     require('MyCustomObject', 'classA', 'classB', 'classC');
+     require('Whatever.MyCustomObject', 'classA', 'classB', 'classC');
 
      OGX.Whatever.MyCustomObject = function(){
 
