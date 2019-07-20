@@ -8,6 +8,18 @@
      this.touch.move;
 
 ### Methods
+> Touch is also composed by sub objects with own pre-fabricated behavior, such as
 
+     this.touch.swipe
+     this.touch.drag
+     this.touch.hold
+
+> You must enable or disable these methods from the 'enable' and 'disable' methods of your object. There methods require different configurations.
+
+#### Swipe
+
+#### Drag
+
+#### Hold
 
      
