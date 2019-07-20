@@ -13,7 +13,7 @@
      this.touch.enable();
      this.touch.disable();
 
-> You must enable or disable these methods from the 'enable' and 'disable' methods of your object. There methods require different configurations.
+> You must enable or disable these methods from the 'enable' and 'disable' methods of your main object. There methods require different configurations.
 
 ### Behaviors
 > And also composed with behavioral objects.
