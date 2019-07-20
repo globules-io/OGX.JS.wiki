@@ -7,7 +7,7 @@
       Uxi, Overlay, Touch;
 
 
-> And requires 
+> And require 
 
      Templater, Display
 
