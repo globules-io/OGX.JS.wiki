@@ -22,6 +22,7 @@
      this.touch.drag
      this.touch.hold
 
+> To enable those behaviors, you have to set their configuration.
 
 #### Swipe
 > Swipe returns a set of points and directions to help creating swipe effects. Default configuration for swipe
