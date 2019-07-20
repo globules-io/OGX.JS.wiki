@@ -24,14 +24,21 @@
      instance.ux(boolean);
 
 #### show 
-> Override this method to create your own show behavior. The default behavior is `display:none`
+> Override this method to create your own show behavior. The default behavior is `display:[previously set]`
 
      instance.show();
+
+> Side note for the show/hide methods. The internal _reveal_ method will call the show method, so if you do override it, understand this first: If you are creating a custom object extending some core classes, and that your object is going to generate **OML placeholders**, your object then by default will get passed 2 parameters when calling its show method:
+
+     instance.show(__type, __id);
+
+> This tells your object that it is shown due to a reveal action, and that we do not only want to show itself but also a possible target down its nodes, and that it has to display the appropriate placeholder before the reveal cycle can be complete.
 
 #### hide
-> Override this method to create your own hide behavior. The default behavior is `display:[previously set]`
+> Override this method to create your own hide behavior. The default behavior is `display:none`
 
-     instance.show();
+     instance.hide();
+
 
 ### Final
 
