@@ -20,7 +20,7 @@
    * [[Window|Windows]]    
 * Templating
    * [[Templater|Templater]]
-   * [[DisplayObject|DisplayObject]]
+   * [[Display|Display]]
 * Routing
    * [[Options|RouteOptions]]
    * [[Routes|Routes]]
