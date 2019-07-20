@@ -1,8 +1,8 @@
-> _OGX.DisplayObject_ is a component used by many classes, including [[OGX.DisplayList|DisplayList]], [[OGX.DynamicList|DynamicList]], [[OGX.Roulette|Roulette]] (...) that is used to compute the rendering of an object. It requires [[OGX.Templater|Templater]].
+> _OGX.DisplayObject_ is a component used by many classes, including [[DisplayList|DisplayList]], [[DynamicList|DynamicList]], [[Roulette|Roulette]] (...) that is used to compute the rendering of an object. It requires [[Templater|Templater]].
 
-> By default, components that use a _DisplayObject_, will convert any standard configuration object (coming from a JSON configuration for instance) to a DisplayObject. For instance, if you use a _DynamicList_ and pass it a standard object for the configuration of the display, _DynamicList_ will automatically convert it to a _DisplayObject_.
+> By default, components that use a _Display_, will convert any standard configuration object (coming from a JSON configuration for instance) to a Display. For instance, if you use a _DynamicList_ and pass it a standard object for the configuration of the display, _DynamicList_ will automatically convert it to a _Display_.
 
-> The structure of the _DisplayObject_ goes as follow:
+> The structure of the _Display_ goes as follow:
 
      {
           template:_STRING_ or _OBJECT_ or false, //Optional, defaults to false
@@ -18,7 +18,7 @@
           template:'MyTemplate'
       }
 
-> Then the _DisplayObject_ will fetch the template named 'MyTemplate' in [[OGX.Templater|Templater]]. Now, if the template is set to be bound to a property of an object, in this case, _template_ expects the following format
+> Then the _Display_ will fetch the template named 'MyTemplate' in [[Templater|Templater]]. Now, if the template is set to be bound to a property of an object, in this case, _template_ expects the following format
 
       {
           template:{
@@ -26,7 +26,7 @@
           }
       }
 
-> This tells the _DisplayObject_ to use a specific template stored in _OGX.Templater_, and that the name of the template will be found in the value of the property of the object.
+> This tells the _Display_ to use a specific template stored in _Templater_, and that the name of the template will be found in the value of the property of the object.
 
 > For instance, if we have a list of object, and each object has a _type_ property, and that we base the name of the template to use over this property (provided each template is already stored in the templater), our configuration would look like this
 
@@ -45,7 +45,7 @@
           html:'<span class="name">{{$name}}</span>'
      }
 
-> If you wish to know more about how to create dynamic markup, check out the page dedicated to [[OGX.Templater|Templater]]
+> If you wish to know more about how to create dynamic markup, check out the page dedicated to [[Templater|Templater]]
 
 ## CSS
 
