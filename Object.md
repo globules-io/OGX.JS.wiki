@@ -1,4 +1,4 @@
-> _Object_ is a static class that handles the creation of classes extending multiple classes. It goes along its reserved keywords, require and construct.
+> _OGX.Object_ is a static class that handles the creation of classes extending multiple classes. It goes along its reserved keywords, require and construct.
 
 > Here at the step to create a _super_ object with OGX.Object. When creating a custom class, you must declare its extensions this way
 
