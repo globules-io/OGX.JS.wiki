@@ -24,7 +24,7 @@
 
 
 #### Swipe
-> Default configuration for swipe
+> Swipe returns a set of points and directions to help creating swipe effects. Default configuration for swipe
 
      {
         speed:10, //interval speed
@@ -48,7 +48,7 @@
     }
 
 #### Drag
-> Default configuration for drag
+> Drag will actually produce a drag,  unlike Swipe which only returns calculated information. Default configuration for drag
 
      {
         x:true,  //X axis
@@ -60,6 +60,13 @@
         cb_drag:false, //Function, callback
         cb_up:false //Function, callback
     };
+
+> Object returned in the cb_drag callback
+
+     {
+         distX:Int, //Distance of the drag on X
+         distY:Int  //Distance of the drag on Y
+     }
 
 #### Hold
 > Default configuration for hold
