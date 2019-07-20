@@ -80,7 +80,7 @@
      instance.clear();
 
 #### reveal
-> This method call the show method on its sub nodes by passing the intended object
+> This method call the show method on its sub nodes by passing the search parameters to the intended object
 
      instance.reveal(
           class:string|regex|false, //Optional, faster if provided
