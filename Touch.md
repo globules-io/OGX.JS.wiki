@@ -31,9 +31,21 @@
         x:true, //X axis
         y:false, //Y axis
         cb_down:false, //Function, callback
-        cb_drag:false, //Function, callback
+        cb_swipe:false, //Function, callback
         cb_up:false //Function, callback
     };
+
+> Object returned on the cb_swipe callback
+
+    {
+        pt0:Point, //start point 
+        pt1:Point, //end point
+        distX:Int, //distance on X 
+        distY:Int, //distance on Y
+        dist:dist, //distance
+        dirX:1|0|-1, //direction X
+        dirY:1|0|-1 //direction Y
+    }
 
 #### Drag
 > Default configuration for drag
