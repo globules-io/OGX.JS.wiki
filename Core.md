@@ -9,7 +9,7 @@
 
 > And require 
 
-     Templater, Display
+     Object, OML, Templater, Controller, Display
 
 
 > Note that if you use a release build _ogx.min.js_, you do not have to worry about including any other file (but the css).
