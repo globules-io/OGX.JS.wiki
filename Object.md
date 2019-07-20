@@ -25,7 +25,7 @@
            }
      };
 
-     let o = OGX.Object.create('MyCustomObject', {data:'somedata'});
+     let o = OGX.Object.create('Whatever.MyCustomObject', {data:'somedata'});
 
   
 
