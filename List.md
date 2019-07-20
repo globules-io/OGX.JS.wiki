@@ -1,6 +1,6 @@
-> _OGX.JS_ provides a _SuperArray_ named OGX.List which extends the natural Javascript _Array_ by adding methods without tempering any of the native ones. However, its power is found using array of objects, as it supports filtering, sorting and grouping by properties. It also converts properly to JSON using _JSON.stringify_.
+> _OGX.JS_ provides a _SuperArray_ named List which extends the natural Javascript _Array_ by adding methods without tempering any of the native ones. However, its power is found using array of objects, as it supports filtering, sorting and grouping by properties. It also converts properly to JSON using _JSON.stringify_.
 
-> _OGX.List_ is used by many components of the framework and it is recommended to include it in your project/app.
+> _List_ is used by many components of the framework and it is recommended to include it in your project/app.
 
 ## Instantiate
 
