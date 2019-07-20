@@ -31,6 +31,17 @@
 #### Drag
 > Default configuration for drag
 
+     {
+        x:true,  //X axis
+        y:true, //Y axis      
+        limit_x:null, //distance on X after which the drag stops
+        limit_y:null, //distance on Y after which the drag stops
+        target:false, //target if not main object
+        cb_down:false, //Function, callback
+        cb_drag:false, //Function, callback
+        cb_up:false //Function, callback
+    };
+
 #### Hold
 > Default configuration for hold
      
