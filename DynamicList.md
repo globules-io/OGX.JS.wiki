@@ -73,7 +73,7 @@
 
 ## Display Object
 
->_OGX.DynamicList_ uses [[OGX.Templater|Templater]] to _templatize_ the items of the list via a [[OGX.DisplayObject|DisplayObject]]. It is recommended you check it out both components in depth if you haven't done so yet. But this component brings a few advantages over a simple list, such as multiple templates.
+>_OGX.DynamicList_ uses [[Templater|Templater]] to _templatize_ the items of the list via a [[Display|Display]]. It is recommended you check it out both components in depth if you haven't done so yet. But this component brings a few advantages over a simple list, such as multiple templates.
 
 ## Sort
     list.order(_PROPERTY_, _WAY_);
