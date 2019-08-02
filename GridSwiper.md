@@ -84,12 +84,12 @@
 > Now you can use this function to generate custom data for a view by settings it in the map, such as
 
       {..., map:[[
-          {name:'MyView', template:'MyTemplate', data:customData}, 
-          {name:'MyView', template:'MyTemplate', data:customData}, 
-          {name:'OtherView', template:'OtherTemplate', data:SomeData}
+          {"default:Views.MyView":{template:'MyTemplate', data:customData}}, 
+          {"default:Views.OtherView":{template:'MyTemplate', data:customData}}, 
+          {"default:Views.ThirdView":{template:'MyTemplate', data:customData}}, 
      ]]};
 
-> In this case, the view _MyView_ will be passed the result of _customData_ as it is instanced in a cell of the grid
+> In this case, the OML nodes will be passed the result of _customData_ as it is instanced in a cell of the grid
 
 #### Content as custom function
 
