@@ -10,7 +10,7 @@
 
 > Format
 
-
+      "[selector]:Tabs":OBJECT
 
 >Tabs must respect the following format
 
@@ -22,7 +22,7 @@
 
 > Note that _icon_ is mandatory is you set _icons_ to _true_ in the config, otherwise, optional.
 
-## Instantiate
+## Create
 
      let config = {
           container:_SELECTOR_,
@@ -37,7 +37,15 @@
           add_width:_NUMBER_, //Width of the add new tab button
           tabs:_ARRAY_ //Array of objects         
      };
-     let tabs = new OGX.Tabs(config);
+
+> Creating without adding to [[Uxi|Uxi]] nodes
+
+     let tabs = OGX.Object.create('Tabs', config);
+
+> Creating from a [[Uxi|Uxi]] node
+
+     let tabs = this.create('Tabs', config);
+
 
 ## Methods
    
