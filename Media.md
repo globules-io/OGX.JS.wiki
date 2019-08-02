@@ -1,4 +1,4 @@
->OGX.JS has its own responsive graphics engine so there is no need to use a third party plugin or library. It handles following a set of pre-defined rules, the resizing and positioning of graphics elements such as images and videos. It offers targeted re-rendering to minimize the overhead that resizing many elements at the same time produce.
+> OGX.JS has its own responsive media engine so there is no need to use a third party plugin or library. It handles following a set of pre-defined rules, the resizing and positioning of graphics elements such as images and videos. It offers targeted re-rendering to minimize the overhead that resizing many elements at the same time produce.
 
 ## Creating responsive images and videos
 
@@ -10,7 +10,7 @@
 
       <video src="video/myvideo.webm" width="1920" height="1200" class="_RESPONSIVE_MODE_">
 
->OGX.JS Responsive Graphics Engine offers different responsive modes under the form of a CSS class
+> OGX.JS Responsive Graphics Engine offers different responsive modes under the form of a CSS class
 
      .ogx_image_contain //displays the entire image and is centered
      .ogx_image_cover //covers the entire container, scaled on X and centered on Y
@@ -23,7 +23,7 @@
 
 ## Binding
 
->OGX.JS does not automatically handle added elements at runtime unless you specify to watch for changes in one or more HTML elements. For instance, if we create a progressive list that loads 20 items at a time once the user reaches the bottom of the list, we need to tell the responsive graphics extension of the core, that the HTML element into which our _OGX.MobileList_ displays needs to be watched for changes.
+> OGX.JS does not automatically handle added elements at runtime unless you specify to watch for changes in one or more HTML elements. For instance, if we create a progressive list that loads 20 items at a time once the user reaches the bottom of the list, we need to tell the responsive graphics extension of the core, that the HTML element into which our _OGX.MobileList_ displays needs to be watched for changes.
 
 >In this case we simply bind the responsive graphics to that element which will make sure that if any other graphic elements are created inside that HTML element will be handled.
 
