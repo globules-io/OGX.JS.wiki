@@ -35,7 +35,7 @@
 
 ## Create
 
-> _Carousel_ can also be instantiated at runtime.
+> _Carousel_ can also be instantiated on the fly, during runtime.
 
      let config = {
           container: _STRING_, //Required, the HTML element
