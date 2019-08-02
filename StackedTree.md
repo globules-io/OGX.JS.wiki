@@ -93,16 +93,13 @@
      tree.setScope(_ARRAY_);
      tree.setPath(_ARRAY_);
 
-## Enable/Disable
+## Methods
 
      tree.enable();
      tree.disable();
+     tree.destroy();
 
 ## Events
      
      OGX.StackedTree.CHANGE
-     OGX.StackedTree.SELECT  
-
-## Destroy
-
-    tree.destroy();
+     OGX.StackedTree.SELECT     
