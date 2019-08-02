@@ -1,10 +1,26 @@
->OGX.Tabs is component to display a list tabs. It supports an unlimited amount of tab as its container is draggable on X to reveal out-of-screen tabs. It is bindable with other components of the OGX.JS framework. Tabs can be added and closed by the end user if the component has _editable_ set to _true_.
+>_Tabs_ is component to display a list tabs. It supports an unlimited amount of tab as its container is draggable on X to reveal out-of-screen tabs.
+
+## Stack
+
+> Extends
+
+     Uxi, Touch
+
+## OML
+
+> Format
+
+
 
 >Tabs must respect the following format
 
       {label:_STRING_, icon:_STRING_}
 
->Note that _icon_ is mandatory is you set _icons_ to _true_ in the config, otherwise, optional.
+> or
+
+      "label"
+
+> Note that _icon_ is mandatory is you set _icons_ to _true_ in the config, otherwise, optional.
 
 ## Instantiate
 
