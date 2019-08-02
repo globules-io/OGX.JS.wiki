@@ -2,11 +2,11 @@
 
 ## Stack
 
-> Popups extend
+> Extends
 
       Uxi, Touch, Resize, Overlay
 
-> and require
+> Requires
 
      Container
 
