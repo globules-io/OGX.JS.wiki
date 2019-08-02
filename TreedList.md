@@ -1,8 +1,26 @@
-> _OGX.TreedList_ is a proxy object that converts a list (array) by grouping it into a data tree. It requires [[OGX.List|List]]. It then renders the data tree through one of his _tree capable_ components, [[OGX.Tree|Tree]] and [[OGX.StackedTree|StackedTree]]
+> _TreedList_ is a proxy object that converts a list (array) by grouping it into a data tree.
 
-## Instantiate
+## Stack
 
-     let treed = new OGX.TreedList({
+> Extends
+
+     Uxi, Touch
+
+> Requires
+
+     List, Tree*, StackedTree*
+
+> *depending on renderer
+
+## OML
+
+     "[selector:TreedList]":OBJECT
+
+## Create
+
+> _TreedList_ can also be created on the fly, at runtime
+
+     let config = {
           container:_STRING_,  //Required, selector         
           types:_OBJECT_ //Required for OGX.Tree, types as expected by OGX.Tree
           renderer:_STRING_, //Optional, the component used to display the tree, defaults to 'Tree'
@@ -10,7 +28,15 @@
           group_by:_ARRAY_, //Optional, array of properties to group by
           group_mode:_STRING_, //Optional, grouping mode
           group_param:*, //Optional, grouping options, array or string
-     });
+     };
+
+> From an object extending [[Uxi|Uxi]]
+
+     let treed = this.create('TreedList', config);
+
+> Independently
+
+     let treed = OGX.Object.create('TreedList', config);
 
 ## Renderer
 
