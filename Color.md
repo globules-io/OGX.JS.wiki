@@ -1,6 +1,6 @@
-> OGX.ColorTools is an helper object to deal with colors. It doesn't need to be instantiated, it is built as a static class.
+> _Color_ is an helper object to deal with colors. It doesn't need to be instantiated, it is built as a static class.
 
-# Methods
+## Methods
 
      let rgb = OGX.ColorTools.hexToRgb(__hex); //Converts HEX to RGB
      let hex = OGX.ColorTools.rgbToHex(__r, __g, __b); //Converts RGB to HEX
