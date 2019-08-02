@@ -3,6 +3,18 @@
 <p align="center"><img src="https://drive.google.com/uc?id=1KW_SC86boFZ_-WTxOB2UAXdCwdvR0gTs" style="display:inline-block; margin:auto;"/><p>
 <p align="center"><i>Carousel + ContentIndicator</i></p>
 
+## Stack
+
+> Extends
+
+     Uxi, Touch
+
+## OML
+
+> Format
+
+     "selector:Carousel":OBJECT
+
 ## Instantiate
 
 > _OGX.Carousel_ can be used in different manners. It can be used to automatically add to the stage the views declared in the view array. In this case, _ARRAY_ is an array of view configuration objects. It expects the same object as you would use by adding to the stage using _app.AddToStage()_ method. You must also pass the instance of _OGX.App_ (your app) so it can use its addToStage method to create the views.
