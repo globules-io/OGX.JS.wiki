@@ -40,7 +40,7 @@
 
 ### Map
 
-> In order to tell the component what to render at start and then what to render as the end user swipes the grid, you need to work with a 2D map. If you simply want to horizontally swipe between 2 panels or views, check out [[OGX.ViewSwiper|ViewSwiper]]
+> In order to tell the component what to render at start and then what to render as the end user swipes the grid, you need to work with a 2D map. If you simply want to horizontally swipe between 2 panels or views, check out [[Carousel|Carousel]]
 
 > As a 2D array is passed then the depth restriction is based on the length of the series around its starting point. In other words, the component will display _content BB_ upon start, a swipe down would display _content BA_ and disable further swiping down. Then swiping right would display _content AA_ and disable further swiping right.
 
