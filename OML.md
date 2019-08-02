@@ -98,6 +98,17 @@ Here are some OML selectors you will encounter across the framework
 
       this.create([OML node]);
 
+#### Using OML vs Object
+
+> The purpose of OML nodes, is to render a tree of information through different components. If you wish to only create one object that does not have sub-objects (as nodes), then you should use 
+
+
+     OGX.Object.create(Class, Config);
+
+> If you want to render a tree of objects with OML, where sub nodes can also have sub nodes, then you have to use
+
+     OGX.OML.render(this, OML);
+
 
 
 
