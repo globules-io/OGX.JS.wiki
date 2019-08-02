@@ -49,16 +49,16 @@
      "map":[
           {
 		"prop":"type",
-		"val":"user",
-		"object":"Views.Dummy",
-		"config":{"template":"Dummy", "observe":false, "scroll":false},
+		"val":"news",
+		"object":"Views.News",
+		"config":{"template":"News", "observe":false, "scroll":false},
 		"data":{"extra":"data"}
 	  },
 	  {
 		"prop":"type",
 		"val":"ad",
-		"object":"Views.Dummy",
-		"config":{"template":"Dummy", "observe":false, "scroll":false},
+		"object":"Views.Ad",
+		"config":{"template":"Ad", "observe":false, "scroll":false},
 		"data":{"extra":"data"}
 	  },
 	  {
