@@ -1,7 +1,7 @@
 > _OGX.JS_ provides another swipe component, _OGX.Carousel_. Unlike [[OGX.GridSwiper|GridSwiper]], _OGX.Carousel_ expects a limited number of panels (or views) and is only swipeable horizontally. 
 
 <p align="center"><img src="https://drive.google.com/uc?id=1KW_SC86boFZ_-WTxOB2UAXdCwdvR0gTs" style="display:inline-block; margin:auto;"/><p>
-<p align="center"><i>Carousel + ContentIndicator</i></p>
+<p align="center"><i>Carousel + Dots</i></p>
 
 ## Stack
 
