@@ -1,6 +1,6 @@
 > Dots is a very simple object to display the number of slides/panels/views and to indicate which slide/panel/view is currently displayed, and is bindable with some other components.
 
-![OGX.JS Dots](https://drive.google.com/uc?id=1KW_SC86boFZ_-WTxOB2UAXdCwdvR0gTs)
+<p align="center">![OGX.JS Dots](https://drive.google.com/uc?id=1KW_SC86boFZ_-WTxOB2UAXdCwdvR0gTs)</p>
 
 _Dots in Carousel_
 
