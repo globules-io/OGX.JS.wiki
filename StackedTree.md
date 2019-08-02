@@ -1,6 +1,22 @@
->OGX.StackedTree is an object to display data with multi sub levels while only displaying one level at a time and a path to the previous (parent) level.
+> _StackedTree_ is an object to display data with multi sub levels while only displaying one level at a time and a path to the previous (parent) level.
 
-## Instantiate
+## Stack
+
+> Extends
+ 
+     Uxi, Touch
+
+> Requires
+
+     DynamicList
+
+## OML 
+
+     "[selector]:StackedTree":OBJECT
+
+## Create
+
+> _StackedTree_ can also be created on the fly, at runtime
 
      let config = {
           container:_SELECTOR_, //Required, selector
@@ -9,7 +25,14 @@
           speed:_INT_ //Optional, Transition speed, defaults to 200,
           data:_ARRAY_ //See below
      };
-     let tree = new OGX.StackedTree(config);
+
+> From an object extending [[Uxi|Uxi]]
+
+     let tree = this.create('StackedTree', config);
+
+> Independently
+
+     let tree = OGX.Object.create('StackedTree', config);
 
 ### Data structure
 
