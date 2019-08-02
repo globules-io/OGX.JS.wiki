@@ -27,7 +27,14 @@
           order:_ARRAY_ //Optional, a partial or complete list for ordering nests,
           core:_APP_ //Optional, instance of OGX.App
      };
-     let list = new OGX.NestedList(config);
+
+> From a [[Uxi|Uxi]] node
+
+     let list = this.create('NestedList', config);
+
+> Independently
+
+     let list = OGX.Object.create('NestedList', config);
 
 ### Data Format
 
