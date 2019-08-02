@@ -1,13 +1,23 @@
 > _OGX.Roulette_ is a component used to display a list in an infinite way like a casino slot machine cylinder where fruits and symbols are displayed.
 
-> It requires [[OGX.List|List]] and [[OGX.Templater|Templater]]
-
-
 <p align="center"><img src="https://drive.google.com/uc?id=1uHeyZhdp3Xy3eJJ1Dp5VQKrf5ZA8ZwE3" style="display:inline-block; margin:auto;"/></p>
-
 <p align="center">Group of Roulettes used in REWIND_MODE to make a vehicle selector</p>
 
-## Instantiate
+## Stack
+
+> Extends
+
+     Uxi, Touch
+
+> Requires 
+
+     List, Templater
+
+## OML
+
+     "[selector:Roulette]":OBJECT
+
+## Create
    
      let config = {
           container:_SELECTOR_,
@@ -18,7 +28,14 @@
           display:_DISPLAY_OBJECT_ //Optional,
           mode:_CONSTANT_ //Optional  
      };
-     let roulette = new OGX.Roulette(config);
+
+> From an object extending [[Uxi|Uxi]]
+
+     let roulette = this.create('Roulette', config);
+
+> Independently
+
+     let roulette = OGX.Object.create('Roulette', config);
 
 ## Data and Display
 
