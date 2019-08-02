@@ -15,6 +15,16 @@
 
      "selector:Carousel":OBJECT
 
+> Example
+
+      "#selector:Carousel":{ 
+           "id":"someid"             
+           "node:OML":[
+                {"default:Views.Dummy":{"id":"homeA", "template":"Dummy", "data":{"word":"Hello"}}},
+                {"default:Views.Dummy":{"id":"homeB", "template":"Dummy", "data":{"word":"Goodbye"}}}                        
+            ]            
+      }  
+
 ## Instantiate
 
 > _OGX.Carousel_ can be used in different manners. It can be used to automatically add to the stage the views declared in the view array. In this case, _ARRAY_ is an array of view configuration objects. It expects the same object as you would use by adding to the stage using _app.AddToStage()_ method. You must also pass the instance of _OGX.App_ (your app) so it can use its addToStage method to create the views.
