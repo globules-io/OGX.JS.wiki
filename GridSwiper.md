@@ -12,7 +12,7 @@
 
 ## OML
 
-     "[selector:GridSwiper]:OBJECT
+     "[selector:GridSwiper]":OBJECT
 
 ## Create
 
