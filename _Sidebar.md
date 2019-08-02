@@ -7,6 +7,7 @@
 * Core   
    * [[App|Core]]
    * [[List|list]]  
+   * [[Media|Media]]
    * [[Object|Object]]
    * [[OML|OML]]
    * [[Overlay|Overlays]]
@@ -38,8 +39,7 @@
    * [[GroupedList|GroupedList]]
    * [[Iceberg|Iceberg]]  
    * [[NestedList|NestedList]]
-   * [[ObjectList|ObjectList]]   
-   * [[Media|Media]]
+   * [[ObjectList|ObjectList]]  
    * [[Roulette|Roulette]]
    * [[StackedTree|StackedTree]]  
    * [[Scroller|Scroller]]
