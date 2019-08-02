@@ -103,13 +103,9 @@
      roulette.prev(_BOOLEAN_); //Defaults to false, set to true if you want to trigger a OGX.Roulette.CHANGE event
      roulette.next(_BOOLEAN_); //Defaults to false, set to true if you want to trigger a OGX.Roulette.CHANGE event
 
-## Listening
+## Events
 
-     roulette.el.on(OGX.Roulette.CHANGE, function(__event, __value){
-     });
-
-     roulette.el.off(OGX.Roulette.CHANGE);
-          
+    OGX.Roulette.CHANGE          
 
 ## Destroy
 
