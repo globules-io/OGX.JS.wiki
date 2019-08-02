@@ -60,28 +60,11 @@
      tabs.getTabIndex(); //Get index of current/selected tab
      tabs.order(_STRING_, _NUMBER_);
 
-## Listen
-
-     tabs.el.on(
-          OGX.Tabs.SELECT |
-          OGX.Tabs.ADD    |
-          OGX.Tabs.CLOSE,
-          function(__event, __data){
-     });
-
-     tabs.el.off(
-          OGX.Tabs.SELECT |
-          OGX.Tabs.ADD    |
-          OGX.Tabs.CLOSE
-     );
-
-## Bind
-
->This component is bindable with _OGX.ViewSwiper_ using _OGX.ViewSwiper_ as main object (wip)
-
-     swiper.bind(tabs);
-     swiper.unbind(tabs);
-
+## Events
+   
+     OGX.Tabs.SELECT
+     OGX.Tabs.ADD    
+     OGX.Tabs.CLOSE    
 
 ## Destoy
      
@@ -89,4 +72,12 @@
 
 ## Example
 
-     let tabs = new OGX.Tabs({container:'#tabs', icons:true, icon_path:'/test/img', icon_default:'file.svg', tabs:[{icon:'file.svg', label:'Globules.io'}, {icon:'file.svg', label:'OGX.JS Framework'}]});                                   
+     let tabs = OGX.Object.create({
+          container:'#tabs', 
+          icons:true, 
+          icon_path:'/test/img', 
+          tabs:[
+               {icon:'file.svg', label:'Globules.io'}, 
+               {icon:'file.svg', label:'OGX.JS Framework'}
+          ]
+     });                                   
