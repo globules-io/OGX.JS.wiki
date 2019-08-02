@@ -40,15 +40,15 @@
 
 ## Renderer
 
-> The data tree obtained from the transformation of a List is then passed to a component for rendering. So far, you can select between [[OGX.StackedTree|StackedTree]] and [[OGX.Tree|Tree]], by setting the _renderer_ to either "StackedTree" or "Tree", "Tree" being the default.
+> The data tree obtained from the transformation of a List is then passed to a component for rendering. So far, you can select between [[StackedTree|StackedTree]] and [[Tree|Tree]], by setting the _renderer_ to either "StackedTree" or "Tree", "Tree" being the default.
 
 ## Grouping
 
-> Please check out [[OGX.List|List]] to know more about grouping a list/array.
+> Please check out [[List|List]] to know more about grouping a list/array.
 
 ## Methods
 
-     treed.getRenderer() //Returns the internal OGX component, OGX.Tree or OGX.StackedTree
+     treed.getRenderer() //Returns the internal OGX component, Tree or StackedTree
      treed.destroy() //Destroys itself and the internal component
      treed.getTree() //Returns the list converted to data tree
 
