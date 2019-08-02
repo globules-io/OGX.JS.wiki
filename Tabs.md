@@ -28,7 +28,7 @@
           tabs:_ARRAY_ //Array of objects         
      };
 
-> Creating without adding to [[Uxi|Uxi]] nodes
+> Creating without adding to a [[Uxi|Uxi]] node
 
      let tabs = OGX.Object.create('Tabs', config);
 
