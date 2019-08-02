@@ -31,7 +31,7 @@
 
           'use strict'; 
         
-          this.construct = function(){	
+          this.construct = function(__object){	
 
           };
      };
