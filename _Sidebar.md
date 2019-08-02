@@ -52,7 +52,7 @@
    * [[Tree|Tree]]
    * [[TreedList|TreedList]]   
 * Helpers
-   * [[ColorTools|ColorTools]]
+   * [[Color|Color]]
    * [[FormTools|FormTools]]
    * [[GeoTools|GeoTools]]
 * Styling
