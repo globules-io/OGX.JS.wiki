@@ -57,7 +57,7 @@
               {name:'Recover', template:'Recover', observe:false}
          ]
     };
-    let swiper = new OGX.Carousel(config);
+    let carousel = OGX.Object.create('Carousel', config);
 
 > Note that the views instantiated within this component will receive a blur/focus call when the user swipes.
 
@@ -73,23 +73,23 @@
 
 > To show/slide to a view, pass its position
 
-     swiper.showView(_INT_);
+     carousel.showPanel(_INT_);
 
 > To get the current displayed panel
 
-     let current = swiper.getView();
+     let current = carousel.getPanel();
 
 > To add a view
 
-     swiper.addView(_OBJECT_OR_STRING);
+     carousel.addView(_OBJECT_OR_STRING);
 
 > To remove a view
  
-     swiper.removeView(_INDEX_);
+     carousel.removeView(_INDEX_);
 
 > To get the current view object (if views are OGX.Views)
 
-     let view = swiper.getViewView();
+     let view = carousel.getViewView();
 
 ## Events
 
@@ -102,7 +102,7 @@
 
 > To destroy this component, do
 
-     swiper.destroy();
+     carousel.destroy();
 
 > Note that calling destroy will also remove/destroy any view from the app if the component was used to instantiate views.
 
