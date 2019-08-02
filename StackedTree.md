@@ -88,15 +88,12 @@
 
 > Now the component will display all nodes with _public_ and/or _user_ scope
 
-## Get/Set
-
-     tree.setScope(_ARRAY_);
-     tree.setPath(_ARRAY_);
-
 ## Methods
 
      tree.enable();
      tree.disable();
+     tree.setScope(_ARRAY_);
+     tree.setPath(_ARRAY_);
      tree.destroy();
 
 ## Events
