@@ -11,7 +11,7 @@ _Dots in Carousel_
 
      Touch
 
-## Instantiate 
+## Create
 
      let config = {
           container:_STRING_, //selector
