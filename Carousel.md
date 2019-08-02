@@ -91,27 +91,12 @@
 
      let view = swiper.getViewView();
 
-## Listen
+## Events
 
-> You can listen to user interactions over this component by doing
-
-     swiper.el.on(
-          OGX.Carousel.READY | //Fires when the component is ready
-          OGX.Carousel.SWIPE | //Fires when the user has swiped
-          OGX.Carousel.DRAG  | //Fires when the user starts a drag (before it is transformed to a swipe)
-          OGX.Carousel.RESTORE, //Fires if DRAG isn't converted to SWIPE and restores the positions
-          function(__event, __data){
-          }
-      );
-
-> To stop listening
-
-    swiper.el.off(
-          OGX.Carousel.READY | //Fires when the component is ready
-          OGX.Carousel.SWIPE | //Fires when the user has swiped
-          OGX.Carousel.DRAG  | //Fires when the user starts a drag (before it is transformed to a swipe)
-          OGX.Carousel.RESTORE //Fires if DRAG isn't converted to SWIPE and restores the positions
-      );
+     OGX.Carousel.READY | //Fires when the component is ready
+     OGX.Carousel.SWIPE | //Fires when the user has swiped
+     OGX.Carousel.DRAG  | //Fires when the user starts a drag (before it is transformed to a swipe)
+     OGX.Carousel.RESTORE, //Fires if DRAG isn't converted to SWIPE and restores the positions
 
 ## Destroy
 
