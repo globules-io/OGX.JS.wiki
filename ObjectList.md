@@ -15,3 +15,60 @@
           "scroll":BOOL,
           "map":ARRAY
       }
+
+> The map parameters makes the link between the type of object to display, and its configuration, such as
+
+     "map":[
+          {
+               "prop":STRING,
+               "val":STRING,
+               "object":STRING,
+               "config":OBJECT,
+               "data":OBJECT
+          },
+          ...
+      ]
+
+> Please consider the following data list to render via different objects
+
+     let feed = [
+            {_id:'1', title:'Some title A', type:'news'},
+            {_id:'2', title:'Some title B', type:'news'},
+            {_id:'3', title:'Some title C', type:'news'},
+            {_id:'4', type:'adgroup', labels:['promo1', 'promo2', 'promo3'], ads:[
+                {_id:'ad1', body:'ad1', type:'ad'},
+                {_id:'ad2', body:'ad2', type:'ad'},
+                {_id:'ad3', body:'ad3', type:'ad'}
+            ]},
+            {_id:'6', title:'Some title D', type:'news'},
+            {_id:'7', title:'Some title E', type:'news'},
+     ];
+
+> We need to tell ObjectList that every _news_ objects has to be rendered via a certain View and that our group of ads needs to be rendered via a Container without tabs. Our mapping would be
+
+`"map":[
+	{
+		"prop":"type",
+		"val":"user",
+		"object":"Views.Dummy",
+		"config":{"template":"Dummy", "observe":false, "scroll":false},
+		"data":{"extra":"User"}
+	},
+	{
+		"prop":"type",
+		"val":"ad",
+		"object":"Views.Dummy",
+		"config":{"template":"Dummy", "observe":false, "scroll":false},
+		"data":{"extra":"User"}
+	},
+	{
+		"prop":"type",
+		"val":"adgroup",
+		"object":"Container",
+		"config":{
+			"id":"someid", "tabs":"$labels", "drag":true, "flatten":600,                                
+			"node:OML":"ads"
+		},
+		"data":{"extra":"User"}
+	}
+] `
