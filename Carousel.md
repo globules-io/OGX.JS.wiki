@@ -20,8 +20,16 @@
       "#selector:Carousel":{ 
            "id":"someid"             
            "node:OML":[
-                {"default:Views.Dummy":{"id":"homeA", "template":"Dummy", "data":{"word":"Hello"}}},
-                {"default:Views.Dummy":{"id":"homeB", "template":"Dummy", "data":{"word":"Goodbye"}}}                        
+                {"default:Views.Dummy":{
+                     "id":"viewA", 
+                      "template":"Dummy", 
+                      "data":{"word":"Hello"}}
+                },
+                {"default:Views.Dummy":{
+                      "id":"viewB",
+                      "template":"Dummy", 
+                      "data":{"word":"Goodbye"}}
+                }                        
             ]            
       }  
 
