@@ -8,7 +8,7 @@
 
 ## OML
 
-     "#view:ObjectList":{
+     "selector:ObjectList":{
           "id":STRING,                   
           "list":STRING|ARRAY,
           "key":STRING,
