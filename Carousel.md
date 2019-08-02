@@ -33,7 +33,7 @@
             ]            
       }  
 
-## Instantiate
+## Create
 
 > _OGX.Carousel_ can be instantiated at runtime.
 
