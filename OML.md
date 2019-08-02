@@ -98,7 +98,7 @@ Here are some OML selectors you will encounter across the framework
 
 > OML nodes can be added at anytime! Every UI Object in OGX.JS that extend the [[Uxi|Uxi]] Class can add node to itself. To create a tree of objects from, for instance, a [[View|View]]
 
-      OGX.OML.render([OML node]);
+      OGX.OML.render(this, [OML node]);
 
 #### Using OML vs Object
 
