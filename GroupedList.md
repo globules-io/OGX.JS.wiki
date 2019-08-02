@@ -1,12 +1,24 @@
 > _OGX.GroupedList_ is a component to group a list of objects by the value of a common property and display groups in a nested fashion. This components only supports one level of grouping for now. It also supports sorting and binding.
 
-> _OGX.GroupedList_ extends [[OGX.NestedList|NestedList]] and requires [[OGX.DynamicList|DynamicList]], [[OGX.Templater|Templater]] and [[OGX.List|List]] so all 4 components are needed to run this one.
+## Stack
 
->The stack for this component is [[OGX.GroupedList|GroupedList]] -> [[OGX.List|List]] -> [[OGX.NestedList|NestedList]] -> [[OGX.DynamicList|DynamicList]] 
+> Extends
+
+     Uxi, Touch
+
+> Requires
+
+     NestedList, DynamicList, Templater, List
+
+>The stack for this component is [[GroupedList|GroupedList]] -> [[List|List]] -> [[NestedList|NestedList]] -> [[DynamicList|DynamicList]] 
+
+## OML 
+
+     "[selector:GroupedList]":OBJECT
 
 >So basically, when you pass it an array of objects, it will transform it as a _OGX.List_, then use the _group_ method, and finally prepare the configuration for the _OGX.NestedList_ which will use _OGX.DynamicList_ to render the items.
 
-## Instantiate
+## Create
 
      let config = {
           container:_SELECTOR_, //selector, required
@@ -16,7 +28,22 @@
           group_param:*,  //Optional, The optional value to match to the result of the operation 
           group_order:_ARRAY_ //Optional, see ordering in OGX.NestedList
      };
-     let list = new OGX.GroupedList(config);
+
+> Using an OML node from an Object extending [[Uxi|Uxi]]
+
+     let OML = {};
+     OML["#myDiv:GroupedList] = config;
+     let list = OGX.OML.render(this, OML);
+
+> On the fly, at runtime from an Object extending [[Uxi|Uxi]]
+
+     let list = this.create('GroupedList', config);
+
+> Or independently
+
+     let list = OGX.Object.create('GroupedList', config);
+
+## Data
 
 >To sort the list first by name descending, use
 
