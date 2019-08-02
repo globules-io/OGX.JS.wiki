@@ -24,6 +24,8 @@
      OGX.OML.render(this, OML);     
 
 ## Create
+
+> You can also create a _Roulette_ on the fly, at runtime
    
      let config = {
           container:_SELECTOR_,
