@@ -60,16 +60,16 @@
           ['content AC', 'content BC', 'content CC'],
      ]};
 
-#### Content as Views
+#### Content as OML
 
-> You can of course use _views_ instead of html content. In this case, the views will receive a call to their focus/blur method depending on their individual position. If a view, due to the result of a swipe, is not displayed anymore, it will receive a call to its blur method. If the view if outside of the surroundings of the displayed cell, that view will get destroyed.
+> You can of course use _OML_ instead of html content. In this case, the views will receive a call to their focus/blur method depending on their individual position. If a view, due to the result of a swipe, is not displayed anymore, it will receive a call to its blur method. If the view if outside of the surroundings of the displayed cell, that view will get destroyed.
 
-> If you are using _views_, your map would look like this
+> If you are using _OML_, your map would look like this
 
      {..., map:[[
-          {name:'MyView', template:'MyTemplate', data:SomeDataA}, 
-          {name:'MyView', template:'MyTemplate', data:SomeDataB}, 
-          {name:'OtherView', template:'OtherTemplate', data:SomeData}
+          {"default:Views.MyView":{template:'MyTemplate', data:SomeDataA}}, 
+          {"default:Views.OtherView":{template:'MyTemplate', data:SomeDataB}}, 
+          {"default:Views.ThirdView":{template:'MyTemplate', data:SomeDataC}}, 
      ]]};
 
 > You can also pass dynamic data based on the cell position by using a custom function. Consider this simple function that will return a different object based on the value of the passed relative cell point
