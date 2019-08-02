@@ -10,7 +10,7 @@
 
      Templater, DynamicList*
 
-> * if used in _Dynamic Mode_
+> *if used in _Dynamic Mode_
 
 ## Instantiate
 
