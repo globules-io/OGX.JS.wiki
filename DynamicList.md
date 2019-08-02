@@ -1,4 +1,4 @@
-> _DynamicList_ is an object to manipulate and  display a list of objects based on a template. If you just want to render a list of items with a template without manipulating the list, you should consider [[OGX.DisplayList|DisplayList]] instead.
+> _DynamicList_ is an object to manipulate and  display a list of objects based on a template. If you just want to render a list of items with a template without manipulating the list, you should consider [[DisplayList|DisplayList]] instead.
 
 <p align="center"><img src="https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r" style="display:inline-block; margin:auto;"/></p>
 
@@ -132,7 +132,7 @@
 >This is useful for instance, if the end user edits the value, via a form or another view, of a property of a selected object, and that change should be reflected in the display.
 
 ## Filtering
->OGX.DynamicList can be filtered using the same filters as [[OGX.List|List]]. it provides shortcut methods to the internal list.
+>_DynamicList_ can be filtered using the same filters as [[List|List]]. it provides shortcut methods to the internal list.
 
     list.addFilter(__property, __mode, __value);
     list.removeFilter(__property, __mode, __value);
@@ -142,7 +142,7 @@
     list.unfilter();
 
 ## Binding
->OGX.DynamicList can be bound to other elements that can control the filtering of the list. It is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
+>_DynamicList_ can be bound to other elements that can control the filtering of the list. It is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
 
     list.bind(_OBJECT_);
     list.unbind(_PROPERTY_);
@@ -163,15 +163,15 @@
 
     list.bind({property:'price', object:'#my_input', mode'lt'});
 
->OGX.DynamicList can be bound to another instance of OGX.DynamicList. The second list doesn't have to have the same properties. For instance, if you bind a OGX.DynamicList to another OGX.DynamicList, you can specify a _remote_property_ property which is the property used in the 2nd list to filter out the first list.
+>_DynamicList_ can be bound to another instance of _DynamicList_. The second list doesn't have to have the same properties. For instance, if you bind a _DynamicList_ to another _DynamicList_, you can specify a _remote_property_ property which is the property used in the 2nd list to filter out the first list.
 
     list_1.bind({property:'sex', object:list_2, remote_property:'gender', mode:'eq'});
 
->__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
+>__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[List|List]] under _Filtering modes_.
 
 ## Reorder
 
-> OGX.DynamicList supports reordering. If you set the reorder flag to _true_, the end user will have the possibility to tap and hold an item of the list, to make it float, then drag and drop the item at a new position.
+> _DynamicList_ supports reordering. If you set the reorder flag to _true_, the end user will have the possibility to tap and hold an item of the list, to make it float, then drag and drop the item at a new position.
 
      {...,
           reorder:true,
@@ -227,34 +227,34 @@
      list.restore(__prop, __val);
 
 
-## Listening
-    list.el.[on|off](
-         OGX.DynamicList.SELECT |
-         OGX.DynamicList.UNSELECT |
-         OGX.DynamicList.DELETE |
-         OGX.DynamicList.SWIPE_LEFT |
-         OGX.DynamicList.SWIPE_RIGHT |
-         OGX.DynamicList.BACK_HIT | //Triggered when an item has been SIDED and user tap the background
-         OGX.DynamicList.SIDED | //Triggered when an item has been set aside in SWIPE_MODE_SIDE
-         OGX.DynamicList.HOLD | //Triggered when the end user inits a drag after tap holding an item for 2 sec
-         OGX.DynamicList.DROP | //Triggered when the end user ends a drag/reorders the list
-         OGX.DynamicList.RENDER | //Triggered when the list has rendered. Can also be used to track filtering actions
-         OGX.DynamicList.READY, //Triggered once when the component is ready
-         function(__event, __data){
-                //__data is the object if the event is SELECT
-    }); 
+## Events 
+
+         OGX.DynamicList.SELECT 
+         OGX.DynamicList.UNSELECT 
+         OGX.DynamicList.DELETE 
+         OGX.DynamicList.SWIPE_LEFT
+         OGX.DynamicList.SWIPE_RIGHT 
+         OGX.DynamicList.BACK_HIT    //Triggered when an item has been SIDED and user tap the background
+         OGX.DynamicList.SIDED       //Triggered when an item has been set aside in SWIPE_MODE_SIDE
+         OGX.DynamicList.HOLD        //Triggered when the end user inits a drag after tap holding an item for 2 sec
+         OGX.DynamicList.DROP        //Triggered when the end user ends a drag/reorders the list
+         OGX.DynamicList.RENDER      //Triggered when the list has rendered. Can also be used to track filtering actions
+         OGX.DynamicList.READY,      //Triggered once when the component is ready
+       
 
 ## Reset
+
     list.reset();   
 
 ## Destroy
+
     list.destroy();
 
 ## Example
 
 >In this example, we are displaying the name and the gender of every element of our list, using straight up HTML as template and the _'user'_ css class to style the template, inside a _'#list'_ HTML element of a page. Then we listen for user interactions over an item of the list.
 
-     let dlist = new OGX.DynamicList({
+     let dlist = new OGX.Object.create('DynamicList', {
           container:'#list',
           key:'id',
           display:{html:'<span class="name">{{$name}}</span><span class="gender">{{$gender}}</span>', css:'user'},
