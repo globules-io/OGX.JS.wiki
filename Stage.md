@@ -10,6 +10,14 @@
 
       Uxi, Overlay, Touch;
 
+## OML
+
+     "[name]:[class]":OBJECT
+
+> For instance, a stage declared as OML in app.json
+
+     "stage1:Stages.Stage":{"template":"Stage", "observe":false, "use":true}
+
 
 ## Skeleton
 
