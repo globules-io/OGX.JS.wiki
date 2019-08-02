@@ -5,3 +5,13 @@
 >Extends
 
      Uxi
+
+## OML
+
+     "#view:ObjectList":{
+          "id":STRING,                   
+          "list":STRING|ARRAY,
+          "key":STRING,
+          "scroll":BOOL,
+          "map":ARRAY
+      }
