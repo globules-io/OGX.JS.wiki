@@ -45,34 +45,25 @@
 
       let config = {..., left:{width:'50%', html:OGX.Templater.getTemplate('whatever') ...}};
 
-> If you wish to auto instantiate views within the components, pass the view configuration object for each view instead, such as
+> If you wish to auto instantiate objects within the components, pass an OML node, such as
 
      let config = {
           container:_SELECTOR_, 
-          left:{width:'50%', name:'MyView', template:'MyTemplate', observe:false},
-          main:{name:'SomeView', template:'SomeTemplate', observe:false},
-          right:{width:'200px', name:'MyOtherView', html:'<div class="myclass"></div>', observe:false},
-          core:app
+          left:{width:"50%", "node:OML":{"default:Views.MyView":{template:"SomeTemplate"}}       
+          main:{"node:OML":{"default:Views.MyView":{template:"SomeTemplate"}}},
+          right:{width:"200px", "node:OML":{"default:Views.MyView":{html:'<div class="myclass"></div>'}
      };
-     let iceberg = new OGX.Iceberg(config);
+
+     let iceberg = this.create('Iceberg', config);
      
 > Note that in this case you will have to pass the instance of the app/core to the component so the app can instantiate views in it.
 
-## Listen
-     iceberg.el.on(
-          OGX.Iceberg.READY |
-          OGX.Iceberg.SWIPE |
-          OGX.Iceberg.SWIPE_LEFT |
-          OGX.Iceberg.SWIPE_RIGHT, 
-          function(__event, __data){
-     });
-
-     iceberg.el.off(
-          OGX.Iceberg.READY |
-          OGX.Iceberg.SWIPE |
-          OGX.Iceberg.SWIPE_LEFT |
-          OGX.Iceberg.SWIPE_RIGHT
-    );
+## Events
+   
+      OGX.Iceberg.READY 
+      OGX.Iceberg.SWIPE
+      OGX.Iceberg.SWIPE_LEFT 
+      OGX.Iceberg.SWIPE_RIGHT     
 
 ## Destroy
 
