@@ -52,7 +52,12 @@
      chatroom.getScroller(); //Return the OGX.Scroller instance
      chatroom.clear();  //Clear all messages    
 
-## Listen
+## Events
+
+     OGX.ChatRoom.SEND_MESSAGE
+     OGX.ChatRoom.USER_TYPING
+
+> Example
 
      chatroom.el.on(OGX.ChatRoom.SEND_MESSAGE, function(__event, __data){
           //__data: {from:_USER_ID_, body:_STRING_, date:_STRING_}
