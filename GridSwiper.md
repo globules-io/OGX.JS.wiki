@@ -2,9 +2,19 @@
 
 > GridSwiper renders content in its virtual grid based on a map (and limited to that map's depth/size), or based on content added every time a swipe has completed.
 
+## Stack
+
+> Extends
+
+     Uxi, Touch
+
 > _**This component is still alpha**_
 
-## Instantiate
+## OML
+
+     "[selector:GridSwiper]:OBJECT
+
+## Create
 
      let config = {
           container:_SELECTOR_, //Required, the HTML element  
@@ -15,7 +25,18 @@
           axis:_OBJECT_, //Optional, object to enable/disable axis, defaults to {x:true, y:true}
           chromeos:_BOOL_ //Optional, set to true if used on ChromeOS app
      };
-     let swiper = new OGX.Gridswiper(config);
+
+> As an OML node, from an object extending [[Uxi|Uxi]]
+
+     let swiper = OGX.OM.render(this, OML);
+
+> At runtime, from an object extending [[UXi|Uxi]]
+
+     let swiper = this.create('GridSwiper', config);
+
+> Independently
+
+     let swiper = OGX.Object.create('GridSwiper', config);
 
 ### Map
 
