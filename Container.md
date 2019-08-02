@@ -14,6 +14,7 @@
      {"selector:Container":{                        
           "id":STRING, 
           "tabs":BOOL|STRING, 
-          "drag":BOOL,
-          "node:OML":ARRAY|STRING
+          "drag":BOOL,          
+          "node:OML":ARRAY|STRING,
+          "flatten":INT //optional
      }}
