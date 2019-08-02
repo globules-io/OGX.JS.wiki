@@ -53,7 +53,7 @@
    * [[TreedList|TreedList]]   
 * Helpers
    * [[Color|Color]]
-   * [[FormTools|FormTools]]
+   * [[Forms|Forms]]
    * [[GeoTools|GeoTools]]
 * Styling
    * [[Views|Styling-Views]]
