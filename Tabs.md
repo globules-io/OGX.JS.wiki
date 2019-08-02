@@ -12,16 +12,6 @@
 
       "[selector]:Tabs":OBJECT
 
->Tabs must respect the following format
-
-      {label:_STRING_, icon:_STRING_}
-
-> or
-
-      "label"
-
-> Note that _icon_ is mandatory is you set _icons_ to _true_ in the config, otherwise, optional.
-
 ## Create
 
      let config = {
@@ -46,6 +36,15 @@
 
      let tabs = this.create('Tabs', config);
 
+> Tabs must respect the following format
+
+      {label:_STRING_, icon:_STRING_}
+
+> or
+
+      "label"
+
+> Note that _icon_ is mandatory is you set _icons_ to _true_ in the config, otherwise, optional.
 
 ## Methods
    
