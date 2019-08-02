@@ -12,6 +12,8 @@
 
 ## OML
 
+> Popups only generate a single placeholder. Configuration for 1 View in the body
+
      "[name]:Popup":{
           "width":INT|STRING(px, %), 
           "height":INT|STRING(px, %), 
@@ -19,7 +21,14 @@
           "resize":BOOL, 
           "swipe":BOOL, 
           "show":BOOL,
-          "default:Container":[OML]
+          "default:View":OML (Object)
+      }
+
+> Configuration to hold multiple Views via a Container
+
+      "[name]:Popup":{
+           ...,
+          "default:Container":OML (Array)
       }
 
 ## Instantiate
