@@ -22,7 +22,7 @@ _Dots in Carousel_
     
      let dots = new OGX.Object.create('Dots', config);
 
-## Set
+## Methods
 
      dots.select(_INDEX_);
 
