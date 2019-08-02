@@ -54,7 +54,7 @@
 * Helpers
    * [[Color|Color]]
    * [[Forms|Forms]]
-   * [[GeoTools|GeoTools]]
+   * [[Geo|Geo]]
 * Styling
    * [[Views|Styling-Views]]
    * [[Components|Styling-Components]]
