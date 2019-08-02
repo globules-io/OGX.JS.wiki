@@ -16,4 +16,4 @@
           "tabs":BOOL|STRING, 
           "drag":BOOL,
           "node:OML":ARRAY|STRING
-     } 
+     }}
