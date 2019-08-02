@@ -6,7 +6,7 @@
 
 ## Stack
 
-> Views by default extend 
+> Extends
 
       Uxi, Overlay, Touch;
 
