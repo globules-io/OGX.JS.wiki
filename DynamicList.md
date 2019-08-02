@@ -1,4 +1,7 @@
-> _DynamicList_ is an object to manipulate and  display a list of objects based on a template.
+> _DynamicList_ is an object to manipulate and  display a list of objects based on a template. If you just want to render a list of items with a template without manipulating the list, you should consider [[OGX.DisplayList|DisplayList]] instead.
+
+<p align="center"><img src="https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r" style="display:inline-block; margin:auto;"/></p>
+
 
 ## Stack
 
@@ -10,9 +13,11 @@
 
      Templater, List
 
->If you just want to render a list of objects with a template without manipulating the list, you should consider [[OGX.DisplayList|DisplayList]] instead.
+## OML
 
-<p align="center"><img src="https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r" style="display:inline-block; margin:auto;"/></p>
+     "[selector]:DynamicList":OBJECT
+
+
 
 ## Create
 
