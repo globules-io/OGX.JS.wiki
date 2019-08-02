@@ -18,6 +18,8 @@
 
 ## Create
 
+> _NestedList_ can also be created on the fly, at runtime
+
      let config = {
           container:_SELECTOR_, //requited, the HTML element where to instantiate this component
           enabled:true|false, //optional, defaults to true
