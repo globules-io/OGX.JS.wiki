@@ -44,7 +44,7 @@
             {_id:'7', title:'Some title E', type:'news'},
      ];
 
-> We need to tell ObjectList that every _news_ objects has to be rendered via a certain View and that our group of ads needs to be rendered via a Container without tabs. Our mapping would be
+> We need to tell ObjectList that every _news_ objects has to be rendered via a certain View and that our group of ads needs to be rendered via a Container with tabs. Our mapping would be
 
      "map":[
           {
@@ -72,3 +72,5 @@
 		"data":{"extra":"data"}
 	  }
      ]
+
+> This is only valid for ObjectList: the _tabs_ property can be bound to a property of the Object itself, or be hardcoded in the config. In our case, our Object was holding the labels for the tabs so we used _$labels_ as reference.
