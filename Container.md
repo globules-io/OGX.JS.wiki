@@ -3,8 +3,8 @@
 ## Stack
 > Container by default extend
 
-  Uxi, Placeholder;     
+`Uxi, Placeholder`    
 
 > and requires
 
-  Tabs, Carousel
+`Tabs, Carousel`
