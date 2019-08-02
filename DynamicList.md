@@ -1,12 +1,23 @@
-> _OGX.DynamicList_ as its name indicates, is an object to manipulate and  display a list of objects based on a template.
+> _DynamicList_ is an object to manipulate and  display a list of objects based on a template.
 
-> _OGX.DynamicList_ requires [[OGX.Templater|Templater]] and [[OGX.List|List]].
+## Stack
+
+> Extends
+
+     Uxi, Touch
+
+> Requires
+
+     Templater, List
 
 >If you just want to render a list of objects with a template without manipulating the list, you should consider [[OGX.DisplayList|DisplayList]] instead.
 
 <p align="center"><img src="https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r" style="display:inline-block; margin:auto;"/></p>
 
-## Instantiate
+## Create
+
+> _DynamicList_ can also be created on the fly, at runtime
+
     let config = {
         container:_SELECTOR_,  //mandatory
         display:_OBJECT_,  //mandatory, the display object to use, see Display Object
@@ -17,7 +28,14 @@
         key:'_UNIQUE_OBJ_KEY_'  //optional but recommended,
         list:_ARRAY_, //optional , the data as array as objects
     };
-    let list = new OGX.DynamicList(config);
+
+> From a [[Uxi|Uxi]] node
+
+    let list = this.create('DynamicList', config);
+
+> Independently
+
+    let list = OGX.Object.create('DynamicList', config);
 
 #### mode
 
