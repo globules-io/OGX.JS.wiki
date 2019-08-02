@@ -12,6 +12,8 @@
 
 ## OML
 
+> Syntax
+
      "[name]:[class]":OBJECT
 
 > For instance, a stage declared as OML in app.json
