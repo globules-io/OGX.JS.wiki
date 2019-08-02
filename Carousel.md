@@ -35,8 +35,7 @@
 
 ## Instantiate
 
-> _OGX.Carousel_ can be instantiated at runtime and used in different manners. It can be used to automatically add to the stage the views declared in the view array. In this case, _ARRAY_ is an array of view configuration objects. It expects the same object as you would use by adding to the stage using _app.AddToStage()_ method. You must also pass the instance of _OGX.App_ (your app) so it can use its addToStage method to create the views.
-//to do : rewrite this
+> _OGX.Carousel_ can be instantiated at runtime.
 
      let config = {
           container: _STRING_, //Required, the HTML element
@@ -44,7 +43,18 @@
           core: _OGX.App_ //(Required if intent to addToStage), the instance of OGX.App (your app),
           blur:_BOOL_ //Optional, defaults to true, if the component should blur views out of display
      };
-     let swiper = OGX.Object.create('Carousel', config);
+
+> If the object you are instantiating from is not extending [[Uxi|Uxi]], you can still create the object and add it later to a node.
+
+     let carousel = OGX.Object.create('Carousel', config);
+     //do something else
+     this.add(carousel);
+
+> If you are instantiating from an object extending [[Uxi|Uxi]], which should most likely be the case, the you can use a shortcut method to create then add
+
+      let carousel = this.create('Carousel', config);
+
+> In this case, the Carousel is already added to the nodes on the creating object. It will inherit of state (focused, blurred) of the creating object.
 
 > For instance, we could use this component for a home view, which would display 3 sub views, such as Login, Register and Recover. In this case, we would do
 
