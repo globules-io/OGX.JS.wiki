@@ -46,29 +46,29 @@
 
 > We need to tell ObjectList that every _news_ objects has to be rendered via a certain View and that our group of ads needs to be rendered via a Container without tabs. Our mapping would be
 
-`"map":[
-	{
+     "map":[
+          {
 		"prop":"type",
 		"val":"user",
 		"object":"Views.Dummy",
 		"config":{"template":"Dummy", "observe":false, "scroll":false},
-		"data":{"extra":"User"}
-	},
-	{
+		"data":{"extra":"data"}
+	  },
+	  {
 		"prop":"type",
 		"val":"ad",
 		"object":"Views.Dummy",
 		"config":{"template":"Dummy", "observe":false, "scroll":false},
-		"data":{"extra":"User"}
-	},
-	{
+		"data":{"extra":"data"}
+	  },
+	  {
 		"prop":"type",
 		"val":"adgroup",
 		"object":"Container",
 		"config":{
-			"id":"someid", "tabs":"$labels", "drag":true, "flatten":600,                                
+			"id":"someid", "tabs":"$labels", "drag":true,                          
 			"node:OML":"ads"
 		},
-		"data":{"extra":"User"}
-	}
-] `
+		"data":{"extra":"data"}
+	  }
+     ]
