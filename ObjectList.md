@@ -2,6 +2,6 @@
 
 ## Stack
 
->ObjectList extends
+>Extends
 
      Uxi
