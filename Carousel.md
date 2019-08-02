@@ -44,7 +44,7 @@
           core: _OGX.App_ //(Required if intent to addToStage), the instance of OGX.App (your app),
           blur:_BOOL_ //Optional, defaults to true, if the component should blur views out of display
      };
-     let swiper = new OGX.Carousel(config);
+     let swiper = OGX.Object.create('Carousel', config);
 
 > For instance, we could use this component for a home view, which would display 3 sub views, such as Login, Register and Recover. In this case, we would do
 
@@ -57,6 +57,7 @@
               {name:'Recover', template:'Recover', observe:false}
          ]
     };
+
     let carousel = OGX.Object.create('Carousel', config);
 
 > Note that the views instantiated within this component will receive a blur/focus call when the user swipes.
