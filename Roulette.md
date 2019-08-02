@@ -35,13 +35,11 @@
      node["#myDiv:Roulette"] = config;
      OGX.OML.render(this, OML);   
 
-> You can also create a _Roulette_ on the fly, at runtime
-
-> From an object extending [[Uxi|Uxi]]
+> You can also create a _Roulette_ on the fly, at runtime, from an object extending [[Uxi|Uxi]]
 
      let roulette = this.create('Roulette', config);
 
-> Independently
+> or independently
 
      let roulette = OGX.Object.create('Roulette', config);
 
