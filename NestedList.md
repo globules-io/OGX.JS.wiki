@@ -71,7 +71,7 @@
 
 ### Ordering
 
-> _NestedList_ support order preference. Despite the fact that you can declare your data as a [[List|List]] and then sort it the way you want before you pass it to _NestedList_, that order might become broken by adding/removing items to the _NestedList_. So to make sure some _nests_ always appear at the same position, you can enforce that positioning. For instance, if your data looks like this
+> _NestedList_ support order preference. Despite the fact that you can declare your data as a _[[List|List]]_ and then sort it the way you want before you pass it to _NestedList_, that order might become broken by adding/removing items to the _NestedList_. So to make sure some _nests_ always appear at the same position, you can enforce that positioning. For instance, if your data looks like this
 
      [
           {title:'NestA', body:'Some stuff', ...},
@@ -104,16 +104,16 @@
      list.updateItem(_INDEX_, _HTML_STRING_); //Replace content given index
      list.updateHeight(_INDEX_); //Recalculate the height of a nested item given index
 
-## Listen
+## Events
 
-     list.el.[on|off](
-          OGX.NestedList.OPEN |  //Triggered when the user opens an item
-          OGX.NestedList.OPENED |  //Triggered the item is done opening
-          OGX.NestedList.CLOSE |  //Triggered when the user closes an item
-          OGX.NestedList.CLOSED | //Triggered when the item is done closing
-          OGX.NestedList.READY,  //Triggered when the component has rendered
-          function(__event, __data){
-     });
+
+     OGX.NestedList.OPEN     //Triggered when the user opens an item
+     OGX.NestedList.OPENED   //Triggered the item is done opening
+     OGX.NestedList.CLOSE    //Triggered when the user closes an item
+     OGX.NestedList.CLOSED   //Triggered when the item is done closing
+     OGX.NestedList.READY,   //Triggered when the component has rendered
+
+  
      
 ## Destroy
 
