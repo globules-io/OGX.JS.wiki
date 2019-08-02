@@ -10,6 +10,18 @@
 
      Container
 
+## OML
+
+     "[name]:Popup":{
+          "width":"50%", 
+          "height":"50%", 
+          "drag":true, 
+          "resize":true, 
+          "swipe":true, 
+          "show":true,
+          "default:Container":[OML]
+      }
+
 ## Instantiate
 
      let config = {
