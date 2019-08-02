@@ -16,5 +16,5 @@
           "tabs":BOOL|STRING, 
           "drag":BOOL,          
           "node:OML":ARRAY|STRING,
-          "flatten":INT //optional
+          "flatten":INT
      }}
