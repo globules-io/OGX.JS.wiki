@@ -48,11 +48,7 @@
 
 #### View as content
 
-> If _OGX.NestedList_ is used within an OGX.App, you can pass a reference to the later by specifying a _core_ property in the config, such as
-
-     let config = {core:myApp, ...}
-
-> In this case, you can pass views as content of a nest. Keep in mind that a nest needs content to calculate the animation when it is initiated. For that reason, any views passed as content need to have a _template_ or _html_ property set, such as
+> You can pass views as content of a nest. Keep in mind that a nest needs content to calculate the animation when it is initiated. For that reason, any views passed as content need to have a _template_ or _html_ property set, such as
 
      {
           title:_STRING_, 
@@ -69,13 +65,13 @@
 
 #### List as content
 
-> _OGX.NestedList_ also support displaying list of objects in its nests and to do so it uses _OGX.DynamicList_. To use a nest as a _OGX.DynamicList_, the format must be as follow:
+> _NestedList_ also support displaying list of objects in its nests and to do so it uses _[[DynamicList|DynamicList]]_. To use a nest as a _[[DynamicList|DynamicList]]_, the format must be as follow:
 
-     {title:_STRING_, body:_HTML_STRING_, scope:_ARRAY_, open:_BOOL_, display:_DISPLAY_OBJECT_, list:_ARRAY_ ,... more options as desired for OGX.DynamicList}
+     {title:_STRING_, body:_HTML_STRING_, scope:_ARRAY_, open:_BOOL_, display:_DISPLAY_OBJECT_, list:_ARRAY_ ,... more options as desired for DynamicList}
 
 ### Ordering
 
-> _OGX.NestedList_ support order preference. Despite the fact that you can declare your data as a _OGX.List_ and then sort it the way you want before you pass it to _NestedList_, that order might become broken by adding/removing items to the _NestedList_. So to make sure some _nests_ always appear at the same position, you can enforce that positioning. For instance, if your data looks like this
+> _NestedList_ support order preference. Despite the fact that you can declare your data as a [[List|List]] and then sort it the way you want before you pass it to _NestedList_, that order might become broken by adding/removing items to the _NestedList_. So to make sure some _nests_ always appear at the same position, you can enforce that positioning. For instance, if your data looks like this
 
      [
           {title:'NestA', body:'Some stuff', ...},
