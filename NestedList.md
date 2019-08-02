@@ -12,7 +12,11 @@
 
 > *if used in _Dynamic Mode_
 
-## Instantiate
+## OML
+
+     "[selector]:DynamicList":OBJECT
+
+## Create
 
      let config = {
           container:_SELECTOR_, //requited, the HTML element where to instantiate this component
