@@ -33,6 +33,8 @@
 
 ## Instantiate
 
+> You can also create a Popup during runtime
+
      let config = {
           name:_STRING_, //Required, must be unique
           width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
