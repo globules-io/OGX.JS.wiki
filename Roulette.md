@@ -18,14 +18,6 @@
      "[selector:Roulette]":OBJECT  
 
 ## Create
-
-> To create from an OML node, from an object extending [[Uxi|Uxi]]
-    
-     let node = {};
-     node["#myDiv:Roulette"] = config;
-     OGX.OML.render(this, OML);   
-
-> You can also create a _Roulette_ on the fly, at runtime
    
      let config = {
           container:_SELECTOR_,
@@ -36,6 +28,14 @@
           display:_DISPLAY_OBJECT_ //Optional,
           mode:_CONSTANT_ //Optional  
      };
+
+> To create from an OML node, from an object extending [[Uxi|Uxi]]
+    
+     let node = {};
+     node["#myDiv:Roulette"] = config;
+     OGX.OML.render(this, OML);   
+
+> You can also create a _Roulette_ on the fly, at runtime
 
 > From an object extending [[Uxi|Uxi]]
 
