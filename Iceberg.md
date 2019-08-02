@@ -3,14 +3,35 @@
 <p align="center"><img src="https://drive.google.com/uc?id=1cYLddMdwmrQh9YPAiaki6hfSC15xz8gG" style="display:inline-block; margin:auto;"/><p>
 <p align="center">Iceberg with 80% left and 150px right</p>
 
-## Instantiate
+## Stack
+
+> Extends
+
+     Uxi, Touch
+
+## OML
+
+     "[selector]:Iceberg":OBJECT
+
+## Create
      let config = {
           container:_SELECTOR_, 
           left:_WIDTH_ or _OBJECT_, //Optional
           main:_OBJECT_, //Optional
           right:_WIDTH_ or _OBJECT_, //Optional
      };
-     let iceberg = new OGX.Iceberg(config);
+
+> As OML node, from an Object extending [[Uxi|Uxi]]
+
+     OGX.OML.render(this, [node]);
+
+> On the fly, from  an Object extending [[Uxi|Uxi]]
+
+     let iceberg = this.create('Iceberg', config);
+
+> Independently
+ 
+     let iceberg = OGX.Object.create('Iceberg', config);
 
 > If you wish to create simple panels and deal with adding content later, simply pass a percentage or a width in pixels -('40%' or '40px') for _left_ or/and _right_. The main prorperty is not required.
 
