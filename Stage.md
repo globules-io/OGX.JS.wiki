@@ -12,7 +12,7 @@
 
 ## OML
 
-> Syntax
+> Format
 
      "[name]:[class]":OBJECT
 
