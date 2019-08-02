@@ -13,12 +13,12 @@
 ## OML
 
      "[name]:Popup":{
-          "width":"50%", 
-          "height":"50%", 
-          "drag":true, 
-          "resize":true, 
-          "swipe":true, 
-          "show":true,
+          "width":INT|STRING(px, %), 
+          "height":INT|STRING(px, %), 
+          "drag":BOOL, 
+          "resize":BOOL, 
+          "swipe":BOOL, 
+          "show":BOOL,
           "default:Container":[OML]
       }
 
