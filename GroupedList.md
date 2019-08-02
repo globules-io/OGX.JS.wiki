@@ -16,7 +16,7 @@
 
      "[selector:GroupedList]":OBJECT
 
->So basically, when you pass it an array of objects, it will transform it as a _OGX.List_, then use the _group_ method, and finally prepare the configuration for the _OGX.NestedList_ which will use _OGX.DynamicList_ to render the items.
+>So basically, when you pass it an array of objects, it will transform it as a _OGX.List_, then use the _group_ method, and finally prepare the configuration for the _NestedList_ which will use _DynamicList_ to render the items.
 
 ## Create
 
@@ -82,9 +82,9 @@
 
 ## Get/Set
 
-     list.val(_ARRAY_); //Set data Array or OGX.List
-     list.val(); //Get returns an OGX.List
-     list.getNested(); //Get the OGX.NestedList component used inside it
+     list.val(_ARRAY_); //Set data Array or List
+     list.val(); //Get returns a List
+     list.getNested(); //Get the NestedList component used inside it
 
 ## Enable/Disable
 
@@ -96,7 +96,7 @@
      list.group(_GROUP_BY_, _GROUP_OPTION_, _GROUP_PARAM_);
 
 ## Filtering
->OGX.GroupedList can be filtered using the same filters as [[OGX.List|List]]. it provides shortcut methods to the internal list.
+> _GroupedList_ can be filtered using the same filters as [[List|List]]. it provides shortcut methods to the internal list.
 
     list.addFilter(__property, __mode, __value);
     list.removeFilter(__property, __mode, __value);
@@ -106,7 +106,7 @@
     list.unfilter();
 
 ## Binding
->OGX.GroupedList can be bound to other elements that can control the filtering of the list. It is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
+> _GroupedList_ can be bound to other elements that can control the filtering of the list. It is possible to bind a common property of the objects of a list, to another HTML element or OGX.JS component.
 
     list.bind(_OBJECT_);
     list.unbind(_PROPERTY_);
@@ -119,11 +119,11 @@
 
     list.bind({property:'price', object:'#my_input', mode:'lt'});
 
->__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[OGX.List|List]] under _Filtering modes_.
+>__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[List|List]] under _Filtering modes_.
 
 ## Group editing
 
-> All of the lists in the nests of OGX.NestedList created by OGX.GroupedList are instances of OGX.DynamicList. So some of the methods are mirrored to edit the items of each list.
+> All of the lists in the nests of _NestedList_ created by _GroupedList_ are instances of _DynamicList_. So some of the methods are mirrored to edit the items of each list.
 
 > Add an item with auto grouping
 
@@ -167,11 +167,9 @@
 
 > Note that editing an item (either update or replace) will automatically change the item's group (or nest) if the value that the list is grouped by, is changed for the item. In other words, if your list is grouped by _age_ and the updated or replaced item has a different value for _age_, then it will be removed from its current nest and added to the proper nest or create it if not existing.
 
-## Listen
+## Events
 
-     list.el.on(OGX.GroupedList.SELECT, function(__event, __data){
-     });
-     list.el.off(OGX.GroupedList.SELECT);
+     OGX.GroupedList.SELECT
 
 ## Refresh
 
@@ -187,7 +185,7 @@
 
 >In this example, the component will display a list of emails, grouped by date
 
-     let glist = new OGX.GroupedList({
+     let config = {
           container:'#mailbox', 
           group_by:'date', 
           sort:{unix:-1},
@@ -195,10 +193,12 @@
           group_param:'month', 
           key:'_id', 
           display:{template:'mail', css:'mail'}
-     });	
+     };	
+
+     let grouped = OGX.Object.create('GroupedList', config);
 
 >It is expecting a list of emails such as
 
      let arr = [{_id:'123', date:'2018-08-23', ...}, {...}]
 
->Note that in this example, the component uses a _'mail'_ template and each email will also receive the _'mail'_ css class. So, additional properties are expected in the list of items, such as a title, sender, body etc. It all depends on the template you would be using. For more information, check out [[OGX.DynamicList|DynamicList]].
+>Note that in this example, the component uses a _'mail'_ template and each email will also receive the _'mail'_ css class. So, additional properties are expected in the list of items, such as a title, sender, body etc. It all depends on the template you would be using. For more information, check out [[DynamicList|DynamicList]].
