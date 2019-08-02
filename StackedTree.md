@@ -98,17 +98,10 @@
      tree.enable();
      tree.disable();
 
-## Listen
-
-     tree.el.on(
-          OGX.StackedTree.CHANGE |
-          OGX.StackedTree.SELECT , function(__event, __data){
-     });
-
-     tree.el.off(
-          OGX.StackedTree.CHANGE |
-          OGX.StackedTree.SELECT
-     );
+## Events
+     
+     OGX.StackedTree.CHANGE
+     OGX.StackedTree.SELECT  
 
 ## Destroy
 
