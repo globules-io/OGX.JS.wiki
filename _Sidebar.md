@@ -39,7 +39,7 @@
    * [[Iceberg|Iceberg]]  
    * [[NestedList|NestedList]]
    * [[ObjectList|ObjectList]]   
-   * [[ResponsiveGraphics|ResponsiveGraphics]]
+   * [[Media|Media]]
    * [[Roulette|Roulette]]
    * [[StackedTree|StackedTree]]  
    * [[Scroller|Scroller]]
