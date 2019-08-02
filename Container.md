@@ -8,3 +8,12 @@
 > and requires
 
 `Tabs, Carousel`
+
+## OML
+
+     {"selector:Container":{                        
+          "id":STRING, 
+          "tabs":BOOL|STRING, 
+          "drag":BOOL,
+          "node:OML":ARRAY|STRING
+     } 
