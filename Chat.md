@@ -48,11 +48,15 @@
 
      let config = {
           container:'#mydiv',
-          users:[{_id:1, first_name:'Jack', last_name:'Green', image:'img/jack.jpg'}, {_id:2, first_name:'Diane', last_name:'Doe', image:'img/diane.jpg'}, ...]
+          users:[
+               {_id:1, first_name:'Jack', last_name:'Green', image:'img/jack.jpg'}, 
+               {_id:2, first_name:'Diane', last_name:'Doe', image:'img/diane.jpg'}
+          ]
           key:'_id'
           user:1
      };
-     let chatroom = new OGX.Chat(config);
+
+     let chatroom = this.create('Chat', config);
 
 ### Display Modes
 
