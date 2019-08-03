@@ -30,7 +30,7 @@
           core:_APP_ //Optional, instance of OGX.App
      };
 
-> From a [[Uxi|Uxi]] node
+> From an Object extending [[Uxi|Uxi]]
 
      let list = this.create('NestedList', config);
 
