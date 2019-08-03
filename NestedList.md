@@ -1,4 +1,4 @@
-> _NestedList_ is as its name indicates, a nested list component that can shrink or expend its nodes to show their content. It is also scope sensitive, meaning that it can display different containers based on its current scope (see _scoping_ at the bottom).
+> _NestedList_ is a nested list component that can shrink or expend its nodes to show their content. It is also scope sensitive, meaning that it can display different containers based on its current scope (see _scoping_ at the bottom).
 
 ## Stack
 
