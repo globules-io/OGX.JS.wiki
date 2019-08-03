@@ -1,4 +1,16 @@
-> OGX.JS comes with its own _ChatRoom_ component that can be used to create one-on-one or one-to-many chat/messenger interface. _OGX.ChatRoom_ requires both [[OGX.Scroller|Scroller]] and [[OGX.Templater|Templater]]. It also requires [[Moment.JS|https://momentjs.com]] If you wish to restrict the user input, then OGX.ChatRoom also requires [[OGX.FormTools|FormTools]].
+> OGX.JS comes with its own _ChatRoom_ component that can be used to create one-on-one or one-to-many chat/messenger interface.
+
+## Stack
+
+> Extends
+
+     Uxi, Touch
+
+> Requires
+
+     Templater, Scroller, Forms*
+
+> *Forms only needed if user input is restricted
 
 ## Instantiate
 
