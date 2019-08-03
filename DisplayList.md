@@ -12,7 +12,7 @@
 
 ## OML
 
-      "[selector]:DisplayList":OBJECT
+      "selector:DisplayList":OBJECT
 
 
 > Consider this markup
