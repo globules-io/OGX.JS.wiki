@@ -21,7 +21,7 @@
           right:_WIDTH_ or _OBJECT_, //Optional
      };
 
-> As OML node, from an Object extending [[Uxi|Uxi]]
+> As an OML node
 
      OGX.OML.render(this, [node]);
 
