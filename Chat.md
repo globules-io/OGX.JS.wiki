@@ -30,7 +30,7 @@
           messages:_ARRAY_ //the array of objects representing the messages of the conversation
      };
 
-> From an OML node, from an Object extending [[Uxi|Uxi]]
+> As an OML node
 
        let oml = {};
        oml['#myDiv:Chat'] = config;
