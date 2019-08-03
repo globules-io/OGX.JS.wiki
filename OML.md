@@ -48,7 +48,7 @@ Here are some OML selectors you will encounter across the framework
 
 ### Placeholders
 
-> Some components will generate placeholders on their own, as they might have their own mechanic to deal with placeholders. Let's take the example of a _Popup_. It will generate a single placeholder that is the body of himself. Now it would be very tedious to have to remember and write the name of the default selector per generated object. For this reason, the _default_ selector exists.
+> Some components will generate placeholders on their own, as they might have their own mechanic to deal with their placement. Let's take the example of a _Popup_. It will generate a single placeholder that is the body of itself. Now it would be very tedious to have to remember and write the name of the default selector per generated object. For this reason, the _default_ selector exists.
 
 > Let's create a Popup OML node first. As popups are added to their parent, they to not require a selector and it is replaced by the id that the Popup will receive.
 
