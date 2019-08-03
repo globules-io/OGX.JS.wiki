@@ -1,4 +1,4 @@
-> OGX.JS comes with its own _Chat_ component that can be used to create one-on-one or one-to-many chat/messenger interface.
+> OGX.JS comes with its own _Chat_ component that can be used to create one-to-one or one-to-many chat/messenger interface.
 
 ## Stack
 
