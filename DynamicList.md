@@ -34,6 +34,12 @@
         list:_ARRAY_, //optional , the data as array as objects
     };
 
+> To create from an OML node, from an object extending Uxi
+
+     let node = {};
+     node["#myDiv:DynamicList"] = config;
+     OGX.OML.render(this, OML); 
+
 > From a [[Uxi|Uxi]] node
 
     let list = this.create('DynamicList', config);
