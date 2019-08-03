@@ -30,7 +30,7 @@
           group_order:_ARRAY_ //Optional, see ordering in OGX.NestedList
      };
 
-> Using an OML node from an Object extending [[Uxi|Uxi]]
+> As an OML node
 
      let OML = {};
      OML["#myDiv:GroupedList] = config;
