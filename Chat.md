@@ -63,15 +63,13 @@
 > _Chat_ offers the option to display users by their initials or their picture. By default,_Chat_ will use initials. If you wish to use pictures instead, you will need to change the display mode and set the common property that will hold the picture url per user, such as
 
       let config = {
-          container:'#mydiv',
-          users:[{_id:1, first_name:'Jack', last_name:'Green', image:'img/jack.jpg'}, {_id:2, first_name:'Diane', last_name:'Doe', image:'img/diane.jpg'}]
-          key:'_id',
+          ..., 
           display_mode:OGX.ChatRoom.DISPLAY_PICTURE,
           picture_key:'image',
-          user:1
+          ...
      };
 
-> Note that _ChatRoom_ will fallback into displaying a user initials if the picture_key property is not found on a user or if it is set to false
+> Note that _Chat_ will fallback into displaying a user initials if the picture_key property is not found on a user or if it is set to false
     
 ## Get/Set
 
