@@ -1,4 +1,4 @@
-> _OGX.GroupedList_ is a component to group a list of objects by the value of a common property and display groups in a nested fashion. This components only supports one level of grouping for now. It also supports sorting and binding.
+> _GroupedList_ is a component to group a list of objects by the value of a common property and display groups in a nested fashion. This components only supports one level of grouping for now. It also supports sorting and binding.
 
 ## Stack
 
