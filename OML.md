@@ -85,7 +85,7 @@ Here are some OML selectors you will encounter across the framework
 > With OML you can create a virtually unlimited tree of Objects.
 
 ### Break Points
-> On top of CSS media queries, you can change the allure of your application depending on the resolution. For that purpose, you need to use OML break points. Just like media queries, OML break points are define by a low and high value over the width of a parent. To render different OML nodes at different resolutions, set your OML break points this way:
+> On top of CSS media queries, you can change the allure of your application depending on the resolution. For that purpose, you need to use OML break points. Just like media queries, OML break points are defined by a low and a high value over the width of a parent. To render different OML nodes at different resolutions, set your OML break points this way:
 
 
      {"break:Point":{
