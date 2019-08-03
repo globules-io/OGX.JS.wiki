@@ -1,8 +1,21 @@
-> _OGX.DisplayList_ is a component to render list of object in the same fashion as [[OGX.DynamicList|DynamicList]] does but without any methods to manipulate the list other than render it.
+> _DisplayList_ is a component to render list of object in the same fashion as [[DynamicList|DynamicList]] does but without any methods to manipulate the list other than to render it.
 
-> _OGX.DisplayList_ uses [[OGX.Templater|Templater]] and is built as a static class/object.
+## Stack
 
->Consider this markup
+> Extends
+
+      Uxi, Touch
+
+> Requires
+
+      Templater, Scroller
+
+## OML
+
+      "[selector:DisplayList"]:OBJECT
+
+
+> Consider this markup
 
      <div id="list"></div>
 
