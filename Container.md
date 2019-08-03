@@ -1,13 +1,14 @@
 > Container is an object that generates OML placeholders. It uses optional [[Tabs|Tabs]] and [[Carousel|Carousel]]
 
 ## Stack
-> Container by default extends
 
-`Uxi, Placeholder`    
+> Extends
 
-> and requires
+     Uxi, Placeholder
 
-`Tabs, Carousel`
+> Requires
+
+     Tabs, Carousel
 
 ## OML
 
