@@ -30,7 +30,7 @@
 * Components
    * [[Calendar|Calendar]]
    * [[Carousel|Carousel]]
-   * [[ChatRoom|ChatRoom]]   
+   * [[Chat|Chat]]   
    * [[Container|Container]]      
    * [[DisplayList|DisplayList]]
    * [[Dots|Dots]] 
