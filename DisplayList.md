@@ -14,17 +14,25 @@
 
       "selector:DisplayList":OBJECT
 
-
-> Consider this markup
-
-     <div id="list"></div>
-
->To render a list with a template in this element, do
+## Create
 
      let list = [{type:'sedan', price:5000}, {type:'coupe', price:10000}, {type:'pickup', price:8000}];
      let display = {html:'<span class="item"><span>$type</span><span>$price</span></span>'};
+     let config = {{container:'#list', list:list, display:display};
 
-     OGX.DisplayList.render({container:'#list', list:list, display:display});
+> As an OML node
+     
+     let oml = {};
+     oml['#list:DisplayList'] = config;
+     OGX.OML.render(this, oml);
+
+> From an Object extending [[Uxi|Uxi]]
+
+      let dsplist = this.create('Displaylist', config);
+
+> Independently
+
+      let dsplist = OGX.Object.create('Displaylist', config);
 
 >The result will be
 
@@ -34,10 +42,14 @@
          <span class="item"><span>pickup</span><span>8000</span></span>
      </div>
 
->You can also know when the list has render by listening to its container doing
+## Events
+
+     OGX.DisplayList.RENDER
+
+>You can know when the list has render by listening to its container doing
 
      $('#list').on(OGX.DisplayList.RENDER, function(event){
            //the list has rendered
      });
 
->To create more complex lists or learn more about templating, check out [[OGX.Templater|Templater]]
+>To create more complex lists or learn more about templating, check out [[Templater|Templater]]
