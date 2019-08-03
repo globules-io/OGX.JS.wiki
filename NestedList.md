@@ -143,5 +143,4 @@ Here is an example of a configuration for the component.
           ]
       }
 
-      let nested = new OGX.NestedList(config);
-	
+      let nested = this.create('NestedList', config);
