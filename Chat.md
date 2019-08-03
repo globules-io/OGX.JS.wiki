@@ -1,4 +1,4 @@
-> OGX.JS comes with its own _ChatRoom_ component that can be used to create one-on-one or one-to-many chat/messenger interface.
+> OGX.JS comes with its own _Chat_ component that can be used to create one-on-one or one-to-many chat/messenger interface.
 
 ## Stack
 
@@ -12,7 +12,11 @@
 
 > *Forms only needed if user input is restricted
 
-## Instantiate
+## OML
+
+     "[selector:Chat]":OBJECT
+
+## Create
 
      let config = {
           container:_SELECTOR_, //required, the selector for the HTML element
@@ -25,7 +29,20 @@
           date_format:_STRING_, //Moment.js compatible format, defaults to 'YYYY-MM-DD h:mm:ss A'
           messages:_ARRAY_ //the array of objects representing the messages of the conversation
      };
-     let chatroom = new OGX.ChatRoom(config);
+
+> From an OML node, from an Object extending [[Uxi|Uxi]]
+
+       let oml = {};
+       oml['#myDiv:Chat'] = config;
+       OGX.OML.render(this, oml);
+
+> Direct from an Object extending [[Uxi|Uxi]]
+      
+      let chatroom = this.create('Chat', config);
+
+> Independently
+
+     let chatroom = OGX.Object.create('Chat', config);
 
 ### Example
 
@@ -35,11 +52,11 @@
           key:'_id'
           user:1
      };
-     let chatroom = new OGX.ChatRoom(config);
+     let chatroom = new OGX.Chat(config);
 
 ### Display Modes
 
-> OGX.ChatRoom offers the option to display users by their initials or their picture. By default, OGX.ChatRoom will use initials. If you wish to use pictures instead, you will need to change the display mode and set the common property that will hold the picture url per user, such as
+> _Chat_ offers the option to display users by their initials or their picture. By default,_Chat_ will use initials. If you wish to use pictures instead, you will need to change the display mode and set the common property that will hold the picture url per user, such as
 
       let config = {
           container:'#mydiv',
@@ -50,7 +67,7 @@
           user:1
      };
 
-> Note that OGX.ChatRoom will fallback into displaying a user initials if the picture_key property is not found on a user or if it is set to false
+> Note that _ChatRoom_ will fallback into displaying a user initials if the picture_key property is not found on a user or if it is set to false
     
 ## Get/Set
 
@@ -66,8 +83,8 @@
 
 ## Events
 
-     OGX.ChatRoom.SEND_MESSAGE
-     OGX.ChatRoom.USER_TYPING
+     OGX.Chat.SEND_MESSAGE
+     OGX.Chat.USER_TYPING
 
 > Example
 
