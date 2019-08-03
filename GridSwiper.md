@@ -26,7 +26,7 @@
           chromeos:_BOOL_ //Optional, set to true if used on ChromeOS app
      };
 
-> As an OML node, from an object extending [[Uxi|Uxi]]
+> As an OML node
 
      let swiper = OGX.OM.render(this, OML);
 
