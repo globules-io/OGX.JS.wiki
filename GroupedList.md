@@ -16,7 +16,7 @@
 
 ## OML 
 
-     "[selector:GroupedList]":OBJECT
+     "selector:GroupedList":OBJECT
 
 
 ## Create
