@@ -2,7 +2,7 @@
 
 > _List_ is used by many components of the framework and it is recommended to include it in your project/app.
 
-> If you want to use this single component only, scroll to the bottom of the page.
+> **If you want to use this single component only, scroll to the bottom of the page.**
 
 ## Instantiate
 
