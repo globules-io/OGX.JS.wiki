@@ -290,6 +290,7 @@
 
      list.uncache('id');
 
+> Keep in mind that the initial cost in performance associated with caching a huge list is high but this happens only once. Then, the subsequent _reads_ will be then much faster than using _get_.
 
 ## Displaying
 
