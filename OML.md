@@ -43,6 +43,7 @@ Here are some OML selectors you will encounter across the framework
       break:Point
       properties:Route
       node:OML
+      async:someController
 
           
 
