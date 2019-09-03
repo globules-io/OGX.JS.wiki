@@ -290,7 +290,7 @@
 
 > If you are looking for a more complete solution to store and interact with a JSON database in the front end (and feed data to _List_), check out our mongodb inspired database for the front end [MongOGX](https://github.com/globules-io/MongOGX)
 
-## Update
+## Download
 
 OGX.List is now available as a separate component [HERE](https://github.com/globules-io/OGX.List).
 
