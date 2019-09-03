@@ -282,8 +282,6 @@
 
 > Render _List_ as [[OGX.DynamicList|DynamicList]] (editable list)
 
-> Render _List_ as [[OGX.ScrollList|ScrollList]] (editable scroll-able list)
-
 > Render _List_ as [[OGX.GroupedList|GroupedList]] (editable grouped list as nested list)
 
 > Render _List_ as [[OGX.TreedList|TreedList]] (editable grouped list as  [[OGX.Tree|Tree]] or [[OGX.StackedTree|StackedTree]])
