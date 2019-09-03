@@ -274,6 +274,23 @@
 
 > Note that the _array.group()_ method uses _array.groupm()_ method if the first parameters is an array. As a safe net, always use _array.group()_. Also note that items are also held into an OGX.List.
 
+## Caching **NEW**
+
+> If objects of your list all have a common index, and that you would like to speed up the process of fetching a single object using that index, you can cache your list. Once the cache has been turned on, any new object inserted to the list must have the index (property) to be added to the cache.
+
+> For instance, if all of your objects have the _id_ property and you have a huge list, it could be slow to cycle the entire list to get a single object, moreover if that object is at the bottom of the list. And even worse so if, in your code, you constantly fetch objects one by one, by id.
+
+     list.cache('id');
+
+> Then to retrieve an object by id without cycling the list, in this case an object of _id equal to 100_
+
+     let object = list.read('id', 100);
+
+> To remove an index
+
+     list.uncache('id');
+
+
 ## Displaying
 
 > _OGX.JS_ also provides the ability to render a _List_ via many different components, with more often than not, a single line of code.
