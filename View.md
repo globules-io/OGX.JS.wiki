@@ -45,7 +45,7 @@
 
 > Creating using OML
 
-     OGX.OML.addNode([OML Node]);
+     OGX.OML.render(this, [OML Node]);
 
 
 ### Configuration
