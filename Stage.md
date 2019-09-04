@@ -25,11 +25,11 @@
 
 > Due to the architecture of the framework, a stage must use the following skeleton.
 
-     require('NAME_OF_YOUR_STAGE', 'Stage');
+     require('Stages.NAME_OF_YOUR_STAGE', 'Stage');
 
      OGX.Stages.NAME_OF_YOUR_STAGE = function(){
       
-          construct(this, 'NAME_OF_YOUR_STAGE');
+          construct(this, 'Stages.NAME_OF_YOUR_STAGE');
 
           'use strict'; 
         
