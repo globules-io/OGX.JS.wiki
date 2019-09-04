@@ -7,8 +7,8 @@
 
 ## Methods
 
-     app.threater.show(_ANIM_); //Show the theater, _ANIM_ is optional
-     app.threater.hide(_ANIM_); //Hide the theater, _ANIM_ is optional    
+     app.theater.show(_ANIM_); //Show the theater, _ANIM_ is optional
+     app.theater.hide(_ANIM_); //Hide the theater, _ANIM_ is optional    
 
 ## Constants
 
