@@ -44,7 +44,6 @@
    * [[StackedTree|StackedTree]]  
    * [[Scroller|Scroller]]
    * [[Switch|Switch]]
-   * [[SwitchMulti|SwitchMulti]]
    * [[Tabs|Tabs]]
    * [[TagManager|TagManager]]
    * [[ToolTiper|ToolTiper]]
