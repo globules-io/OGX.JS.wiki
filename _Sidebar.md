@@ -32,7 +32,6 @@
    * [[Carousel|Carousel]]
    * [[Chat|Chat]]   
    * [[Container|Container]]      
-   * [[DisplayList|DisplayList]]
    * [[Dots|Dots]] 
    * [[DynamicList|DynamicList]]    
    * [[GridSwiper|GridSwiper]]
