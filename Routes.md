@@ -36,7 +36,16 @@
            }
      }
 
-> In this case, the view MyView will receive a data object of `{id:123}` for a route of `stage1/users/123/profile`
+> In this case, the view MyView will receive a data object of `{id:123}` for a route of `stage1/users/123/profile`. You can also transform the data with the `:Data` property: for instance, if you want to use a stored JSON data file which has for name the id of a user
+
+     {"stage1/users/([0-9]+)/profile":{
+          "properties:Route":["id"],
+          "#somediv:Views.MyView":{
+                "data:Route.Property":["id.json"]
+           }
+     }
+
+> OGX will not look for `id.json` but the transformed name due to the group capture of the dynamic route, which is now, `123.json`
 
      
 
