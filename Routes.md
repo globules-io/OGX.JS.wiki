@@ -46,6 +46,16 @@
      }
 
 > OGX will not look for `id.json` but the transformed name due to the group capture of the dynamic route, which will be, `123.json` for a route of `stage1/users/123/profile`.
+> You can also link to a global variable, in our case `users`
+
+     {"stage1/users/([0-9]+)/profile":{
+          "properties:Route":["id"],
+          "#somediv:Views.MyView":{
+                "data:Route.Property":["#users.id"]
+           }
+     }
+
+
 
      
 
