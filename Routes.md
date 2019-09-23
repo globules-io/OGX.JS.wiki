@@ -45,7 +45,7 @@
            }
      }
 
-> OGX will not look for `id.json` but the transformed name due to the group capture of the dynamic route, which is now, `123.json`
+> OGX will not look for `id.json` but the transformed name due to the group capture of the dynamic route, which will be, `123.json` for a route of `stage1/users/123/profile`.
 
      
 
