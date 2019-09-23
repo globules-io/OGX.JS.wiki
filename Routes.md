@@ -27,6 +27,19 @@
            ...
      }
 
+> Then you can pass that data back to the destination object, such as
+ 
+     {"stage1/users/([0-9]+)/profile":{
+          "properties:Route":["id"],
+          "#somediv:Views.MyView":{
+                "data:Route.Property":["id"]
+           }
+     }
+
+> In this case, the view MyView will receive a data object of `{id:123}` for a route of `stage1/users/123/profile`
+
+     
+
 ### Navigation
 
 > Navigating is done by calling
