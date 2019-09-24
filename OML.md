@@ -42,6 +42,7 @@ Here are some OML selectors you will encounter across the framework
       someObjectid:someObject
       break:Point
       properties:Route
+      origin:Route
       something:Route.Property      
       someString:Data
       node:OML
