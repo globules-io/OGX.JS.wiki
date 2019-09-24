@@ -107,10 +107,16 @@ Here are some OML selectors you will encounter across the framework
 
 > The purpose of OML nodes, is to render a tree of information through different components, where each sub component inherit the status of its parent. If you wish to only create one object that does not have sub-objects (as nodes), then you should use 
 
+     let o = OGX.Object.create(Class, Config);    
 
-     OGX.Object.create(Class, Config);
 
-> In this case the object will be instantiated but its constructor `construct` will not be fired and the object won't be added to any parent. Now, to create, fire `construct` and add to a parent, use
+> In this case the object will be instantiated but its constructor `construct` will not be fired and the object won't be added to any parent. You can do that manually.
+
+     someObj.add(o);
+     o.construct(someData);
+
+
+> Now, to create, fire `construct` and add to a parent automatically, use (from any `Uxi`)
 
      this.create(Class, Config);
 
