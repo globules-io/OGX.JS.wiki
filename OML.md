@@ -110,7 +110,7 @@ Here are some OML selectors you will encounter across the framework
 
      OGX.Object.create(Class, Config);
 
-> In this case the object will be instantiated but its constructor construct will not be fired. Instead, this will
+> In this case the object will be instantiated but its constructor `construct` will not be fired and the object won't be added to any parent. Now, to create, fire `construct` and add to a parent, use
 
      this.create(Class, Config);
 
