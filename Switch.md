@@ -1,5 +1,3 @@
-# OGX.Switch
-
 >OGX.Switch is a simple switch that toggles between two values.
 
 ## Instantiate
