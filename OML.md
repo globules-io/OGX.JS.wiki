@@ -110,7 +110,7 @@ Here are some OML selectors you will encounter across the framework
 
      OGX.Object.create(Class, Config);
 
-> or
+> In this case the object will be instantiated but its constructor construct will not be fired. Instead, this will
 
      this.create(Class, Config);
 
