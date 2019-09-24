@@ -114,7 +114,7 @@ Here are some OML selectors you will encounter across the framework
 
      this.create(Class, Config);
 
-> If you want to render a tree of objects with OML, where sub nodes can also have sub nodes, then you have to use
+> If you want to render a tree of objects with OML, where sub nodes can also have sub nodes and are all added to their respective parent and have their constructor `construct` fired, then you have to use
 
      OGX.OML.render(this, OML);
 
