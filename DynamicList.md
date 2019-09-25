@@ -1,4 +1,4 @@
-> _DynamicList_ is an object to manipulate and  display a list of objects based on a template. If you just want to render a list of items with a template without manipulating the list, you should consider [[DisplayList|DisplayList]] instead.
+> _DynamicList_ is an object to manipulate and  display a list of objects (Views, Templates, or more OML trees).
 
 <p align="center"><img src="https://drive.google.com/uc?id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r" style="display:inline-block; margin:auto;"/></p>
 
