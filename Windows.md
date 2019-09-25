@@ -8,6 +8,10 @@
 
       Uxi, Touch;
 
+> Complete stack
+
+      Uxi, Touch, Overlay, Loading
+
 
 ## Instantiate 
      let config = {  
