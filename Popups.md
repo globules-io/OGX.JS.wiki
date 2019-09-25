@@ -4,11 +4,15 @@
 
 > Extends
 
-      Uxi, Touch, Resize, Overlay
+      Uxi, Touch, Resize
 
 > Requires
 
      Container
+
+> Complete stack
+
+      Uxi, Overlay, Loading, Touch, Resize, Container
 
 ## OML
 
