@@ -6,7 +6,7 @@
 
 ## Stack
 
-> Uxi by default extend 
+> Uxi by default extends 
 
       Overlay, Loading;
 
