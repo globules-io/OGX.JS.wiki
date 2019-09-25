@@ -12,7 +12,7 @@
 
 > Optional
 
-      Scoller
+      Scroller
 
 
 ## Methods
