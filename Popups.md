@@ -40,7 +40,7 @@
 > You can also create a Popup during runtime
 
      let config = {
-          name:_STRING_, //Required, must be unique
+          id:_STRING_, //Required, must be unique
           width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           title:_STRING_, //Optional, the title of the popup,
@@ -69,7 +69,7 @@
 > Example - Create a simple popup of 400px x 300px with custom HTML in it
 
      this.addPopup({
-          name:'MyPopup', 
+          id:'MyPopup', 
           width:400, 
           height:300,          
           anim:OGX.Popup.POPUP_FADE, 
@@ -81,7 +81,7 @@
 > Example - Create a simple popup of 400px x 300px with a HTML template, and an overlay
 
      this.addPopup({
-          name:'MyPopup', 
+          id:'MyPopup', 
           width:400, 
           height:300,          
           anim:OGX.Popup.POPUP_FADE, 
@@ -94,7 +94,7 @@
 > Example - Create a popup of 400x300px, pass it a view 'MyView', with an empty object, a fade animation and ignore user interactions on the _underlying overlay_ (tapping the overlay won't do anything).
    
      this.addPopup({
-          name:'MyPopup', 
+          id:'MyPopup', 
           width:400, 
           height:300,          
           anim:OGX.Popup.POPUP_FADE, 
@@ -106,7 +106,7 @@
 >Same but with percent instead
 
      this.addPopup({
-          name:'MyPopup', 
+          id:'MyPopup', 
           width:'80%',
           height:'80%',           
           anim:OGX.App.POPUP_FADE, 
@@ -117,7 +117,7 @@
 > It is important to remember that HTML content can be injected either at popup level or view level, same remark for scrollers. In the following example, the HTML content and the scroller are at view level inside a popup
 
      this.addPopup({
-          name:'MyPopup', 
+          id:'MyPopup', 
           width:'80%',
           height:'80%',           
           anim:OGX.App.POPUP_FADE, 
@@ -128,7 +128,7 @@
 > But we could also have used the built in scroller and have the template at popup level, it all depends on how your view is architeched.
 
       this.addPopup({
-          name:'MyPopup', 
+          id:'MyPopup', 
           width:'80%',
           height:'80%',           
           anim:OGX.App.POPUP_FADE, 
@@ -210,7 +210,7 @@
 > Popups can also be tabbed and hold multiple views. It uses OGX.Tabs and OGX.ViewSwiper to create tabs and containers, and binds them together. If you wish to use tabs, you must pass a _tabs_ array as well as a _views_ array, such as
 
      this.addPopup({
-          name:'popup',
+          id:'popup',
           //... 
           tabs:[{label:'Profile'}, {label:'Security'}],
           views:[
@@ -247,7 +247,7 @@
 
      this.addToPopup('myPopup', 
           {
-              name: 'MyView',             
+              id: 'VIews.MyView',             
               data:{id:123},
               observe:false
           }
