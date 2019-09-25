@@ -4,7 +4,7 @@
 
 ## Stack
 
-> Views by default extend 
+> Windows by default extend 
 
       Uxi, Touch;
 
