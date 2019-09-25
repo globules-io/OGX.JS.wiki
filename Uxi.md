@@ -4,6 +4,12 @@
 
 > _Uxi_ nodes are represented by a [[List|List]], although _Uxi_ has some shortcut methods to query the nodes. 
 
+## Stack
+
+> Uxi by default extend 
+
+      Overlay, Loading;
+
 
 ## Methods
 
