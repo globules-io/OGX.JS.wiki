@@ -14,6 +14,7 @@
 
       Scroller
 
+> If a Uxi has the property `scroll` set to `true`, a Scroller will be instanciated whithin the Uxi and added to its nodes.
 
 ## Methods
 
