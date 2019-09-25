@@ -1,8 +1,6 @@
 ## Stack
 
-> Any node can extend the Overlay class     
-
-     require('MyObject', ..., 'Overlay');
+> From any Uxi, or object that extends the Overlay class
 
 ## Adding
 
