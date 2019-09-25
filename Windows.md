@@ -55,21 +55,11 @@
     };
     let win = app.addWindow(config);
 
-### Scrolling
->If the _scroll_ property is set to true, a [[OGX.Scroller|Scroller]] is automatically created in the window, taking the full height of the window. If this case, when using _this.render(_HTML_)_, the content will be rendered inside the scroller.
-
->Tip: When using _scroll_ on iOS with a view that has _touchstart_ on elements, it is recommended to set the _touchstart_ listener at the window element instead of the view element, such as, from inside the view
-
-     let win = app.getWindow(this);
-     win.el.on('touchstart', '.button', function(__event){...});
-
-> Otherwise, the iOS touch scroll might take over and render the element untouchable.
-
 ## Get/Set
 
 > Get the OGX.Window instance by passing its id
 
-    let win = app.getWindow(_WINDOW_NAME); //Get the OGX.Window instance by passing its name   
+    let win = app.getWindow(_ID_); //Get the OGX.Window instance by passing its name   
 
 > Get an array of names of all existing windows (for the stage in use). You can pass a string or a regular expression to only search for specific names.
 
