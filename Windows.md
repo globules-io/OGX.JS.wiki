@@ -11,7 +11,7 @@
 
 ## Instantiate 
      let config = {  
-        name:_UNIQUE_STRING_, //Required, name of window
+        id:_UNIQUE_STRING_, //Required, name of window
         width: _WIDTH_% | _WIDTH_px, //Required
         scroll: true|false, //Optional, defaults to false,       
         blur: true|false, //Optional, defaults to true, if the Window handles views blur/focus
@@ -34,7 +34,7 @@
 >Example - create a window of 50% screen width, with no head and without showing it:
 
      let config = {       
-        name:'myWindow',
+        id:'myWindow',
         style: OGX.Window.STYLE_NONE,
         width: '50%'       
      };  
@@ -43,7 +43,7 @@
 >Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
 
     let config = {
-        name:'myWindow',
+        id:'myWindow',
         style: OGX.Window.STYLE_BACK,
         width: '300px',
         anim: OGX.Window.ANIM_LEFT,
@@ -63,7 +63,7 @@
 
 ## Get/Set
 
-> Get the OGX.Window instance by passing its name
+> Get the OGX.Window instance by passing its id
 
     let win = app.getWindow(_WINDOW_NAME); //Get the OGX.Window instance by passing its name   
 
@@ -71,44 +71,27 @@
 
     let names = app.getWindows(_SEARCH_); //Search is optional
 
-> Get the OGX.Window instance by passing an instance of a view running in that window. 
-
-    let win = app.getWindow(_VIEW_OBJECT_);
-
-> To get the OGX.Window instance of a window in another stage, you have to switch stages first 
-
-    app.useStage('Stage2');
-    let win = app.getWindow(_WINDOW_NAME_|_VIEW_OBJECT_);
-
-> Get the [[OGX.View|views]] instance embedded in a window
-
-    let view = app.getWindowView(_WINDOW_NAME_, _SELECTOR_);
-
-> If no selector is passed, the default view will be used. Remember that you can have a view that holds for instance 4 HTML elements which are themselves views.
 
 > To add a view to a window
 
-    app.addToWindow(_WINDOW_NAME, _VIEW_OBJ_);      
+    app.addToWindow(_ID_, _VIEW_OBJ_);      
     
 
 > To remove a view from a window
 
     app.removeFromWindow(
-        _WINDOW_NAME, //String, name of the window
+        _ID_, //String, name of the window
         _SELECTOR _//String, the selector of the container where the view was append to
      );
 
 > Check if a window exists
 
-    app.windowExists(_WINDOW_NAME_);
+    app.windowExists(_ID_);
 
 > Check if a window is open
 
-    app.windowOpen(_WINDOW_NAME_);
+    app.windowOpen(_ID_);
 
-## Blur/Focus
-    app.blurWindow(_WINDOW_NAME);
-    app.focusWindow(_WINDOW_NAME);
 
 > The _blur_ method is automatically called when a window becomes fully hidden. The _focus_ method is called when the window becomes fully shown. You still have access to _blur_ or _focus_ any window at anytime. It is highly recommended to use these methods in the [[OGX.View|views]] that embedded inside a window, since they will be triggered too.
 
