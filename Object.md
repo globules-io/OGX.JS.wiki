@@ -16,7 +16,7 @@
 
      require('Whatever.MyCustomObject', 'classA', 'classB', 'classC');
 
-     OGX.Whatever.MyCustomObject = function(){
+     OGX.Whatever.MyCustomObject = function(__config){
 
            construct(this, 'Whatever.MyCustomObject');
 
@@ -25,7 +25,16 @@
            }
      };
 
-     let o = OGX.Object.create('Whatever.MyCustomObject', {data:'somedata'});
+     let config = {}; //whatever you need for your object
+     let o = OGX.Object.create('Whatever.MyCustomObject', config);
+     //call final construct of your instance when you want
+     o.construct(o);
+
+> Creating your custom object from any `Uxi` node, construct will be fired automatically
+
+     let config = {}; //whatever you need for your object
+     let o = this.create('Whatever.MyCustomObject', config);
+
 
   
 
