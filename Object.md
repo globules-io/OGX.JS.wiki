@@ -18,10 +18,13 @@
 
      OGX.Whatever.MyCustomObject = function(__config){
 
+           //__config is the config used to instantiate
            construct(this, 'Whatever.MyCustomObject');
 
-           this.construct = function(__obj){
-                  //the actual constructor that receives {data:'somedata'}
+           //construct receives data coming from a route (__data) 
+           //and data coming from a data:Data node (__extra_data)
+           this.construct = function(__data, __extra_data){
+                 
            }
      };
 
