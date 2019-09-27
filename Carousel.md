@@ -13,7 +13,7 @@
 
 > Format
 
-     "selector:Carousel":OBJECT
+     "selector:Carousel":{CONFIG}
 
 > Example
 
