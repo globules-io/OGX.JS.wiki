@@ -19,6 +19,8 @@
           //everything has been preloaded, you can play a sound
 
           app.getSound('click.mp3').play();
+          //or
+          OGX.Audio.playSound('click.mp3');
 
      });
 
