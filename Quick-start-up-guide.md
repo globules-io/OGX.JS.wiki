@@ -3,3 +3,7 @@
 ## Setup
 
 > OGX.JS ecosystem does not require any specific development environment. All you need to start building is a local web server to host your OGX.JS application. Create a virtual host and point the root of the host to the `www` folder of the template.
+
+## app.json
+
+> The app.json is the configuration of your application. You can leverage the power of OML to prepare your interface to create as many objects that you want (at start). You can always, at runtime, create more objects.
