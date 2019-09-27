@@ -14,6 +14,16 @@
 
       GridSwiper, List
 
+## OML
+
+> Format
+
+     "selector:Calendar":{CONFIG}
+
+> Example
+
+      "#selector:Calendar":{}  
+
 
 ## Instantiate
 
