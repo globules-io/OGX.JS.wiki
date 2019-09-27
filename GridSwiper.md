@@ -8,8 +8,6 @@
 
      Uxi, Touch
 
-> _**This component is still alpha**_
-
 ## OML
 
      "[selector:GridSwiper]":OBJECT
