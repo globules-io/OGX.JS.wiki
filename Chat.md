@@ -14,7 +14,22 @@
 
 ## OML
 
+> Format
+
      "selector:Chat":{CONFIG}
+
+> Example
+
+     {"selector:Chat":{
+          "container":"#chat",
+          "users":[
+               {"_id":1, "first_name":"John", "last_name":"Cena"},
+               {"_id":2, "first_name":"Dwayne", "last_name":"Johnson"},
+               {"_id":3, "first_name":"Vin", "last_name":"Diesel"}
+           ],
+           "key":"_id",
+           "user":1
+     }}
 
 ## Create
 
