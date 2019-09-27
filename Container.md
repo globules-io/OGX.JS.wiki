@@ -19,11 +19,12 @@
 > Example
 
       {"selector:Container":{                      
-          "id":STRING, 
-          "tabs":BOOL|STRING, 
-          "drag":BOOL,          
-          "node:OML":ARRAY|STRING,
-          "flatten":INT
+          "tabs":{"list":["tabA", "tabB", "tabC"]},                
+          "node:OML":[
+                {"default:Html":{"html":"ContentA"}},
+                {"default:Html":{"html":"ContentB"}},
+                {"default:Html":{"html":"ContentC"}}
+           ]          
       }}
 
 ## Config
