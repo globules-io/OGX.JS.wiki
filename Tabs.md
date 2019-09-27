@@ -16,7 +16,7 @@
 
      let config = {
           container:_SELECTOR_,
-          tabs:_ARRAY_,
+          list:_ARRAY_,
           enabled:_BOOLEAN_, //Defaults to true
           editable:_BOOLEAN_,  //Defaults to true
           icons:_BOOLEAN_, //Display icons in tabs, defaults to false
