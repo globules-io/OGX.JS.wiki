@@ -59,20 +59,6 @@
 
      let chatroom = OGX.Object.create('Chat', config);
 
-### Example
-
-     let config = {
-          container:'#mydiv',
-          users:[
-               {_id:1, first_name:'Jack', last_name:'Green', image:'img/jack.jpg'}, 
-               {_id:2, first_name:'Diane', last_name:'Doe', image:'img/diane.jpg'}
-          ]
-          key:'_id'
-          user:1
-     };
-
-     let chatroom = this.create('Chat', config);
-
 ### Display Modes
 
 > _Chat_ offers the option to display users by their initials or their picture. By default,_Chat_ will use initials. If you wish to use pictures instead, you will need to change the display mode and set the common property that will hold the picture url per user, such as
