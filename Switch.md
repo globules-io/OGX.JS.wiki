@@ -1,5 +1,11 @@
 >OGX.Switch is a simple switch that toggles between two values.
 
+## Stack
+
+> Extends
+
+     Uxi, Touch
+
 ## Instantiate
 
      let config = {
@@ -21,12 +27,9 @@
      switch.enable();
      switch.disable();
 
-## Listen
+## Events
 
-     switch.el.on(OGX.Switch.TOGGLE, function(__event, __value){
-     });
-
-     switch.el.off(OGX.Switch.TOGGLE);
+     OGX.Switch.TOGGLE
 
 ## Get/Set
 
