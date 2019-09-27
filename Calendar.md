@@ -23,7 +23,15 @@
           layouts:_ARRAY_ //Optional, an array of layout
      };
 
+     //stand alone
      let calendar = new OGX.Calendar(config);
+
+     //from a Uxi
+     let calendar = this.create('Calendar', config);
+
+     //from OGX.Object
+     let calendar = OGX.Object.create('Calendar', config);
+     
 
 > By default, OGX.Calendar uses a single layout, _MONTH_DAYS_, paired with the _DAY_NUMBER_ engine, which results in a standard calendar displaying days per month. Swiping left or right decrements/increments the month.
 
