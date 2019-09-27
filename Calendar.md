@@ -1,10 +1,19 @@
-**- This module is being updated -**
-
 > OGX.Calendar is locale aware, infinite multi function, multi layout calendar, that can render time periods, such as (and not limited to) centuries, decades, years, months, weeks, days (...) and custom data within each period. 
 
 > Time periods can also be customized via layouts to render any time period and elements of that time period that suits your needs.
 
 > OGX.Calendar uses [[OGX.GridSwiper|GridSwiper]] and [[momentjs|https://momentjs.com]] so they must be added to your project as well if you are using independent files instead of the framework.
+
+## Stack
+
+> Extends
+
+     Uxi, Touch
+
+> Requires
+
+      GridSwiper, List
+
 
 ## Instantiate
 
