@@ -14,7 +14,7 @@
 
 ## OML
 
-     "[selector:Chat]":OBJECT
+     "selector:Chat":{CONFIG}
 
 ## Create
 
