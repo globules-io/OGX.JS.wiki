@@ -76,7 +76,7 @@
           container:'#tabs', 
           icons:true, 
           icon_path:'/test/img', 
-          tabs:[
+          list:[
                {icon:'file.svg', label:'Globules.io'}, 
                {icon:'file.svg', label:'OGX.JS Framework'}
           ]
