@@ -153,6 +153,11 @@ Here are some OML selectors you will encounter across the framework
 
      OGX.OML.render(this, OML);
 
+### Destroy
+
+> Any Object created from a `Uxi` node do not need to be destroyed, it is handled automatically from route to route. Objects created as stand alone and never attached to another `Uxi` node need to be destroyed. This is done by doing
+
+     myObject.destroy();
 
 
 
