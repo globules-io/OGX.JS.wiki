@@ -133,7 +133,7 @@ Here is an example of a configuration for the component.
      let config = {
           container:'#mydiv', 
           scope:['admin', 'finance'],
-          data:[
+          list:[
                {title:'Permissions', body:'some html', scope:['admin'], open:false},
                {title:'Details', body:'some html', scope:['admin', 'hr'], open:true},
                {title:'Profile', body:'some html', scope:['admin', 'hr'], open:true}, 
