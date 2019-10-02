@@ -67,4 +67,4 @@
 
 > A practical example
 
-     app.goto("stage1/users/123456/profile", {additional:'data'});
+     app.goto("stage1/users/123456/profile", {data:'some additional data'});
