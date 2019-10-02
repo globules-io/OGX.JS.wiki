@@ -1,6 +1,6 @@
 ## Welcome
 
-> To get started with OGX.JS, I recommend you clone to demo repo to get a first look and explore (available soon).
+> To get started with OGX.JS, I recommend you to clone the [demo repo](https://github.com/globules-io/OGX.Demo) to get a first look and explore (available soon).
 
 ## Setup
 
