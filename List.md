@@ -296,8 +296,6 @@
 
 > _OGX.JS_ also provides the ability to render a _List_ via many different components, with more often than not, a single line of code.
 
-> Render _List_ as [[OGX.DisplayList|DisplayList]] (static list)
-
 > Render _List_ as [[OGX.DynamicList|DynamicList]] (editable list)
 
 > Render _List_ as [[OGX.GroupedList|GroupedList]] (editable grouped list as nested list)
