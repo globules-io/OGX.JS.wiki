@@ -74,8 +74,8 @@
 
 > Navigating is done by calling
 
-     app.goto(route);
+     app.goto(url, {history:true});
 
 > A practical example
 
-     app.goto("stage1/users/123456/profile", {data:'some additional data'});
+     app.goto("stage1/users/123456/profile", {history:true, data:'some additional data'});
