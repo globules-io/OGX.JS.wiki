@@ -58,7 +58,7 @@
            }
      }
 
-> And to pass as data the entire captured object, in our case `{id:123}`:
+> And to pass as data the entire captured object, in our case `{id:123}`, set your value to `true`:
 
 
      {"stage1/users/([0-9]+)/profile":{
