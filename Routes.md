@@ -54,7 +54,7 @@
      {"stage1/users/([0-9]+)/profile":{
           "data:Route":["id"],
           "#somediv:Views.MyView":{
-                "data:Route.Data":["#users.id"]
+                "data:Route.Data":"#users[{{$id}}]"
            }
      }
 
