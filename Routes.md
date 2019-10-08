@@ -58,7 +58,15 @@
            }
      }
 
+> And to pass as data the entire captured object, in our case `{id:123}`:
 
+
+     {"stage1/users/([0-9]+)/profile":{
+          "data:Route":["id"],
+          "#somediv:Views.MyView":{
+                "data:Route.Data":true
+           }
+     }
 
      
 
