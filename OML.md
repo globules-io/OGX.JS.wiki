@@ -128,6 +128,29 @@ Here are some OML selectors you will encounter across the framework
 
 > When a new point is reached when the `window` changes size, the `breakPoint` is going to render the appropriate OML Tree in its own element. When you have `live` nodes (that you wish to keep), you can add their `id` to the `live` array. When the OML Tree is going to be rendered in the point's element, it will reuse the objects (if they already exists) that are defined in the live array.
 
+     {"break:Point":{       
+          "live":["template"],                             
+          "0:400":{
+               "name:Window":{
+                    "style":"OGX.Window.HEAD_BACK",
+                    "width":"80%",
+                     "height":"100%",
+                     "node:OML":{
+                          "default:Templates.Template":{
+                                "id":"template"
+                           }
+                      }
+                 }
+            },
+            "401:900":{
+                 "selector:Templates.Template":{
+                      "id":"template"
+                 }
+             }
+        }
+
+
+
 
 ### Creation
 
