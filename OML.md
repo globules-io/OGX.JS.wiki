@@ -107,7 +107,7 @@ Here are some OML selectors you will encounter across the framework
                       "node:OML":[
                              {"default:Template":{"id":"MyTemplate"}},
                              {"default:Template":{"id":"MyOtherTemplate"}},
-                        ]                     
+                       ]                     
                  }}
            ]
      }}
@@ -141,13 +141,13 @@ Here are some OML selectors you will encounter across the framework
                            }
                       }
                  }
-            },
-            "401:900":{
-                 "selector:Templates.Template":{
-                      "id":"template"
+           },
+           "401:900":{
+                "selector:Templates.Template":{
+                     "id":"template"
                  }
-             }
-        }
+           }
+     }
 
 
 
