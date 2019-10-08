@@ -121,6 +121,7 @@ Here are some OML selectors you will encounter across the framework
 
 
      {"break:Point":{
+          "live":[ARRAY of ids of objects to reuse]
           "0:400":[OML node],
           "401:720":[OML node]
      }}
