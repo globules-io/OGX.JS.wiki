@@ -32,20 +32,23 @@
      {"stage1/users/([0-9]+)/profile":{
           "data:Route":["id"],
           "#somediv:Views.MyView":{
-                "data:Route.Data":["id"]
+                "myvar:Route.Data":"{{$id}}
            }
      }
 
-> In this case, the view MyView will receive a data object of `{id:123}` for a route of `stage1/users/123/profile`. You can also transform the data with the `:Data` property: for instance, if you want to use a stored JSON data file which has for name the id of a user
+> In this case, the config object for the view `MyView` will end up having a new property `myvar`, which will have for value the capture.
+
+> Important thing to remember here. If you choose the name your property `data` for the captured data, then any templating done over the view will use that data object.
 
      {"stage1/users/([0-9]+)/profile":{
           "data:Route":["id"],
           "#somediv:Views.MyView":{
-                "data:Route.Data":["id.json"]
+                "data:Route.Data":"{{$id}}.json"
            }
      }
 
-> OGX will not look for `id.json` but the transformed name due to the group capture of the dynamic route, which will be, `123.json` for a route of `stage1/users/123/profile`.
+> If you use `.json` as extension in your `Route.Data` value, then OGX will load and set the value of the property to the loaded json dataset.
+
 > You can also link to a global variable, in our case `users`
 
      {"stage1/users/([0-9]+)/profile":{
