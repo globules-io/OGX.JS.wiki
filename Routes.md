@@ -23,25 +23,25 @@
 > You can also generate data from a route, using a dynamic route and and OML node. If the following example, the possible elements of node receive "id":[capture id]
  
      {"stage1/users/([0-9]+)/profile":{
-          "properties:Route":["id"],
+          "data":["id"],
            ...
      }
 
 > Then you can pass that data back to the destination object, such as
  
      {"stage1/users/([0-9]+)/profile":{
-          "properties:Route":["id"],
+          "data:Route":["id"],
           "#somediv:Views.MyView":{
-                "data:Route.Property":["id"]
+                "data:Route.Data":["id"]
            }
      }
 
 > In this case, the view MyView will receive a data object of `{id:123}` for a route of `stage1/users/123/profile`. You can also transform the data with the `:Data` property: for instance, if you want to use a stored JSON data file which has for name the id of a user
 
      {"stage1/users/([0-9]+)/profile":{
-          "properties:Route":["id"],
+          "data:Route":["id"],
           "#somediv:Views.MyView":{
-                "data:Route.Property":["id.json"]
+                "data:Route.Data":["id.json"]
            }
      }
 
@@ -49,9 +49,9 @@
 > You can also link to a global variable, in our case `users`
 
      {"stage1/users/([0-9]+)/profile":{
-          "properties:Route":["id"],
+          "data:Route":["id"],
           "#somediv:Views.MyView":{
-                "data:Route.Property":["#users.id"]
+                "data:Route.Data":["#users.id"]
            }
      }
 
