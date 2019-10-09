@@ -52,9 +52,9 @@ Here are some OML selectors you will encounter across the framework
 
       someObjectid:someObject
 
-> Adaptive Break Point
+> Responsible Break Point
 
-      break:Point
+      selector:Point
 
 > List of properties to capture for a route
 
@@ -120,7 +120,7 @@ Here are some OML selectors you will encounter across the framework
 > On top of CSS media queries, you can change the allure of your application depending on the resolution. For that purpose, you need to use OML break points. Just like media queries, OML break points are defined by a low and a high value over the width of a parent. To render different OML nodes at different resolutions, set your OML break points this way:
 
 
-     {"break:Point":{
+     {"selector:Point":{
           "live":[ARRAY of ids of objects to reuse]
           "0:400":[OML node],
           "401:720":[OML node]
@@ -128,7 +128,7 @@ Here are some OML selectors you will encounter across the framework
 
 > When a new point is reached when the `window` changes size, the `breakPoint` is going to render the appropriate OML Tree in its own element. When you have `live` nodes (that you wish to keep), you can add their `id` to the `live` array. When the OML Tree is going to be rendered in the point's element, it will reuse the objects (if they already exists) that are defined in the live array.
 
-     {"break:Point":{       
+     {"#mydiv:Point":{       
           "live":["myView"],                             
           "0:400":{
                "myWindow:Window":{
@@ -143,7 +143,7 @@ Here are some OML selectors you will encounter across the framework
                  }
            },
            "401:900":{
-                "#mydiv:Views.MyView":{
+                "default:Views.MyView":{
                      "id":"myView"
                  }
            }
