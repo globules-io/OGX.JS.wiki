@@ -10,7 +10,7 @@
 
 > Format
 
-      "[selector]:Tabs":OBJECT
+      {"selector:Tabs":{CONFIG}}
 
 ## Create
 
@@ -25,7 +25,7 @@
           min_width:_NUMBER_, //Min width of tab
           max_width:_NUMBER_, //Max width of tab,
           add_width:_NUMBER_, //Width of the add new tab button
-          tabs:_ARRAY_ //Array of objects         
+          list:_ARRAY_ //Array of objects         
      };
 
 > Creating without adding to a [[Uxi|Uxi]] node
