@@ -170,6 +170,17 @@ Here are some OML selectors you will encounter across the framework
 
 > When this node is reached, it will fork towards the `admin` node if the user has the admin scope, or support if the user has the `support` scope. Note that if there are multiple scopes involved, the node with the most compatible scope wins over the others.
 
+     {"scope:Scope":{
+          "permA,permC":{
+               [OML]
+          },
+          "permA,permB,permC":{
+               [OML]
+          }
+     }}
+
+> In this previous example, if the end-user has `permA, permB, permC` as current scope, then the second node will be matched
+
 
 
 
