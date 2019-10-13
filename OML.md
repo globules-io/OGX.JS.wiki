@@ -58,7 +58,7 @@ Here are some OML selectors you will encounter across the framework
 
 > Scope Fork
 
-      scope:Scope
+      fork:Scope
 
 > List of properties to capture for a route
 
