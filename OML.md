@@ -52,9 +52,13 @@ Here are some OML selectors you will encounter across the framework
 
       someObjectid:someObject
 
-> Responsible Break Point
+> Responsive Break Point
 
       selector:Point
+
+> Scope Fork
+
+      scope:Scope
 
 > List of properties to capture for a route
 
