@@ -54,7 +54,7 @@ Here are some OML selectors you will encounter across the framework
 
 > Responsive Break Point
 
-      selector:Point
+      break:Point
 
 > Scope Fork
 
