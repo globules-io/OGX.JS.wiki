@@ -20,15 +20,16 @@
 
      {"#myDiv:Template":{
           "id":"myTemplate",
-          "node:OML":[
-              {"#top:Template":{
+          "node:OML":{
+               "#top:Template":{
                  "id":"otherTemplate"
-              }},
-              {"#bottom:Template":{
+              },
+              "#bottom:Template":{
                  "id":"someTemplate"
-              }} 
-          ]
-     }}
+              } 
+           } 
+        }         
+     }  
 
 ### Selectors 
 
