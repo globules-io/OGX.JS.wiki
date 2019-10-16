@@ -68,6 +68,7 @@
       OGX.Iceberg.SWIPE_RIGHT     
       OGX.Iceberg.SWIPE_UP 
       OGX.Iceberg.SWIPE_DOWN
+      OGX.Iceberg.RESTORE
 
 
 ## Destroy
