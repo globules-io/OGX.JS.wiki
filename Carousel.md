@@ -83,7 +83,7 @@
 
 > To remove a panel and its node (if any)
 
-     carousel.removePanel(_INDEX_à;
+     carousel.removePanel(_INDEX_);
 
 > To swap 2 panels given their index
 
