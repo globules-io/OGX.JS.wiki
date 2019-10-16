@@ -69,7 +69,6 @@
 
      carousel.showPanel(_INDEX_);
 
-
 > To add a panel and render an OML node in it
 
      carousel.addNode(_OML_, _DATA_, _BOOL_);
