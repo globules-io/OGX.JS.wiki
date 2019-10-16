@@ -61,17 +61,17 @@
 
      let current = carousel.getPanel();
 
-> To add a view
+> To add a panel and render an OML node in it
 
-     carousel.addView(_OBJECT_OR_STRING);
+     carousel.addNode(_OML_, _DATA_, _BOOL_);
 
-> To remove a view
+> `_DATA_` is an optional object, '_BOOL_' is a boolean to show or not after creation
+
+> To remove an OML node and its panel
  
-     carousel.removeView(_INDEX_);
+     carousel.removeNode(_TYPE_, _ID_);
 
-> To get the current view object (if views are OGX.Views)
-
-     let view = carousel.getViewView();
+> `_TYPE_` is an optional type of node, '_ID_' is the id of the node
 
 ## Events
 
