@@ -1,4 +1,4 @@
->_OGX.Iceberg_ represents a single container containing 2 or 3 views. The concept of iceberg comes from the fact that one part of the container is visible but there is more to it like the block of ice floating in the sea. Swiping left or right slides the main view to reveal an "hidden" part of it (via another view).
+>_OGX.Iceberg_ represents a single container containing up to 5 placeholders; one placeholder (main) has the same size as its container, and the other placeholders all have a smaller size. Swiping left, right, up or down, depending on your config, slides the main view to reveal an hidden container.
 
 <p align="center"><img src="https://drive.google.com/uc?id=1cYLddMdwmrQh9YPAiaki6hfSC15xz8gG" style="display:inline-block; margin:auto;"/><p>
 <p align="center">Iceberg with 80% left and 150px right</p>
@@ -7,7 +7,7 @@
 
 > Extends
 
-     Uxi, Touch
+     Uxi, Touch, Placeholder
 
 ## OML
 
@@ -17,8 +17,10 @@
      let config = {
           container:_SELECTOR_, 
           left:_WIDTH_ or _OBJECT_, //Optional
+          top:_HEIGHT_ or _OBJECT_, //Optional
           main:_OBJECT_, //Optional
           right:_WIDTH_ or _OBJECT_, //Optional
+          bottom:_HEIGHT_ or _OBJECT_, //Optional
      };
 
 > As an OML node
@@ -64,6 +66,9 @@
       OGX.Iceberg.SWIPE
       OGX.Iceberg.SWIPE_LEFT 
       OGX.Iceberg.SWIPE_RIGHT     
+      OGX.Iceberg.SWIPE_UP 
+      OGX.Iceberg.SWIPE_DOWN
+
 
 ## Destroy
 
