@@ -59,7 +59,16 @@
 
 > To get the current displayed panel
 
-     let current = carousel.getPanel();
+     let current = carousel.val();
+
+> To show a panel given an index
+ 
+     carousel.val(_INDEX_);
+
+> Being the same as
+
+     carousel.showPanel(_INDEX_);
+
 
 > To add a panel and render an OML node in it
 
@@ -72,6 +81,15 @@
      carousel.removeNode(_TYPE_, _ID_);
 
 > `_TYPE_` is an optional type of node, '_ID_' is the id of the node
+
+> To remove a panel and its node (if any)
+
+     carousel.removePanel(_INDEX_à;
+
+> To swap 2 panels given their index
+
+     carousel.swapPanels(_INDEXA_, _INDEXB_);
+
 
 ## Events
 
