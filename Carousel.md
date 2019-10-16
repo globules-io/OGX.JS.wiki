@@ -73,13 +73,13 @@
 
      carousel.addNode(_OML_, _DATA_, _BOOL_);
 
-> `_DATA_` is an optional object, '_BOOL_' is a boolean to show or not after creation
+> `_DATA_` is an optional object, `_BOOL_` is a boolean to show or not after creation
 
 > To remove an OML node and its panel
  
      carousel.removeNode(_TYPE_, _ID_);
 
-> `_TYPE_` is an optional type of node, '_ID_' is the id of the node
+> `_TYPE_` is an optional type of node, `_ID_` is the id of the node
 
 > To remove a panel and its node (if any)
 
