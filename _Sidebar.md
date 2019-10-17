@@ -39,7 +39,6 @@
    * [[GroupedList|GroupedList]]
    * [[Iceberg|Iceberg]]  
    * [[NestList|NestList]]
-   * [[ObjectList|ObjectList]]  
    * [[Roulette|Roulette]]
    * [[StackedTree|StackedTree]]  
    * [[Scroller|Scroller]]
