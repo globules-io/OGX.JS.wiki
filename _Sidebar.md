@@ -38,7 +38,7 @@
    * [[GridSwiper|GridSwiper]]
    * [[GroupedList|GroupedList]]
    * [[Iceberg|Iceberg]]  
-   * [[NestedList|NestedList]]
+   * [[NestList|NestList]]
    * [[ObjectList|ObjectList]]  
    * [[Roulette|Roulette]]
    * [[StackedTree|StackedTree]]  
