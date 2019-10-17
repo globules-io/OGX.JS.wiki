@@ -1,0 +1,144 @@
+> _NestList_ is a component that generates nests (one per item) that can shrink or expend. It is also scope sensitive, meaning that it can display different containers based on its current scope (see _scoping_ at the bottom).
+
+## Stack
+
+> Extends
+
+     Uxi
+
+> Requires
+
+     Templater
+
+## OML
+
+     "[selector]:NestList":OBJECT
+
+## Create
+
+> _NestList_ can also be created on the fly, at runtime
+
+     let config = {
+          container:_SELECTOR_, //requited, the HTML element where to instantiate this component
+          enabled:true|false, //optional, defaults to true
+          mode:OGX.NestList.MODE_DYNAMIC|OGX.NestList.MODE_STATIC, //optional, defaults to MODE_STATIC
+          scope:_ARRAY_, //optional, defaults to ['public']  
+          list:_ARRAY_ //Array of items to display, depends on mode,
+          order:_ARRAY_ //Optional, a partial or complete list for ordering nests,
+          core:_APP_ //Optional, instance of OGX.App
+     };
+
+> From an Object extending [[Uxi|Uxi]]
+
+     let list = this.create('NestList', config);
+
+> Independently
+
+     let list = OGX.Object.create('NestList', config);
+
+### Data Format
+
+#### Simple HTML content
+
+> _OGX.NestList_ expects as data, an array of objects following this format in static mode (MODE_STATIC). Use this mode if you intent to render HTML content.
+
+     {title:_STRING_, body:_HTML_STRING_, scope:_ARRAY_, open:_BOOL_}
+
+#### View as content
+
+> You can pass views as content of a nest. Keep in mind that a nest needs content to calculate the animation when it is initiated. For that reason, any views passed as content need to have a _template_ or _html_ property set, such as
+
+     {
+          title:_STRING_, 
+          body:_HTML_STRING_, 
+          scope:_ARRAY_, 
+          open:_BOOL_, 
+          view:{
+            name:_STRING_,
+            display:_DISPLAY_OBJECT_
+            data:_OBJECT_,
+            ...
+         }
+    }
+
+#### List as content
+
+> _NestList_ also support displaying list of objects in its nests and to do so it uses _[[DynamicList|DynamicList]]_. To use a nest as a _[[DynamicList|DynamicList]]_, the format must be as follow:
+
+     {title:_STRING_, body:_HTML_STRING_, scope:_ARRAY_, open:_BOOL_, display:_DISPLAY_OBJECT_, list:_ARRAY_ ,... more options as desired for DynamicList}
+
+### Ordering
+
+> _NestList_ support order preference. Despite the fact that you can declare your data as a _[[List|List]]_ and then sort it the way you want before you pass it to _NestList_, that order might become broken by adding/removing items to the _NestList_. So to make sure some _nests_ always appear at the same position, you can enforce that positioning. For instance, if your data looks like this
+
+     [
+          {title:'NestA', body:'Some stuff', ...},
+          {title:'NestB', body:'Some other stuff', ...}
+     ]
+
+> but you want your _NestList_ to always display _NestsB_ on top, you can set the _order_ flag in the _config_ to
+
+     {..., order:['NestB'], ...}
+
+> So even if you manipulate the list and remove _NestB_ (which makes _NestA_ the top one), then re-add by code a new _NestB_, that _nest_ will always be on top. The _nests_ that aren't defined in the _order_ flag are added to the bottom of the list.
+
+## Enable/Disable
+
+     list.enable();
+     list.disable();
+
+## Get/Set
+
+     list.setData(_ARRAY_); //Set data
+     list.getData(); //Retrieve data
+     list.addItem(_OBJECT_); //Add a nest
+     list.addItems(_ARRAY_); //Add nests
+     list.replaceItem(_NEST_TITLE_, _NEW_OBJECT_)
+     list.removeItem(_NEST_TITLE_); //Remove a nest and destroy its content
+     list.updateItemHeight(_NEST_TITLE_); //Recompute the internal height of nest
+     list.getView(_NEST_TITLE_); //Returns the OGX.View instantiated in a nest
+     list.getList(_NEST_TITLE_); //Returns the OGX.Dynamic instantiated in a nest
+     list.setScope(_ARRAY_); //Change the current scope
+     list.updateItem(_INDEX_, _HTML_STRING_); //Replace content given index
+     list.updateHeight(_INDEX_); //Recalculate the height of a nested item given index
+
+## Events
+
+
+     OGX.NestList.OPEN     //Triggered when the user opens an item
+     OGX.NestList.OPENED   //Triggered the item is done opening
+     OGX.NestList.CLOSE    //Triggered when the user closes an item
+     OGX.NestList.CLOSED   //Triggered when the item is done closing
+     OGX.NestList.READY,   //Triggered when the component has rendered
+
+  
+     
+## Destroy
+
+     list.destroy();
+
+## Scoping
+
+The component can display different containers based on scopes. To use scoping, you must set the current scope of the component in its config
+
+     scope:['admin', 'finance']
+
+meaning the component will display all containers that match the _admin_ OR _finance_ scope. If a node or container does not possess any of the scope, it won't display. You can of course update the scope of the component on the fly using _setScope_
+
+## Example
+Here is an example of a configuration for the component.
+
+     let config = {
+          container:'#mydiv', 
+          scope:['admin', 'finance'],
+          list:[
+               {title:'Permissions', body:'some html', scope:['admin'], open:false},
+               {title:'Details', body:'some html', scope:['admin', 'hr'], open:true},
+               {title:'Profile', body:'some html', scope:['admin', 'hr'], open:true}, 
+               {title:'Rate', body:'some html', scope:['admin', 'finance'], open:true},              
+               {title:'Stats', body:'some html', scope:['admin', 'hr'], open:true}, 
+               {title:'Notes', body:'some html', scope:['admoin', 'hr'], open:false}
+          ]
+      }
+
+      let list = this.create('NestList', config);
