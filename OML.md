@@ -21,7 +21,7 @@
      {"#myDiv:Template":{
           "id":"myTemplate",
           "node:OML":{
-               "#top:Template":{
+              "#top:Template":{
                  "id":"otherTemplate"
               },
               "#bottom:Template":{
