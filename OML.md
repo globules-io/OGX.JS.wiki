@@ -149,11 +149,11 @@ Here are some OML selectors you will encounter across the framework
 
 > In this example, depending on the screen size, the view `MyView` will be located on the stage (at `#mydiv`) or will be located inside the `myWindow` Window.
 
-### Scope
+### Scope & Fork
 
 > The scope node is a fork that redirects the OML flow depending on the end user scope. For instance, if your application supports multiple user types, and that some parts of your application is restricted to a certain scope (user type), then you can you the node scope redirect to the proper node.
 
-     {"scope:Scope":{
+     {"scope:Fork":{
           "admin":{
                [OML]
           },
@@ -164,7 +164,7 @@ Here are some OML selectors you will encounter across the framework
 
 > When this node is reached, it will fork towards the `admin` node if the user has the admin scope, or support if the user has the `support` scope. Note that if there are multiple scopes involved, the node with the most compatible scope wins over the others.
 
-     {"scope:Scope":{
+     {"scope:Fork":{
           "permA,permC":{
                [OML]
           },
@@ -174,13 +174,6 @@ Here are some OML selectors you will encounter across the framework
      }}
 
 > In this previous example, if the end-user has `permA, permB, permC` as current scope, then the second node will be matched
-
-
-
-
-
-
-
 
 ### Creation
 
