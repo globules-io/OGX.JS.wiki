@@ -103,8 +103,8 @@ Here are some OML selectors you will encounter across the framework
                  {"default:Container":{
                       "id":"someid", "tabs":true,
                       "node:OML":[
-                             {"default:Template":{"id":"MyTemplate"}},
-                             {"default:Template":{"id":"MyOtherTemplate"}},
+                             {"default:Templates.MyTemplate":{}},
+                             {"default:Templates.MyOtherTemplate":{}}
                        ]                     
                  }}
            ]
