@@ -91,7 +91,7 @@ Here are some OML selectors you will encounter across the framework
      {"myPopup:Popup":{
           "width":"50%", "height":"50%", "title":"Popup", "drag":true, "resize":true,
           "node:OML":[
-                 {"default:Template":{"id":"MyTemplate"}}
+                 {"default:Templates.MyTemplate":{}}
            ]
      }}
 
