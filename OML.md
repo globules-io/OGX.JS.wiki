@@ -18,15 +18,10 @@
 
 > Now let's pretend that the HTML template holds other placeholders (other _DIV's_) and that we want to add other templates inside each of them, we could do
 
-     {"#myDiv:Template":{
-          "id":"myTemplate",
+     {"#myDiv:Templates.MyTemplate":{
           "node:OML":{
-              "#top:Template":{
-                 "id":"otherTemplate"
-              },
-              "#bottom:Template":{
-                 "id":"someTemplate"
-              } 
+              "#top:Templates.OtherTemplate":{},
+              "#bottom:Templates.OtherTemplate":{} 
            } 
         }         
      }  
