@@ -6,8 +6,10 @@
 
      {
           template:_STRING_ or _OBJECT_ or false, //Optional, defaults to false
-          html:_STRING_ or false, //Optional, defaults to false
-          css:_STRING_ or _OBJECT_ or false, //Optional, defaults to false
+          html:_STRING_ or false, //Optional, defaults to false,
+          oml:_OML_ //Optional, the oml for a placeholder, defaults to false,
+          css:_STRING_ or _OBJECT_ or false, //Optional, defaults to false,
+         
      }
 
 ## Templates
