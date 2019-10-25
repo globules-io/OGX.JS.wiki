@@ -20,7 +20,7 @@
 
      let config = {
           container:_SELECTOR_, //requited, the HTML element where to instantiate this component
-          [all other properties for `Roulette`]
+          [all other properties for Roulette]
      };
 
 > From an Object extending [[Uxi|Uxi]]
