@@ -203,7 +203,25 @@
 
 > You can also use the get function for _deep path queries_, such as
 
-       let res = array.get({"travel.start":{eq:"2018-10-10"}});   
+      let res = array.get({"travel.start":{eq:"2018-10-10"}});   
+
+## Unique values **NEW**
+
+> You can retrieve unique values for a common property by doing
+
+      let values = array.unique('age', false);
+      //[20, 25, 30 ...]
+
+> Which returns a standard array of values. But you can also return these unique values as an OGX.List
+
+      let values = array.unique('age', true);
+      //[{age:20}, {age:25}, {age:30} ...]
+
+> and you can also specify a new name for the property
+
+       let values = array.unique('age', true, 'oldness');
+      //[{oldness:20}, {oldness:25}, {oldness:30} ...]
+
 
 ## Grouping
 
@@ -275,7 +293,7 @@
 
 > Note that the _array.group()_ method uses _array.groupm()_ method if the first parameters is an array. As a safe net, always use _array.group()_. Also note that items are also held into an OGX.List.
 
-## Caching **NEW**
+## Caching
 
 > If objects of your list all have a common index, and that you would like to speed up the process of fetching a single object using that index, you can cache your list. Once the cache has been turned on, any new object inserted to the list must have the index (property) to be added to the cache.
 
