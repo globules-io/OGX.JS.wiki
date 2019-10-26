@@ -1,4 +1,4 @@
-> `TreedList` is a proxy object that converts a list (array) by grouping it into a data tree.
+> `TreedList` is a proxy object that converts a [[List|List]] by grouping it into a data tree.
 
 ## Stack
 
