@@ -14,6 +14,14 @@
 
      "[selector]:RouletteTree":OBJECT
 
+## Config
+
+      {
+           container:_SELECTOR_, //Where to create the component
+           data:_OBJECT_, //Data tree
+           groups:_ARRAY_, //group names per level
+      }
+
 ## Format
 
 > If `RouletteTree` is used outside of [[TreedList|TreedList]], the data format that it expects is as follow
@@ -39,6 +47,8 @@
           }, 
           ...           
       }
+
+> In this case the `groups` for the configuration should be set to _['country', 'state', 'city', ...]_
           
           
 
