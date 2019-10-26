@@ -8,7 +8,7 @@
 
 > Requires
 
-     List, Tree*, StackedTree*
+     List, Tree*, StackedTree*, RouletteTree*
 
 > *depending on renderer
 
