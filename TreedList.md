@@ -40,7 +40,7 @@
 
 ## Renderer
 
-> The data tree obtained from the transformation of a List is then passed to a component for rendering. So far, you can select between [[StackedTree|StackedTree]] and [[Tree|Tree]], by setting the _renderer_ to either "StackedTree" or "Tree", "Tree" being the default.
+> The data tree obtained from the transformation of a List is then passed to a component for rendering. So far, you can select between [[RouletteTree|RouletteTree]], [[StackedTree|StackedTree]] and [[Tree|Tree]], by setting the _renderer_ to either "StackedTree" or "Tree", "Tree" being the default.
 
 ## Grouping
 
