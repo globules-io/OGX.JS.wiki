@@ -48,8 +48,15 @@
           ...           
       }
 
-> In this case the `groups` for the configuration should be set to _['country', 'state', 'city', ...]_
-          
+> In this case the `groups` for the configuration should be set to 
+
+      ['country', 'state', 'city', ...]
+
+> Groups are used to dispatch and object with the `OGX.RouletteTree.CHANGE` event, under the format
+
+      {country:canada, state:ontario, city:toronto, ...}
+
+> You do not have to set the `groups` if you used this component as a `renderer` via [[TreedList|TreedList]]
           
 
 ## Create
