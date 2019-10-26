@@ -14,6 +14,33 @@
 
      "[selector]:RouletteTree":OBJECT
 
+## Format
+
+> If `RouletteTree` is used outside of [[TreedList|TreedList]], the data format that it expects is as follow
+
+     {
+          canada:{
+               ontario:{
+                    toronto:...,
+                    mississauga:...,
+                    ...
+               },
+               quebec:{
+                    montreal:...,
+               ...
+          },
+          usa:{
+                vermont:{
+                     burlington:...,
+                     ...
+                },
+                ...
+          }, 
+          ...           
+      }
+          
+          
+
 ## Create
 
 > `RouletteTree` can be created on the fly, at runtime
