@@ -19,7 +19,8 @@
       {
            container:_SELECTOR_, //Where to create the component
            data:_OBJECT_, //Data tree
-           groups:_ARRAY_, //group names per level
+           groups:_ARRAY_, //group names per level,
+           [all other properties for Roulette]
       }
 
 ## Format
@@ -61,17 +62,14 @@
 
 ## Create
 
-> `RouletteTree` can be created on the fly, at runtime
-
-     let config = {
-          container:_SELECTOR_, //requited, the HTML element where to instantiate this component
-          [all other properties for Roulette]
-     };
-
-> From an Object extending [[Uxi|Uxi]]
+> `RouletteTree` can be created on the fly, at runtime, from an Object extending [[Uxi|Uxi]]
 
      let list = this.create('RouletteTree', config);
 
 > Independently
 
      let list = OGX.Object.create('RouletteTree', config);
+
+> as OML
+
+     OGX.OML.render(this, oml);
