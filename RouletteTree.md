@@ -21,17 +21,18 @@
      {
           canada:{
                ontario:{
-                    toronto:...,
-                    mississauga:...,
+                    toronto:{...},
+                    mississauga:{...},
                     ...
                },
                quebec:{
-                    montreal:...,
+                    montreal:{...},
+               },
                ...
           },
           usa:{
                 vermont:{
-                     burlington:...,
+                     burlington:{...},
                      ...
                 },
                 ...
