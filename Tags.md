@@ -1,6 +1,6 @@
 > `Tags` is a component to display and manage tags. It includes an auto complete mechanism. This component can be used in multiple scenarios, either using strings or objects.
 
->`Tags` requires [[OGX.List|List]] and might also require [[OGX.FormTools|FormTools]] if you wish to restrict the user input (see restrict).
+>`Tags` requires [[OGX.List|List]] and might also require [[OGX.Forms|Forms]] if you wish to restrict the user input (see restrict).
 
 ## Instantiate
 
