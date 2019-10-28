@@ -19,13 +19,11 @@
 > _NestList_ can also be created on the fly, at runtime
 
      let config = {
-          container:_SELECTOR_, //requited, the HTML element where to instantiate this component
-          enabled:true|false, //optional, defaults to true
-          mode:OGX.NestList.MODE_DYNAMIC|OGX.NestList.MODE_STATIC, //optional, defaults to MODE_STATIC
-          scope:_ARRAY_, //optional, defaults to ['public']  
+          container:_SELECTOR_ //requited, the HTML element where to instantiate this component
+          scope:_ARRAY_ //optional, defaults to ['public']  
           list:_ARRAY_ //Array of items to display, depends on mode,
-          order:_ARRAY_ //Optional, a partial or complete list for ordering nests,
-          core:_APP_ //Optional, instance of OGX.App
+          map:_OBJECT_ //An optional map of properties (title, scope)
+          order:_ARRAY_ //Optional, the preferred order of nests
      };
 
 > From an Object extending [[Uxi|Uxi]]
@@ -89,10 +87,9 @@
 
 ## Get/Set
 
-     list.setData(_ARRAY_); //Set data
-     list.getData(); //Retrieve data
-     list.addItem(_OBJECT_); //Add a nest
-     list.addItems(_ARRAY_); //Add nests
+     list.val(_ARRAY_); //Set/Retrieve list of nests
+     list.addNest(_CONFIG_, _NODE_, _INDEX_); //Add a nest given a config object, an OML node with default selector and optional index  
+     list.removeNest(_NEST_TITLE_);
      list.replaceItem(_NEST_TITLE_, _NEW_OBJECT_)
      list.removeItem(_NEST_TITLE_); //Remove a nest and destroy its content
      list.updateItemHeight(_NEST_TITLE_); //Recompute the internal height of nest
