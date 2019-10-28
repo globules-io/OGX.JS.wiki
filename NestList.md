@@ -92,20 +92,15 @@
      list.removeNest(_NEST_TITLE_);
      list.replaceItem(_NEST_TITLE_, _NEW_OBJECT_)
      list.removeItem(_NEST_TITLE_); //Remove a nest and destroy its content
-     list.updateItemHeight(_NEST_TITLE_); //Recompute the internal height of nest
-     list.getView(_NEST_TITLE_); //Returns the OGX.View instantiated in a nest
-     list.getList(_NEST_TITLE_); //Returns the OGX.Dynamic instantiated in a nest
-     list.setScope(_ARRAY_); //Change the current scope
-     list.updateItem(_INDEX_, _HTML_STRING_); //Replace content given index
+     list.updateItemHeight(_NEST_TITLE_); //Recompute the internal height of nest    
+     list.scope(_ARRAY_); //set the current scope    
      list.updateHeight(_INDEX_); //Recalculate the height of a nested item given index
 
 ## Events
 
 
      OGX.NestList.OPEN     //Triggered when the user opens an item
-     OGX.NestList.OPENED   //Triggered the item is done opening
      OGX.NestList.CLOSE    //Triggered when the user closes an item
-     OGX.NestList.CLOSED   //Triggered when the item is done closing
      OGX.NestList.READY,   //Triggered when the component has rendered
 
   
