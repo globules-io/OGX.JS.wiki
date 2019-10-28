@@ -12,7 +12,7 @@
 
 ## OML
 
-     "[selector]:NestList":OBJECT
+     "selector:NestList":{CONFIG}
 
 ## Create
 
