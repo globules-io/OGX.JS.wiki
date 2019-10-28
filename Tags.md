@@ -36,7 +36,7 @@
       {label:_USER_INPUT_STRING_}
 
 ### Restrict
-> If you wish to restrict the input to certain characters or length, you can either pass _TRUE_ (and use the default restrictions) or pass a restriction configuration object. For more information, see [[Forms.restrictField|Forms]].
+> If you wish to restrict the input to certain characters or length, you can either pass `true` (and use the default restrictions) or pass a restriction configuration object. For more information, see [[Forms.restrictField|Forms]].
 
 ## Get/Set
 
