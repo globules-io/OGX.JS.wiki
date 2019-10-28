@@ -45,8 +45,7 @@
    * [[Scroller|Scroller]]
    * [[Switch|Switch]]
    * [[Tabs|Tabs]]
-   * [[TagManager|TagManager]]
-   * [[ToolTiper|ToolTiper]]
+   * [[Tags|Tags]]
    * [[Tree|Tree]]
    * [[TreedList|TreedList]]   
 * Helpers
