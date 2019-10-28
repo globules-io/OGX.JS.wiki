@@ -50,13 +50,15 @@
 
 #### mode
 
-> The _mode_ option defines the selection mode. _'single'_ stands for only one item selected at a time, _'multi'_ for multiple selection and _'toggle'_ to only have one item at a time that you can unselect as well. _hit_ triggers the event and returns data but never selects the item in the list.
+> The `mode` option defines the selection mode. `'single'` stands for only one item selected at a time, `'multi'` for multiple selection and `'toggle'` to only have one item at a time that you can unselect as well. `hit` triggers the event and returns data but never selects the item in the list.
 
 #### key
 
->You should provide a _key_ every time your objects have a unique value (such as an id). If no unique key is not provided, the list auto assigns a unique id that is removed if you retrieve the list. For instance, if your list of objects is a list of users with unique property _id_, you should set your list this way
+>You should provide a `key` every time your objects have a unique value (such as an id). If no unique key is not provided, the list auto assigns a unique id that is removed if you retrieve the list. For instance, if your list of objects is a list of users with unique property `id`, you should set your list this way
 
      key:'id'
+
+> If you do provide a `key`, you can skip the `property` argument for methods `find`, `findDelete`, `update`, `replace`, `restore`
 
 
 
@@ -82,6 +84,7 @@
 >_OGX.DynamicList_ uses [[Templater|Templater]] to _templatize_ the items of the list via a [[Display|Display]]. It is recommended you check it out both components in depth if you haven't done so yet. But this component brings a few advantages over a simple list, such as multiple templates.
 
 ## Sort
+
     list.order(_PROPERTY_, _WAY_);
 
 >To sort a list of objects on their common property _first_name_ ascending do
