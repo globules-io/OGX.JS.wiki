@@ -58,7 +58,11 @@
 
      key:'id'
 
-> If you do provide a `key`, you can skip the `property` argument for methods `find`, `findDelete`, `update`, `replace`, `restore`
+> If you do provide a `key`, you can skip the `property` argument for methods `find`, `findDelete`, `update`, `replace`, `restore`. 
+
+      list.findDelete('id', 10, 1); //key is not set, expects combo property/val
+      list.findDelete(10, 1); //key is set, no need to pass a property here unless not targetting 'id'
+ 
 
 
 
