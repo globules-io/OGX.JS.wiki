@@ -38,47 +38,24 @@
 
 #### Simple HTML content
 
-> _OGX.NestList_ expects as data, an array of objects following this format in static mode (MODE_STATIC). Use this mode if you intent to render HTML content.
+> `NestList` expects as data, an array of objects following this format.
 
-     {title:_STRING_, body:_HTML_STRING_, scope:_ARRAY_, open:_BOOL_}
-
-#### View as content
-
-> You can pass views as content of a nest. Keep in mind that a nest needs content to calculate the animation when it is initiated. For that reason, any views passed as content need to have a _template_ or _html_ property set, such as
-
-     {
-          title:_STRING_, 
-          body:_HTML_STRING_, 
-          scope:_ARRAY_, 
-          open:_BOOL_, 
-          view:{
-            name:_STRING_,
-            display:_DISPLAY_OBJECT_
-            data:_OBJECT_,
-            ...
-         }
-    }
-
-#### List as content
-
-> _NestList_ also support displaying list of objects in its nests and to do so it uses _[[DynamicList|DynamicList]]_. To use a nest as a _[[DynamicList|DynamicList]]_, the format must be as follow:
-
-     {title:_STRING_, body:_HTML_STRING_, scope:_ARRAY_, open:_BOOL_, display:_DISPLAY_OBJECT_, list:_ARRAY_ ,... more options as desired for DynamicList}
+     {title:_STRING_, scope:_ARRAY_, open:_BOOL_}
 
 ### Ordering
 
-> _NestList_ support order preference. Despite the fact that you can declare your data as a _[[List|List]]_ and then sort it the way you want before you pass it to _NestList_, that order might become broken by adding/removing items to the _NestList_. So to make sure some _nests_ always appear at the same position, you can enforce that positioning. For instance, if your data looks like this
+> `NestList` support order preference. Despite the fact that you can declare your data as a _[[List|List]]_ and then sort it the way you want before you pass it to `NestList`, that order might become broken by adding/removing items to the `NestList`. So to make sure some _nests_ always appear at the same position, you can enforce that positioning. For instance, if your data looks like this
 
      [
           {title:'NestA', body:'Some stuff', ...},
           {title:'NestB', body:'Some other stuff', ...}
      ]
 
-> but you want your _NestList_ to always display _NestsB_ on top, you can set the _order_ flag in the _config_ to
+> but you want your `NestList` to always display `NestsB` on top, you can set the `order` flag in the `config` to
 
      {..., order:['NestB'], ...}
 
-> So even if you manipulate the list and remove _NestB_ (which makes _NestA_ the top one), then re-add by code a new _NestB_, that _nest_ will always be on top. The _nests_ that aren't defined in the _order_ flag are added to the bottom of the list.
+> So even if you manipulate the list and remove `NestB` (which makes `NestA` the top one), then re-add by code a new `NestB`, that _nest_ will always be on top. The _nests_ that aren't defined in the `order` flag are added to the bottom of the list.
 
 ## Enable/Disable
 
