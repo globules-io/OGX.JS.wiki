@@ -58,8 +58,10 @@
 
 ## Events
   
-     OGX.TagManager.TAG_ADDED
-     OGX.TagManager.TAG_REMOVED          
+     OGX.Tags.TAG_ADDED //User tag added
+     OGX.Tags.TAG_REMOVED //User tag removed
+     OGX.Tags.CHANGE //User tag added or removed
+         
 
 ## Destroy
 
