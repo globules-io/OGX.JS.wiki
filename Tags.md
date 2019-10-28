@@ -51,11 +51,6 @@
      tags.addTag(_STRING_);
      tags.removeTag(_STRING_);
 
-## Enable/Disable
-
-     tags.enable();
-     tags.disable();
-
 ## Events
   
      OGX.Tags.TAG_ADDED //User tag added
