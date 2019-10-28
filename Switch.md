@@ -29,7 +29,7 @@
 
 ## Events
 
-     OGX.Switch.TOGGLE
+     OGX.Switch.CHANGE
 
 ## Get/Set
 
