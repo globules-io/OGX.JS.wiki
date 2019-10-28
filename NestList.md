@@ -1,4 +1,4 @@
-> _NestList_ is a component that generates nests (one per item) that can shrink or expend. It is also scope sensitive, meaning that it can display different containers based on its current scope (see _scoping_ at the bottom).
+> `NestList` is a component that generates nests (one per item) that can shrink or expend. It is also scope sensitive, meaning that it can display different containers based on its current scope (see _scoping_ at the bottom).
 
 ## Stack
 
