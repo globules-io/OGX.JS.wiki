@@ -23,11 +23,11 @@
 
 >`Tags` offers different modes of operation when it comes to searching and proposing tags (autocomplete).
 
->If the operating mode is set to _OGX.Tags.MODE_STRING_, the component expects the array to be a simple array of strings. If the component is set to editable, meaning that the end user can add tags, the added tags will be stored as string as well.
+>If the operating mode is set to `OGX.Tags.MODE_STRING`, the component expects the array to be a simple array of strings. If the component is set to editable, meaning that the end user can add tags, the added tags will be stored as string as well.
 
       ['Tornado', 'Hurricane', ...]
 
->If the operating mode is set to _OGX.Tags.MODE_OBJECT_, the component expect the array to be a array of object, each object owning at least the property 'label'.
+>If the operating mode is set to `OGX.Tags.MODE_OBJECT`, the component expect the array to be a array of object, each object owning at least the property 'label'.
 
       [{label:'Tornado', date:'2017-05-12'}, {label:'Hurricane', date:'2017-05-15'} ...]
 
