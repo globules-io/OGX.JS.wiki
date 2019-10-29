@@ -74,8 +74,8 @@
     
 ## Get/Set
 
-     chatroom.setUsers(_ARRAY_); //Set users for the chatroom
-     chatroom.setUser(_ID_); //Set current user
+     chatroom.users(_ARRAY_); //Set users for the chatroom
+     chatroom.user(_ID_); //Set current user
      chatroom.setMessages(_ARRAY_); //Set conversation messages
      chatroom.prependMessages(_ARRAY_); //Prepend messages
      chatroom.addMessage(_MSG_OBJ_); //Add a new message
