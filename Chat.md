@@ -8,7 +8,7 @@
 
 > Requires
 
-     Templater, Scroller, Forms*
+     Templater, Scroller, Form*
 
 > *Forms only needed if user input is restricted
 
