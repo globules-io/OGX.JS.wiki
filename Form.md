@@ -4,8 +4,8 @@
 
 > Binding a <b>text</b> field (and variants such as tel, email, password...) is generally used if you want to save the information that was entered by the end user, without requiring to tap/click on a button or any other step to save the data.
 
-     OGX.FormTools.bindField(_CONFIG_);
-     OGX.FormTools.unbindField(_SELECTOR_);
+     OGX.Form.bindField(_CONFIG_);
+     OGX.Form.unbindField(_SELECTOR_);
 
 ### Config
 
@@ -49,13 +49,13 @@
           }          
      }
 
-     OGX.FormTools.bindField({
+     OGX.Form.bindField({
           container:'input[name="first_name"]',           
           change_cb:onFieldChange, 
           wait:1500
      });
 
->If you don't want to use callbacks, you can listen to your field as usual and the "change" event will be replaced by OGX.FormTools "change" event and will fire after 1500ms or by pressing the return key.
+>If you don't want to use callbacks, you can listen to your field as usual and the "change" event will be replaced by OGX.Form "change" event and will fire after 1500ms or by pressing the return key.
 
 
      $('input[name="first_name"]').on('change', function(__e){
@@ -70,8 +70,8 @@
 
 > You can also restrict the input on any element (input fields and _contenteditable_ elements), if you wish, for instance, to allow only certain characters to be typed.  
 
-     OGX.FormTools.restrictField(_CONFIG_);
-     OGX.FormTools.unrestrictField(_SELECTOR_);
+     OGX.Form.restrictField(_CONFIG_);
+     OGX.Form.unrestrictField(_SELECTOR_);
 
 > So to restrict to letters only with a max of 100 characters, pass
 
@@ -99,8 +99,8 @@
 
 > You can also bind a form to OGX.FormTools which will prevent the default _submit_ behavior.
 
-     OGX.FormTools.bindForm(_CONFIG_);
-     OGX.FormTools.unbindForm(_SELECTOR_);
+     OGX.Form.bindForm(_CONFIG_);
+     OGX.Form.unbindForm(_SELECTOR_);
 
 ### Config
 
@@ -117,7 +117,7 @@
 
 > In this case, config is an general configuration object that overrides fields settings unless specified, such as
 
-     OGX.FormTools.bindForm({
+     OGX.Form.bindForm({
           container:'#myForm', 
           forbidden:/<>/, 
           wait:500,
@@ -132,7 +132,7 @@
 
 > You can also set any of the flags available at form level or at field level.
 
-     OGX.FormTools.bindForm({
+     OGX.Form.bindForm({
           container:'#myForm', 
           forbidden:/<>/, 
           wait:500,
@@ -149,7 +149,7 @@
 
 > This configuration will listen to all fields of the form '#myForm', forbid entry of _<>_ chars on all fields, wait 500ms to consider that a field has changed after user last input for all fields BUT the field that has 'body' as name, which only waits 50 ms after last user input to trigger a change.
 
-> OGX.FormTools will return a JSON object composed by the names of the fields as properties and their value such as
+> OGX.Form will return a JSON object composed by the names of the fields as properties and their value such as
 
      <form id="myForm">
           <input type="text" name="first_name" placeholder="First Name" val="John">
@@ -173,7 +173,7 @@
 
 > or by listening for a change
 
-     OGX.FormTools.bindForm('#myForm');
+     OGX.Form.bindForm('#myForm');
 
      $('#myForm').on('change', function(__e, __data){
            console.log('user wants to send out', __data.obj);
@@ -181,7 +181,7 @@
 
 > Do not forget to unbind your form when/if you destroy your view
 
-    OGX.FormTools.unbindForm('#myForm');
+    OGX.Form.unbindForm('#myForm');
 
 
 ### Fields
@@ -192,13 +192,13 @@
 
 > You can also populate a form given an object. Note that all _input_ elements of the form must have a name attribute declared that matches a property of the given object. Also note that _select_ isn't supported mainly because it is replaced by [[OGX.Roulette|Roulette]]
 
-     OGX.FormTools.populateForm('#myForm', obj);   
+     OGX.Form.populateForm('#myForm', obj);   
 
 ### Validate 
 
 > You can also validate a form if the native HTML5 validation is not available (like on iOS Webview at the time this documentation is being written). Note that it still requires the _pattern_ and _required_ attributes.
 
-      let validation = OGX.FormTools.validateForm(_SELECTOR_);
+      let validation = OGX.Form.validateForm(_SELECTOR_);
       
 > Will return an object composed by names of failing fields as properties, such as
 
@@ -217,4 +217,4 @@
 
 > Convert form data to object by using the _name_ property of fields
 
-     let obj = OGX.FormTools.formToObj('#myForm');
+     let obj = OGX.Form.formToObj('#myForm');
