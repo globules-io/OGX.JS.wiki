@@ -55,7 +55,7 @@
           wait:1500
      });
 
->If you don't want to use callbacks, you can listen to your field as usual and the "change" event will be replaced by OGX.Form "change" event and will fire after 1500ms or by pressing the return key.
+>If you don't want to use callbacks, you can listen to your field as usual and the "change" event will be replaced by `Form` "change" event and will fire after 1500ms or by pressing the return key.
 
 
      $('input[name="first_name"]').on('change', function(__e){
@@ -97,7 +97,7 @@
 
 ## Forms
 
-> You can also bind a form to OGX.FormTools which will prevent the default _submit_ behavior.
+> You can also bind a form to `Form` which will prevent the default _submit_ behavior.
 
      OGX.Form.bindForm(_CONFIG_);
      OGX.Form.unbindForm(_SELECTOR_);
@@ -147,7 +147,7 @@
           }         
      });
 
-> This configuration will listen to all fields of the form '#myForm', forbid entry of _<>_ chars on all fields, wait 500ms to consider that a field has changed after user last input for all fields BUT the field that has 'body' as name, which only waits 50 ms after last user input to trigger a change.
+> This configuration will listen to all fields of the form `#myForm`, forbid entry of _<>_ chars on all fields, wait 500ms to consider that a field has changed after user last input for all fields BUT the field that has 'body' as name, which only waits 50 ms after last user input to trigger a change.
 
 > OGX.Form will return a JSON object composed by the names of the fields as properties and their value such as
 
@@ -196,7 +196,7 @@
 
 ### Validate 
 
-> You can also validate a form if the native HTML5 validation is not available (like on iOS Webview at the time this documentation is being written). Note that it still requires the _pattern_ and _required_ attributes.
+> You can also validate a form if the native HTML5 validation is not available (like on iOS Webview at the time this documentation is being written). Note that it still requires the `pattern` and required `attributes`.
 
       let validation = OGX.Form.validateForm(_SELECTOR_);
       
