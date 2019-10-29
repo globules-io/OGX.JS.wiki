@@ -10,7 +10,7 @@
 
      NestedList, DynamicList, Templater, List
 
-> The stack for this component is [[GroupedList|GroupedList]] -> [[List|List]] -> [[NestedList|NestedList]] -> [[DynamicList|DynamicList]] 
+> The stack for this component is [[GroupedList|GroupedList]] -> [[List|List]] -> [[NestList|NestList]] -> [[DynamicList|DynamicList]] 
 
 > Basically, when you pass it an array of objects, it will transform it as a _[[List|List]]_, then use the _group_ method, and finally prepare the configuration for the _NestedList_ which will use _DynamicList_ to render the items.
 
