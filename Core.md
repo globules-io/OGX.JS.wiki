@@ -41,7 +41,9 @@
 
      {
          ...
-         "Stage1":{"template":"Stage", "observe":false, "use":true, "home":"stage1/news"}
+         "vapps":{
+              "stage:Stages.Stage":{"template":"Stage", "use":true, "home":"login", "scope":["public"], "theater":false}
+         },
          ...
      }
 
@@ -49,7 +51,9 @@
 
      {
          ...
-         _NAME_OF_STAGE_:{"template":_TEMPLATE_NAME_, "observe":_BOOL_, "use":_BOOL_, "home":_DEFAULT_URL_}
+         "vapps":{
+              "_ID_OF_STAGE_:_CLASS_OF_STAGE_":{"template":_TEMPLATE_NAME_, "observe":_BOOL_, "use":_BOOL_, "home":_DEFAULT_URL_}
+         }
          ...
      }
 
