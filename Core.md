@@ -152,4 +152,62 @@
 
 ### Windows
 
+> Find a Window
+
+     app.getWindow(__id);
+
+> Get all Windows
+
+     app.getWindows();
+
+> Check if a Window exists
+
+     app.windowExists(__id);
+
+> Add a Window (on current Stage)
+
+     app.addWindow(__config);
+
+> Check if a Window is open
+
+     app.windowOpen(__id);
+
+> Find and show a Window
+
+     app.showWindow(__id, __anim, __cb, __params);
+
+> Find and hide a Window
+
+     app.hideWindow(__id, __anim, __cb, __params);
+
+> Swap the depth between 2 Windows
+
+     app.swapWindows(__winA_id, __winB_id);
+
+> Find and sleep a Window
+
+     app.sleepWindow(__id);
+
+> Find and blur a Window
+
+     app.blurWindow(__id);
+
+> Find and focus a Window
+
+     app.focusWindow(__id);
+
+> Find and remove a Window
+
+     app.removeWindow(__id);
+
+> Find and remove all window, parameter is optional
+
+     app.removeAllWindows(__array_of_ids_to_skip);
+
+> Find the Window given an Object/Class in it
+
+     app.findWindow(__obj);
+
+
+
 ### Popups
