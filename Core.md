@@ -110,7 +110,11 @@
     
      let app = new OGX.App();
 
-## Stages
+## Methods & Shortcuts
+
+> This object also brings some shortcuts to creating, removing object and other time savers.
+
+### Stages
 
 > Add a stage to the app
 
@@ -145,3 +149,7 @@
 > Remove a view from the stage in use
 
      app.removeFromStage(_SELECTOR_);
+
+### Windows
+
+### Popups
