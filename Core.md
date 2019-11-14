@@ -35,6 +35,14 @@
      app.unlock();
      app.isLocked(); //Returns true or false
 
+> To navigate to another route
+
+     app.goto(_URL_);
+
+> Example
+
+     app.goto('stage/welcome');
+
 ## Stages
 
 > The stages to be added to your app upon start. For instance, if your app is going to have one stage that you have named _stage1_, and will be using the Stage object _Stage1_ and the HTML template _Stage_, then your configuration will look like this     
