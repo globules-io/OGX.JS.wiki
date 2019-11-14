@@ -66,10 +66,13 @@
      {
          ...
          "templates":{
-              "Stage1":"template.Stage1.html",
-              "News":"template.News.html",
-              "User":"template.User.html",
-              ...         
+              "path":"html/templates/",
+              "files":{
+                   "Stage1":"template.Stage1.html",
+                   "News":"template.News.html",
+                   User":"template.User.html",
+                   ...         
+               }
          },
          ...
      }
