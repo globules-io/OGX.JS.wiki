@@ -236,6 +236,10 @@
 
      app.popupExists(__id);
 
+> Find the Popup given an Object/Class in it
+
+     app.findPopup(__obj);
+
 ### Overlays
 
 > Add Overlay on current Stage
