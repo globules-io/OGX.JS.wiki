@@ -229,3 +229,14 @@
 > Check if a Popup exists
 
      app.popupExists(__id);
+
+### Overlays
+
+> Add Overlay on current Stage
+
+     app.addOverlay(__anim);
+
+> Remove Overlay from current Stage
+
+     app.removeOverlay(__anim);
+
