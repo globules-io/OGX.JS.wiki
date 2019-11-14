@@ -208,6 +208,24 @@
 
      app.findWindow(__obj);
 
-
-
 ### Popups
+
+> Add a Popup to current Stage
+
+     app.addPopup(__config);
+
+> Find and remove Popup
+
+     app.removePopup(__id);
+
+> Find a Popup
+
+     app.getPopup(__id);
+
+> Get visible Popups, return array
+
+     app.getVisiblePopups();
+
+> Check if a Popup exists
+
+     app.popupExists(__id);
