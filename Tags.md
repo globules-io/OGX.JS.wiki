@@ -38,19 +38,13 @@
 ### Restrict
 > If you wish to restrict the input to certain characters or length, you can either pass `true` (and use the default restrictions) or pass a restriction configuration object. For more information, see [[Form.restrictField|Form]].
 
-## Get/Set
+## Methods
 
      tags.tags(_ARRAY_); //Get/Set auto complete tags
      tags.val(_ARRAY_); //Get/Set user tags
      tags.clear(); //Removes all user tags
      tags.addTag(_STRING_);  //Add a user tag
      tags.removeTag(_STRING_);  //Add a user tag
-
-
-## Add/Remove
-
-     tags.addTag(_STRING_);
-     tags.removeTag(_STRING_);
 
 ## Events
   
