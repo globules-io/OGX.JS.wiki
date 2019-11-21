@@ -2,7 +2,7 @@
 
 >`Tags` requires [[List|List]] and might also require [[Form|Form]] if you wish to restrict the user input (see restrict).
 
-## Instantiate
+## Config
 
      let config = {
           container:_SELECTOR_,
@@ -18,7 +18,6 @@
           placeholder:_STRING_ //The default text to display in the input field,
           restrict:_BOOLEAN_ | _OBJECT_ //Optional, input restriction, see restrict
      };
-     let tags = OGX.Tags(config);
 
 ### Modes
 
