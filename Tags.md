@@ -2,6 +2,20 @@
 
 >`Tags` requires [[List|List]] and might also require [[Form|Form]] if you wish to restrict the user input (see restrict).
 
+## Stack
+
+> Extends
+
+     Uxi, Touch
+
+> Requires
+
+     List
+
+## OML
+
+     "selector:Tags":{CONFIG}
+
 ## Config
 
      let config = {
