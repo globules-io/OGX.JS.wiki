@@ -9,6 +9,7 @@
           editable:true|false, //Allow user to type to search for tag or add tags (see user_add)
           add_new:true|false, //Allow user to add new tag that isn't in the list of tags of the component
           enabled:true|false,
+          max:_INT_, //If set, the maximum number of tags that the user can add
           tags:_ARRAY_, //Array of available tags
           current_tags:_ARRAY_,  //Array of selected tags, defaults to []
           tags_ascii:_OBJECT_, //Optional, an key store object holding the ascii value of all tags for speed
