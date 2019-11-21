@@ -18,7 +18,7 @@
           placeholder:_STRING_ //The default text to display in the input field,
           restrict:_BOOLEAN_ | _OBJECT_ //Optional, input restriction, see restrict
      };
-     let tags = OGX.TagManager(config);
+     let tags = OGX.Tags(config);
 
 ### Modes
 
