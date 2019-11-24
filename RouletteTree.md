@@ -64,12 +64,17 @@
 
 > `RouletteTree` can be created on the fly, at runtime, from an Object extending [[Uxi|Uxi]]
 
-     let list = this.create('RouletteTree', config);
+     let tree = this.create('RouletteTree', config);
 
 > Independently
 
-     let list = OGX.Object.create('RouletteTree', config);
+     let tree = OGX.Object.create('RouletteTree', config);
 
 > as OML
 
      OGX.OML.render(this, oml);
+
+## Methods
+
+     tree.val(_OBJECT_); //set values for the tree
+     
