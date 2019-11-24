@@ -76,5 +76,10 @@
 
 ## Methods
 
-     tree.val(_OBJECT_); //set values for the tree
+     tree.val(_OBJECT_); //get or set values for the tree
+
+> Example
+
+     tree.val({country:'Canada', state:'ON'}); //Set
+     let obj = tree.val(); //Get
      
