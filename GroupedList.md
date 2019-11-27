@@ -16,10 +16,10 @@
 
 ## OML 
 
-     {"selector:GroupedList":{CONFIFG}}
+     "selector:GroupedList":{CONFIFG}
 
 
-## Create
+## Config
 
      let config = {
           container:_SELECTOR_, //selector, required
@@ -30,6 +30,8 @@
           group_param:*,  //Optional, The optional value to match to the result of the operation 
           group_order:_ARRAY_ //Optional, see ordering in OGX.NestedList
      };
+
+## Create
 
 > As an OML node
 
