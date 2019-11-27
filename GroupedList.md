@@ -41,11 +41,11 @@
 
 > On the fly, at runtime from an Object extending [[Uxi|Uxi]]
 
-     let list = this.create('GroupedList', config);
+     let list = this.create(OGX.GroupedList.NAME, config);
 
 > Or independently
 
-     let list = OGX.Object.create('GroupedList', config);
+     let list = OGX.Object.create(OGX.GroupedList.NAME, config);
 
 ## Data
 
