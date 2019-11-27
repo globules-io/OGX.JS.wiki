@@ -2,7 +2,7 @@
 
 > Time periods can also be customized via layouts to render any time period and elements of that time period that suits your needs.
 
-> `Calendar` uses [[OGX.GridSwiper|GridSwiper]] and [[momentjs|https://momentjs.com]]
+> `Calendar` relies on [[OGX.GridSwiper|GridSwiper]] and [[momentjs|https://momentjs.com]]
 
 ## Stack
 
