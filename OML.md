@@ -70,6 +70,10 @@ Here are some OML selectors you will encounter across the framework
 
       someString:Data
 
+> **NEW** Get data from db (mongogx)
+
+     someString:Database
+
 > OML Node
 
       node:OML
