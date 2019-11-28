@@ -5,11 +5,7 @@
 > Its default structure is as follow:
 
      {
-          "routing":{},
-          "stages":{},
-          "views":{
-              
-          },
+          "routing":{},          
           "popups":{
                "width":300,
                "height":400,
