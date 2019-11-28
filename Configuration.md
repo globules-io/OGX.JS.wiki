@@ -51,3 +51,7 @@
 
      ogx images
 
+> and also list the files inside the `www/json` folder as a JSON array if you are using the CLI by doing
+
+     ogx jsons
+
