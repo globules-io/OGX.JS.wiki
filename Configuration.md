@@ -45,6 +45,8 @@
             "scope":["public"] 
      }
 
+> Note that the `windows` and `popups` attributes define the default config for every popups and windows.
+
 > You can also list the files inside the www/img folder as a JSON array if you are using the CLI by doing
 
      ogx images
