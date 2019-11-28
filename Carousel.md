@@ -38,7 +38,6 @@
      let config = {
           container: _STRING_, //Required, the HTML element
           views: _ARRAY_, //Requited, an array,
-          core: _OGX.App_ //(Required if intent to addToStage), the instance of OGX.App (your app),
           blur:_BOOL_ //Optional, defaults to true, if the component should blur views out of display
      };
     
