@@ -6,6 +6,6 @@
 
 ## Bookmark
 
-> If you want your app to be bookmark-able, set the bookmark property to true. Otherwise every user will be redirect to the home page at every session
+> If you want your app to be bookmark-able, set the bookmark property to true. Otherwise every user will be redirected to the home page at every session
 
       "bookmark":true
