@@ -22,12 +22,7 @@
 > _OGX.JS_ **is heavily developed** at the time I'm creating this article so I don't have time for pull requests. It might change in the future but for now we have to stick to this because of our production flow. There might also be some inconsistencies here and there when it comes to variable naming that will be fixed as I go so use at your own risks until an official release.
 
 ## Getting started
->The easiest way to get started with _OGX.JS_ is to follow the getting started guide to build your first app, located [[here|Quick-start-up-guide]].
->_This guide needs to be updated_
-
+>The easiest way to get started with _OGX.JS_ is to check out the demo app [[here|https://github.com/globules-io/OGX.Demo]].
 
 ## Components in depth
 >To get more information about each component and how to use them, check them out individually from the right navigation pane.
-
-## Tutorials
->Check our the right navigation pane for links to tutorials! _this needs to be updated: to do_
