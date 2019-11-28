@@ -19,10 +19,7 @@
                 "icons":["/img/logo.svg"],
                 "fade":false,
                 "scroll":false
-            }, 
-            "overlays":{
-                
-            },
+            },             
             "templates":{
                  "path":"/html/templates",
                  "files":{}
