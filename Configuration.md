@@ -8,7 +8,7 @@
           "routing":{},
           "stages":{},
           "views":{
-               "delay":30
+              
           },
           "popups":{
                "width":300,
@@ -25,7 +25,7 @@
                 "scroll":false
             }, 
             "overlays":{
-                 "delay":30
+                
             },
             "templates":{
                  "path":"/html/templates",
