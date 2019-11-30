@@ -18,7 +18,7 @@
 
      {
          "routing":{},
-         "stages":{},
+         "vapps":{},
          "templates":{},
          "scope":["public"]         
      }
