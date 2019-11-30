@@ -1,6 +1,6 @@
-> _OGX.Object_ is a static class that handles the creation of classes extending multiple classes. It goes along its reserved keywords, require and construct.
+> `OGX.Object` is a static class that handles the creation of classes extending multiple classes. It goes along its reserved keywords, require and construct.
 
-> Here at the step to create a _super_ object with OGX.Object. When creating a custom class, you must declare its extensions this way
+> Here at the step to create a _super_ object with `OGX.Object`. When creating a custom class, you must declare its extensions this way
 
      require('The class you are creating', 'extendA', 'extendB', ... 'extendZ');
 
@@ -8,7 +8,7 @@
 
      construct(this, 'The class you are creating');
 
-> Which calls OGX.Object in the shadows and puts everything together for you. Then when finally an instance must be created by doing
+> Which calls `OGX.Object` in the shadows and puts everything together for you. Then when finally an instance must be created by doing
 
      OGX.Object.create(class, config);
 
