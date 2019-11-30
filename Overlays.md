@@ -1,6 +1,6 @@
 ## Stack
 
-> From any Uxi, or object that extends the Overlay class
+> From any `Uxi`, or object that extends the `Overlay` class
 
 ## Adding
 
