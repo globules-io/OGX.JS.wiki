@@ -66,9 +66,9 @@
      this.addPopup(config);
 
 
-> Example - Create a simple popup of 400px x 300px with custom HTML in it
+> Example - Create a simple popup of 400px x 300px with custom HTML in it, on the current stage
 
-     this.addPopup({
+     app.addPopup({
           id:'MyPopup', 
           width:400, 
           height:300,          
@@ -78,18 +78,15 @@
       });   
 
 
-> Example - Create a simple popup of 400px x 300px with a HTML template, and an overlay
+> Example - Create a simple popup of 400px x 300px with a HTML template, from an Uxi
 
      this.addPopup({
           id:'MyPopup', 
           width:400, 
           height:300,          
           anim:OGX.Popup.POPUP_FADE, 
-          overlay:true,
-          listen_overlay:false,
           template:'MyPopupTemplate'
-      });   
-
+      });  
 
 > Example - Create a popup of 400x300px, pass it a view 'MyView', with an empty object, a fade animation and ignore user interactions on the _underlying overlay_ (tapping the overlay won't do anything).
    
@@ -98,7 +95,6 @@
           width:400, 
           height:300,          
           anim:OGX.Popup.POPUP_FADE, 
-          listen_overlay:false,
           view:{name:'MyView', scroll:false, observe:false}, 
       });
 
@@ -109,9 +105,24 @@
           id:'MyPopup', 
           width:'80%',
           height:'80%',           
+          anim:OGX.App.POPUP_FADE,          
+          view:{name:'MyView', scroll:false, observe:false}, 
+     });
+
+>Using `OML`
+
+     this.addPopup({
+          id:'MyPopup', 
+          width:'80%',
+          height:'80%',           
           anim:OGX.App.POPUP_FADE, 
           listen_overlay:false,
-          view:{name:'MyView', scroll:false, observe:false}, 
+          'node:OML':[
+               {'default:Views.MyView:{
+                    scroll:false, 
+                    observe:false
+               }} 
+          ]
      });
 
 > It is important to remember that HTML content can be injected either at popup level or view level, same remark for scrollers. In the following example, the HTML content and the scroller are at view level inside a popup
@@ -121,7 +132,6 @@
           width:'80%',
           height:'80%',           
           anim:OGX.App.POPUP_FADE, 
-          listen_overlay:false,
           view:{name:'MyView', template:'SomeTemplate', scroll:true, observe:false}, 
      });
 
@@ -132,7 +142,6 @@
           width:'80%',
           height:'80%',           
           anim:OGX.App.POPUP_FADE, 
-          listen_overlay:false,
           template:'SomeTemplate', 
           scroll:true,
           view:{name:'MyView', scroll:false, observe:false}, 
