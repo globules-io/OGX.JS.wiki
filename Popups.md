@@ -125,30 +125,6 @@
           ]
      });
 
-> It is important to remember that HTML content can be injected either at popup level or view level, same remark for scrollers. In the following example, the HTML content and the scroller are at view level inside a popup
-
-     this.addPopup({
-          id:'MyPopup', 
-          width:'80%',
-          height:'80%',           
-          anim:OGX.App.POPUP_FADE, 
-          view:{name:'MyView', template:'SomeTemplate', scroll:true, observe:false}, 
-     });
-
-> But we could also have used the built in scroller and have the template at popup level, it all depends on how your view is architeched.
-
-      this.addPopup({
-          id:'MyPopup', 
-          width:'80%',
-          height:'80%',           
-          anim:OGX.App.POPUP_FADE, 
-          template:'SomeTemplate', 
-          scroll:true,
-          view:{name:'MyView', scroll:false, observe:false}, 
-     });
-
-> Note that using scrollers at view level is only useful when you have multiple views in the same popup. Otherwise, if your popup only contains 1 view then you should use the popup scroller instead.
-
 ## Buttons
 
 #### Set Buttons
