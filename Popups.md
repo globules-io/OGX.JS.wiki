@@ -78,7 +78,7 @@
       });   
 
 
-> Example - Create a simple popup of 400px x 300px with a HTML template, from an Uxi
+> Example - Create a simple popup of 400px x 300px with a HTML template, from an `Uxi`
 
      this.addPopup({
           id:'MyPopup', 
