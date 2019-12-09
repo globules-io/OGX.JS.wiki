@@ -3,7 +3,6 @@
 * [[Configuration|Configuration]]
 * [[Getting started|Quick-start-up-guide]]
 * [[CLI|CLI]]
-* [[FAQs|Faqs]]
 * Core   
    * [[App|Core]]
    * [[List|list]]  
