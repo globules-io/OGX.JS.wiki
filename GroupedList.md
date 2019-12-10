@@ -196,7 +196,8 @@
           group_option:'daterange',
           group_param:'month', 
           key:'_id', 
-          display:{template:'mail', css:'mail'}
+          display:{template:'mail', css:'mail'},
+          list:some_array
      };	
 
      let grouped = OGX.Object.create('GroupedList', config);
