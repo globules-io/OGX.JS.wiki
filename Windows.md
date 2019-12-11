@@ -88,19 +88,6 @@
 
     let names = app.getWindows(_SEARCH_); //Search is optional
 
-
-> To add a view to a window
-
-    app.addToWindow(_ID_, _VIEW_OBJ_);      
-    
-
-> To remove a view from a window
-
-    app.removeFromWindow(
-        _ID_, //String, name of the window
-        _SELECTOR _//String, the selector of the container where the view was append to
-     );
-
 > Check if a window exists
 
     app.windowExists(_ID_);
