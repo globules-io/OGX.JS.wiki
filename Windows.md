@@ -52,7 +52,20 @@
 
      let win = this.addWindow(config);
 
->Create a window with content in it using `OML`
+>Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
+
+    let config = {
+        id:'myWindow',
+        style: OGX.Window.STYLE_BACK,
+        width: '300px',
+        anim: OGX.Window.ANIM_LEFT,
+        scroll:true     
+    };
+    let win = app.addWindow(config);
+
+## Content
+
+> Windows rely on `OML` to create a content inside of them. Each Window only has 1 `placeholder`, the body of the Window, into which, you can render any `OML` tree
 
      let config = {       
         id:'myWindow',
@@ -66,17 +79,6 @@
      };  
      let win = app.addWindow(config);
    
-
->Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
-
-    let config = {
-        id:'myWindow',
-        style: OGX.Window.STYLE_BACK,
-        width: '300px',
-        anim: OGX.Window.ANIM_LEFT,
-        scroll:true     
-    };
-    let win = app.addWindow(config);
 
 ## Get/Set
 
