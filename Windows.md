@@ -28,9 +28,9 @@
         template: _STRING_, //Optional, HTML template to append to the view of the window
         view:_OBJECT_, //Optional, the view object to be instanced in the default container of the window
         css: _CUSTOM_CSS_CLASS_,
-        style: OGX.Window.STYLE_NONE |
-               OGX.Window.STYLE_CLOSE |
-               OGX.Window.STYLE_BACK, //Optional, defaults to OGX.Window.STYLE_NONE
+        head: OGX.Window.HEAD_NONE |
+               OGX.Window.HEAD_CLOSE |
+               OGX.Window.HEAD_BACK, //Optional, defaults to OGX.Window.STYLE_NONE
         anim: OGX.Window.ANIM_LEFT | 
                    OGX.Window.ANIM_RIGHT | 
                    OGX.Window.ANIM_TOP | 
@@ -43,7 +43,7 @@
 
      let config = {       
         id:'myWindow',
-        style: OGX.Window.STYLE_NONE,
+        head: OGX.Window.HEAD_NONE,
         width: '50%'       
      };  
      let win = app.addWindow(config);
@@ -56,7 +56,7 @@
 
     let config = {
         id:'myWindow',
-        style: OGX.Window.STYLE_BACK,
+        head: OGX.Window.HEAD_BACK,
         width: '300px',
         anim: OGX.Window.ANIM_LEFT,
         scroll:true     
@@ -69,7 +69,7 @@
 
      let config = {       
         id:'myWindow',
-        style:OGX.Window.STYLE_NONE,
+        head: OGX.Window.HEAD_BACK,
         width:'50%',
         'node:OML':[
              {'default:Html':{
@@ -83,7 +83,7 @@
 
      let config = {       
         id:'myWindow',
-        style:OGX.Window.STYLE_NONE,
+        head: OGX.Window.HEAD_BACK,
         width:'50%',
         'node:OML':[
              {'default:Container':{
