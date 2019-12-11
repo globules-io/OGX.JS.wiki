@@ -78,6 +78,28 @@
         ]    
      };  
      let win = app.addWindow(config);
+
+> Using `OML` to create a [[Container|Container]]
+
+     let config = {       
+        id:'myWindow',
+        style:OGX.Window.STYLE_NONE,
+        width:'50%',
+        'node:OML':[
+             {'default:Container':{
+                  tabs:false,
+                  'node:OML':[
+                       {'default:Html':{
+                            html:'<span class="whatever">View A</span>'
+                       }},
+                       {'default:Html':{
+                            html:'<span class="whatever">View B</span>'
+                       }}
+                  ]
+             }}
+         ]    
+     };  
+     let win = app.addWindow(config);
    
 
 ## Get/Set
