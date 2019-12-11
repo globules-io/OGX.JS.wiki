@@ -39,7 +39,7 @@
      }; 
      let win = app.addWindow(config);
 
->Example - create a window of 50% screen width, with no head and without showing it:
+>Example - create a window on current stage of 50% screen width, with no head and without showing it:
 
      let config = {       
         id:'myWindow',
@@ -47,6 +47,25 @@
         width: '50%'       
      };  
      let win = app.addWindow(config);
+
+>Create the same window inside/from a `Uxi`
+
+     let win = this.addWindow(config);
+
+>Create a window with content in it using `OML`
+
+     let config = {       
+        id:'myWindow',
+        style:OGX.Window.STYLE_NONE,
+        width:'50%',
+        'node:OML':[
+             {'default:Html':{
+                  html:'<span class="whatever">Hello!</span>'
+             }}
+        ]    
+     };  
+     let win = app.addWindow(config);
+   
 
 >Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
 
