@@ -149,16 +149,11 @@
      //Create and open
      let win = app.addWindow(_CONFIG_);
      
-     //Open existing window
-     app.showWindow(_WINDOW_NAME_, 
-          {               
-               anim:_ANIMATION_, //Optional, string or constant
-               cb:_CALLBACK_, //Optional, function to be called once the window is fully shown
-               params:_CALLBACK_PARAMS_, //Optional, params to apply to the callback
-          }
-     );
+     //Show/Open existing window
+     app.showWindow(_ID_, _ANIM_, _CALLBACK_, _PARAMS_);
 
-
+     //Find then show
+     app.find(OGX.Window.NAME, _ID_).show();
 
 ## Close
 
@@ -183,6 +178,10 @@
      app.hideWindow('myWindow', true, function(){
           app.removeWindow('myWindow);
      });
+
+> Find then hide using set animation
+
+     app.find(OGX.Window.NAME, _ID_).hide();
 
 ## Remove
 
