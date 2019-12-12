@@ -162,19 +162,19 @@
 
 ## Close
 
-     app.hideWindow(_ID_, 
-          {              
-               anim:_ANIMATION_, //Optional, string or constant
-               cb:_CALLBACK_, //Optional, function to be called once the window is fully shown
-               params:_CALLBACK_PARAMS_, //Optional, params to apply to the callback
-          }
-     );
+     app.hideWindow(_ID_, _ANIM_, _CALLBACK_, _PARAMS_);    
 
-> The callback is optional and expect a function to be called once the window is fully hidden. If no animation is passed, the animation used to show the window will be reused.
+> The callback is optional and expect a function to be called once the window is fully hidden. If no animation is passed (or set to `true`), the animation used to show the window will be reused.
 
 > You can also hide a _window_ directly from a _view_ within than _window_ by doing
 
      app.hideWindow(this);
+
+> You can remove the window once it is hidden by doing
+
+     app.hideWindow('myWindow', true, function(){
+          app.removeWindow('myWindow);
+     });
 
 ## Remove
 
