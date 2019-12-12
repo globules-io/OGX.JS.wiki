@@ -166,6 +166,14 @@
 
 > The callback is optional and expect a function to be called once the window is fully hidden. If no animation is passed (or set to `true`), the animation used to show the window will be reused.
 
+> Hide a window reusing its set animation
+
+     app.hideWindow('myWindow');
+
+> Hide a window without animation
+
+     app.hideWindow('myWindow', false);
+
 > You can also hide a _window_ directly from a _view_ within than _window_ by doing
 
      app.hideWindow(this);
