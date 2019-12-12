@@ -116,6 +116,10 @@
 
     app.windowExists(_ID_);
 
+> Find the window from a `Uxi` instanced within the window
+
+    app.findWindow(this);
+
 > Check if a window is open
 
     app.windowOpen(_ID_);
