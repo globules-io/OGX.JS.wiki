@@ -130,8 +130,8 @@
 > The idea behind it is to turn off any listeners when the window is blurred to save on memory.
 
 ## Snooze/Wake
-    app.snoozeWindow(_WINDOW_NAME);
-    app.wakeWindow(_WINDOW_NAME);
+    app.snoozeWindow(_ID_);
+    app.wakeWindow(_ID_);
 
 > Snoozing a window will blur it as well but also detach it (off of the DOM) and becomes fully unavailable programmatically.
 
@@ -162,7 +162,7 @@
 
 ## Close
 
-     app.hideWindow(_WINDOW_NAME_, 
+     app.hideWindow(_ID_, 
           {              
                anim:_ANIMATION_, //Optional, string or constant
                cb:_CALLBACK_, //Optional, function to be called once the window is fully shown
@@ -178,8 +178,8 @@
 
 ## Remove
 
-     app.removeWindow(_WINDOW_NAME_);
-     app.removeWindows(_ARRAY_OF_WINDOW_NAME_);
+     app.removeWindow(_ID_);
+     app.removeWindows(_ARRAY_OF_WINDOW_IDS_);
 
 >Removing (deleting) a window triggers the destroy method of ALL views embedded in the window.
 
