@@ -27,7 +27,7 @@
 ## Installation
 > If you are building apps with [[Apache Cordova|https://github.com/apache/cordova]], you can streamline the installation/creation by doing
 
-     cordova create myfolder com.company
+     cordova create myfolder com.company.myapp
      cd myfolder
      npm i @globules-io/ogx.js
 
