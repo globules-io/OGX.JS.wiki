@@ -32,6 +32,28 @@
            }]
       }
 
+> You can also use OML to generate multiple placeholders for this popup via a [[Container|Container]]. Here we create at runtime a popup on current stage
+
+     app.create(OGX.Popup.NAME, {
+          id:'myPopup',
+          "width":200, 
+          "height":300,         
+          "node:OML":[{
+                 "default:Container":{
+                      "tabs":false,
+                      "node:OML":[
+                            {"default:Html":{
+                                 html:"<span>Hello!</span>"
+                            }},
+                            {"default:Html":{
+                                 html:"<span>Welcome!</span>"
+                            }},
+                       ]
+                  }
+           }]
+     });
+
+
 
 ## Instantiate
 
