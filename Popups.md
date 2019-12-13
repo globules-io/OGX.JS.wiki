@@ -32,29 +32,6 @@
            }]
       }
 
-> You can also use OML to generate multiple placeholders for this popup via a [[Container|Container]]. Here we create at runtime a popup on current stage
-
-     app.create(OGX.Popup.NAME, {
-          id:'myPopup',
-          "width":200, 
-          "height":300,         
-          "node:OML":[{
-                 "default:Container":{
-                      "tabs":false,
-                      "node:OML":[
-                            {"default:Html":{
-                                 html:"<span>Hello!</span>"
-                            }},
-                            {"default:Html":{
-                                 html:"<span>Welcome!</span>"
-                            }},
-                       ]
-                  }
-           }]
-     });
-
-
-
 ## Instantiate
 
 > You can also create a Popup during runtime
@@ -129,21 +106,27 @@
           view:{name:'MyView', scroll:false, observe:false}, 
      });
 
->Using `OML`
+> You can also use `OML` to generate multiple placeholders for this popup via a [[Container|Container]]. Here we create at runtime a popup on current stage
 
-     this.addPopup({
-          id:'MyPopup', 
-          width:'80%',
-          height:'80%',           
-          anim:OGX.App.POPUP_FADE, 
-          listen_overlay:false,
-          'node:OML':[
-               {'default:Views.MyView:{
-                    scroll:false, 
-                    observe:false
-               }} 
-          ]
+     app.create(OGX.Popup.NAME, {
+          id:'myPopup',
+          "width":200, 
+          "height":300,         
+          "node:OML":[{
+                 "default:Container":{
+                      "tabs":false,
+                      "node:OML":[
+                            {"default:Html":{
+                                 html:"<span>Hello!</span>"
+                            }},
+                            {"default:Html":{
+                                 html:"<span>Welcome!</span>"
+                            }},
+                       ]
+                  }
+           }]
      });
+
 
 ## Buttons
 
