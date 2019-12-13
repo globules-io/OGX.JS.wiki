@@ -24,6 +24,15 @@
 ## Getting started
 > The easiest way to get started with _OGX.JS_ is to check out the [[demo app|https://github.com/globules-io/OGX.Demo]] and also check out the [[quick start-up guide|https://github.com/globules-io/OGX.JS/wiki/Quick-start-up-guide]]
 
+## Installation
+> If you are building apps with [[cordova|cordova]], you can streamline the installation/creation by doing
+
+     cordova create myfolder com.company
+     cd myfolder
+     npm i @globules-io/ogx.js
+
+> All necessary files will be copied in the www folder
+
 ## Components in depth
 > To get more information about each component and how to use them, check them out individually from the right navigation pane.
 
