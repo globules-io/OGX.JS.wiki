@@ -24,15 +24,14 @@
           "drag":BOOL, 
           "resize":BOOL, 
           "swipe":BOOL, 
-          "show":BOOL
+          "show":BOOL,
+          "node:OML":[{
+                 "default:Html":{
+                      html:"<span>Hello!</span>"
+                  }
+           }]
       }
 
-> Configuration to hold multiple Views via a Container
-
-      "[id]:Popup":{
-           ...,
-          "default:Container":OML (Array)
-      }
 
 ## Instantiate
 
