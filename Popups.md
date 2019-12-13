@@ -85,27 +85,6 @@
           template:'MyPopupTemplate'
       });  
 
-> Example - Create a popup of 400x300px, pass it a view 'MyView', with an empty object, a fade animation and ignore user interactions on the _underlying overlay_ (tapping the overlay won't do anything).
-   
-     this.addPopup({
-          id:'MyPopup', 
-          width:400, 
-          height:300,          
-          anim:OGX.Popup.POPUP_FADE, 
-          view:{name:'MyView', scroll:false, observe:false}, 
-      });
-
-
->Same but with percent instead
-
-     this.addPopup({
-          id:'MyPopup', 
-          width:'80%',
-          height:'80%',           
-          anim:OGX.App.POPUP_FADE,          
-          view:{name:'MyView', scroll:false, observe:false}, 
-     });
-
 > You can also use `OML` to generate multiple placeholders for this popup via a [[Container|Container]]. Here we create at runtime a popup on current stage
 
      app.create(OGX.Popup.NAME, {
