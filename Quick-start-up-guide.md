@@ -4,7 +4,7 @@
 
 ## Setup
 
-> OGX.JS ecosystem does not require any specific development environment. All you need to start building is a local web server to host your OGX.JS application. Create a virtual host and point the root of the host to the `www` folder of the template. Clone this repo or download it as `NPM package` doing
+> OGX.JS ecosystem does not require any specific development environment. All you need to start building is a local web server to host your OGX.JS application. Create a virtual host and point the root of the host to the `www` folder of the template. Clone this repo or download it as a `NPM package` by doing
 
      npm i @globules-io/ogx.js
 
