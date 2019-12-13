@@ -24,8 +24,7 @@
           "drag":BOOL, 
           "resize":BOOL, 
           "swipe":BOOL, 
-          "show":BOOL,
-          "default:View":OML (Object)
+          "show":BOOL
       }
 
 > Configuration to hold multiple Views via a Container
