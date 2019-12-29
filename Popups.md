@@ -14,6 +14,32 @@
 
       Uxi, Overlay, Loading, Touch, Resize, Container
 
+## Configuration
+
+     let config = {
+          id:_STRING_, //Required, must be unique
+          width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
+          height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
+          title:_STRING_, //Optional, the title of the popup,
+          buttons:_ARRAY_, //Optional, an array of strings or objects    
+          tabs:_ARRAY_, //Optional, an array of objects as required for OGX.Tabs
+          icon:_STRING_, //Optional, the path to an image to use for the top left icon
+          icons:_ARRAY_, //Optional, the array of icons to display in the top right corner
+          scroll:_BOOL_, //Optional, if the popup body is scroll-able,
+          drag:_BOOL_, //Optional, if the popup is drag-able, 
+          resize:_BOOL_, //Optional, if the popup is resize-able, 
+          center:_BOOL_, //Optional, if the popup is always centered,
+          html:_STRING_, //Optional, some HTML content to add to the body of the popup
+          template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
+          anim:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
+          overlay:_BOOL_, //Optional, add an overlay, defaults to FALSE
+          listen_overlay:_BOOLEAN_, //Optional, defaults to false, if the core should listen for clicks on the overlay and hide it
+          zindex:_INT_ //Optional, the z-index of the popup,
+          css:_STRING_ //Optional, an css class to be added to the body of the popup,
+          view:_OBJECT_, //Optional, a view configuration object,
+          style:_CONSTANT_, //Optional, the style of popup
+     };
+
 ## Simple Popup
 
 > You can build simple popups without using `OML`, by using the `html` or `template` properties, such as
@@ -45,38 +71,6 @@
                   }
            }]
       }
-
-
-## Instantiate
-
-> You can also create a Popup during runtime
-
-     let config = {
-          id:_STRING_, //Required, must be unique
-          width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
-          height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
-          title:_STRING_, //Optional, the title of the popup,
-          buttons:_ARRAY_, //Optional, an array of strings or objects    
-          tabs:_ARRAY_, //Optional, an array of objects as required for OGX.Tabs
-          icon:_STRING_, //Optional, the path to an image to use for the top left icon
-          icons:_ARRAY_, //Optional, the array of icons to display in the top right corner
-          scroll:_BOOL_, //Optional, if the popup body is scroll-able,
-          drag:_BOOL_, //Optional, if the popup is drag-able, 
-          resize:_BOOL_, //Optional, if the popup is resize-able, 
-          center:_BOOL_, //Optional, if the popup is always centered,
-          html:_STRING_, //Optional, some HTML content to add to the body of the popup
-          template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
-          anim:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
-          overlay:_BOOL_, //Optional, add an overlay, defaults to FALSE
-          listen_overlay:_BOOLEAN_, //Optional, defaults to false, if the core should listen for clicks on the overlay and hide it
-          zindex:_INT_ //Optional, the z-index of the popup,
-          css:_STRING_ //Optional, an css class to be added to the body of the popup,
-          view:_OBJECT_, //Optional, a view configuration object,
-          style:_CONSTANT_, //Optional, the style of popup
-     };
-
-     this.addPopup(config);
-
 
 > Example - Create a simple popup of 400px x 300px with custom HTML in it, on the current stage.
 
