@@ -14,9 +14,23 @@
 
       Uxi, Overlay, Loading, Touch, Resize, Container
 
+## Simple Popup
+
+> You can build simple popups without using `OML`, by using the `html` or `template` properties, such as
+
+      "[id]:Popup":{
+          "width":INT|STRING(px, %), 
+          "height":INT|STRING(px, %), 
+          "drag":BOOL, 
+          "resize":BOOL, 
+          "swipe":BOOL, 
+          "show":BOOL,
+          "html":"<span>Hello!</span>"
+      }
+
 ## OML
 
-> Popups only generate a single placeholder. Configuration for 1 View in the body
+> To create more complex Popups, you can use the `node:OML` property and pass it an `OML` tree. Popups only generate a single placeholder. Configuration for 1 View in the body
 
      "[id]:Popup":{
           "width":INT|STRING(px, %), 
@@ -31,6 +45,7 @@
                   }
            }]
       }
+
 
 ## Instantiate
 
@@ -63,7 +78,7 @@
      this.addPopup(config);
 
 
-> Example - Create a simple popup of 400px x 300px with custom HTML in it, on the current stage
+> Example - Create a simple popup of 400px x 300px with custom HTML in it, on the current stage.
 
      app.addPopup({
           id:'MyPopup', 
