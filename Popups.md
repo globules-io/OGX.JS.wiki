@@ -54,24 +54,6 @@
           "html":"<span>Hello!</span>"
       }
 
-## OML
-
-> To create more complex Popups, you can use the `node:OML` property and pass it an `OML` tree. Popups only generate a single placeholder. Configuration for 1 View in the body
-
-     "[id]:Popup":{
-          "width":INT|STRING(px, %), 
-          "height":INT|STRING(px, %), 
-          "drag":BOOL, 
-          "resize":BOOL, 
-          "swipe":BOOL, 
-          "show":BOOL,
-          "node:OML":[{
-                 "default:Html":{
-                      html:"<span>Hello!</span>"
-                  }
-           }]
-      }
-
 > Example - Create a simple popup of 400px x 300px with custom HTML in it, on the current stage.
 
      app.addPopup({
@@ -93,6 +75,25 @@
           anim:OGX.Popup.POPUP_FADE, 
           template:'MyPopupTemplate'
       });  
+
+
+## OML
+
+> To create more complex Popups, you can use the `node:OML` property and pass it an `OML` tree. Popups only generate a single placeholder. Configuration for 1 View in the body
+
+     "[id]:Popup":{
+          "width":INT|STRING(px, %), 
+          "height":INT|STRING(px, %), 
+          "drag":BOOL, 
+          "resize":BOOL, 
+          "swipe":BOOL, 
+          "show":BOOL,
+          "node:OML":[{
+                 "default:Html":{
+                      html:"<span>Hello!</span>"
+                  }
+           }]
+      }
 
 > You can also use `OML` to generate multiple placeholders for this popup via a [[Container|Container]]. Here we create at runtime a popup on current stage
 
