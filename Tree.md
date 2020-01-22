@@ -1,10 +1,10 @@
 > `Tree` is a component to display and edit data trees such as, but not limited to, a folder and file structure. It supports custom icons and separated operating modes, meaning any type of item can act as a folder and have children. In _editable_ mode, tree items are _drag-n-drop-able_ into one another. 
 
-> _OGX.Tree_ requires [[OGX.Templater|Templater]].
+> `Tree` requires [[OGX.Templater|Templater]].
 
 ## Instantiate
   
-     let tree = new OGX.Tree({
+     let tree = this.create(OGX.Tree.NAME, {
           container:_SELECTOR_, //HTML element containing the tree
           editable:_BOOLEAN_, //Editable (drag-n-drop),         
           sort:_OBJECT_, //Sorting, see sub section
@@ -18,7 +18,7 @@
 
 ### Item Types
 
-> _OGX.Tree_ can handle a virtually unlimited amount of different icons. The operating modes are dissociated from the display. For instance, you could have a file that act as a folder. The base object structure for a type is as follow:
+> `Tree` can handle a virtually unlimited amount of different icons. The operating modes are dissociated from the display. For instance, you could have a file that act as a folder. The base object structure for a type is as follow:
      
      {  
           mode:_OPERATING_MODE_, //Either file (doesn't have children) or folder
@@ -64,7 +64,7 @@
                ]}
      ]}
 
-> You can of course set the types and tree after you have created the instance of OGX.Tree, such as
+> You can of course set the types and tree after you have created the instance of `Tree`, such as
 
      let tree = new OGX.Tree({container:'#tree', ...});
      tree.setTypes(types);
