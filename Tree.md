@@ -22,8 +22,8 @@
      
      {  
           mode:_OPERATING_MODE_, //Either file (doesn't have children) or folder
-          icons:{open:_FILENAME_, close:_FILENAME_}}, //Either icons or icon, read bellow
-          icon:_FILENAME_
+          icons:{open:_CSS_CLASS_, close:_CSS_CLASS_}}, //Either icons or icon, read bellow
+          icon:_CSS_CLASS_
      }
         
 > If your item is operating as a _folder_, meaning it can have children, you can either use the _icons_ property to store the icons for this item for its two different states, open or close. If you wish to use the same icon, or don't change the icon based on the state, use _icon_ instead. Note that if your operating mode is _file_ then you must use _icon_ and not _icons_ since the _file_ operating mode only has one state.
@@ -31,14 +31,14 @@
 > Here is a basic _types_ configuration for a simple folder and files tree.
 
      let types = {
-          root:{mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png"}},
-          folder:{mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png"}},
-          file:{mode:"file", icon:"file.png"}
+          root:{mode:"folder", icons:{open:"folder_opened", close:"folder_closed"}},
+          folder:{mode:"folder", icons:{open:"folder_opened", close:"folder_closed"}},
+          file:{mode:"file", icon:"file"}
      };
 
 > A third optional _empty_ icon property is available for items of _folder_ mode, which can be used to display a closed and empty item. In this case, the icons property is to be defined as follow:
 
-     folder:{mode:"folder", icons:{open:"folder_opened.png", close:"folder_closed.png", empty:"folder_closed_empty.png"}}
+     folder:{mode:"folder", icons:{open:"folder_opened", close:"folder_closed", empty:"folder_closed_empty"}}
 
 ### Tree data format
 
