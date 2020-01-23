@@ -6,9 +6,9 @@
 
      Uxi, Touch
 
-## Instantiate
+## Config
   
-     let tree = this.create(OGX.Tree.NAME, {
+    {
           container:_SELECTOR_, //HTML element containing the tree
           editable:_BOOLEAN_, //Editable (drag-n-drop),         
           sort:_OBJECT_, //Sorting, see sub section
@@ -18,7 +18,7 @@
           types:_OBJECT_, //Object of icon types, see types subsection,
           tree:_OBJECT_ //Optional, The actual tree data/structure
           show_root:_BOOLEAN_ //Optional, defaults to true
-     });
+     };
 
 ### Item Types
 
