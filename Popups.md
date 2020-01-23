@@ -212,46 +212,7 @@
          {icon:'path_to_imageB', callback:_FUNCTION_},
      ]};
 
-> The function linked to the callback parameter will be called when the end user hits it.      
-
-## Add/Remove views
-
-> To add a view to a popup
-
-     this.addToPopup(_NAME_, _VIEW_);
-
-> Example     
-
-     this.addToPopup('myPopup', 
-          {
-              id: 'VIews.MyView',             
-              data:{id:123},
-              observe:false
-          }
-      );
-
-> By default, the view's container will be the body of the popup. If you wish to add a view to a specific element of the popup up, you can specify the container
-
-      this.addToPopup('myPopup', 
-          {
-              name: 'MyView',
-              data:{id:123},               
-              container:'#some_element',
-              observe:false
-          }
-      );
-
-> To remove a view from a popup
-
-     this.removeFromPopup(_POPUP_NAME_, _SELECTOR_);
-
-> For instance, remove the view that was instanced in the popup at the default container
-
-     this.removeFromPopup('MyPopup');
-
-> To remove a specific view in a specific container
-
-     app.removeFromPopup('MyPopup', '.my_selector');
+> The function linked to the callback parameter will be called when the end user hits it.   
 
 ## Exists
 
