@@ -6,6 +6,12 @@
 
      Uxi, Touch
 
+## OML
+
+> Format
+
+     "selector:Tree":{CONFIG}
+
 ## Config
   
     {
