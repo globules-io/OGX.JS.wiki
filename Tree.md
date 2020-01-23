@@ -65,6 +65,12 @@
 
      folder:{mode:"folder", icons:{open:"folder_opened", close:"folder_closed", empty:"folder_closed_empty"}}
 
+> Note that since icon states are declared as CSS classes, your icons should be set as background images in the CSS class, such as
+
+     .folder_opened{
+          background-image:url('folder_opened.svg');
+     }     
+
 ### Tree data format
 
 > Here is the data format of a node of tree. If you wish to store custom data, use the data property to do so.
