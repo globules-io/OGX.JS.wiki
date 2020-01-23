@@ -128,18 +128,19 @@
      tree.setData(_OBJECT_); //Set both data tree and types with the same object
      tree.newTree(); //Remove/empty previous tree
      tree.setIconSize(_NUMBER_); //Change the icon size and the arrow relatively
+
+## Events
+
+    
+     OGX.Tree.DRAG //User start dragging
+     OGX.Tree.DROP //User drops
+     OGX.Tree.OPEN //User opens a node
+     OGX.Tree.CLOSE //User closes a node        
+     OGX.Tree.SELECT //User selects a node      
+     OGX.Tree.UNSELECT //User unselects a node (toggle mode on)
+      
    
 ## Destroy
 
      tree.destroy();
      
-## Listen
-
-     tree.el.on|off(
-          OGX.Tree.DRAG //User start dragging
-          OGX.Tree.DROP //User drops
-          OGX.Tree.OPEN //User opens a node
-          OGX.Tree.CLOSE //User closes a node        
-          OGX.Tree.SELECT //User selects a node      
-          OGX.Tree.UNSELECT //User unselects a node (toggle mode on)
-      ) 
