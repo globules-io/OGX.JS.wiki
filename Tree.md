@@ -12,6 +12,17 @@
 
      "selector:Tree":{CONFIG}
 
+## Instantiate
+         
+    //from a Uxi
+    let tree = this.create('Tree', config);
+
+    //With OML from a Uxi
+    OGX.Object.render(this, {"#selector:Tree":{}});
+
+    //from OGX.Object
+    let tree = OGX.Object.create('Tree', config);   
+
 ## Config
   
     {
