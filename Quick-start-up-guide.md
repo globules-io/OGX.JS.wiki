@@ -16,7 +16,7 @@
 
 ## Configuration
 
-> The `app.json` is the configuration of your application. You can leverage the power of OML to prepare interfaces for you and to create as many objects that you want (at start). You can always create more objects at runtime.
+> The `app.json` is the configuration of your application. You can leverage the power of [OML](https://github.com/globules-io/OGX.JS/wiki/OML) to prepare interfaces for you and to create as many objects that you want (at start). You can always create more objects at runtime.
 
 > The routing node of the `app.json` file is the routing for the entire application. It can also be modified at runtime.
 
