@@ -28,7 +28,7 @@
 
 > Most of the time, a selector is a standard selector such as `#myDiv` or `.myClass` but there are also reserved selectors. Some objects do not require a selector, such as Popups and Windows because they are added by default to the object creating them.
 
-Here are some OML selectors you will encounter across the framework
+> Here are some OML selectors you will encounter across the framework
 
 > Create an object and attach it to an element given an id
  
