@@ -38,6 +38,7 @@
      let config = {}; //whatever you need for your object
      let o = this.create('MyNameSpace.MyCustomObject', config);
 
+> Note that it is recommended to at least extend the `Uxi` class. If your object will handle user interactions, you should also extend the `Touch` class.
 
   
 
