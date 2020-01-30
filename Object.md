@@ -14,7 +14,7 @@
 
 > Altogether, if an object extends multiple classes
 
-     require('Whatever.MyCustomObject', 'classA', 'classB', 'classC');
+     require('Whatever.MyCustomObject', 'Uxi', 'Touch', 'Resize');
 
      OGX.Whatever.MyCustomObject = function(__config){
 
