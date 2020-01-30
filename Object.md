@@ -14,12 +14,12 @@
 
 > Altogether, if an object extends multiple classes
 
-     require('Whatever.MyCustomObject', 'Uxi', 'Touch', 'Resize');
+     require('MyNameSpace.MyCustomObject', 'Uxi', 'Touch', 'Resize');
 
-     OGX.Whatever.MyCustomObject = function(__config){
+     OGX.MyNameSpace.MyCustomObject = function(__config){
 
            //__config is the config used to instantiate
-           construct(this, 'Whatever.MyCustomObject');
+           construct(this, 'MyNameSpace.MyCustomObject');
 
            //construct receives data coming from a route (__data) 
            //and data coming from a data:Data node (__extra_data)
@@ -29,14 +29,14 @@
      };
 
      let config = {}; //whatever you need for your object
-     let o = OGX.Object.create('Whatever.MyCustomObject', config);
+     let o = OGX.Object.create('MyNameSpace.MyCustomObject', config);
      //call final construct of your instance when you want
      o.construct(o);
 
 > Creating your custom object from any `Uxi` node, construct will be fired automatically
 
      let config = {}; //whatever you need for your object
-     let o = this.create('Whatever.MyCustomObject', config);
+     let o = this.create('MyNameSpace.MyCustomObject', config);
 
 
   
