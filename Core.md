@@ -250,3 +250,13 @@
 
      app.removeOverlay(__anim);
 
+### Themes
+
+> To check if dark mode is on
+
+     app.isDarkMode();
+
+> To toggle between dark/light modes/themes
+
+     app.toggleTheme();
+
