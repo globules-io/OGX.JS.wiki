@@ -252,6 +252,16 @@
 
 ### Themes
 
+> OGX.JS supports themes (light & dark). In order to use this features, themes must be set this way in your index file
+
+     <!--framework themes-->
+     <link href="themes/io-globules-ogx/base/css/theme.min.css" rel="stylesheet" type="text/css">
+     <link href="themes/io-globules-ogx/light/css/theme.min.css" rel="stylesheet" media="(prefers-color-scheme: light)" type="text/css" data="light">
+     <link href="themes/io-globules-ogx/dark/css/theme.min.css" rel="stylesheet" media="(prefers-color-scheme: no-preference), (prefers-color-scheme: dark)" type="text/css" data="dark">
+     <!-- user themes-->
+     <link href="css/themes/light.css" rel="stylesheet" media="(prefers-color-scheme: light)" type="text/css" data="light">
+     <link href="css/themes/dark.css" rel="stylesheet" media="(prefers-color-scheme: no-preference), (prefers-color-scheme: dark)" type="text/css" data="dark">
+
 > To check if dark mode is on
 
      app.isDarkMode();
