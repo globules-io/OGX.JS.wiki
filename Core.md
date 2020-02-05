@@ -262,6 +262,8 @@
      <link href="css/themes/light.css" rel="stylesheet" media="(prefers-color-scheme: light)" type="text/css" data="light">
      <link href="css/themes/dark.css" rel="stylesheet" media="(prefers-color-scheme: no-preference), (prefers-color-scheme: dark)" type="text/css" data="dark">
 
+> Note that each link node has a data attribute set to the preferred color scheme, which is used to override the OS/Browser theme.
+
 > To check if dark mode is on
 
      app.isDarkMode();
