@@ -165,7 +165,7 @@
 
      list.replaceItem(__prop, __val, __obj);
 
-> Get the [[OGX.DynamicList|DynamicList]] from a specific group
+> Get the [[DynamicList|DynamicList]] from a specific group
 
      list.getGroupList(__group);
 
