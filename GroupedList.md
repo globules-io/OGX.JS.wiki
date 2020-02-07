@@ -28,7 +28,7 @@
           group_by:_STRING_, //The common property to group with
           group_option:_STRING_,  //Optional, The optional operation (substr, numrange, date)
           group_param:*,  //Optional, The optional value to match to the result of the operation 
-          group_order:_ARRAY_ //Optional, see ordering in OGX.NestedList
+          group_order:_ARRAY_ //Optional, see ordering in OGX.NestList
      };
 
 ## Create
@@ -88,7 +88,7 @@
 
      list.val(_ARRAY_); //Set data Array or List
      list.val(); //Get returns a List
-     list.getNested(); //Get the NestedList component used inside it
+     list.getNested(); //Get the NestList component used inside it
 
 ## Enable/Disable
 
