@@ -1,4 +1,4 @@
-> _GroupedList_ is a component to group a list of objects by the value of a common property and display groups in a nested fashion. This components only supports one level of grouping for now. It also supports sorting and binding.
+> `GroupedList` is a component to group a list of objects by the value of a common property and display groups in a nested fashion. This components only supports one level of grouping for now. It also supports sorting and binding.
 
 ## Stack
 
@@ -12,7 +12,7 @@
 
 > The stack for this component is [[GroupedList|GroupedList]] -> [[List|List]] -> [[NestList|NestList]] -> [[DynamicList|DynamicList]] 
 
-> Basically, when you pass it an array of objects, it will transform it as a _[[List|List]]_, then use the _group_ method, and finally prepare the configuration for the _NestedList_ which will use _DynamicList_ to render the items.
+> Basically, when you pass it an array of objects, it will transform it as a _[[List|List]]_, then use the _group_ method, and finally prepare the configuration for the `NestList` which will use `DynamicList` to render the items.
 
 ## OML 
 
@@ -75,7 +75,7 @@
     group_param:'month'
     group_param:'week'
 
->If a numeric value for the interval in days is used instead, the format output is expected such as _group_param:[30, 'YYYY-MM']_
+>If a numeric value for the interval in days is used instead, the format output is expected such as `group_param:[30, 'YYYY-MM']`
 
 >To group a list of objects by the 5 first letters of their respective name
 
@@ -115,19 +115,19 @@
     list.bind(_OBJECT_);
     list.unbind(_PROPERTY_);
 
->In this example, we filter our list by matching the common property _first_name_ via an _input[type=text]_. Every time the user inputs in this field, the list is going to be filtered and rendered
+>In this example, we filter our list by matching the common property `first_name` via an `input[type=text]`. Every time the user inputs in this field, the list is going to be filtered and rendered
 
     list.bind({property:'first_name', object:'#my_input', mode:'in'});
 
->In this example, we filter our list by matching the common property _price_ via an _input[type=range]_ using the option 'lt' (lesser than) as a price limit
+>In this example, we filter our list by matching the common property `price` via an `input[type=range]` using the option `'lt'` (lesser than) as a price limit
 
     list.bind({property:'price', object:'#my_input', mode:'lt'});
 
->__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[List|List]] under _Filtering modes_.
+>`MODE` is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[List|List]] under _Filtering modes_.
 
 ## Group editing
 
-> All of the lists in the nests of _NestedList_ created by _GroupedList_ are instances of _DynamicList_. So some of the methods are mirrored to edit the items of each list.
+> All of the lists in the nests of _NestList_ created by _GroupedList_ are instances of _DynamicList_. So some of the methods are mirrored to edit the items of each list.
 
 > Add an item with auto grouping
 
