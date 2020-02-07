@@ -59,17 +59,17 @@
     group_option:'numrange',
     group_param:500
 
->_numrange_ also supports symbols (for currencies), if you wish to use symbols and display the currency, do
+>`numrange` also supports symbols (for currencies), if you wish to use symbols and display the currency, do
 
     group_param:[500, '$', 'pre'] //The last value is the position, either 'pre' or 'post'
 
->To group a list of objects by date range, in groups of increment of 30 days, with a group dates format of YYYY-MM
+>To group a list of objects by date range, in groups of increment of 30 days, with a group dates format of `YYYY-MM`
 
     group_by:'date',
     group_option:'date',
     group_param:[30, 'YYYY-MM']
 
->_group_param_ for _date_ accepts different types of grouping such as
+>`group_param` for _date_ accepts different types of grouping such as
 
     group_param:'year'
     group_param:'month'
@@ -127,7 +127,7 @@
 
 ## Group editing
 
-> All of the lists in the nests of _NestList_ created by _GroupedList_ are instances of _DynamicList_. So some of the methods are mirrored to edit the items of each list.
+> All of the lists in the nests of `NestList` created by `GroupedList` are instances of `DynamicList`. So some of the methods are mirrored to edit the items of each list.
 
 > Add an item with auto grouping
 
