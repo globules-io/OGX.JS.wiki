@@ -8,7 +8,7 @@
 
 > Requires
 
-     NestedList, DynamicList, Templater, List
+     NestList, DynamicList, Templater, List
 
 > The stack for this component is [[GroupedList|GroupedList]] -> [[List|List]] -> [[NestList|NestList]] -> [[DynamicList|DynamicList]] 
 
