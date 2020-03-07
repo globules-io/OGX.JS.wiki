@@ -76,6 +76,7 @@
           template:'MyPopupTemplate'
       });  
 
+> Note that the `addPopup` method is only available on the `app` object
 
 ## OML
 
@@ -123,7 +124,7 @@
 
 > You can add buttons to your popup either by passing an array of strings (labels of buttons) or an array of objects. If you use strings, you will need to listen to the events of the popup, such as
 
-      this.addPopup({
+      app.addPopup({
          ...
          buttons:['OK', 'Cancel']
       });
@@ -135,7 +136,7 @@
 
 > If you'd rather not listen to events and have a callback called when the button is hit instead, do
 
-      this.addPopup({
+      app.addPopup({
          ...
          buttons:[{label:'OK', callback:myFunction}, {label:'Cancel', callback:otherFunction}]
       });
@@ -145,7 +146,7 @@
 
 > You can also add custom parameters to your callbacks per button, which are going to be passed to the callback functions such as
 
-      this.addPopup({
+      app.addPopup({
          ...
          buttons:[{label:'OK', callback:myFunction, params:true}, {label:'Cancel', callback:otherFunction, params:false}]
       });
@@ -156,14 +157,14 @@
 
 > You can at any time update the buttons of your popup by doing
 
-     this.getPopup(_POPUP_NAME_).setButtons(_ARRAY_);
+     app.getPopup(_POPUP_NAME_).setButtons(_ARRAY_);
 
 #### Enable/Disable
 
 > You can enable/disable the buttons of the popup by doing
 
-     this.getPopup(_POPUP_NAME_).enableButtons();
-     this.getPopup(_POPUP_NAME_).disableButtons();
+     app.getPopup(_POPUP_NAME_).enableButtons();
+     app.getPopup(_POPUP_NAME_).disableButtons();
 
 ## Style
 
@@ -180,7 +181,7 @@
 
 > Popups can be resized with 2 anchors at the bottom of the popup, one of the bottom-left side and one on the bottom right side. They can also be resized with code (the _resize:true_ flag is not needed to resize by code):
 
-    this.resizePopup(_NAME_, _WIDTH_, _HEIGHT_);
+    app.resizePopup(_NAME_, _WIDTH_, _HEIGHT_);
 
 ## Tabs
 
@@ -198,11 +199,11 @@
 
 > If you then want to get the instance of the current/displayed view, do
 
-     this.getPopupView('popup');
+     app.getPopupView('popup');
 
 > To get the instances of all views
 
-     this.getPopupViews('popup');
+     app.getPopupViews('popup');
 
 ## Icons
 
@@ -219,7 +220,7 @@
 
 > Check if a popup already exists on the stage in use
 
-     this.popupExists(_NAME_);
+     app.popupExists(_NAME_);
 
 ## Hide/Show
 
@@ -227,23 +228,23 @@
 
 > You can also hide and show popups without removing them, in the case you have a workflow with multiple popups and you wish to switch from one to the other.
 
-    this.hidePopup(_NAME_, _CALLBACK_, _PARAMS_);
-    this.showPopup(_NAME_, _CALLBACK_, _PARAMS_);
+    app.hidePopup(_NAME_, _CALLBACK_, _PARAMS_);
+    app.showPopup(_NAME_, _CALLBACK_, _PARAMS_);
 
 > To retrieves a list of names of visible popups on the current stage, do
 
-    this.getVisiblePopups();
+    app.getVisiblePopups();
 
 ## Move
 
-    this.centerPopup(_NAME_);
-    this.movePopup(_NAME_, _X_, _Y_);
+    app.centerPopup(_NAME_);
+    app.movePopup(_NAME_, _X_, _Y_);
 
 > Note that is your popup has _center_ set to _true_, the popup will always recenter on its own. Also note that if the popup size was initially defined as a relative value (%), then the popup will also resize when the interface resizes.
 
 ## Remove
 
-     this.removePopup(_NAME_, _ANIMATION_, _CALLBACK_, _CB_PARAMS_);
+     app.removePopup(_NAME_, _ANIMATION_, _CALLBACK_, _CB_PARAMS_);
 
 > Deleting a popup will also call the _destroy_ method of any view embedded inside the popup. Note that if you want to remove a popup with no animation, you can pass _false_ or _OGX.Popup.NOANIM_. If no _animation_ value is passed, the popup will be removed reusing the animation used to show that popup. 
 
