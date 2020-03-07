@@ -68,7 +68,7 @@
 
 > Example - Create a simple popup of 400px x 300px with a HTML template, from an `Uxi`
 
-     this.addPopup({
+     this.create(OGX.Popup.NAME, {
           id:'MyPopup', 
           width:400, 
           height:300,          
