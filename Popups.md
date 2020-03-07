@@ -224,6 +224,10 @@
 
 ## Hide/Show
 
+> You can hide or show a popup by finding it and then calling the method. If you created the popup within a `Uxi` then you can directly look it up, otherwise you can use the `app` object to lookup the popup over the entire application.
+
+     this.find(OGX.Popup.NAME, 'my_popup_id').show();
+     app.find(OGX.Popup.NAME, 'my_popup_id').show();
 
 
 > You can also hide and show popups without removing them, in the case you have a workflow with multiple popups and you wish to switch from one to the other.
