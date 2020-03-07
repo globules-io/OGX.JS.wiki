@@ -197,13 +197,14 @@
           ]
      });
 
-> If you then want to get the instance of the current/displayed view, do
+> To retrieve an object (such as a View) from a Popup, do
 
-     app.getPopupView('popup');
+     app.find(OGX.Popup.NAME, 'my_popup').find(OGX.View.NAME, 'MyView');
 
-> To get the instances of all views
+> Or you can also look that view up from a parent `Uxi`
 
-     app.getPopupViews('popup');
+     this.find(OGX.View.NAME, 'MyView');
+
 
 ## Icons
 
