@@ -222,6 +222,13 @@
 
      app.popupExists(_NAME_);
 
+## Find
+
+> Like any other components, you can look them up using the `find` method
+
+     app.find(OGX.Popup.NAME, 'my_popup');
+     this.find(OGX.Popup.NAME, 'my_popup');
+
 ## Hide/Show
 
 > You can hide or show a popup by finding it and then calling the method. If you created the popup within a `Uxi` then you can directly look it up, otherwise you can use the `app` object to lookup the popup over the entire application.
