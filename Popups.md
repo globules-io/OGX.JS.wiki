@@ -185,7 +185,7 @@
 
 ## Tabs
 
-> Popups can also be tabbed and hold multiple views. It uses [[Tabs|Tabs]] and [[Swiper|Swiper]] to create tabs and containers, and binds them together. If you wish to use tabs, you must pass a _tabs_ array as well as a _views_ array, such as
+> Popups can also be tabbed and hold multiple views. It uses [[Tabs|Tabs]] and [[Carousel|Carousel]] to create tabs and containers, and binds them together. If you wish to use tabs, you must pass a _tabs_ array as well as a _views_ array, such as
 
      this.create(OGX.Popup.NAME, {
           id:'popup',
