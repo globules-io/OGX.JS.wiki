@@ -186,7 +186,7 @@
 
 > Popups can also be tabbed and hold multiple views. It uses OGX.Tabs and OGX.ViewSwiper to create tabs and containers, and binds them together. If you wish to use tabs, you must pass a _tabs_ array as well as a _views_ array, such as
 
-     this.addPopup({
+     this.create(OGX.Popup.NAME, {
           id:'popup',
           //... 
           tabs:[{label:'Profile'}, {label:'Security'}],
@@ -194,6 +194,7 @@
                {name:'Profile', template:'Profile', observe:false},
                {name:'Security', template:'Security', observe:false}
           ]
+     });
 
 > If you then want to get the instance of the current/displayed view, do
 
@@ -222,10 +223,12 @@
 
 ## Hide/Show
 
+
+
 > You can also hide and show popups without removing them, in the case you have a workflow with multiple popups and you wish to switch from one to the other.
 
-    this.hidePopup(_NAME_);
-    this.showPopup(_NAME_);
+    this.hidePopup(_NAME_, _CALLBACK_, _PARAMS_);
+    this.showPopup(_NAME_, _CALLBACK_, _PARAMS_);
 
 > To retrieves a list of names of visible popups on the current stage, do
 
