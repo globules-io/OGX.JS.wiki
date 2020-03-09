@@ -37,11 +37,11 @@
 
 >It is possible also instead of watching separate element to refresh the whole screen (less recommended)
 
-     OGX.media.resize();
+     OGX.Media.resize();
 
 >but also possible to force a refresh on some single elements (more recommended) such as
 
-     OGX.media.resize(_SELECTOR_);
+     OGX.Media.resize(_SELECTOR_);
 
 >Why _BIND_NAME_ vs _SELECTOR_ ? The reason is very simple. While building apps with a lot of graphic elements, we realized that it was just be easier to sets binds with a name and forget about the selector due to the amount of them in some extreme cases.
 
