@@ -27,21 +27,21 @@
 
 >In this case we simply bind the responsive graphics to that element which will make sure that if any other graphic elements are created inside that HTML element will be handled.
 
-     app.bindGfx(_BIND_NAME_, _SELECTOR_);
+     OGX.Media.bind(_BIND_NAME_, _SELECTOR_);
 
 >_BIND_NAME_ is an arbitrary name that you have to pass, _SELECTOR_ the selector representing the HTML element to observe. To break the bind, simply do
 
-     app.unbindGfx(_BIND_NAME_);
+     OGX.Media.unbind(_BIND_NAME_);
 
 ## Forced Refresh
 
 >It is possible also instead of watching separate element to refresh the whole screen (less recommended)
 
-     app.refreshGfx();
+     OGX.media.resize();
 
 >but also possible to force a refresh on some single elements (more recommended) such as
 
-     app.refreshGfx(_SELECTOR_);
+     OGX.media.resize(_SELECTOR_);
 
 >Why _BIND_NAME_ vs _SELECTOR_ ? The reason is very simple. While building apps with a lot of graphic elements, we realized that it was just be easier to sets binds with a name and forget about the selector due to the amount of them in some extreme cases.
 
