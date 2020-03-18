@@ -216,3 +216,11 @@
      win.removeOverlay();
 
 >Removes the overlay
+
+## Events
+
+     OGX.Window.CLOSING;
+     OGX.Window.CLOSED;
+     OGX.Window.OPENING;
+     OGX.Window.OPEN;
+     OGX.Window.HIT_ICON;
