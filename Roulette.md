@@ -26,7 +26,8 @@
           value:_CURRENT_VALUE_ //Required, the value to display at start
           key:_STRING_, //Optional
           display:_DISPLAY_OBJECT_ //Optional,
-          mode:_CONSTANT_ //Optional  
+          mode:_CONSTANT_ //Optional,
+          name:_STRING_ //Optional
      };
 
 > To create from an OML node, from an object extending [[Uxi|Uxi]]
@@ -75,11 +76,12 @@
 > Now if we wanted to display one that one field, we should use a display object to tell the component what to render and where to render it
 
 ## Modes
+> `Roulette` offers two _roll_ modes, `MODE_REWIND` and `MODE_CLOSEST`. These modes only affect when setting the value through the `val` method. The `prev` and `next` methods are unaffected.
 
-> _OGX.Roulette_ offers two _roll_ modes, _MODE_REWIND_ and _MODE_CLOSEST_. These modes only affect when setting the value through the _val()_ method. The _prev_ and _next_ methods are unaffected.
+> `MODE_REWIND` will make the component roll up/rewind if the new set value is lower in index in the list, no matter how far down the list is. Whereas, in `MODE_CLOSEST`, the component would scroll down completely to reach the beginning of the list again and then down to the value.
 
-> _MODE_REWIND_ will make the component roll up/rewind if the new set value is lower in index in the list, no matter how far down the list is. Whereas, in _MODE_CLOSEST_, the component would scroll down completely to reach the beginning of the list again and then down to the value.
-
+## Name
+> `Roulette` can also be used in a form. Use the `name` property to automatically create a hidden field with the name property as name attribute.
 
 ## Enable/Disable
 
