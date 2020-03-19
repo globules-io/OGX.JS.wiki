@@ -1,4 +1,4 @@
-> _OGX.Roulette_ is a component used to display a list in an infinite way like a casino slot machine cylinder where fruits and symbols are displayed.
+> `Roulette` is a component used to display a list in an infinite way like a casino slot machine cylinder where fruits and symbols are displayed.
 
 <p align="center"><img src="https://drive.google.com/uc?id=1uHeyZhdp3Xy3eJJ1Dp5VQKrf5ZA8ZwE3" style="display:inline-block; margin:auto;"/></p>
 <p align="center">Group of Roulettes used in REWIND_MODE to make a vehicle selector</p>
@@ -46,7 +46,7 @@
 
 ## Data and Display
 
-> _OGX.Roulette_ supports multiple data modes. You can pass a simple array of strings, such as
+> `Roulette` supports multiple data modes. You can pass a simple array of strings, such as
 
      {...,
           list:['HOME', 'WORK']
@@ -66,7 +66,7 @@
           list:[{description:'My house', value:'home', zip:'12345'}, {description:'Soul beater', value:'work', zip:'66666'}]
       }
 
-> We need to set the key to _description_ in the config, such as
+> We need to set the `key` to _description_ in the config, such as
 
       {...,
           key:'description',
