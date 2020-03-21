@@ -31,7 +31,7 @@
      cd myfolder
      npm i @globules-io/ogx.js
 
-> All necessary files will be copied in the www folder
+> All necessary files will be copied in the www folder. You can of course use this framework for a webapp by pointing your vhost root to the www folder.
 
 ## Components in depth
 > To get more information about each component and how to use them, check them out individually from the right navigation pane.
