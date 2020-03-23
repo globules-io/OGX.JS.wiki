@@ -218,8 +218,3 @@
 > Convert form data to object by using the `name` property of fields
 
      let obj = OGX.Form.formToObj('#myForm');
-
-> To fill a form based on an object, based on the name attribute of the HTML field and the properties of the object
-
-     OGX.Form.fillForm('#myForm', someObj);
-
