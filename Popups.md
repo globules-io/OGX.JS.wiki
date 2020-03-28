@@ -236,8 +236,11 @@
 
      this.find(OGX.Popup.NAME, 'my_popup_id').show();
      app.find(OGX.Popup.NAME, 'my_popup_id').show();
-     this.find(OGX.Popup.NAME, 'my_popup_id').hide();
-     app.find(OGX.Popup.NAME, 'my_popup_id').hide();
+
+> If you are reusing the popup
+
+     let popup = this.find(OGX.Popup.NAME, 'my_popup_id');
+     popup.hide();
 
 
 > You can also hide and show popups without removing them, in the case you have a workflow with multiple popups and you wish to switch from one to the other.
