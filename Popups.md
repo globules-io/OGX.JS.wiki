@@ -36,8 +36,7 @@
           listen_overlay:_BOOLEAN_, //Optional, defaults to false, if the core should listen for clicks on the overlay and hide it
           zindex:_INT_ //Optional, the z-index of the popup,
           css:_STRING_ //Optional, an css class to be added to the body of the popup,
-          view:_OBJECT_, //Optional, a view configuration object,
-          style:_CONSTANT_, //Optional, the style of popup
+          view:_OBJECT_, //Optional, a view configuration object
      };
 
 ## Simple Popup
@@ -166,13 +165,6 @@
      app.getPopup(_POPUP_NAME_).enableButtons();
      app.getPopup(_POPUP_NAME_).disableButtons();
 
-## Style
-
-> If you want to have a head-less popup
-
-     {.., style:OGX.Popup.STYLE_NONE, ...}
-         
-
 ## Scroll
 
 > Popups can also be scroll-able, just like views. It is recommended to use the scroll component of the popup if the content of your popup will be a simple HTML or a template (without a view to interact with the display). If you need to have a view instanced in the popup, it is then recommended to enable the scroll at view level instead.
@@ -249,7 +241,6 @@
      let popup = this.find(OGX.Popup.NAME, 'my_popup_id');
      popup.hide();
 
-
 > You can also hide and show popups without removing them, in the case you have a workflow with multiple popups and you wish to switch from one to the other.
 
     app.hidePopup(_NAME_, _CALLBACK_, _PARAMS_);
@@ -258,6 +249,16 @@
 > To retrieves a list of names of visible popups on the current stage, do
 
     app.getVisiblePopups();
+
+### anim
+
+> You can show/hide using an animation (or not). Only 2 animations are supported for now: `OGX.Popup.FADE` and `OGX.Popup.SCALE`, that you should set in the config of the Popup, such as
+
+     {
+          ..., 
+          anim: OGX.Popup.FADE |OGX.Popup.SCALE | false
+     }    
+         
 
 ## Move
 
