@@ -156,14 +156,14 @@
 
 > You can at any time update the buttons of your popup by doing
 
-     app.getPopup(_POPUP_NAME_).setButtons(_ARRAY_);
+     app.find('Popup', _POPUP_NAME_).setButtons(_ARRAY_);
 
 #### Enable/Disable
 
 > You can enable/disable the buttons of the popup by doing
 
-     app.getPopup(_POPUP_NAME_).enableButtons();
-     app.getPopup(_POPUP_NAME_).disableButtons();
+     app.find('Popup', _POPUP_NAME_).enableButtons();
+     app.find('Popup', _POPUP_NAME_).disableButtons();
 
 ## Scroll
 
