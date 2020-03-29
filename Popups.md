@@ -60,7 +60,7 @@
           id:'MyPopup', 
           width:400, 
           height:300,          
-          anim:OGX.Popup.POPUP_FADE, 
+          anim:OGX.Popup.FADE, 
           listen_overlay:false,
           html:'<p>Some HTML content</p>'
       });   
@@ -72,7 +72,7 @@
           id:'MyPopup', 
           width:400, 
           height:300,          
-          anim:OGX.Popup.POPUP_FADE, 
+          anim:OGX.Popup.FADE, 
           template:'MyPopupTemplate'
       });  
 
