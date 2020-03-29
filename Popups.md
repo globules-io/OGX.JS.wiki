@@ -225,10 +225,17 @@
 
 ## Find
 
-> Like any other components, you can look them up using the `find` method
+> Like any other components, you can look them up using the `find` method. To look up at the app level
 
      app.find(OGX.Popup.NAME, 'my_popup');
+
+> To lookup from within where the Popup was instanced
+
      this.find(OGX.Popup.NAME, 'my_popup');
+
+> You can also use the value of the static
+
+     this.find('Popup', 'my_popup');
 
 ## Hide/Show
 
