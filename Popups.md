@@ -250,7 +250,7 @@
 
     app.getVisiblePopups();
 
-### Anim
+#### Anim
 
 > You can show/hide using an animation (or not). Only 2 animations are supported for now: `OGX.Popup.FADE` and `OGX.Popup.SCALE`, that you should set in the config of the Popup, such as
 
