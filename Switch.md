@@ -1,5 +1,5 @@
->OGX.Switch is a simple switch that toggles between two values.
-
+> OGX.Switch is a simple switch that toggles between two values.
+ 
 ## Stack
 
 > Extends
