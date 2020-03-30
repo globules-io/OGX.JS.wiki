@@ -31,7 +31,8 @@
           center:_BOOL_, //Optional, if the popup is always centered,
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
           template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
-          anim:_STRING_, //Optional, defaults to OGX.MobileCore.POPUP_FADE 
+          anim:_STRING_, //Optional, defaults to OGX.Popup.FADE,
+          anim_param:_OBJECT_, //Optional, defaults to {scale:0.7}
           overlay:_BOOL_, //Optional, add an overlay, defaults to FALSE
           listen_overlay:_BOOLEAN_, //Optional, defaults to false, if the core should listen for clicks on the overlay and hide it
           zindex:_INT_ //Optional, the z-index of the popup,
