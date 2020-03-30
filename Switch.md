@@ -1,4 +1,4 @@
-> OGX.Switch is a simple switch that toggles between two values.
+> `Switch` is a simple switch that toggles between two values.
  
 ## Stack
 
