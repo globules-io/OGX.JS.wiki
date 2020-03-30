@@ -258,6 +258,14 @@
      {
           ..., 
           anim: OGX.Popup.FADE |OGX.Popup.SCALE | false
+     }   
+
+> `OGX.Popup.SCALE` can be adjusted via an additional parameter `anim_param`, which determines the scaling factor of the animation, and defaults to 0.7
+
+     {
+          ..., 
+          anim: OGX.Popup.SCALE,
+          anim_param:{scale:0.7}
      }    
          
 
