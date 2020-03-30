@@ -6,7 +6,7 @@
 
      Uxi, Touch
 
-## Instantiate
+## Create
 
      let config = {
           container:_SELECTOR_, //Required, selector
@@ -18,6 +18,20 @@
           speed:_INT_ //Optional, animation speed, defaults to 250ms          
      };
      let switch = new OGX.Switch(config);
+
+> To create from an OML node, from an object extending [[Uxi|Uxi]]
+    
+     let node = {};
+     node["#myDiv:Switch"] = config;
+     OGX.OML.render(this, OML);   
+
+> You can also create a _Switch_ on the fly, at runtime, from an object extending [[Uxi|Uxi]]
+
+     let swt = this.create('Switch', config);
+
+> or independently
+
+     let swt = OGX.Object.create('Switch', config);
 
 ## Toggle
 
