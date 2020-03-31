@@ -126,7 +126,7 @@
     app.windowOpen(_ID_);
 
 
-> The _blur_ method is automatically called when a window becomes fully hidden. The _focus_ method is called when the window becomes fully shown. You still have access to _blur_ or _focus_ any window at anytime. It is highly recommended to use these methods in the [[OGX.View|views]] that embedded inside a window, since they will be triggered too.
+> The _blur_ method is automatically called when a window becomes fully hidden. The _focus_ method is called when the window becomes fully shown. You still have access to _blur_ or _focus_ any window at anytime. It is highly recommended to use these methods in the [[OGX.View|OGX.View]] that embedded inside a window, since they will be triggered too.
 
 > The idea behind it is to turn off any listeners when the window is blurred to save on memory.
 
