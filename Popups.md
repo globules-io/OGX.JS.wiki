@@ -33,8 +33,7 @@
           template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
           anim:_STRING_, //Optional, defaults to OGX.Popup.FADE,
           anim_param:_OBJECT_, //Optional, defaults to {scale:0.7}
-          overlay:_BOOL_, //Optional, add an overlay, defaults to FALSE
-          listen_overlay:_BOOLEAN_, //Optional, defaults to false, if the core should listen for clicks on the overlay and hide it
+          overlay:_BOOL_, //Optional, add an overlay, defaults to FALSE          
           zindex:_INT_ //Optional, the z-index of the popup,
           css:_STRING_ //Optional, an css class to be added to the body of the popup,
           view:_OBJECT_, //Optional, a view configuration object
@@ -61,7 +60,6 @@
           width:400, 
           height:300,          
           anim:OGX.Popup.FADE, 
-          listen_overlay:false,
           html:'<p>Some HTML content</p>'
       });   
 
