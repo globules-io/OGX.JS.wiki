@@ -38,7 +38,7 @@
      }; 
      let win = app.addWindow(config);
 
->Example - create a window on current stage of 50% screen width, with no head and without showing it:
+> Example - create a window on current stage of 50% screen width, with no head and without showing it:
 
      let config = {       
         id:'myWindow',
@@ -47,11 +47,11 @@
      };  
      let win = app.addWindow(config);
 
->Create the same window inside/from a `Uxi`
+> Create the same window inside/from a `Uxi`
 
      let win = this.addWindow(config);
 
->Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
+> Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
 
     let config = {
         id:'myWindow',
@@ -61,6 +61,8 @@
         scroll:true     
     };
     let win = app.addWindow(config);
+
+> Note that you can also use the value of the constant for the animation, such as `left`, `right`, `top` or `bottom`
 
 ## Content
 
