@@ -9,7 +9,7 @@
      npm init
      npm i @globules-io/ogx.js
 
-> _NPM packge is WIP at the time this is written_
+> `npm init` is only required for a new installation/project
 
 ## Themes
 
