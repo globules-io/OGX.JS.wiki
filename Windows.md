@@ -22,8 +22,7 @@
         min_height:_INT_, //Optional
         max_height:_INT_, //Optional
         scroll: true|false, //Optional, defaults to false,       
-        blur: true|false, //Optional, defaults to true, if the Window handles views blur/focus
-        overlay: true|false, //Optional, if the window has an INNER overlay at start, defaults to false
+        blur: true|false, //Optional, defaults to true, if the Window handles views blur/focus       
         html: _STRING_, //Optional, HTML string to append to the view of the window
         template: _STRING_, //Optional, HTML template to append to the view of the window
         view:_OBJECT_, //Optional, the view object to be instanced in the default container of the window
