@@ -264,6 +264,8 @@
           anim: OGX.Popup.SCALE,
           anim_param:{scale:0.7}
      }    
+
+> Note that you can also use the value of the constant, such as `'fade'` or `'scale'`, using the constant is recommended in case of future changes. 
          
 
 ## Move
