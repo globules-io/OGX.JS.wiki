@@ -62,7 +62,7 @@
     };
     let win = app.addWindow(config);
 
-> Note that you can also use the value of the constant for the animation, such as `left`, `right`, `top` or `bottom`
+> Note that you can also use the value of the constant for the animation, such as `'left'`, `'right'`, `'top'` or `'bottom'`. Using the constant is recommended though in case of future changes.
 
 ## Content
 
