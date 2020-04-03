@@ -78,4 +78,4 @@
 
 > A practical example
 
-     app.goto("stage1/users/123456/profile", {history:true, data:'some additional data'});
+     app.goto("stage1/users/123456/profile", {history:true}, {stuff:'some additional data'});
