@@ -80,4 +80,10 @@
 
      app.goto("stage1/users/123456/profile", {history:true}, {stuff:'some additional data'});
 
-> Note that `{history:true}` is the default options if you don't pass any options
+#### Options
+
+> Available options are `history` and `refresh`. If you don't pass any options, it defaults to
+
+     {history:true, refresh:false}
+
+> `refresh` is only considered when the target url is the same as the current url. By default, the application will ignore going to the same route unless `refresh` is set to `true`
