@@ -74,7 +74,7 @@
 
 > Navigating is done by calling
 
-     app.goto(url, {history:true});
+     app.goto(url, {history:true}, {optional:'data'});
 
 > A practical example
 
