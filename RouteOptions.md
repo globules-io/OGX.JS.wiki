@@ -1,3 +1,13 @@
+> You can set the router default behavior in the app.json at the routing node
+
+     "routing":{
+          "options":{
+               "history":true
+           },
+           ...
+      }
+           
+
 ## History
 
 > If you want to use the history mode (back button) with your app, set it to true
