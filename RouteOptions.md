@@ -9,13 +9,13 @@
       }
            
 
-## History
+### History
 
 > If you want to use the history mode (back button) with your app, set it to true
 
       "history":true
 
-## Bookmark
+### Bookmark
 
 > If you want your app to be bookmark-able, set the bookmark property to true. Otherwise every user will be redirected to the home page at every session
 
