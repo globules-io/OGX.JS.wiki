@@ -2,7 +2,8 @@
 
      "routing":{
           "options":{
-               "history":true
+               "history":true,
+               "bookmark":true
            },
            ...
       }
