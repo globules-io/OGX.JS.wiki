@@ -86,4 +86,4 @@
 
      {history:true, reload:false}
 
-> `reload` is only considered when the target url is the same as the current url. By default, the application will ignore going to the same route unless `refresh` is set to `true`
+> `reload` is only considered when the target url is the same as the current url. By default, the application will ignore going to the same route unless `reload` is set to `true`
