@@ -219,12 +219,3 @@
 > Convert form data to object by using the `name` property of fields
 
      let obj = OGX.Form.formToObj('#myForm');
-
-> Convert a string to appropriate type
-
-     let val = OGX.Form.stringToVal(__string);
-
-     OGX.Form.stringToVal('true'); //return true
-     OGX.Form.stringToVal('false'); //return false
-     OGX.Form.stringToVal('1'); //return 1  
-
