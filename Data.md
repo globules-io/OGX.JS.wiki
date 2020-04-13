@@ -17,10 +17,17 @@
 
      let new_object = OGX.Data.merge(objectA, objectB, true, true, false);
 
+> Note that merge will only consider a single level/depth of properties. For deep merging, use the `weld` method.
+
 
 #### Weld
 
-> Similar to `merge` but with deep update. 
+> Similar to `merge` but with deep update as `merge` only supports a single depth. The `weld` method does not support the `__strict` flag.
+
+     let new_object = OGX.Data.weld(objectA, objectB, true, true);
+
+### Props
+
 
 
 
