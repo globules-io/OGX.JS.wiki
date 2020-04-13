@@ -12,8 +12,8 @@
 #### Merge
 
 > The `merge` method merges two objects into one, by appending to the master object the slave's properties . If the `__override` flag is set to `true` and the same properties are found in both objects, the slave's properties/values will override the master's.
-> The `copy` flag, if set to `true`, returns a copy of the master object, leaving the master object untouched.
-> If the `strict` flag is set to `true`, only existing properties of the master slave will be updated.
+> The `__copy` flag, if set to `true`, returns a copy of the master object, leaving the master object untouched.
+> If the `__strict` flag is set to `true`, only existing properties of the master slave will be updated.
 
      let new_object = OGX.Data.merge(objectA, objectB, true, true, false);
 
