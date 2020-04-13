@@ -1,4 +1,4 @@
-`OGX.Data` is a static helper class to manipulate, convert data. There is no need to create an instance of this class.
+> `OGX.Data` is a static helper class to manipulate, convert data. There is no need to create an instance of this class.
 
 ## Methods
 
