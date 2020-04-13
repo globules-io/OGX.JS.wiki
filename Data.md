@@ -9,7 +9,7 @@
      OGX.Data.isOML(__obj);
      OGX.Data.stringToVal(__string);
 
-#### Merge
+### Merge
 
 > The `merge` method merges two objects into one, by appending to the master object the slave's properties . If the `__override` flag is set to `true` and the same properties are found in both objects, the slave's properties/values will override the master's.
 > The `__copy` flag, if set to `true`, returns a copy of the master object, leaving the master object untouched.
@@ -20,31 +20,31 @@
 > Note that merge will only consider a single level/depth of properties. For deep merging, use the `weld` method.
 
 
-#### Weld
+### Weld
 
 > Similar to `merge` but with deep update as `merge` only supports a single depth. The `weld` method does not support the `__strict` flag.
 
      let new_object = OGX.Data.weld(objectA, objectB, true, true);
 
-#### Props
+### Props
 
 > Use this method to check if an object has the required properties. Returns `true` or `false`.
 
      let bool = OGX.Data.props(objectA, ['age', 'gender', 'weight']);
 
-#### Clone
+### Clone
 
 > A deep cloning method, shortcut to stringify/parse via JSON.
 
       let new_object = OGX.Data.clone(objectA);
 
-#### isOML
+### isOML
 
 > Check if an object is of OML type, returns `true` or `false`.
 
      let bool = OGX.Data.isOML(someObject);
 
-#### stringToVal
+### stringToVal
 
 > Auto convert a string to appropriate type.
 
