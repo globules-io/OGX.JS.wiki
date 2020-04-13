@@ -44,6 +44,10 @@
 
      let roulette = OGX.Object.create('Roulette', config);
 
+> In any case, you can either set the current value via the config object, or via the `data-value` attribute of your container element. The attribute will be converted to value via the `OGX.Data.stringToVal` method then removed from the element.
+
+     <div id="roulette" data-value="myValue"></div>
+
 ## Data and Display
 
 > `Roulette` supports multiple data modes. You can pass a simple array of strings, such as
