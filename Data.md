@@ -4,7 +4,7 @@
 
      OGX.Data.merge(__master, __slave, __overwrite, __copy, __strict);
      OGX.Data.weld(__master, __slave, __overwrite, __copy);
-     OGX.Data.props(__obj, __props);
+     OGX.Data.props(__obj, __array);
      OGX.Data.clone(__obj);
      OGX.Data.isOML(__obj);
      OGX.Data.stringToVal(__string);
@@ -26,13 +26,27 @@
 
      let new_object = OGX.Data.weld(objectA, objectB, true, true);
 
-### Props
+#### Props
 
+> Use this method to check if an object has the required properties. Returns `true` or `false`.
 
+     let bool = OGX.Data.props(objectA, ['age', 'gender', 'weight']);
 
+#### Clone
 
+> A deep cloning method, shortcut to stringify/parse via JSON.
 
-> Convert a string to appropriate type
+      let new_object = OGX.Data.clone(objectA);
+
+#### isOML
+
+> Check if an object is of OML type, returns `true` or `false`.
+
+     let bool = OGX.Data.isOML(someObject);
+
+#### stringToVal
+
+> Auto convert a string to appropriate type.
 
      let val = OGX.Form.stringToVal(__string);
 
