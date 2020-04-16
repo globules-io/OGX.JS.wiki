@@ -212,6 +212,10 @@
 
      myObject.destroy();
 
+### OML specification
+
+> The specifications are being written and will be rendered available at our [dedicated website](https://oml.rocks).
+
 
 
      
