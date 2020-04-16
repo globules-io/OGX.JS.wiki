@@ -1,4 +1,88 @@
 ## 1.0.14
+* [Form] bindField added validate flag
+* [Form] bindField trigger change if enter is pressed on non multiline field, supports validate
+* [Templater] added global vars support in loop operation
+* [Stage] added OML support in app.json
+* [Stage] prevent sleeping before OML rendering done
+* [Router] enforce reload flag, no adding to history if reload false on same stage and url
+* [Data] moved stringToVal method from Form to Data
+* [Roulette] added support to data-value attribute to set initial value
+* [Switch] added support to data-value attribute to set initial value
 
 
 ## 1.0.13
+* [Popup] Prevent anim transition while dragging
+* [Popup] Remove duplicate declaration in default config
+* [Popup] Simplified constant values
+* [Popup] App defaults for Popup supported across app
+* [Switch] Fix toggle
+* [App] removePopup true as anim reuses opening anim
+* [App] Removed obsolete defaults in app.json for Popup
+* [Theme] Popup and Switch tweaks
+
+## 1.0.12
+* [Form] Fix masking with non char keys
+* [Form] Fix autocomplete with restrict
+* [Geo] Fix zipToAddress
+* [Popup] Fix fade anim
+* [Popup] Added scale anim
+* [Theme] Popup Support for scale anim, clean up
+
+## 1.0.11
+* [Media] Resize directly on bind
+* [Form] Better handling of allowed pattern flags
+* [Form] Better populateForm method
+* [Form] populatForm support for Switch and Roulette
+* [Form] stringToVal method
+* [Switch] align defaults with doc, support for populateForm
+* [Roulette] support for populateForm
+
+## 1.0.10
+* [Uxi] Now handles recursive OML on create
+* [Media] Fix bind, resize arg now optional
+* [Form] Fix bindField paste with allow/restrict
+
+## 1.0.9
+* [Tags] Change event now broadcasts complete array of user tags
+* [Form] Fix missing field property in change_cb when hit enter with bindField
+* [Misc] Updated readme
+
+## 1.0.8
+* [App] Fixed template
+* [Index] Added preferred template path
+* [Index] Fixed CSS core filename
+
+## 1.0.7
+* [Core] Added isDarkMode and toggleTheme methods
+* [Core] CSS update
+* [Theme] Default theme updated, fixed bad path in index for base folder
+
+## 1.0.6
+* [Tree] setIconSize
+* [Calendar] MONTH_WEEKS css not defined
+* [Popup] not showing when show set to true in OML
+* [App] Prevent onResize error when stage not ready yet
+
+## 1.0.5
+* [DynamicList] replace with no key set
+* [DynamicList] update with key set, omitting key on call, arguments fixed
+* [Scroller] triggers by default, scrollbar invisible after disable/enable
+
+## 1.0.4
+* [GroupedList] empty array issues
+* [DynamicList] pass only one param (using key)
+* [DynamicList] refresh method
+
+## 1.0.3
+* [DynamicList] listenBind, toggle, insert at 0
+* [Window] css remove obsolete classes, overlay z-index
+
+## 1.0.2
+* [DynamicList] binds linked to blur/focus/enable/disable
+* [Uxi] reveal faster and refactored
+* [Misc] issues
+
+## 1.0.1
+* [Roulette] Misc issues
+* [Touch] disable
+* [Uxi] Faster reveal
