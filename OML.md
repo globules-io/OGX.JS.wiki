@@ -2,6 +2,11 @@
 
 > Just as the DOM, you can cycle and find Objects, starting from any node and descending into the tree.
 
+### Specifications
+
+> The full specifications are being written and will be rendered available at our [dedicated website](https://oml.rocks). Here are the work in progress specifications that `OGX.JS` supports.
+
+
 ### Nodes
 > OML is composed of JSON Nodes identified by a name of format _selector:Class_. A complete node looks like this
 
@@ -211,11 +216,6 @@
 > Any Object created from a `Uxi` node do not need to be destroyed, it is handled automatically from route to route. Objects created as stand alone and never attached to another `Uxi` node need to be destroyed. This is done by doing
 
      myObject.destroy();
-
-### OML specification
-
-> The specifications are being written and will be rendered available at our [dedicated website](https://oml.rocks).
-
 
 
      
