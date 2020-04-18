@@ -41,7 +41,7 @@
 
      app.goto('stage/welcome');
 
-> To get the current url. Returns the URL of the stage in use.
+> To get the current URL. Returns the URL of the stage in use.
 
      app.getURL();
 
