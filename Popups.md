@@ -73,6 +73,16 @@
           template:'MyPopupTemplate'
       });  
 
+> Same as above but using `app.addPopup` passing the `Uxi` to create from, as parameter
+
+      app.addPopup({
+          id:'MyPopup', 
+          width:400, 
+          height:300,          
+          anim:OGX.Popup.FADE, 
+          template:'MyPopupTemplate'
+      }, this); 
+
 > Note that the `addPopup` method is only available on the `app` object
 
 ## OML
