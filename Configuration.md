@@ -9,7 +9,7 @@
           "popups":{
                "width":300,
                "height":400,
-               "anim":"OGX.Popup.ANIM_FADE"               
+               "anim":"OGX.Popup.FADE"               
            },
            "windows":{
                 "head":"OGX.Window.HEAD_BACK",
