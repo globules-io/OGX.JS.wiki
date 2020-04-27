@@ -31,7 +31,7 @@
         swipe:_BOOLEAN_, //Optional, if list items are swipe-able, see swipe subsection, defaults to false
         trigger:true|false,  //optional, triggers on rendering, defaults to false
         key:'_UNIQUE_OBJ_KEY_'  //optional but recommended,
-        as:_STRING_, //optional, a keyword for scope targeting in oml rendering,
+        as:_STRING_, //optional, a keyword for scope targeting in oml rendering, defaults to 'item'
         list:_ARRAY_, //optional , the data as array as objects
     };
 
