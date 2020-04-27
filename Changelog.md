@@ -1,5 +1,5 @@
 # 1.1.0
-Breaking changes:
+#### Breaking changes
 * [OML] variable used in :Data properties must be set as {{#wathever}} vs #wathever
 * [Display] view flag not supported anymore, use oml flag. template and css still supported
 
