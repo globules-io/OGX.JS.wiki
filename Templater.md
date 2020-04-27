@@ -91,6 +91,9 @@
 
     {{#user.first_name}}
 
+### (Not) Using `&`
+
+> It's very important to note that variable starting with `&` are reserved by `OML` to point to a previous object of the tree. Therefor it does not work inside a template.   
 
 ## Loops
 
