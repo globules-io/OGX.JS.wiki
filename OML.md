@@ -186,7 +186,7 @@
 
 ### Accessing Data
 
-> If some of your nodes generate by themselves other OML node dynamically, such as with a [[DynamicList|DynamicList]], you can still access the relative objects of the list and their properties by using `{{&my_list.$}}` to target the current element of the list, and `{{&my_list}}` to target the whole list.
+> If some of your nodes generate by themselves other OML node dynamically, such as with a [[DynamicList|DynamicList]], you can still access the relative objects of the list and their properties by using `{{&item}}` to target the current element of the list. Note that it relies on the `as` property of the config of the `DynamicList`, which by default is `"item"`.
 
 > In this example, we create, from a list of objects, a `DynamicList` that creates one `Carousel` per item of its list, and 2 views per `Carousel`. The second view of the `Carousel` will have another `DynamicList` based on a sub-list of the current item in the first `DynamicList`.
 
@@ -195,6 +195,7 @@
           "#subscriptions > .list:DynamicList":{
                "id":"subscription_list",
                "key":"_id",
+               "as":"item",
                "scroll":true,
                "display":{                               
                     "oml":{                                    
@@ -202,20 +203,21 @@
                               "dots":false,
                               "node:OML":[
                                     {"default:Templates.Subscription":{
-                                         "data:Data":"{{&subscription_list.$}}"
+                                         "data:Data":"{{&item}}"
                                     }},
-                                    {"default:Templates.SubscriptionSettings":{
-                                         "id:Data":"#settings_{{&subscription_list.$._id}}",
-                                         "data:Data":"{{&subscription_list.$}}",
+                                    {"default:Templates.Settings":{
+                                         "id:Data":"#settings_{{&item._id}}",
+                                         "data:Data":"{{&item}}",
                                          "node:OML":{
-                                              "#settings_{{&subscription_list.$._id}} .list:DynamicList":{
-                                                   "id:Data":"subscription_{{&subscription_list.$._id}}",
-                                                   "key":"_id",                                                  
+                                              "#settings_{{&item._id}} .list:DynamicList":{
+                                                   "id:Data":"subscription_{{&item._id}}",
+                                                   "key":"_id",   
+                                                   "as":"renewal",                                               
                                                    "display":{
                                                         "template":"Renewal",
                                                         "css":"renewal"
                                                     },
-                                                   "list:Data":"{{&subscription_list.$.subList}}"
+                                                   "list:Data":"{{&renewal.subList}}"
                                           }                                  
                                     }}
                               ]
