@@ -190,6 +190,8 @@
 
 > In this example, we create, from a list of objects, a `DynamicList` that creates one `Carousel` per item of its list, and 2 views per `Carousel`. The second view of the `Carousel` will have another `DynamicList` based on a sub-list of the current item in the first `DynamicList`.
 
+> We use `{{&OBJECT_ID}}` to refer to another object, in our case `{{&subscription_list}}` which refers to the `DynamicList` of id "subscription_list". We also use `{{&OBJECT_ID.$}}` or `{{&subscription_list.$}}` to refer to the current item of the list.
+
      {
           "#subscriptions > .list:DynamicList":{
                "id":"subscription_list",
@@ -222,8 +224,7 @@
                     }                               
                }
           }
-     }
-                  
+     }                 
 
 
 ### Creation
