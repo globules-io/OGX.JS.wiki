@@ -190,7 +190,7 @@
 
 > In this example, we create, from a list of objects, a `DynamicList` that creates one `Carousel` per item of its list, and 2 views per `Carousel`. The second view of the `Carousel` will have another `DynamicList` based on a sub-list of the current item in the first `DynamicList`.
 
-     "node:OML":{
+     {
           "#subscriptions > .list:DynamicList":{
                "id":"subscription_list",
                "key":"_id",
