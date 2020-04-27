@@ -4,7 +4,7 @@
 * [Display] view flag not supported anymore, use oml flag. template and css still supported
 
 #### New Features
-* [OML] DynamicList item is now accessible as variable from OML as {{&item}} or whatever is set as "as" flag in config of list
+* [OML] DynamicList item is now accessible as variable from OML as {{&item}} or whatever is set as "as" flag in config of DynamicList
 
 ## 1.0.14
 * [Form] bindField added validate flag
