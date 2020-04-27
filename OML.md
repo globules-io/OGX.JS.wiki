@@ -188,7 +188,7 @@
 
 > If some of your nodes generate by themselves other OML node dynamically, such as with a DynamicList, you can still access the relative objects of the list and their properties by using {{&my_list.$}} to target the current element of the list, and {{&my_list}} to target the whole list.
 
-> In this example, we create, from a list of objects, a DynamicList that creates one carousel per item and 2 views per carousel
+> In this example, we create, from a list of objects, a `DynamicList` that creates one `Carousel` per item of its list, and 2 views per `Carousel`. The second view of the `Carousel` will have another `DynamicList` based on a sub-list of the current item in the first `DynamicList`.
 
      "node:OML":{
           "#subscriptions > .list:DynamicList":{
