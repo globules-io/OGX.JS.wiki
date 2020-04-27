@@ -3,6 +3,9 @@
 * [OML] variable used in :Data properties must be set as {{#wathever}} vs #wathever
 * [Display] view flag not supported anymore, use oml flag. template and css still supported
 
+#### New Features
+* [OML] DynamicList item is now accessible as variable from OML as {{&item}} or whatever is set as "as" flag in config of list
+
 ## 1.0.14
 * [Form] bindField added validate flag
 * [Form] bindField trigger change if enter is pressed on non multiline field, supports validate
