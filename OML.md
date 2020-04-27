@@ -184,6 +184,48 @@
 
 > In this previous example, if the end-user has `permA, permB, permC` as current scope, then the second node will be matched
 
+### Accessing Data
+
+> If some of your nodes generate by themselves other OML node dynamically, such as with a DynamicList, you can still access the relative objects of the list and their properties by using {{&my_list.$}} to target the current element of the list, and {{&my_list}} to target the whole list.
+
+> In this example, we create, from a list of objects, a DynamicList that creates one carousel per item and 2 views per carousel
+
+     "node:OML":{
+          "#subscriptions > .list:DynamicList":{
+               "id":"subscription_list",
+               "key":"_id",
+               "scroll":true,
+               "display":{                               
+                    "oml":{                                    
+                         "default:Carousel":{
+                              "dots":false,
+                              "node:OML":[
+                                    {"default:Templates.Subscription":{
+                                         "data:Data":"{{&subscription_list.$}}"
+                                    }},
+                                    {"default:Templates.SubscriptionSettings":{
+                                         "id:Data":"#settings_{{&subscription_list.$._id}}",
+                                         "data:Data":"{{&subscription_list.$}}",
+                                         "node:OML":{
+                                              "#settings_{{&subscription_list.$._id}} .list:DynamicList":{
+                                                   "id:Data":"subscription_{{&subscription_list.$._id}}",
+                                                   "key":"_id",                                                  
+                                                   "display":{
+                                                        "template":"Renewal",
+                                                        "css":"renewal"
+                                                    },
+                                                   "list:Data":"{{&subscription_list.$.subList}}"
+                                          }                                  
+                                    }}
+                              ]
+                        }
+                    }                               
+               }
+          }
+     }
+                  
+
+
 ### Creation
 
 > OML nodes can be added at anytime! Every UI Object in OGX.JS that extend the [[Uxi|Uxi]] Class can add node to itself. To create a tree of objects from, for instance, a [[View|View]]
