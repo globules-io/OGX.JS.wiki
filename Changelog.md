@@ -4,6 +4,7 @@
 * [Display] view flag not supported anymore, use oml flag. template and css still supported
 * [Core] use of constants removed in app.json, use constant value (windows/popups - anim, head)
 * [Window] Constant change (ANIM_LEFT vs LEFT, HEAD_BACK vs BACK)
+* [Popup] Constant change (ANIM_SCALE vs SCALE)
 
 #### New Features
 * [OML] DynamicList item is now accessible as variable from OML as {{&item}} or whatever is set as "as" flag in config of DynamicList
