@@ -1,6 +1,7 @@
 # 1.1.0
 #### Breaking changes
 * [OML] variable used in `:Data` properties must be set as `{{#wathever}}` vs `#wathever`
+* [OML] fetching preloaded json document now as `{{json NAME}}` vs `NAME.json`
 * [Display] `view` flag not supported anymore, use `oml` flag. `template` and `css` still supported
 * [Core] use of constants as string removed in `app.json`, use constant value
 * [Window] Constant change (`ANIM_LEFT` vs `LEFT`, `HEAD_BACK` vs `BACK`)
