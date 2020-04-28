@@ -2,7 +2,7 @@
 #### Breaking changes
 * [OML] variable used in `:Data` properties must be set as `{{#wathever}}` vs `#wathever`
 * [Display] `view` flag not supported anymore, use `oml` flag. `template` and `css` still supported
-* [Core] use of constants removed in `app.json`, use constant value (windows/popups - anim, head)
+* [Core] use of constants as string removed in `app.json`, use constant value
 * [Window] Constant change (`ANIM_LEFT` vs `LEFT`, `HEAD_BACK` vs `BACK`)
 * [Popup] Constant change (`ANIM_SCALE` vs `SCALE`)
 
