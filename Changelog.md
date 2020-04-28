@@ -3,6 +3,7 @@
 * [OML] variable used in :Data properties must be set as {{#wathever}} vs #wathever
 * [Display] view flag not supported anymore, use oml flag. template and css still supported
 * [Core] use of constants removed in app.json, use constant value (windows/popups - anim, head)
+* [Window] Constant change (ANIM_LEFT vs LEFT, HEAD_BACK vs BACK)
 
 #### New Features
 * [OML] DynamicList item is now accessible as variable from OML as {{&item}} or whatever is set as "as" flag in config of DynamicList
