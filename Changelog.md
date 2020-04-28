@@ -6,7 +6,7 @@
 * [Core] use of constants as string removed in `app.json`, use constant value
 * [Window] Constant change (`ANIM_LEFT` vs `LEFT`, `HEAD_BACK` vs `BACK`)
 * [Popup] Constant change (`ANIM_SCALE` vs `SCALE`)
-* [Templater] `calc` and `loop` operations must have their expression to evaluate terminated by ;
+* [Templater] `calc` and `loop` operations must have their expression to evaluate terminated by `;`
 
 #### New Features
 * [OML] `DynamicList` item is now accessible as variable from OML as `{{&item}}` or whatever is set as `as` flag in config of `DynamicList`
