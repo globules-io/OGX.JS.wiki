@@ -15,14 +15,27 @@
       for cyclable as [index or object or value] [object or value] 
 
 ### template
-> The `template` keyword is used to load and return as string, a preloaded HTML template
+> The `template` keyword is used to load and return as string, a preloaded HTML template.
 
       template MyPreloadedTemplate
 
 ### json
-> The `json` keyword is used to load and return as json object, a preloaded JSON object
+> The `json` keyword is used to load and return as JSON object, a preloaded JSON object
 
       json MyPreloadedJson
+
+### echo
+> The `echo` keyword is used to add to the return buffer, such as
+
+      echo 'hey ';
+      /* do some other stuff */
+      echo 'ho';
+
+> The end of the script would return
+
+      hey ho
+
+
 
 
      
