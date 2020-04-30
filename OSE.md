@@ -7,7 +7,7 @@
      }}
 
 ## Variables
-> `OSE` uses different types of variables. They either start by `@ # & $`.
+> `OSE` uses different types of variables. They either start by `@ # & $`. Scripts start with `{{` and end with `}}`
 
 > Variables starting with `&` refer to the thread's data object.
 
