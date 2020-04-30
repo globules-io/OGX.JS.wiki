@@ -13,4 +13,16 @@
       json
       echo
       for cyclable as [index or object or value] [object or value] 
+
+### template
+> The `template` keyword is used to load and return as string, a preloaded HTML template
+
+      template MyPreloadedTemplate
+
+### json
+> The `json` keyword is used to load and return as json object, a preloaded JSON object
+
+      json MyPreloadedJson
+
+
      
