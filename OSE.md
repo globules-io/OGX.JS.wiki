@@ -9,13 +9,13 @@
 ## Variables
 > `OSE` uses different types of variables. They either start by `@ # & $`. Scripts start with `{{` and end with `}}`
 
-> Variables starting with `&` refer to the thread's data object.
+> Variables starting with `&` refer to the `thread's data object`.
 
-> Variables starting with `@` refer to the script's data object.
+> Variables starting with `@` refer to the `script's data object`.
 
-> Variables starting with `$` refer to an optional object passed as parameter to the script.
+> Variables starting with `$` refer to an optional object passed as `parameter object` to the script.
 
-> Variables starting with `#` refer to global variables.
+> Variables starting with `#` refer to `global variables`.
 
     
 
