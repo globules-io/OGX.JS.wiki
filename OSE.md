@@ -52,7 +52,7 @@
 
 > The end of the script would return
 
-      hey ho
+      'hey ho'
 
 ### loop
 > The `loop` keyword is used to loop or cycle over an array or an object. For an array of images as object
