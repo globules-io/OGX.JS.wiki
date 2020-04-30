@@ -24,6 +24,7 @@
 
       template
       json
+      oml
       echo
       for cyclable as [index or object or value] [object or value] 
 
@@ -36,6 +37,11 @@
 > The `json` keyword is used to load and return as JSON object, a preloaded JSON object
 
       json MyPreloadedJson
+
+### oml
+> The `oml` keyword is used to load and return as OML object, a preloaded OML object
+
+      oml MyPreloadedOml
 
 ### echo
 > The `echo` keyword is used to add to the return buffer, such as
