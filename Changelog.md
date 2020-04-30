@@ -8,7 +8,7 @@
 * [Popup] Constant change (`ANIM_SCALE` vs `SCALE`)
 
 #### New Features
-* [OSE] The templater engine got it's own enhanced scripting engine and name OSE (Ogx Scripting Engine) with is JavaScript with a few twists
+* [OSE] The templater engine got it's own enhanced scripting engine and name OSE (Ogx Scripting Engine) which is JavaScript with a few twists / added keywords
 * [OML] `DynamicList` item is now accessible as variable from OML as `{{&item}}` or whatever is set as `as` flag in config of `DynamicList` via `OSE`
 * [Templater] now uses `OSE` to manipulate and output HTML based on data, allows template in template
 
