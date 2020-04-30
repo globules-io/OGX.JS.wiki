@@ -1,7 +1,7 @@
 > `OSE` or Ogx Scripting Engine is Javascript with a few twists and added keywords. Here is a basic example
 
      {{
-          for $images as index image {
+          loop $images as index image {
                echo '<div class="image"><span class="increment">&index</div><img src="&image.url" height="&image.height" width="&image.width">';
           }         
      }}
@@ -34,6 +34,21 @@
 > The end of the script would return
 
       hey ho
+
+### loop
+> The `loop` keyword is used to loop or cycle over an array or an object. For an array of images as object
+
+      loop $images as image
+      loop $images as index image
+
+> To loop over the properties of an object
+
+      loop $myobject property
+      loop $myobject property value
+        
+> The new variables: `image`, `index`, `property `and `value `will be accessible starting with `&`
+
+       echo '<div class="image" style="background-image:&image.url"></div>';
 
 
 
