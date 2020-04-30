@@ -8,8 +8,9 @@
 
 ## Keywords
 > `OSE` only contains a few added keywords/methods
-     template
-     json
-     echo
-     for cyclable as [index or object or value] [object or value] 
+
+      template
+      json
+      echo
+      for cyclable as [index or object or value] [object or value] 
      
