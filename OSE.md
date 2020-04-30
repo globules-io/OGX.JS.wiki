@@ -44,7 +44,7 @@
       oml MyPreloadedOml
 
 ### echo
-> The `echo` keyword is used to add to the return buffer, such as
+> The `echo` keyword is used to add to the return buffer, if return is not used, such as
 
       echo 'hey ';
       /* do some other stuff */
@@ -53,6 +53,10 @@
 > The end of the script would return
 
       'hey ho'
+
+> Same as
+   
+       return 'hey ho';
 
 ### loop
 > The `loop` keyword is used to loop or cycle over an array or an object. For an array of images as object
