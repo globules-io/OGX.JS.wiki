@@ -10,6 +10,7 @@
    * [[Media|Media]]
    * [[Object|Object]]
    * [[OML|OML]]
+   * [[OSE|OSE]]
    * [[Overlay|Overlays]]
    * [[Popup|Popups]]
    * [[Sound|Sounds]]
