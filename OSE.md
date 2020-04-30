@@ -6,6 +6,15 @@
           }         
      }}
 
+## Variables
+> `OSE` uses different types of variables. They either start by `@ # & $`.
+> Variables starting with `&` refer to the thread's data object.
+> Variables starting with `@` refer to the script's data object.
+> Variables starting with `$` refer to an optional object passed as parameter to the script.
+> Variables starting with `#` refer to global variables.
+
+    
+
 ## Keywords
 > `OSE` only contains a few added keywords/methods
 
@@ -49,6 +58,8 @@
 > The new variables: `image`, `index`, `property `and `value `will be accessible starting with `&`
 
        echo '<div class="image" style="background-image:&image.url"></div>';
+
+
 
 
 
