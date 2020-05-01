@@ -203,7 +203,14 @@
 
       let res = array.get({"travel.start":{eq:"2018-10-10"}});   
 
-## Unique values **NEW**
+## Filtering and deleting **NEW**
+
+> To delete from the list given a query, use the `unset` method, which returns a new OGX.List containing the deleted objects, or a single object if the limit is set to 1
+
+     let obj = array.unset({name:{in:'Chad'}}, 1);
+     let list = array.unset({name:{in:'Chad'}}, 5);  
+
+## Unique values 
 
 > You can retrieve unique values for a common property by doing
 
