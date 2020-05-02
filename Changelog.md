@@ -16,6 +16,7 @@
 * [Core] use of constants as string removed in `app.json`, use constant value
 * [Window] Constant change (`ANIM_LEFT`, `HEAD_BACK`), now `LEFT`, `BACK`
 * [Popup] Constant change (`ANIM_SCALE`, `ANIM_FADE`), now  `SCALE`, `FADE`
+* [HTML] Templates are now stored in `html/` (vs `html/templates`)
 
 ***
 # Version 1.0
