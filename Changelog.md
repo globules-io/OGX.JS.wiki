@@ -16,6 +16,9 @@
 * [Uxi] new cfind method to faster globally retrieve another Uxi from the uxis' internal cache
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 
+***
+
+
 
 ## 1.0.14
 * [Form] bindField added validate flag
