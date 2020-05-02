@@ -1,3 +1,5 @@
+### The CLI has its own (repo)[https://github.com/globules-io/OGX.CLI] now, check out the (wiki)[https://github.com/globules-io/OGX.CLI/wiki]
+
 > OGX.JS comes with a CLI to facilitate the creation of files and the preparation for debug or release builds (Windows only). 
 
 > Available commands
