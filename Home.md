@@ -25,11 +25,16 @@
 > The easiest way to get started with _OGX.JS_ is to check out the [[demo app|https://github.com/globules-io/OGX.Demo]] and also check out the [[quick start-up guide|https://github.com/globules-io/OGX.JS/wiki/Quick-start-up-guide]]
 
 ## Installation
-> If you are building apps with [[Apache Cordova|https://github.com/apache/cordova]], you can streamline the installation/creation by doing
+> If you are building apps with [[Apache Cordova|https://github.com/apache/cordova]], or any other web or mobile project, you can streamline the installation/creation by doing
 
      cordova create myfolder com.company.myapp
      cd myfolder
+
+> Then, to install the framework only
      npm i @globules-io/ogx.js
+
+> Or to install the framework and the CLI only (recommanded)
+     npm i @globules-io/ogx.cli
 
 > All necessary files will be copied in the `www` folder. You can of course use this framework for a webapp by pointing your vhost root to the `www` folder.
 
