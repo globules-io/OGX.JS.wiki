@@ -4,8 +4,8 @@
 * [OML] fetching preloaded json document now as `{{json NAME}}` vs `NAME.json`
 * [Display] `view` flag not supported anymore, use `oml` flag. `template` and `css` still supported
 * [Core] use of constants as string removed in `app.json`, use constant value
-* [Window] Constant change (`ANIM_LEFT` vs `LEFT`, `HEAD_BACK` vs `BACK`)
-* [Popup] Constant change (`ANIM_SCALE` vs `SCALE`)
+* [Window] Constant change (`ANIM_LEFT`, `HEAD_BACK`), now `LEFT`, `BACK`
+* [Popup] Constant change (`ANIM_SCALE`, `ANIM_FADE`), now  `SCALE`, `FADE`
 * [Cache] cache-able loaded files are now stored in a new Cache class. 
 
 #### New Features
