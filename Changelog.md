@@ -17,8 +17,7 @@
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 
 ***
-
-
+# 1.0
 
 ## 1.0.14
 * [Form] bindField added validate flag
