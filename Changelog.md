@@ -10,8 +10,8 @@
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 
 #### Breaking changes
-* [OML] variable used in `:Data` properties must now be set as `{{#wathever}}` vs `#wathever`
-* [OML] fetching preloaded json document now as `{{json NAME}}` vs `{{NAME.json}}`
+* [OML] variable used in `:Data` properties must now be set as `OSE`: `{{#wathever}}` (vs `#wathever`)
+* [OML] fetching preloaded json document now as `OSE`: `{{json NAME}}` vs `{{NAME.json}}`
 * [Display] `view` flag not supported anymore, use `oml` flag. `template` and `css` still supported
 * [Core] use of constants as string removed in `app.json`, use constant value
 * [Window] Constant change (`ANIM_LEFT`, `HEAD_BACK`), now `LEFT`, `BACK`
