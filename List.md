@@ -327,7 +327,13 @@
 
      list.uncache('id');
 
-> Keep in mind that the initial cost in performance associated with caching a huge list is high but this happens only once. Then, the subsequent _reads_ will be then much faster than using _get_.
+> To remove a combined index
+
+     list.uncache('size', 'color');
+
+> Keep in mind that the initial cost in performance associated with caching a huge list is high but this happens only once. Then, the subsequent _reads_ will be then much faster than using _get_, unless you remove items of your list; In this case, all the indexes matching the item will have to be rebuilt but they will be rebuild in the next thread. If you need to force the indexing, you can do (not recommended).
+
+     list.rebuild();
 
 ## Displaying
 
