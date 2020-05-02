@@ -306,9 +306,22 @@
 
      list.cache('id');
 
-> Then to retrieve an object by id without cycling the list, in this case an object of _id equal to 100_
+> Then to retrieve an object by id without cycling the list, in this case an object of `id equal to 100 limit 1`
 
-     let object = list.read('id', 100);
+     let object = list.read('id', 100, 1);
+
+> You can also use a combined index to index documents by id and color.
+
+     list.cache('size', 'color');
+
+> So later on, if you want to get all documents faster (if you only search by size and color), you can do
+
+     let arr = list.read({size:'XL', color:'blue'}); 
+
+> And apply a limit. If the limit is set to one, a single object is return instead of a list.
+
+     let arr = list.read({size:'XL', color:'blue'}, 5); 
+     let obj = list.read({size:'XL', color:'blue'}, 1); 
 
 > To remove an index
 
