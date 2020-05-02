@@ -6,14 +6,14 @@
 * [Core] use of constants as string removed in `app.json`, use constant value
 * [Window] Constant change (`ANIM_LEFT`, `HEAD_BACK`), now `LEFT`, `BACK`
 * [Popup] Constant change (`ANIM_SCALE`, `ANIM_FADE`), now  `SCALE`, `FADE`
-* [Cache] cache-able loaded files are now stored in a new Cache class. 
+* [Cache] cache-able loaded files are now stored in a new `Cache` class. 
 
 #### New Features
-* [OSE] The templater engine got it's own enhanced scripting engine and name OSE (Ogx Scripting Engine) which is JavaScript with a few twists / added keywords
+* [OSE] The templater engine got it's own enhanced scripting engine, named `OSE` (Ogx Scripting Engine), which is JavaScript with a few twists / added keywords
 * [OML] `DynamicList` item is now accessible as variable from OML as `{{&item}}` or whatever is set as `as` flag in config of `DynamicList` via `OSE`
 * [Templater] now uses `OSE` to manipulate and output HTML based on data, allows template in template
 * [Templater] getTemplate now relies on Cache
-* [Uxi] new cfind method to faster globally retrieve another Uxi from the uxis' internal cache
+* [Uxi] new `cfind` method to faster globally retrieve another Uxi from the uxis' internal cache
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 
 ***
