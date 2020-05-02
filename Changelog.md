@@ -1,4 +1,4 @@
-# 1.1.0
+# Version 1.1
 #### Breaking changes
 * [OML] variable used in `:Data` properties must now be set as `{{#wathever}}` vs `#wathever`
 * [OML] fetching preloaded json document now as `{{json NAME}}` vs `NAME.json`
@@ -17,7 +17,7 @@
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 
 ***
-# 1.0
+# Version 1.0
 
 ## 1.0.14
 * [Form] bindField added validate flag
