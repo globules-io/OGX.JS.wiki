@@ -33,7 +33,7 @@
 > Then, to install the framework only
      npm i @globules-io/ogx.js
 
-> Or to install the framework and the CLI only (recommanded)
+> Or to install the framework and the CLI only (recommended)
      npm i @globules-io/ogx.cli
 
 > All necessary files will be copied in the `www` folder. You can of course use this framework for a webapp by pointing your vhost root to the `www` folder.
