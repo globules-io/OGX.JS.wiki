@@ -1,5 +1,5 @@
 # Version 1.1
-#### New Features
+### New Features
 * [OSE] The templater engine got it's own enhanced scripting engine, named `OSE` (Ogx Scripting Engine), which is JavaScript with a few twists / added keywords
 * [OML] `DynamicList` item is now accessible as variable from OML as `{{&item}}` or whatever is set as `as` flag in config of `DynamicList` via `OSE`
 * [Cache] cache-able loaded files are now stored in a new `Cache` class. 
@@ -9,7 +9,7 @@
 * [Uxi] new `cfind` method to faster globally retrieve another Uxi from the uxis' internal cache
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 
-#### Breaking changes
+### Breaking changes
 * [OML] variable used in `:Data` properties must now be set as `OSE`: `{{#wathever}}` (vs `#wathever`)
 * [OML] fetching preloaded json document now as `OSE`: `{{json NAME}}` vs `{{NAME.json}}`
 * [Display] `view` flag not supported anymore, use `oml` flag. `template` and `css` still supported
