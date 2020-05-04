@@ -46,7 +46,7 @@
 
 > Retrieve some `Uxi`'s passing a query. See querying in [[List|List]].
 
-      OGX.Object.getUxis(_QUERY_, _SORT_, _LIMIT_);
+      OGX.Object.get(_QUERY_, _SORT_, _LIMIT_);
   
 
      
