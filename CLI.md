@@ -1,2 +1,1 @@
-### The CLI has moved to its own repo!
-> The CLI is now available for all platform via npm/node.js, and has its own [repo](https://github.com/globules-io/OGX.CLI) now, check out the [wiki](https://github.com/globules-io/OGX.CLI/wiki)
+> The `CLI` is now available for all platform via npm/node.js, and has its own [repo](https://github.com/globules-io/OGX.CLI) now, check out the [wiki](https://github.com/globules-io/OGX.CLI/wiki)
