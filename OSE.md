@@ -17,9 +17,7 @@
 
 > Variables starting with `$` refer to an optional object passed as `parameter object` to the script.
 
-> Variables starting with `#` refer to `global variables`.
-
-    
+> Variables starting with `#` refer to `global variables`.    
 
 ## Keywords
 > `OSE` only contains a few added keywords/methods
