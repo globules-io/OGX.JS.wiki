@@ -11,6 +11,7 @@
 * [CLI] the `CLI` is now available on all platform via npm/node.js
 * [Form] field `pattern` can be set either by config or in the html
 * [List] added support for combined indexes
+* [List] added new `unset` method
 
 ### Breaking changes
 * [OML] variable used in `:Data` properties must now be set as `OSE`: `{{#wathever}}` (vs `#wathever`)
