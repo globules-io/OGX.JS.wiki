@@ -1,0 +1,1 @@
+> `Net` is a static class that acts as a file loader. `Net` caches then the loaded file in [[Cache|Cache]]
