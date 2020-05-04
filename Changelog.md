@@ -18,7 +18,8 @@
 * [Core] `preload` tag of `app.json` is now an object, with paths as properties
 * [Window] Constant change (`ANIM_LEFT`, `HEAD_BACK`), now `LEFT`, `BACK`
 * [Popup] Constant change (`ANIM_SCALE`, `ANIM_FADE`), now  `SCALE`, `FADE`
-* [HTML] Templates are now stored in `html/` (vs `html/templates`)
+* [HTML] templates are now stored in `html/` (vs `html/templates`)
+* [List] `get` returns an object if limit is set to 1
 
 ***
 # Version 1.0
