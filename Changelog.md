@@ -1,6 +1,6 @@
 # Version 1.1
 ### New Features
-* [OSE] The templater engine got it's own enhanced scripting engine, named `OSE` (Ogx Scripting Engine), which is JavaScript with a few twists / added keywords
+* **[OSE]** The templater engine got it's own enhanced scripting engine, named `OSE` (Ogx Scripting Engine), which is JavaScript with a few twists / added keywords
 * [OML] `DynamicList` item is now accessible as variable from OML as `{{&item}}` or whatever is set as `as` flag in config of `DynamicList` via `OSE`
 * [Cache] cache-able loaded files are now stored in a new `Cache` class. 
 * [Templater] now uses `OSE` to manipulate and output HTML based on data, allows template in template
