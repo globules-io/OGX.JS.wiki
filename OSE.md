@@ -65,6 +65,8 @@
 ### uxi
 > The `uxi` keyword is used to point to a live object.
 
+      uxi myDynamicList
+
 ### loop
 > The `loop` keyword is used to loop or cycle over an array or an object. For an array of images as object
 
