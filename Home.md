@@ -34,7 +34,7 @@
 
      npm i @globules-io/ogx.js
 
-> Or to install the framework and the CLI only (recommended)
+> Or to install the framework and the CLI (recommended)
 
      npm i @globules-io/ogx.cli
 
