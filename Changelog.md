@@ -12,7 +12,7 @@
 * [List] new method `unset`, list cache now supports combined indexes
 
 
-### Breaking changes
+### Breaking Changes
 * [OML] variable used in `:Data` properties must now be set as `OSE`: `{{#wathever}}` (vs `#wathever`)
 * [OML] fetching preloaded json document now as `OSE`: `{{json NAME}}` vs `{{NAME.json}}`
 * [Display] `view` flag not supported anymore, use `oml` flag. `template` and `css` still supported
