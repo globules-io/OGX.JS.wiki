@@ -33,10 +33,11 @@
 
      npm i @globules-io/ogx.js
 
-> If you are building apps with [[Apache Cordova|https://github.com/apache/cordova]], you can streamline the installation/creation by doing
+> If you are building apps with [[Apache Cordova|https://github.com/apache/cordova]] and/or [[Electron]](https://github.com/electron/electron) you can streamline the installation/creation by doing
 
      cordova create myfolder com.company.myapp
      cd myfolder
+     cordova platform add electron //if you use electron via cordova
      npm i @globules-io/ogx.cli -g
 
 > All necessary files will be copied in the `www` folder. You can of course use this framework for a webapp by pointing your vhost root to the `www` folder.
