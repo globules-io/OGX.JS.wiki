@@ -29,6 +29,7 @@
       oml
       ose
       echo
+      uxi
       for cyclable as [index or object or value] [object or value] 
 
 ### template
@@ -60,6 +61,9 @@
 > Same as
    
        return 'hey ho';
+
+### uxi
+> The `uxi` keyword is used to point to a live object.
 
 ### loop
 > The `loop` keyword is used to loop or cycle over an array or an object. For an array of images as object
