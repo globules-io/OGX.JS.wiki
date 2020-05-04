@@ -25,6 +25,7 @@
       template
       json
       oml
+      ose
       echo
       for cyclable as [index or object or value] [object or value] 
 
