@@ -6,7 +6,7 @@
 * [Templater] now uses `OSE` to manipulate and output HTML based on data, allows template in template
 * [Templater] getTemplate now relies on `Cache`
 * [List] new methods `unset`, cache now supports combined indexes
-* [Uxi] new `cfind` method to faster globally retrieve another Uxi from the uxis' internal cache
+* [Uxi] new `cfind` method to faster globally retrieve another `Uxi` from the uxis' internal `Cache`
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 * [CLI] the `CLI` is now available on all platform via npm/node.js
 
