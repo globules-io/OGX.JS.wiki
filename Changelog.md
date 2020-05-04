@@ -5,13 +5,12 @@
 * [Cache] cache-able loaded files are now stored in a new `Cache` class. 
 * [Templater] now uses `OSE` to manipulate and output HTML based on data, allows template in template
 * [Templater] `getTemplate` now relies on `Cache`
-* [List] new methods `unset`, list cache now supports combined indexes
 * [Uxi] new `cfind` method to faster globally retrieve another `Uxi` from the uxis' internal `Cache`
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 * [CLI] the `CLI` is now available on all platform via npm/node.js
 * [Form] field `pattern` can be set either by config or in the html
-* [List] added support for combined indexes
-* [List] added new `unset` method
+* [List] new methods `unset`, list cache now supports combined indexes
+
 
 ### Breaking changes
 * [OML] variable used in `:Data` properties must now be set as `OSE`: `{{#wathever}}` (vs `#wathever`)
