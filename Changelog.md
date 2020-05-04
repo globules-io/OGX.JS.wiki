@@ -9,6 +9,7 @@
 * [Uxi] new `cfind` method to faster globally retrieve another `Uxi` from the uxis' internal `Cache`
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 * [CLI] the `CLI` is now available on all platform via npm/node.js
+* [Form] field `pattern` can be set either by config or in the html
 
 ### Breaking changes
 * [OML] variable used in `:Data` properties must now be set as `OSE`: `{{#wathever}}` (vs `#wathever`)
