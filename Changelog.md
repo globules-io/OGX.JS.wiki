@@ -9,7 +9,7 @@
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 * [CLI] the `CLI` is now available on all platform via npm/node.js
 * [Form] field `pattern` can be set either by config or in the html
-* [List] new methods `unset`, list cache now supports combined indexes
+* [List] new method `unset`, list cache now supports combined indexes
 
 
 ### Breaking changes
