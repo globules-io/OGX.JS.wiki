@@ -30,7 +30,7 @@
      cordova create myfolder com.company.myapp
      cd myfolder
 
-> Then, to install the framework only
+> Then, to install the framework only (without CLI)
 
      npm i @globules-io/ogx.js
 
