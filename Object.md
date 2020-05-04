@@ -1,5 +1,7 @@
 > `OGX.Object` is a static class that handles the creation of classes extending multiple classes. It goes along its reserved keywords, require and construct.
 
+## Extending
+
 > Here at the step to create a _super_ object with `OGX.Object`. When creating a custom class, you must declare its extensions this way
 
      require('The class you are creating', 'extendA', 'extendB', ... 'extendZ');
@@ -40,6 +42,9 @@
 
 > Note that it is recommended to at least extend the `Uxi` class. If your object will handle user interactions, you should also extend the `Touch` class.
 
+## Methods
+
+      OGX.Object.getUxis(_QUERY_, _SORT_, _LIMIT_);
   
 
      
