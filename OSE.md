@@ -69,8 +69,8 @@
 
 > To loop over the properties of an object
 
-      loop $myobject property
-      loop $myobject property value
+      loop $myobject as property
+      loop $myobject as property value
         
 > The new variables: `image`, `index`, `property `and `value `will be accessible starting with `&`
 
