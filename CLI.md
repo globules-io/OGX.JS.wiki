@@ -1,4 +1,4 @@
-> `OGX.CLI` is a command line interpreter for OGX.JS. Upon installation, it will download the latest version of OGX.JS. Then, it allows you to create views, templates, controllers and stages and automatically create the files for you and add them to the `app.json` file and/or index.html in the `www` folder. Also, you can auto compress and restore css and js files and take care of the linking of files in index.html. 
+> `OGX.CLI` is a command line interpreter for OGX.JS. Note that upon installation, it will download the latest version of OGX.JS. The CLI is the all around toolbox to work with files in OGX.JS without having to create/delete/link anything by hand, for both dev and prod builds.
 **This CLI is for OGX.JS version 1.1 (not compatible with 1.0)**
 
 ## Install
