@@ -66,4 +66,19 @@
 
      let bool =  OGX.Data.isInt(myvar);
 
+### addDec
+
+> Convert a number to a string then pads up to 2 decimals
+
+     console.log(OGX.Data.addDec(654)); // '654.00'
+
+
+### pad
+
+> Pad a string with a given character until a certain overall length is reached
+
+     console.log(OGX.Data.pad('654', 5, -1, '0'); // '00654'
+     console.log(OGX.Data.pad('654', 5, 1, '0'); // '65400'
+
+
 
