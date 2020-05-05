@@ -1,4 +1,4 @@
-> `OSE` or `Ogx Scripting Engine` is Javascript with a few twists and added keywords. Here is a basic example
+> `OSE` or `Ogx Scripting Engine` is Javascript with a few twists and added keywords, that you can use in `OML` and `html` templates. Here is a basic example
 
      {{
           loop $images as index image {
