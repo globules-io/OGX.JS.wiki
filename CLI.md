@@ -51,6 +51,24 @@
 
       ogx jsons
 
+### Link
+
+> To list all files of a type, and link them in to the head tag of `index.html`. Note that this is done automatically when using the `create` command.
+
+     ogx link views
+     ogx link templates
+     ogx link stages
+     ogx link all
+
+### Unlink
+
+> To list all files of a type, and unlink them in to the head tag of `index.html`. Note that this is done automatically when using the `delete` command.
+
+     ogx unlink views
+     ogx unlink templates
+     ogx unlink stages
+     ogx unlink all
+     
 ### Compress
 
 > Back up and compress files contained in the following folders, then links the compressed files in `index.html`
