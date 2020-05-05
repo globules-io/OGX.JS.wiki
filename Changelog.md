@@ -11,6 +11,7 @@
 * [Form] field `pattern` can be set either by config or in the html
 * [List] new method `unset`, list cache now supports combined indexes
 * [Bind] refactored binds, new `Bind` class, now extendable
+* [Build] dev/debug and production builds
 
 ### Breaking Changes
 * [OML] variable used in `:Data` properties must now be set as `OSE`: `{{#wathever}}` (vs `#wathever`)
