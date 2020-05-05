@@ -48,8 +48,22 @@
 
 > Auto convert a string to appropriate type.
 
-     let val = OGX.Form.stringToVal(__string);
+     let val = OGX.Data.stringToVal(__string);
 
-     OGX.Form.stringToVal('true'); //return true
-     OGX.Form.stringToVal('false'); //return false
-     OGX.Form.stringToVal('1'); //return 1  
+     OGX.Data.stringToVal('true'); //return true
+     OGX.Data.stringToVal('false'); //return false
+     OGX.Data.stringToVal('1'); //return 1  
+
+### isFloat
+
+> Test if a variable is a float
+
+     let bool =  OGX.Data.isFloat(myvar);
+
+### isInt
+
+> Test if a variable is an integer
+
+     let bool =  OGX.Data.isInt(myvar);
+
+
