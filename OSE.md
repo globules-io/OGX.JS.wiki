@@ -6,10 +6,10 @@
           }         
      }}
 
+> Scripts start with `{{` and end with `}}`. For readability, they are omitted in the rest of this page.
+
 ## Variables
 > `OSE` uses different types of variables. They either start by `@ # & $`. 
-
-> Scripts start with `{{` and end with `}}`. For readability, they are omitted in the rest of this page.
 
 > Variables starting with `&` refer to the `thread's data object`.
 
