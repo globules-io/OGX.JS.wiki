@@ -15,6 +15,7 @@
 ### Breaking Changes
 * [OML] variable used in `:Data` properties must now be set as `:OSE` tags, ie: `'mydata:OSE':{{#wathever}}` (vs old `'mydata:Data':#wathever`)
 * [OML] fetching preloaded json document now as `OSE`: `{{json NAME}}` vs `{{NAME.json}}`
+* [Route] to capture, must now be set to `/stage/users/id:[0-9]+` vs old `/stage/users/[0-9]+`
 * [Display] `view` flag not supported anymore, use `oml` flag. `template` and `css` still supported
 * [Core] use of constants as string removed in `app.json`, use constant value
 * [Core] `preload` tag of `app.json` is now an object, with paths as properties, use `CLI`
