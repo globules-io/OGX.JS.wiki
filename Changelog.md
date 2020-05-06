@@ -14,7 +14,7 @@
 
 ### Breaking Changes
 * [OML] variable used in `:Data` properties must now be set as `:OSE` tags, ie: 
-`'mydata:OSE':{{#wathever}}` (vs old `'mydata:Data':#wathever`)
+      `'mydata:OSE':{{#wathever}}` (vs old `'mydata:Data':#wathever`)
 * [OML] fetching preloaded json document now as `OSE`: `{{json NAME}}` vs `{{NAME.json}}`
 * [Display] `view` flag not supported anymore, use `oml` flag. `template` and `css` still supported
 * [Core] use of constants as string removed in `app.json`, use constant value
