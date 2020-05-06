@@ -21,6 +21,21 @@
 ### Dynamic Route  
 
 > You can also generate data from a route, using a dynamic route and and OML node. If the following example, the possible elements of node receive "id":[capture id]
+
+#### version 1.5
+
+> In version 1.5, `data:Route` is gone and replaced by
+
+     "stage1/users/(id:[0-9]+)/profile":{
+           ...,
+           "data:OSE":"{{crumb id}}
+      }
+
+> For instance, to load a json document based on the id based on the crumb
+
+      "data:OSE":"{{json crumb id}}
+
+#### version 1.0
  
      {"stage1/users/([0-9]+)/profile":{
           "data:Route":["id"],
