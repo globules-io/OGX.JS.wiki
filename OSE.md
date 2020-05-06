@@ -26,6 +26,7 @@
       json
       oml
       ose
+      crumb
       echo
       uxi
       for cyclable as [index or object or value] [object or value] 
@@ -36,14 +37,24 @@
       template MyPreloadedTemplate
 
 ### json
-> The `json` keyword is used to load and return as JSON object, a preloaded JSON object
+> The `json` keyword is used to load and return as a preloaded JSON object
 
       json MyPreloadedJson
 
 ### oml
-> The `oml` keyword is used to load and return as OML object, a preloaded OML object
+> The `oml` keyword is used to load and return as a preloaded OML object
 
       oml MyPreloadedOml
+
+### ose 
+> The `ose ` keyword is used to load and return as a preloaded OSE script
+
+      ose MyPreloadedScript
+
+### crumb
+> The `crumb` keyword is used to retrieve a property from an object generated from the route url
+
+      crumb id
 
 ### echo
 > The `echo` keyword is used to add to the return buffer, if return is not used, such as
