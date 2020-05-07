@@ -59,6 +59,10 @@
 
       fork:Scope
 
+> Bind a property with a controller
+
+      property:Bind
+
 > List of properties to capture for a route
 
       properties:Route
