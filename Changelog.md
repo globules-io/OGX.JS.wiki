@@ -27,6 +27,9 @@
 * [List] `get` returns an object if `limit` is set to 1
 * [RouletteTree] `val()` now returns a single object
 
+### Bug fixes
+* [RouletteTree] losing touch swipe after disable then enable
+
 ***
 # Version 1.0
 
