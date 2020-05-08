@@ -23,6 +23,7 @@
 * [Popup] Constant change (`ANIM_SCALE`, `ANIM_FADE`), now  `SCALE`, `FADE`
 * [HTML] templates are now stored in `html/` (vs `html/templates`)
 * [List] `get` returns an object if `limit` is set to 1
+* [RouletteTree] `val()` now returns a single object
 
 ***
 # Version 1.0
