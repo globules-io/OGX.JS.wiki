@@ -1,4 +1,4 @@
-# Version 2.0
+# Version 1.5
 ### New Features
 * [OSE] The templater engine got it's own enhanced scripting engine, named `OSE` _OGX Scripting Engine_, which is JavaScript with a few twists / added keywords
 * [OML] `DynamicList` item is now accessible as variable from OML as `{{&item}}` or whatever is set as `as` flag in config of `DynamicList` via `OSE`
