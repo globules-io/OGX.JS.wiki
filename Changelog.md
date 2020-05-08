@@ -9,6 +9,7 @@
 * [CLI] the `CLI` is now available on all platform via npm/node.js
 * [Form] field `pattern` can be set either by config or in the html
 * [List] new method `unset`, list cache now supports combined indexes
+* [List] filtering with `in` now works with object to object
 * [Bind] refactored binds, new `Bind` class, now extendable
 * [Debug] new Debug class, only available in dev/debug builds.
 
