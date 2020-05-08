@@ -5,7 +5,6 @@
 * [Cache] cache-able loaded files are now stored in a new `Cache` class. 
 * [Templater] now uses `OSE` to manipulate and output HTML based on data, allows template in template, `getTemplate` now relies on `Cache`
 * [Uxi] new `cfind` method to faster globally retrieve another `Uxi` from the uxis' internal `Cache`
-* [Uxi] `container` in config is now `el`
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 * [CLI] the `CLI` is now available on all platform via npm/node.js
 * [Form] field `pattern` can be set either by config or in the html
@@ -15,6 +14,7 @@
 * [Debug] new Debug class, only available in dev/debug builds
 
 ### Breaking Changes
+* [Uxi] `container` in config is now `el`
 * [OML] variable used in `:Data` properties must now be set as `:OSE` tags, ie: `'mydata:OSE':{{#wathever}}` (vs old `'mydata:Data':#wathever`)
 * [OML] fetching preloaded json document now as `OSE`: `{{json NAME}}` vs `{{NAME.json}}`
 * [Route] to capture, must now be set to `/stage/users/id:[0-9]+` vs old `/stage/users/[0-9]+`
