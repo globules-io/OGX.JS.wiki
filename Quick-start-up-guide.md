@@ -6,7 +6,7 @@
 > To install the whole framework including the CLI (recommended), do
 
      npm init
-     npm i @globules-io/ogx.cli
+     npm i @globules-io/ogx.cli -g
 
 > To install the framework only
 
