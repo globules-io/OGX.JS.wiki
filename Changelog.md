@@ -26,6 +26,7 @@
 * [HTML] templates are now stored in `html/` (vs `html/templates`)
 * [List] `get` returns an object if `limit` is set to 1
 * [RouletteTree] `val()` now returns a single object
+* [Templater] `templatize` now requires the string first
 
 ### Bug fixes
 * [RouletteTree] losing touch swipe after disable then enable
