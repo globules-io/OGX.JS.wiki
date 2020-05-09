@@ -14,7 +14,7 @@ _Dots in Carousel_
 ## Create
 
      let config = {
-          container:_STRING_, //selector
+          el:_STRING_, //selector
           current:_INT_, //the current active light
           total:_INT_, //the total of lights to display
           clickable:_BOOL_ //if the lights are clickable
