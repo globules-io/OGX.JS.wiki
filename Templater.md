@@ -6,7 +6,7 @@
 
 ## Templating an object
 
-     let html = OGX.Templater.templatize(_OBJECT_, _TEMPLATE_, _DEBUG_);
+     let html = OGX.Templater.templatize(_STRING_, _OBJECT_);
 
 ## Simple echo
 
@@ -17,7 +17,7 @@
 >so, to replace the properties in a template with the actual values of an object, do
 
      let template = '<span>{{$name}}</span><span>{{$age}}</span><span>{{$home.state}}</span>';
-     let html = OGX.Templater.templatize(array[0], template);
+     let html = OGX.Templater.templatize(template, array[0]);
      //<span>Paul</span><span>20</span><span>ON</span>
 
 
@@ -37,20 +37,20 @@
 
 > means if the _age_ property of the object is bigger than 30, set (or create) a property _css_ on my object and give it a value of _"grey"_. Then add the value of the property _css_ inside the class attribute. Which would give, once the object is _templatized_:
 
-     let html = OGX.Templater.templatize(array[0], template); 
+     let html = OGX.Templater.templatize(template, array[0]); 
      //<div class="user blue"><span class="age">20</span></div>;
 
-     let html = OGX.Templater.templatize(array[0], template); 
+     let html = OGX.Templater.templatize(template, array[0]); 
      //<div class="user grey"><span class="age">50</span></div>;
 
 > In the following example, we create a new property _dage_ that takes and displays the value of the property _age_ if the property _age_hidden_ is not set to true.
 
      let template = '<span class="name">{{$name}}</span><span class="age">{{calc $age_hidden===true?$dage="":$dage=$age}}{{$dage}}</span>';
 
-     let html = OGX.Templater.templatize(array[0], template); 
+     let html = OGX.Templater.templatize(template, array[0]); 
      //<span class="name">Paul</span><span class="age">20</span>
 
-     let html = OGX.Templater.templatize(array[1], template); 
+     let html = OGX.Templater.templatize(template, array[1]); 
      //<span class="name">Gillian</span><span class="age"></span>
 
 > Note that in this case, we create a new property _dage_ onto our original object. If you wish to keep your original object intact, use @ (see _Using $ vs @_ bellow)
