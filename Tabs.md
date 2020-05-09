@@ -15,7 +15,7 @@
 ## Create
 
      let config = {
-          container:_SELECTOR_,
+          el:_SELECTOR_,
           list:_ARRAY_,
           enabled:_BOOLEAN_, //Defaults to true
           editable:_BOOLEAN_,  //Defaults to true
@@ -73,7 +73,7 @@
 ## Example
 
      let tabs = OGX.Object.create({
-          container:'#tabs', 
+          el:'#tabs', 
           icons:true, 
           icon_path:'/test/img', 
           list:[
