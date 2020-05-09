@@ -9,7 +9,7 @@
           }, ...
      }
 
-> Note that you can have as many paths as you want to preload sounds. The engine will automatically cache `mp3`, `wav` and `ogg`
+> Note that you can have as many paths as you want to preload sounds. The engine will automatically cache `mp3`, `wav` and `ogg` files.
 
 ## Get
      
@@ -18,10 +18,12 @@
      $(document).on(OGX.App.READY, function(){
           //everything has been preloaded, you can play a sound
 
-          app.getSound('click.mp3').play();
-          //or
-          OGX.Audio.playSound('click.mp3');
+           OGX.Audio.play('click.mp3');
+           //or 
+           OGX.Audio.get('click.mp3').play();
+           //or
+           OGX.Cache.get('snd', 'click').play();     
 
      });
 
-> Note that browser and webviews do not allow sounds to be play before any user interaction.
+> Note that file names must be unique across all preloaded folders. Also note that browser and webviews do not allow sounds to be play before any user interaction.
