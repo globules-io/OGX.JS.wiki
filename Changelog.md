@@ -12,7 +12,7 @@
 * [List] filtering with `in` now works with object to object
 * [Bind] refactored binds, new `Bind` class, now extendable
 * [NestList] now bindable/filterable (title only)
-* [Debug] new Debug class, only available in dev/debug builds
+* [Debug] new `Debug` class, only available in dev/debug builds
 
 ### Breaking Changes
 * [Uxi] `container` in config is now `el`
