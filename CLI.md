@@ -75,7 +75,10 @@
      ogx link views
      ogx link templates
      ogx link stages
+     ogx link css
      ogx link all
+
+> Note that `ogx link css` only links the extra css files located in `www/css/bin`. The css files created with views and stages are linked with `ogx link views` and `ogx link stages`
 
 ### Unlink
 
@@ -84,8 +87,11 @@
      ogx unlink views
      ogx unlink templates
      ogx unlink stages
+     ogx unlink css
      ogx unlink all
-     
+
+> Note that `ogx unlink css` only unlinks the extra css files located in `www/css/bin`. The css files created with views and stages are unlinked with `ogx link views` and `ogx link stages`    
+
 ### Compress
 
 > Back up and compress files contained in the following folders, then links the compressed files in `index.html`
