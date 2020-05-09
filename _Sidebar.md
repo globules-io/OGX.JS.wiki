@@ -1,4 +1,5 @@
 * [[Welcome|Home]]
+* [[News|News]]
 * [[Structure|Structure]]
 * [[Configuration|Configuration]]
 * [[Getting started|Quick-start-up-guide]]
