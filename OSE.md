@@ -92,13 +92,24 @@
 
        echo '<div class="image" style="background-image:&image.url"></div>';
 
-## Mixing command
+## Mixing commands
 
 > You can of course mix commands, for instance, to retrieve a file dynamically
 
      {{template $mytemplate}} //will get the template that $mytemplate resolves to
      {{json $myjson.someproperty}} //will get a jso document that $myjson resolves to then returns the prop/value
      {{ose myotherscript}} //include another script
+
+> Of course you can set variables and use standard javascript 
+
+     {{
+          @mytempvar = json myfile.mylist;
+          let somevar = 'some var';
+          loop @mytempvar as index object{
+               echo '<span>&object.name</span>'; 
+          }
+          return somevar;  
+     }}
 
 
 
