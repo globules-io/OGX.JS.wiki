@@ -12,7 +12,7 @@
 > The expected _CONFIG_ object is as follow
 
      {
-          container:false, //Mandatory, the selector
+          el:false, //Mandatory, the selector
           allowed:/^[a-z0-9\\!\\.\\?\\#\\@\\$\\-\\:\\(\\)\\/_,;%'"’ ]$/gi, //Optional, allowed chars
           forbidden:false, //Optional, regex, forbidden chars 
           mask:false, //Optional, see masking
@@ -51,7 +51,7 @@
      }
 
      OGX.Form.bindField({
-          container:'input[name="first_name"]',           
+          el:'input[name="first_name"]',           
           change_cb:onFieldChange, 
           wait:1500
      });
@@ -76,11 +76,11 @@
 
 > So to restrict to letters only with a max of 100 characters, pass
 
-     let config = {container:'input[name="first_name"]', allowed:/^[a-zA-Z]$/g, max:100}; 
+     let config = {el:'input[name="first_name"]', allowed:/^[a-zA-Z]$/g, max:100}; 
 
 > If you'd rather work with forbidden chars, use the forbidden parameter instead and omit the allowed parameter
 
-     let config = {container:'input[name="first_name"]', forbidden:/^[<>]$/g, max:100}; 
+     let config = {el:'input[name="first_name"]', forbidden:/^[<>]$/g, max:100}; 
 
 > Note that if _allowed_ if set, forbidden will be ignored.
 
@@ -106,7 +106,7 @@
 ### Config
 
       {
-          container:_SELECTOR_, //Mandatory, the selector
+          el:_SELECTOR_, //Mandatory, the selector
           allowed:false, //Optional, see fields
           forbidden:false, //Optional, see fields
           change_cb:_FUNCTION_, //Optional, callback fired upon change
@@ -119,7 +119,7 @@
 > In this case, config is an general configuration object that overrides fields settings unless specified, such as
 
      OGX.Form.bindForm({
-          container:'#myForm', 
+          el:'#myForm', 
           forbidden:/<>/, 
           wait:500,
           change_cb:onChange,
@@ -134,7 +134,7 @@
 > You can also set any of the flags available at form level or at field level.
 
      OGX.Form.bindForm({
-          container:'#myForm', 
+          el:'#myForm', 
           forbidden:/<>/, 
           wait:500,
           change_cb:onChange,
