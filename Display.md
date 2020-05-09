@@ -8,8 +8,7 @@
           template:_STRING_ or _OBJECT_ or false, //Optional, defaults to false
           html:_STRING_ or false, //Optional, defaults to false,
           oml:_OML_ //Optional, the oml for a placeholder, defaults to false,
-          css:_STRING_ or _OBJECT_ or false, //Optional, defaults to false,
-         
+          css:_STRING_ or _OBJECT_ or false, //Optional, defaults to false,         
      }
 
 ## Templates
@@ -73,3 +72,11 @@
 ## OML
 
 > If you need to render a more complex object via a display (like in the case of a [[DynamicList|DynamicList]] that would render different objects per item), you can use the `oml` property.
+
+     ...,
+     oml:{
+           "default:Carousel':{
+                ...
+           }
+      }
+
