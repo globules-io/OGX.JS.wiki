@@ -3,13 +3,13 @@
 > OGX.JS provides a mechanism to preload and store sounds. Add references to the sounds to be preload in the _app.json_ configuration such as
 
      {...,
-          preload:{
-               sounds:{
-                    path:"/snd",
-                    files:["click.mp3", "msg.mp3"]
-               }
+          preload:{              
+               "/snd":["click.mp3", "msg.mp3"]
+               
           }, ...
      }
+
+> Note that you can have as many paths as you want to preload sounds. The engine will automatically cache `mp3`, `wav` and `ogg`
 
 ## Get
      
