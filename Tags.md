@@ -19,7 +19,7 @@
 ## Config
 
      let config = {
-          container:_SELECTOR_,
+          el:_SELECTOR_,
           editable:true|false, //Allow user to type to search for tag or add tags (see user_add)
           add_new:true|false, //Allow user to add new tag that isn't in the list of tags of the component
           enabled:true|false,
