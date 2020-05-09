@@ -31,6 +31,6 @@
 
 > `find` will lookup going down the tree starting at the `uxi` you call it from
 
-> 'cfind' will lookup in the global object cache
+> `cfind` will lookup in the global object cache
           
    
