@@ -1,10 +1,10 @@
 # Version 1.1
 ### New Features
-* [OSE] The templater engine got it's own enhanced scripting engine, named `OSE` _OGX Scripting Engine_, which is JavaScript with a few twists / added keywords
-* [OML] `DynamicList` item is now accessible as variable from OML as `{{&item}}` or whatever is set as `as` flag in config of `DynamicList` via `OSE`
-* [Cache] cache-able loaded files are now stored in a new `Cache` class. 
+* [OSE]    The templater engine got it's own enhanced scripting engine, named `OSE` _OGX Scripting Engine_, which is JavaScript with a few twists / added keywords
+* [OML]   `DynamicList` item is now accessible as variable from OML as `{{&item}}` or whatever is set as `as` flag in config of `DynamicList` via `OSE`
+* [Cache]  cache-able loaded files are now stored in a new `Cache` class. 
 * [Templater] now uses `OSE` to manipulate and output HTML based on data, allows template in template, `getTemplate` now relies on `Cache`
-* [Uxi] new `cfind` method to faster globally retrieve another `Uxi` from the uxis' internal `Cache`
+* [Uxi]    new `cfind` method to faster globally retrieve another `Uxi` from the uxis' internal `Cache`
 * [Object] now has a cache where all living Uxis are stored and cached (via a List) for faster lookup
 * [CLI] the `CLI` is now available on all platform via npm/node.js
 * [Form] field `pattern` can be set either by config or in the html
