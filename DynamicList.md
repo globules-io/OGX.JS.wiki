@@ -24,7 +24,7 @@
 > _DynamicList_ can also be created on the fly, at runtime
 
     let config = {
-        container:_SELECTOR_,  //mandatory
+        el:_SELECTOR_,  //mandatory
         display:_OBJECT_,  //mandatory, the display object to use, see Display Object
         mode:'single|multi|toggle|hit|static',  //optional, defaults to 'single',
         reorder:_BOOLEAN_, //Optional, if the user can tap-hold-drag an item to change its position, defaults to false
@@ -269,7 +269,7 @@
 >In this example, we are displaying the name and the gender of every element of our list, using straight up HTML as template and the _'user'_ css class to style the template, inside a _'#list'_ HTML element of a page. Then we listen for user interactions over an item of the list.
 
      let dlist = new OGX.Object.create('DynamicList', {
-          container:'#list',
+          el:'#list',
           key:'id',
           display:{html:'<span class="name">{{$name}}</span><span class="gender">{{$gender}}</span>', css:'user'},
           list:array       
