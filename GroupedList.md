@@ -22,7 +22,7 @@
 ## Config
 
      let config = {
-          container:_SELECTOR_, //selector, required
+          el:_SELECTOR_, //selector, required
           display:_OBJECT_, //display object, required
           list:_ARRAY_|_LIST_, //the data
           group_by:_STRING_, //The common property to group with
@@ -190,7 +190,7 @@
 >In this example, the component will display a list of emails, grouped by date
 
      let config = {
-          container:'#mailbox', 
+          el:'#mailbox', 
           group_by:'date', 
           sort:{unix:-1},
           group_option:'daterange',
