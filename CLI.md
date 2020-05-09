@@ -128,6 +128,18 @@
 
      ogx set index index.php
 
+## Note
+
+> The proper workflow to switch from dev to prod
+
+     ogx prepare
+     ogx compress
+
+> To switch from prod to dev
+
+     ogx restore
+     ogx prepare
+
 
 
 
