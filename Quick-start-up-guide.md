@@ -3,7 +3,7 @@
 > To get started with OGX.JS, I recommend you to clone the [demo repo](https://github.com/globules-io/OGX.Demo) to get a first look and explore.
 
 ## Setup
-> To install the whole framework including the CLI, do
+> To install the whole framework including the CLI (recommended), do
 
      npm init
      npm i @globules-io/ogx.cli
