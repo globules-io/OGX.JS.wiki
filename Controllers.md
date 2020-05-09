@@ -10,5 +10,6 @@
           };
      };
 
-> You can create this file with the [[CLI|CLI]] by typing `ogx create controller NAME_OF_YOUR_CONTROLLER`
+> You can create this file with the [[CLI|CLI]] by typing 
+     ogx create controller NAME_OF_YOUR_CONTROLLER
    
