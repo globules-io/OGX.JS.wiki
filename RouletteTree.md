@@ -17,7 +17,7 @@
 ## Config
 
       {
-           container:_SELECTOR_, //Where to create the component
+           el:_SELECTOR_, //Where to create the component
            data:_OBJECT_, //Data tree
            groups:_ARRAY_, //group names per level,
            [all other properties for Roulette]
