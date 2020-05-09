@@ -28,7 +28,7 @@
 ## Instantiate
 
      let config = {
-          container:_SELECTOR_ , //Required, The selector for the target HTML element   
+          el:_SELECTOR_ , //Required, The selector for the target HTML element   
           date:_DATE_ ,  //Optional, the current date, either a parse-able date or JS Date object    
           layouts:_ARRAY_ //Optional, an array of layout
      };
@@ -55,7 +55,7 @@
 > You can also declare multiple layouts and switch from one another by swiping up/down. Then swiping left/right will increment the date based on the unit and value of the layout. The following configuration displays the days of a months. Swiping down switches the layout to rendering days of the current week.
 
      let config = {
-          container:_SELECTOR_,
+          el:_SELECTOR_,
           layouts:[
                {layout:'MONTH_DAYS', engine:'DAY_NUMBER', config:false},
                {layout:'WEEK_DAYS', engine:'DAY_NUMBER', config:false}
