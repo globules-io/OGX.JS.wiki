@@ -13,4 +13,24 @@
 > You can create this file with the [[CLI|CLI]] by typing 
 
      ogx create controller NAME_OF_YOUR_CONTROLLER
+
+> Then you can retrieve the objects you need by looking them up
+
+     OGX.Controllers.NAME_OF_YOUR_CONTROLLER = function(){
+          construct(this, 'Controllers.NAME_OF_YOUR_CONTROLLER ');
+          'use strict';    
+
+           let list;  
+           
+          this.construct = function(){
+               list = app.find('DynamicList', 'mylist');
+               //or
+               list = app.cfind('DynamicList', 'mylist');               
+          };
+     };
+
+> `find` will lookup going down the tree starting at the `uxi` you call it from
+
+> 'cfind' will lookup in the global object cache
+          
    
