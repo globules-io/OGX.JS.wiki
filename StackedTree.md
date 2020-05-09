@@ -19,7 +19,7 @@
 > _StackedTree_ can also be created on the fly, at runtime
 
      let config = {
-          container:_SELECTOR_, //Required, selector
+          el:_SELECTOR_, //Required, selector
           scope:_ARRAY_, //Optional, array of scope
           enabled:true|false, //Optional, defaults to true
           speed:_INT_ //Optional, Transition speed, defaults to 200,
@@ -48,7 +48,7 @@
 > Here is a practical example
 
      {
-          container:'#mydiv',...
+          el:'#mydiv',...
           data:[
                {label:'Meat', icon:'meat', items:[
                      {label:'Beef', icon:'beef'},
@@ -68,7 +68,7 @@
 > OGX.StackedTree supports scoping, meaning that, depending on your user class, you can chose to hide certain nodes of the tree. For instance, if you wish to display a bigger tree with more information if a user is logged, such as
 
      {
-          container:'#myDiv',
+          el:'#myDiv',
           scope:['public'],
           data:[
               {label:'Meat', icon:'meat', scope:['public', 'user']}, 
