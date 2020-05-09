@@ -3,8 +3,12 @@
 > To get started with OGX.JS, I recommend you to clone the [demo repo](https://github.com/globules-io/OGX.Demo) to get a first look and explore.
 
 ## Setup
+> To install the whole framework including the CLI, do
 
-> OGX.JS ecosystem does not require any specific development environment. All you need to start building is a local web server to host your OGX.JS application. Create a virtual host and point the root of the host to the `www` folder of the template. Clone this repo or download it as a `NPM package` by doing
+     npm init
+     npm i @globules-io/ogx.cli
+
+> To install the framework only
 
      npm init
      npm i @globules-io/ogx.js
