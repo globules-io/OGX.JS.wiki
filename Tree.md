@@ -30,7 +30,7 @@
 ## Config
   
     {
-          container:_SELECTOR_, //HTML element containing the tree
+          el:_SELECTOR_, //HTML element containing the tree
           editable:_BOOLEAN_, //Editable (drag-n-drop),         
           sort:_OBJECT_, //Sorting, see sub section
           toggle:_BOOLEAN_, //Selection mode, if enabled, items can be unselected once selected
@@ -97,7 +97,7 @@
 
 > You can of course set the types and tree after you have created the instance of `Tree`, such as
 
-     let tree = this.create('Tree', {container:'#tree', ...});
+     let tree = this.create('Tree', {el:'#tree', ...});
      tree.setTypes(types);
      tree.setTree(data);
 
