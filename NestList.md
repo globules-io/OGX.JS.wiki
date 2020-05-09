@@ -19,7 +19,7 @@
 > _NestList_ can also be created on the fly, at runtime
 
      let config = {
-          container:_SELECTOR_ //requited, the HTML element where to instantiate this component
+          el:_SELECTOR_ //requited, the HTML element where to instantiate this component
           scope:_ARRAY_ //optional, defaults to ['public']  
           list:_ARRAY_ //Array of items to display, depends on mode,
           map:_OBJECT_ //An optional map of properties (title, scope)
@@ -98,7 +98,7 @@ meaning the component will display all containers that match the _admin_ OR _fin
 Here is an example of a configuration for the component.
 
      let config = {
-          container:'#mydiv', 
+          el:'#mydiv', 
           scope:['admin', 'finance'],
           list:[
                {title:'Permissions', body:'some html', scope:['admin'], open:false},
