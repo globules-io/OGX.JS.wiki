@@ -20,7 +20,7 @@
 ## Create
    
      let config = {
-          container:_SELECTOR_,
+          el:_SELECTOR_,
           enabled:true|false, //default to true
           list:_ARRAY_, //Required, an array of strings or objects
           value:_CURRENT_VALUE_ //Required, the value to display at start
@@ -127,6 +127,6 @@
 
 > To create an infinite looping roulette that display numbers from 1 to 10 and display 5
 
-     let config = {container:'#myDIV', list:[{label:'01', value:1}, {label:'02', value:2}, ...], value:5);
+     let config = {el:'#myDIV', list:[{label:'01', value:1}, {label:'02', value:2}, ...], value:5);
      let roulette = new OGX.Roulette(config);
 
