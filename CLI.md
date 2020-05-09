@@ -92,6 +92,12 @@
 
 > Note that `ogx unlink css` only unlinks the extra css files located in `www/css/bin`. The css files created with views and stages are unlinked with `ogx link views` and `ogx link stages`    
 
+### Prepare
+
+> Prepare is the all in one command to unlink then list and link all files.
+
+     ogx prepare
+
 ### Compress
 
 > Back up and compress files contained in the following folders, then links the compressed files in `index.html`
