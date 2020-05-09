@@ -21,7 +21,7 @@
 > Example
 
      {"selector:Chat":{
-          "container":"#chat",
+          "el":"#chat",
           "users":[
                {"_id":1, "first_name":"John", "last_name":"Cena"},
                {"_id":2, "first_name":"Dwayne", "last_name":"Johnson"},
@@ -34,7 +34,7 @@
 ## Create
 
      let config = {
-          container:_SELECTOR_, //required, the selector for the HTML element
+          el:_SELECTOR_, //required, the selector for the HTML element
           users:_ARRAY_, //an array of objects representing a list of users
           key:_STRING_, //the unique property such as an id common to the list of users
           user:_KEY_, //the current user respecting the key property,
