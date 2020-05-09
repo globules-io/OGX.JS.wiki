@@ -1,12 +1,14 @@
 > OGX.JS comes, since v1.1, with it's own console, only in dev builds.
 
 ### Levels
-> The debugger has 4 levels of debugging. 
+> The debugger has 6 levels of debugging. 
  
       0 => No output
       1 => Errors only
       2 => Warnings
       3 => Info
+      4 => Verbose
+      5 => Details
 
 > You can set the output level by passing the level(s) you want to listen to.
 
