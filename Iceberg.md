@@ -15,7 +15,7 @@
 
 ## Create
      let config = {
-          container:_SELECTOR_, 
+          el:_SELECTOR_, 
           left:_WIDTH_ or _OBJECT_, //Optional
           top:_HEIGHT_ or _OBJECT_, //Optional
           main:_OBJECT_, //Optional
@@ -50,7 +50,7 @@
 > If you wish to auto instantiate objects within the components, pass an OML node, such as
 
      let config = {
-          container:_SELECTOR_, 
+          el:_SELECTOR_, 
           left:{width:"50%", "node:OML":{"default:Views.MyView":{template:"SomeTemplate"}}       
           main:{"node:OML":{"default:Views.MyView":{template:"SomeTemplate"}}},
           right:{width:"200px", "node:OML":{"default:Views.MyView":{html:'<div class="myclass"></div>'}
