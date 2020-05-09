@@ -52,6 +52,22 @@
 
       ogx jsons
 
+### Fonts
+
+> To list all folders and all fonts in each folder of the `www/fonts` folder, then create `www/css/bin/fonts.css` with the font declarations in it then link it to the `index.html`
+
+      ogx fonts
+
+> Then when `OGX.JS` is going to preload, it will create an invisible element with some text with a css set to a font variation, then later deleted to ensure all fonts are ready. Note that the expected font format is
+
+      fontname-variation.ext
+
+> such as
+
+      roboto-regular.ttf      
+
+> Note that this command must be run again if the `link` or `unlink` commands are used.
+
 ### Link
 
 > To list all files of a type, and link them in to the head tag of `index.html`. Note that this is done automatically when using the `create` command.
