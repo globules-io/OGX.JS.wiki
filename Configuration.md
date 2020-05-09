@@ -39,3 +39,5 @@
 
      ogx jsons
 
+> to learn to how use the CLI to fill your config, head over to the [[CLI wiki|https://github.com/globules-io/OGX.JS/wiki/CLI]]
+
