@@ -110,6 +110,12 @@
      www/js/controllers
      www/js/stages
 
+### Set
+
+> To change an option of the CLI, such as the default index page from index.html to index.php, do
+
+     ogx set index index.php
+
 
 
 
