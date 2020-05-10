@@ -36,7 +36,7 @@
 
 ### Images
 
-> To list all image files present in your `www/img` folder, and link them in the `preload` tag of `app.json`
+> To list all image files present in your `www/img` folder and all the images in each theme, and link them in the `preload` tag of `app.json`
 
       ogx images
 
@@ -54,7 +54,7 @@
 
 ### Fonts
 
-> To list all folders and all fonts in each folder of the `www/fonts` folder, then create `www/css/bin/fonts.css` with the font declarations in it then link it to the `index.html`
+> To list all folders and all fonts in each folder of the `www/fonts` folder, and all the fonts in each theme, then create `www/css/bin/fonts.css` with the font declarations in it then link it to the `index.html`
 
       ogx fonts
 
