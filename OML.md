@@ -63,21 +63,20 @@
 
       property:Bind
 
-> List of properties to capture for a route
-
-      properties:Route
-
 > Origin allowed for a route
 
       origin:Route
 
-> Captured parameter from a route
-
-      something:Route.Property      
-
 > Get/Tranform data
 
-      someString:Data
+      someString:OSE
+
+> Note that if you are transforming a template with OSE but your script variables are all global, you can pass an empty string to force evaluation, such as
+
+      ...,
+      "tempate":"MyTemplate",
+      "data:OSE":""
+    
 
 > **NEW** Get data from db (mongogx)
 
