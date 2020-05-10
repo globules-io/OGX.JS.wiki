@@ -89,9 +89,10 @@
      ogx unlink templates
      ogx unlink stages
      ogx unlink css
+     ogx unlink js
      ogx unlink all
 
-> Note that `ogx unlink css` only unlinks the extra css files located in `www/css/bin`. The css files created with views and stages are unlinked with `ogx link views` and `ogx link stages`    
+> Note that `ogx unlink css` only unlinks the extra css files located in `www/css/bin` and that `ogx unlink js` only unlinks the extra js files located in `www/js/bin`. The js and css files created with the CLI (controllers, views and stages) are unlinked with `ogx unlink controllers`, `ogx unlink views` and `ogx unlink stages`.   
 
 ### Prepare
 
