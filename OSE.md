@@ -61,7 +61,7 @@
 
       echo 'hey ';
       /* do some other stuff */
-      echo 'ho';
+      echo ho;
 
 > The end of the script would return
 
@@ -70,6 +70,8 @@
 > Same as
    
        return 'hey ho';
+
+> Note that you can omit the quotes when using echo
 
 ### uxi
 > The `uxi` keyword is used to point to a live object.
