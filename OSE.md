@@ -92,6 +92,12 @@
 
        echo '<div class="image" style="background-image:&image.url"></div>';
 
+> All together
+      
+      loop $images as index image {
+           echo '<div class="image"><span class="increment">&index</div><img src="&image.url" height="&image.height" width="&image.width">';
+      }  
+
 ## Mixing commands
 
 > You can of course mix commands, for instance, to retrieve a file dynamically
