@@ -76,9 +76,10 @@
      ogx link templates
      ogx link stages
      ogx link css
+     ogx link js
      ogx link all
 
-> Note that `ogx link css` only links the extra css files located in `www/css/bin`. The css files created with views and stages are linked with `ogx link views` and `ogx link stages`
+> Note that `ogx link css` only links the extra css files located in `www/css/bin` and that `ogx link js` only links the extra js files located in `www/js/bin`. The js and css files created with controllers, views and stages are linked with `ogx link controllers`, `ogx link views` and `ogx link stages`.
 
 ### Unlink
 
