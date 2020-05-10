@@ -2,7 +2,7 @@
 
      {{
           loop $images as index image {
-               echo '<div class="image"><span class="increment">&index</div><img src="&image.url" height="&image.height" width="&image.width">';
+               echo <div class="image"><span class="increment">&index</div><img src="&image.url" height="&image.height" width="&image.width">;
           }         
      }}
 
