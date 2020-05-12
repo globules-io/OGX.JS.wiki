@@ -21,6 +21,15 @@
      "stage1:Stages.Stage":{"template":"Stage", "use":true, "anim":false}
 
 
+### anim
+
+> Animations can be use when switching from one stage to the other. If one of the two stages involved has an animation, it is used to transition between the two. If both have an anim, each stage is shown with its own anim.
+
+     "anim":false //no anim
+     "anim":"swap" //vertical swap between stages
+     "anim":"flip" //vertical flip between stages
+
+
 ## Skeleton
 
 > Due to the architecture of the framework, a stage must use the following skeleton.
