@@ -18,7 +18,7 @@
 
 > For instance, a stage declared as OML in app.json
 
-     "stage1:Stages.Stage":{"template":"Stage", "use":true}
+     "stage1:Stages.Stage":{"template":"Stage", "use":true, "anim":false}
 
 
 ## Skeleton
