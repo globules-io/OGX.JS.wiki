@@ -153,5 +153,5 @@
 > To switch back to dev/debug
      
      ogx restore
-     ogx prepare
      ogx dev
+     ogx prepare     
