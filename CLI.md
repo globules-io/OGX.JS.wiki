@@ -130,18 +130,28 @@
 
      ogx set index index.php
 
+### Dev
+
+> To link in index file and use OGX.JS dev/debug version
+
+     ogx dev
+
+### Prod
+
+> To link in index file and use OGX.JS production version
+
+     ogx prod
+
 ## Workflow
 
-> The proper simplified workflow to switch from `dev` to `prod`
+> The proper simplified workflow to release a production build
 
+     ogx prod
      ogx prepare
      ogx compress
 
-> To switch from `prod` to `dev`
-
+> To switch back to dev/debug
+     
      ogx restore
      ogx prepare
-
-
-
-
+     ogx dev
