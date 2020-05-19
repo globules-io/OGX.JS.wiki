@@ -28,6 +28,7 @@
 * [List] `get` returns an object if `limit` is set to 1
 * [RouletteTree] `val()` now returns a single object
 * [Templater] `templatize` now requires the string first
+* [DynamicList] unified methods with `OGX.List`, `replace` now `findReplace`, `update` now `findUpdate` and `getIndex` now `findIndex`
 
 ### Bug fixes
 * [RouletteTree] losing touch swipe after disable then enable
