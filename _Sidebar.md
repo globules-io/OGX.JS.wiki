@@ -1,10 +1,10 @@
 * [[Welcome|Home]]
 * [[News|News]]
+* [[Changelog|Changelog]]
 * [[Structure|Structure]]
 * [[Configuration|Configuration]]
 * [[Getting started|Quick-start-up-guide]]
 * [[CLI|CLI]]
-* [[Changelog|Changelog]]
 * Core   
    * [[App|Core]]
    * [[OML|OML]]
