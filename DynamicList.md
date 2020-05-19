@@ -106,8 +106,9 @@
     list.delete(_INDEX_); //This is the display index here, must be displayed
     list.deleteSelection(); //Delete the selected items
     list.findDelete(_PROPERTY_, _VALUE_, _LIMIT_); //Find and delete items, returns array of deleted items
-    list.replace(_PROPERTY_, _VALUE_, _NEW_OBJECT_); //Finds and replace first match, returns true|false
-    list.update(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _LIMIT_); //Finds and updates first match with a partial or complete object, returns number of updated items    
+    list.findReplace(_PROPERTY_, _VALUE_, _NEW_OBJECT_); //Finds and replace first match, returns true|false
+    list.findUpdate(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _LIMIT_); //Finds and updates first match with a partial or complete object, returns number of updated items    
+    list.findIndex(_PROPERTY_, _VALUE_) //Find the index of the first object containing the property/value combination
 
 ## Select
     list.select(_PROPERTY_, _VALUE_); //Adds items to selection array and return it (or object if single mode)
