@@ -42,7 +42,7 @@
 
      let config = {       
         id:'myWindow',
-        head: OGX.Window.HEAD_NONE,
+        head: OGX.Window.HEAD_NONE, //or 'none'
         width: '50%'       
      };  
      let win = app.addWindow(config);
@@ -55,7 +55,7 @@
 
     let config = {
         id:'myWindow',
-        head: OGX.Window.HEAD_BACK,
+        head: OGX.Window.HEAD_BACK, //or 'back'
         width: '300px',
         anim: OGX.Window.ANIM_LEFT,
         scroll:true     
@@ -70,7 +70,7 @@
 
      let config = {       
         id:'myWindow',
-        head: OGX.Window.HEAD_BACK,
+        head: 'back',
         width:'50%',
         'node:OML':[
              {'default:Html':{
@@ -84,7 +84,7 @@
 
      let config = {       
         id:'myWindow',
-        head: OGX.Window.HEAD_BACK,
+        head: 'back',
         width:'50%',
         'node:OML':[
              {'default:Container':{
