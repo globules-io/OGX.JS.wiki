@@ -43,9 +43,7 @@
      OGX.Object.render(this, {"#selector:Calendar":{}});
 
      //from OGX.Object
-     let calendar = OGX.Object.create('Calendar', config);
-
-     
+     let calendar = OGX.Object.create('Calendar', config);    
      
 
 > By default, OGX.Calendar uses a single layout, _MONTH_DAYS_, paired with the _DAY_NUMBER_ engine, which results in a standard calendar displaying days per month. Swiping left or right decrements/increments the month.
@@ -170,6 +168,11 @@
          setTimeout(graph, 0);
          return el;   
      };
+
+### Set/Get Date
+
+      calendar.val(); //get date
+      calendar.val('2010-10-01'); //set date
 
 
 
