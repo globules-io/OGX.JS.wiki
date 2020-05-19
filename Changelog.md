@@ -32,6 +32,7 @@
 
 ### Bug fixes
 * [RouletteTree] losing touch swipe after disable then enable
+* [GridSwiper] fix swipe not working in Popup
 
 ***
 # Version 1.0
