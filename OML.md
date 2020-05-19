@@ -142,7 +142,7 @@
           "live":["myView"],                             
           "0:400":{
                "myWindow:Window":{
-                    "style":"OGX.Window.HEAD_BACK",
+                    "head":"back",
                     "width":"80%",
                      "height":"100%",
                      "node:OML":{
