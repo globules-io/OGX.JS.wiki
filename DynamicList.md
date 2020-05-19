@@ -142,7 +142,7 @@
 
 >To update a selected object in the list from a partial object and without rendering the entire list, do
 
-    list.update('id', 1, {name:'Chaddy'});
+    list.findUpdate('id', 1, {name:'Chaddy'});
 
 >This is useful for instance, if the end user edits the value, via a form or another view, of a property of a selected object, and that change should be reflected in the display.
 
