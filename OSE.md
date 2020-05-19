@@ -92,7 +92,7 @@
         
 > The new variables: `image`, `index`, `property `and `value `will be accessible starting with `&`
 
-       echo '<div class="image" style="background-image:&image.url"></div>';
+       echo '<div class="image" style="background-image:url(&image.url)"></div>';
 
 > All together
       
