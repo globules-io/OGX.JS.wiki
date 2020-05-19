@@ -114,7 +114,7 @@
           @mytempvar = json myfile.mylist;
           let somevar = 'some var';
           loop @mytempvar as index object{
-               echo '<span>&object.name</span>'; 
+               echo <span>&object.name</span>; 
           }
           return somevar;  
      }}
