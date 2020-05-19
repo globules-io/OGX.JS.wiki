@@ -1,4 +1,4 @@
-> _DynamicList_ is an object to manipulate and  display a list of objects (Views, Templates, or more OML trees).
+> _DynamicList_ is an object to manipulate and  display a list of objects (Views, Templates, or more OML trees). It extends [[List|List]] and most its methods are a mirror of `OGX.List`.
 
 <p align="center"><img src="https://drive.google.com/uc?export=view&id=1uLtTFypBY1FyIRnwQB3ZKRs6A-v6EM7r" style="display:inline-block; margin:auto;"/></p>
 
