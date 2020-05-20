@@ -34,7 +34,7 @@
 ### Bug fixes
 * [RouletteTree] losing touch swipe after disable then enable
 * [GridSwiper] fix swipe not working in Popup
-* [Calendar] fix display date not same as date when init with date
+* [Calendar] fix display date not same as date when init with date, select date while swiping
 
 
 ***
