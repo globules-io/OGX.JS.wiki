@@ -13,6 +13,7 @@
 * [Bind] refactored binds, new `Bind` class, now extendable
 * [NestList] now bindable/filterable (title only)
 * [Debug] new `Debug` class, only available in dev/debug builds
+* [Calendar] date can be passed as string YYYY-MM-DD
 
 ### Breaking Changes
 * [Uxi] `container` in config is now `el`
@@ -33,7 +34,8 @@
 ### Bug fixes
 * [RouletteTree] losing touch swipe after disable then enable
 * [GridSwiper] fix swipe not working in Popup
-* [Calendar] date can be passed as string YYYY-MM-DD
+* [Calendar] fix display date not same as date when init with date
+
 
 ***
 # Version 1.0
