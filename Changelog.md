@@ -33,6 +33,7 @@
 ### Bug fixes
 * [RouletteTree] losing touch swipe after disable then enable
 * [GridSwiper] fix swipe not working in Popup
+* [Calendar] date can be passed as string YYYY-MM-DD
 
 ***
 # Version 1.0
