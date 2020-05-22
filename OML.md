@@ -161,6 +161,53 @@
 
 > In this example, depending on the screen size, the view `MyView` will be located on the stage (at `#mydiv`) or will be located inside the `myWindow` Window.
 
+### Binding
+> You can bind controls to DynamicList to act as a filtering control. You can use as many controls per property as you need.
+
+> Binding  a simple input element to a DynamicList
+
+     "#mylist:DynamicList":{
+          ...,
+          "name:Bind":{
+               "object":"input[name=\"name\"]",
+               "action":"filter",
+               "mode":"in",
+               "min_length":2
+          }
+     }
+
+> Binding a Uxi to the list as control
+
+     "#mylist:DynamicList":{
+          ...,
+          "active:Bind":{
+               "object:OSE":"{{uxi test_switch:Switch}}",
+               "action":"filter",
+               "mode":"eq"
+          }
+     }
+
+> Binding multiple controls, in this case, filter a date by using a range (start_date and end_date)
+
+     "#mylist:DynamicList":{
+          ...,
+          "active:Bind":[
+               {
+                    "date:OSE":"{{uxi start_date:Calendar}}",
+                    "action":"filter",
+                    "mode":"gte"
+               },
+               {
+                    "date:OSE":"{{uxi end_date:Calendar}}",
+                    "action":"filter",
+                    "mode":"lte"
+               }
+          ]
+     }
+
+
+
+
 ### Scope & Fork
 
 > The scope node is a fork that redirects the OML flow depending on the end user scope. For instance, if your application supports multiple user types, and that some parts of your application is restricted to a certain scope (user type), then you can you the node scope redirect to the proper node.
