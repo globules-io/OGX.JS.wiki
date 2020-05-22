@@ -52,6 +52,8 @@
    * [[Tags|Tags]]
    * [[Tree|Tree]]
    * [[TreedList|TreedList]]   
+* Binding
+   * [[Bind|Bind]]
 * Helpers
    * [[Color|Color]]
    * [[Data|Data]]
