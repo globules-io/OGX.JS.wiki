@@ -30,6 +30,7 @@
       echo
       uxi
       for cyclable as [index or object or value] [object or value] 
+      mongogx
 
 ### template
 > The `template` keyword is used to load and return as string, a preloaded HTML template.
@@ -99,6 +100,17 @@
       loop $images as index image {
            echo '<div class="image"><span class="increment">&index</div><img src="&image.url" height="&image.height" width="&image.width">';
       }  
+
+### mongogx
+
+> If you use [[MongOGX|https://github.com/globules-io/MongOGX]] as a local database, you get fetch some data and pass it to any object using OSE, such as
+
+      mongogx.DB.COL.find(QUERY)
+
+> A concrete example
+
+      mongogx.my_project.users.find({});
+
 
 ## Mixing commands
 
