@@ -11,6 +11,7 @@
 * [List] new method `unset`, list cache now supports combined indexes
 * [List] filtering with `in` now works with object to object
 * [Bind] refactored binds, new `Bind` class, now extendable
+* [Bind] Binds can and should be set in OML, multiple binds per property supported
 * [NestList] now bindable/filterable (title only)
 * [Debug] new `Debug` class, only available in dev/debug builds
 * [Calendar] date can be passed as string YYYY-MM-DD
