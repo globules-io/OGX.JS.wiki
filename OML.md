@@ -187,18 +187,18 @@
           }
      }
 
-> Binding multiple controls, in this case, filter a date by using a range (start_date and end_date)
+> Binding multiple controls, in this case, filter a `date` by using a range (`start_date` and `end_date`)
 
      "#mylist:DynamicList":{
           ...,
-          "active:Bind":[
+          "date:Bind":[
                {
-                    "date:OSE":"{{uxi start_date:Calendar}}",
+                    "object:OSE":"{{uxi start_date:Calendar}}",
                     "action":"filter",
                     "mode":"gte"
                },
                {
-                    "date:OSE":"{{uxi end_date:Calendar}}",
+                    "object:OSE":"{{uxi end_date:Calendar}}",
                     "action":"filter",
                     "mode":"lte"
                }
