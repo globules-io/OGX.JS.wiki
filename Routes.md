@@ -58,7 +58,17 @@
            }
      }
 
-     
+### Origin
+> You can request that a route can only be visited if the url of the current stage matches a certain origin.
+  
+
+     {"stage1/users":{
+          ...,
+          "origin:Route": "self,stage1/intro",
+     }}
+
+> `self` refers to the same route. You can allow multiple origins by separating them with a coma.
+
 
 ### Navigation
 
