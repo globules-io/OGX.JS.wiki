@@ -22,9 +22,9 @@
 
 > You can also generate data from a route, using a dynamic route and and OML node. If the following example, the possible elements of node receive "id":[capture id]
 
-#### version 1.5
+#### version 1.1
 
-> In version 1.5, `data:Route` is gone and replaced by
+> In version 1.1, `data:Route` is gone and replaced by
 
      "stage1/users/(id:[0-9]+)/profile":{
            ...,
