@@ -22,9 +22,6 @@
 
 > You can also generate data from a route, using a dynamic route and and OML node. If the following example, the possible elements of node receive "id":[capture id]
 
-#### version 1.1
-
-> In version 1.1, `data:Route` is gone and replaced by
 
      "stage1/users/(id:[0-9]+)/profile":{
            ...,
@@ -35,51 +32,29 @@
 
       "data:OSE":"{{json crumb id}}
 
-#### version 1.0
- 
-     {"stage1/users/([0-9]+)/profile":{
-          "data:Route":["id"],
-           ...
-     }
-
-> Then you can pass that data back to the destination object, such as
- 
-     {"stage1/users/([0-9]+)/profile":{
-          "data:Route":["id"],
-          "#somediv:Views.MyView":{
-                "myvar:Route.Data":"{{$id}}
-           }
-     }
-
-> In this case, the config object for the view `MyView` will end up having a new property `myvar`, which will have for value the capture.
 
 > Important thing to remember here. If you choose the name your property `data` for the captured data, then any templating done over the view will use that data object.
 
-     {"stage1/users/([0-9]+)/profile":{
-          "data:Route":["id"],
+     {"stage1/users/id:([0-9]+)/profile":{
           "#somediv:Views.MyView":{
-                "data:Route.Data":"{{$id}}.json"
+                "data:OSE":"{{json $id}}"
            }
      }
-
-> If you use `.json` as extension in your `Route.Data` value, then OGX will load and set the value of the property to the loaded json dataset.
 
 > You can also link to a global variable, in our case `users`
 
-     {"stage1/users/([0-9]+)/profile":{
-          "data:Route":["id"],
+     {"stage1/users/id:([0-9]+)/profile":{
           "#somediv:Views.MyView":{
-                "data:Route.Data":"#users[{{$id}}]"
+                "data:OSE":"{{#users[$id]}}"
            }
      }
 
-> And to pass as data the entire captured object, in our case `{id:123}`, set your value to `true`:
+> And to pass as data the entire captured object, in our case `{id:123}`, set your value to `""`:
 
 
-     {"stage1/users/([0-9]+)/profile":{
-          "data:Route":["id"],
+     {"stage1/users/id:([0-9]+)/profile":{
           "#somediv:Views.MyView":{
-                "data:Route.Data":true
+                "data:OSE":""
            }
      }
 
