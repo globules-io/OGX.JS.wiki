@@ -11,6 +11,7 @@
 
 
 ## 1.1.0
+
 ### New Features
 * [OSE] The templater engine got it's own enhanced scripting engine, named `OSE` _OGX Scripting Engine_
 * [OSE] Full support of [[MongOGX|https://github.com/globules-io/MongOGX]] find queries in `OML`
