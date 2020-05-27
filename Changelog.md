@@ -1,4 +1,8 @@
 # Version 1.1
+* [List] fix obj to obj comparison in mode 'in'
+
+## 1.1.2
+* [OML] hotfix 
 
 ## 1.1.1
 * [Router] added origin:Route 'self'
