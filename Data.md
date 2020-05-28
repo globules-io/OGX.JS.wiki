@@ -49,16 +49,6 @@
 
      let bool = OGX.Data.isOML(someObject);
 
-### stringToVal
-
-> Auto convert a string to appropriate type.
-
-     let val = OGX.Data.stringToVal(__string);
-
-     OGX.Data.stringToVal('true'); //return true
-     OGX.Data.stringToVal('false'); //return false
-     OGX.Data.stringToVal('1'); //return 1  
-
 ### isFloat
 
 > Test if a variable is a float
@@ -84,6 +74,16 @@
 
      console.log(OGX.Data.pad('654', 5, -1, '0'); // '00654'
      console.log(OGX.Data.pad('654', 5, 1, '0'); // '65400'
+
+### stringToVal
+
+> Auto convert a string to appropriate type.
+
+     let val = OGX.Data.stringToVal(__string);
+
+     OGX.Data.stringToVal('true'); //return true
+     OGX.Data.stringToVal('false'); //return false
+     OGX.Data.stringToVal('1'); //return 1  
 
 
 
