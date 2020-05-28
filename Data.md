@@ -7,7 +7,10 @@
      OGX.Data.props(__obj, __array);
      OGX.Data.clone(__obj);
      OGX.Data.isOML(__obj);
+     OGX.Data.isFloat(__val);
+     OGX.Data.isInt(__val);
      OGX.Data.stringToVal(__string);
+
 
 ### Merge
 
