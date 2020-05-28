@@ -9,6 +9,8 @@
      OGX.Data.isOML(__obj);
      OGX.Data.isFloat(__val);
      OGX.Data.isInt(__val);
+     OGX.Data.addDec(__n);
+     OGX.Data.pad(__n, __length, __direction, __string);
      OGX.Data.stringToVal(__string);
 
 
