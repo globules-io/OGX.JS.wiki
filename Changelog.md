@@ -1,5 +1,8 @@
 # Version 1.1
 
+## 1.1.4
+* [DynamicList] Added OML support in findDelete, findUpdate, refresh
+
 ## 1.1.3
 * [List] fix obj to obj comparison in mode 'in'
 
