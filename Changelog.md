@@ -1,4 +1,12 @@
 # Version 1.1
+## 1.1.6
+* [Controllers] fix destroy, remove obsolete el tag
+* [Router] allow same element ids per stage
+
+## 1.1.5
+* [Uxi] Faster clear, additional debug messages
+* [Object] additional debug messages
+* [Theme] Default template update
 
 ## 1.1.4
 * [DynamicList] Added OML support in findDelete, findUpdate, refresh
