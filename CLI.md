@@ -140,6 +140,18 @@
 
      ogx prod
 
+### Build
+
+> To build via external tool
+
+     ogx build android debug
+
+### Deploy
+
+> To deploy a build to a device
+
+     ogx deploy android debug
+
 ## Workflow
 
 > The proper simplified workflow to release a production build
