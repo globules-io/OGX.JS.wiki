@@ -1,4 +1,11 @@
 # Version 1.1
+
+## 1.1.8
+* [NET] additional messages, fix sounds not loaded on iOS
+
+## 1.1.7
+* [NET] fix path issues with Cordova
+
 ## 1.1.6
 * [Controllers] fix destroy, remove obsolete el tag
 * [Router] allow same element ids per stage
