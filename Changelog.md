@@ -1,5 +1,11 @@
 # Version 1.1
 
+## 1.1.10
+* [Build] fix bad 1.1.9 build
+
+## 1.1.9
+* [Popup] interactive icons
+
 ## 1.1.8
 * [NET] additional messages, fix sounds not loaded on iOS
 
