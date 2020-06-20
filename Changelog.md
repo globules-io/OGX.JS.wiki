@@ -7,7 +7,7 @@
 * [Tags] hidden input as string (vs array) is max set to 1
 
 ## 1.1.11
-* Broken build
+* [Build] version bump due to broken npm publish
 
 ## 1.1.10
 * [Build] fix bad 1.1.9 build
