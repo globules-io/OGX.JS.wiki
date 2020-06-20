@@ -1,5 +1,14 @@
 # Version 1.1
 
+## 1.1.12
+* [RouletteTree] fix enable roulette not enabled
+* [RouletteTree] fix val() return no val if no action
+* [Tags] supports forms via hidden input (read only)
+* [Tags] hidden input as string (vs array) is max set to 1
+
+## 1.1.11
+* Broken build
+
 ## 1.1.10
 * [Build] fix bad 1.1.9 build
 
