@@ -1,5 +1,10 @@
 # Version 1.1
 
+## 1.1.13
+* [Data] stringToVal JSON support
+* [Popup] fix resize from left side with anim scale or fade
+* [DynamicList] fix bind with RoulettreTree with no value
+
 ## 1.1.12
 * [RouletteTree] fix enable roulette not enabled
 * [RouletteTree] fix val() return no val if no action
