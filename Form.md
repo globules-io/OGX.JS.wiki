@@ -195,6 +195,14 @@
 
      OGX.Form.populateForm('#myForm', obj);   
 
+> Note that `populateForm` also supports _deep paths_, such as
+
+     <input type="text" name="created.date">
+
+> will be populated from
+
+     {created:{date:'1980-01-01'}, ...}
+
 ### Validate 
 
 > You can also validate a form if the native HTML5 validation is not available (like on iOS Webview at the time this documentation is being written). Note that it still requires the `pattern` and required `attributes`.
