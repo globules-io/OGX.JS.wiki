@@ -1,5 +1,12 @@
 # Version 1.1
 
+## 1.1.14
+* [List] prevent rare issue where item is showing as match with no match
+* [List] List fix 'in' string to array of strings comparison
+* [Data] fix typo in JSON conversion
+* [RouletteTree] blured + setVal prevent focus Roulette
+* [DynamicList] fix mode multi list with no key unselect
+
 ## 1.1.13
 * [Data] stringToVal JSON support
 * [Popup] fix resize from left side with anim scale or fade
