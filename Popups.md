@@ -291,8 +291,8 @@
 
 ## Move
 
-    app.centerPopup(_NAME_);
-    app.movePopup(_NAME_, _X_, _Y_);
+    app.centerPopup(_ID_);
+    app.movePopup(_ID_, _X_, _Y_);
 
 > Note that is your popup has _center_ set to _true_, the popup will always recenter on its own. Also note that if the popup size was initially defined as a relative value (%), then the popup will also resize when the interface resizes.
 
@@ -300,7 +300,7 @@
 
 > You can lookup and remove a popup from the `app` object
 
-     app.removePopup(_NAME_, _ANIMATION_, _CALLBACK_, _CB_PARAMS_);
+     app.removePopup(_ID_, _ANIMATION_, _CALLBACK_, _CB_PARAMS_);
 
 > Deleting a popup will also call the _destroy_ method of any view embedded inside the popup. Note that if you want to remove a popup with no animation, you can pass `false` or `OGX.Popup.NOANIM`. If no _animation_ value is passed, the popup will be removed reusing the animation used to show that popup. 
 
