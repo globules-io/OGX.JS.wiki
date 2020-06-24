@@ -164,14 +164,14 @@
 
 > You can at any time update the buttons of your popup by doing
 
-     app.find('Popup', _POPUP_NAME_).setButtons(_ARRAY_);
+     app.cfind('Popup', _POPUP_NAME_).setButtons(_ARRAY_);
 
 #### Enable/Disable
 
 > You can enable/disable the buttons of the popup by doing
 
-     app.find('Popup', _POPUP_NAME_).enableButtons();
-     app.find('Popup', _POPUP_NAME_).disableButtons();
+     app.cfind('Popup', _POPUP_NAME_).enableButtons();
+     app.cfind('Popup', _POPUP_NAME_).disableButtons();
 
 ## Scroll
 
@@ -199,12 +199,13 @@
 
 > To retrieve an object (such as a View) from a Popup, do
 
-     app.find(OGX.Popup.NAME, 'my_popup').find(OGX.View.NAME, 'MyView');
+     app.cfind(OGX.Popup.NAME, 'my_popup').find(OGX.View.NAME, 'MyView');
 
 > Or you can also look that view up from a parent `Uxi`
 
      this.find(OGX.View.NAME, 'MyView');
 
+> Note that `cfind` uses the app's cache, while `find` lookups down the tree of an object's nodes
 
 ## Icons
 
