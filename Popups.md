@@ -58,18 +58,18 @@
           id:'MyPopup', 
           width:400, 
           height:300,          
-          anim:OGX.Popup.FADE, 
+          anim:'fade', 
           html:'<p>Some HTML content</p>'
       });   
 
 
 > Example - Create a simple popup of 400px x 300px with a HTML template, from an `Uxi`
 
-     this.create(OGX.Popup.NAME, {
+     this.create('Popup', {
           id:'MyPopup', 
           width:400, 
           height:300,          
-          anim:OGX.Popup.FADE, 
+          anim:'fade', 
           template:'MyPopupTemplate'
       });  
 
@@ -79,7 +79,7 @@
           id:'MyPopup', 
           width:400, 
           height:300,          
-          anim:OGX.Popup.FADE, 
+          anim:'fade', 
           template:'MyPopupTemplate'
       }, this); 
 
@@ -105,7 +105,7 @@
 
 > You can also use `OML` to generate multiple placeholders for this popup via a [[Container|Container]]. Here we create at runtime a popup on current stage
 
-     app.create(OGX.Popup.NAME, {
+     app.create('Popup', {
           id:'myPopup',
           "width":200, 
           "height":300,         
@@ -164,14 +164,18 @@
 
 > You can at any time update the buttons of your popup by doing
 
-     app.cfind('Popup', _POPUP_NAME_).setButtons(_ARRAY_);
+     app.cfind('Popup', _ID_).buttons(_ARRAY_);
+
+> Also retrieve the current buttons
+
+     app.cfind('Popup', _ID_).buttons();
 
 #### Enable/Disable
 
 > You can enable/disable the buttons of the popup by doing
 
-     app.cfind('Popup', _POPUP_NAME_).enableButtons();
-     app.cfind('Popup', _POPUP_NAME_).disableButtons();
+     app.cfind('Popup', _ID_).enableButtons();
+     app.cfind('Popup', _ID_).disableButtons();
 
 ## Scroll
 
@@ -181,13 +185,13 @@
 
 > Popups can be resized with 2 anchors at the bottom of the popup, one of the bottom-left side and one on the bottom right side. They can also be resized with code (the _resize:true_ flag is not needed to resize by code):
 
-    app.resizePopup(_NAME_, _WIDTH_, _HEIGHT_);
+    app.resizePopup(_ID_, _WIDTH_, _HEIGHT_);
 
 ## Tabs
 
 > Popups can also be tabbed and hold multiple views. It uses [[Tabs|Tabs]] and [[Carousel|Carousel]] to create tabs and containers, and binds them together. If you wish to use tabs, you must pass a _tabs_ array as well as a _views_ array, such as
 
-     this.create(OGX.Popup.NAME, {
+     this.create('Popup', {
           id:'popup',
           //... 
           tabs:[{label:'Profile'}, {label:'Security'}],
@@ -199,11 +203,11 @@
 
 > To retrieve an object (such as a View) from a Popup, do
 
-     app.cfind(OGX.Popup.NAME, 'my_popup').find(OGX.View.NAME, 'MyView');
+     app.cfind('Popup', 'my_popup').find(OGX.View.NAME, 'MyView');
 
 > Or you can also look that view up from a parent `Uxi`
 
-     this.find(OGX.View.NAME, 'MyView');
+     this.find('View', 'MyView');
 
 > Note that `cfind` uses the app's cache, while `find` lookups down the tree of an object's nodes
 
@@ -222,7 +226,7 @@
 
 > Check if a popup already exists on the stage in use
 
-     app.popupExists(_NAME_);
+     app.popupExists(_ID_);
 
 ## Find
 
@@ -243,7 +247,7 @@
 > You can hide or show a popup by finding it and then calling the method. If you created the popup within a `Uxi` then you can directly look it up, otherwise you can use the `app` object to lookup the popup over the entire application.
 
      this.find(OGX.Popup.NAME, 'my_popup_id').show();
-     app.find(OGX.Popup.NAME, 'my_popup_id').show();
+     app.cfind(OGX.Popup.NAME, 'my_popup_id').show();
 
 > If you are reusing the popup
 
