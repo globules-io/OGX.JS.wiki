@@ -234,6 +234,10 @@
 
      app.find(OGX.Popup.NAME, 'my_popup');
 
+> To retrieve directly from the app's cache
+
+     app.cfind(OGX.Popup.NAME, 'my_popup');
+
 > To lookup from within where the Popup was instanced
 
      this.find(OGX.Popup.NAME, 'my_popup');
@@ -241,6 +245,8 @@
 > You can also use the value of the static
 
      this.find('Popup', 'my_popup');
+     app.find('Popup', 'my_popup');
+     app.cfind('Popup', 'my_popup');
 
 ## Hide/Show
 
