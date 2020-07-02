@@ -18,9 +18,9 @@
      $(document).on(OGX.App.READY, function(){
           //everything has been preloaded, you can play a sound
 
-           OGX.Audio.play('click.mp3');
+           OGX.Audio.play('click');
            //or 
-           OGX.Audio.get('click.mp3').play();
+           OGX.Audio.get('click').play();
            //or
            OGX.Cache.get('snd', 'click').play();     
 
