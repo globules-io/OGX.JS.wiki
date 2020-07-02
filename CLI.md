@@ -156,12 +156,12 @@
 
 > The proper simplified workflow to release a production build
 
-     ogx prod
-     ogx prepare
-     ogx compress
+     ogx prod  /* tell the CLI to use production build of OGX */
+     ogx prepare /* prepare index */
+     ogx compress /* compress files and update index */
 
 > To switch back to dev/debug
      
-     ogx restore
-     ogx dev
-     ogx prepare     
+     ogx restore  /* restore uncompressed files */
+     ogx dev  /* tell the CLI to use dev build of OGX */
+     ogx prepare /* rebuild index file */  
