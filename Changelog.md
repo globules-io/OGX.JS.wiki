@@ -1,5 +1,13 @@
 # Version 1.1
 
+## 1.1.16
+* [Form] populate variable path support
+* [Popup] enableButtons disableButtons
+* [Chat] fix templating errors
+* [Uxi] fix hash not removed from id in cache
+* [Container] use val of Carousel instead of setPanel
+* [NET] fix sound cache on iOS, better handling of sounds
+
 ## 1.1.14
 * [List] prevent rare issue where item is showing as match with no match
 * [List] List fix 'in' string to array of strings comparison
