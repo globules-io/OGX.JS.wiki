@@ -31,6 +31,7 @@
     array.findIndex(_PROPERTY_, _VALUE_); //Find index of the first element matching the property/value pair 
     array.find(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Returns a OGX.list with all matched items(s)
     array.get(_QUERY_); //Returns a OGX.List with all matched items(s) based on a query object
+    array.unset(_QUERY_); //Find and delete items matching a query
     array.last(); //Returns the last item of the list
     array.swap(_INDEX0_, _INDEX1_); //Swaps 2 items
     array.clear(); //Remove all data and filters and indexes
