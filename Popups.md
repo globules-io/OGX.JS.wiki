@@ -223,6 +223,10 @@
 
 > The function linked to the callback parameter will be called when the end user hits it.   
 
+> You can also get/set icons on the fly using the `icons` method
+
+     myPopup.icons([{icon:'path_to_imageA', callback:_FUNCTION_},{icon:'path_to_imageA', callback:_FUNCTION_}]);
+
 ## Exists
 
 > Check if a popup already exists on the stage in use
