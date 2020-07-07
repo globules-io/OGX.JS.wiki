@@ -13,8 +13,8 @@
 * [Touch] hold-drag now also returns relative movement
 
 ### Bug Fixes
-* [Carousel] fixed `addNode` method
-* [Container] fixed
+* [Carousel] fixed `addNode` and `swapPanels` method
+
 
 
 # Version 1.1
