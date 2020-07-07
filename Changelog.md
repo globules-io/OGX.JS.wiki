@@ -10,7 +10,7 @@
 * [Popup] added `title` method to set/get title, exposed `z`
 * [Popup] added `icons` method to set/get icons
 * [Popup] added `OGX.Popup.GROUP` event
-* [Touch] hold-drag now also returns relative movement
+* [Touch] `hold`+`drag` now also returns relative movement
 
 ### Bug Fixes
 * [Carousel] fixed `addNode` and `swapPanels` method
