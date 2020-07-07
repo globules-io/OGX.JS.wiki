@@ -9,7 +9,8 @@
 * [Popup] added `group` flag in config. Drag-able popup merge into single `Container` popup if same group+parent overlap
 * [Popup] added `title` method to set/get title, exposed `z`
 * [Popup] added `icons` method to set/get icons
-* [Popup] added `OGX.Popup.GROUP` event
+* [Popup] added `OGX.Popup.GROUP` and  `OGX.Popup.UNGROUP` event
+* [App] added `groupPopups` and `ungroupPopup` methods
 * [Tabs] added `index` flag in config
 * [Carousel] added `index` flag in config
 * [Container] added `index` flag in config
