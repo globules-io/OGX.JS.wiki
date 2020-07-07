@@ -15,7 +15,8 @@
 ### Bug Fixes
 * [Carousel] fixed `addNode` and `swapPanels` method
 
-
+### Misc
+* [CSS] base + base template updated
 
 # Version 1.1
 
