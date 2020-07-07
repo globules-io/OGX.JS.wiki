@@ -2,6 +2,7 @@
 
 ### New Features
 * [OML] added `Uxi` type node, to move to a new node an existing `Uxi`
+* [Uxi] `gather` now returns an `OGX.List`
 * [Overlay] added `addGroupOverlay`/`removeGroupOverlay` methods
 * [Tabs] added `val` method to get/set the tab by label
 * [Container] `tap`+`hold`+`drag-up` releases content into new `Popup`
