@@ -1,11 +1,15 @@
 # Version 1.2
 
-## 1.2.0
+### New Features
 * [Tabs] added val method to get/set the tab by label
 * [Container] tap+hold+drag-up releases content into new popup
 * [Popup] added group flag in config. Drag-gable popup merge into single Container popup if same group/parent
-* [Carousel] Fixed addNode method
 * [OML] added Uxi type node, to move to a new node an existing Uxi
+* [Touch] hold-drag now also returns relative movement
+
+### Bug Fixes
+* [Carousel] Fixed addNode method
+
 
 # Version 1.1
 
