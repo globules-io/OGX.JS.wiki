@@ -18,7 +18,7 @@
 
 > Example
 
-      {"selector:Container":{                      
+      {"selector:Container":{                   
           "tabs":{"list":["tabA", "tabB", "tabC"]},                
           "node:OML":[
                 {"default:Html":{"html":"ContentA"}},
@@ -30,7 +30,8 @@
 ## Config
 
       "id":STRING, 
-      "tabs":BOOL|STRING, 
-      "drag":BOOL,          
+      "tabs":BOOL|STRING, //config for tabs
+      "index":INT, //index to select  
+      "drag":BOOL, //click drag panels          
       "node:OML":ARRAY|STRING,
-      "flatten":INT
+      "flatten":INT //Width at which the container flattens
