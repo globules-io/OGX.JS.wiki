@@ -38,7 +38,8 @@
      let config = {
           el: _STRING_, //Required, the HTML element
           views: _ARRAY_, //Requited, an array,
-          blur:_BOOL_ //Optional, defaults to true, if the component should blur views out of display
+          blur:_BOOL_, //Optional, defaults to true, if the component should blur views out of display,
+          index:_INT_ //Optional, index to show at start
      };
     
     //from a Uxi
