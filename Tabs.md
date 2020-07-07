@@ -66,6 +66,7 @@
      OGX.Tabs.SELECT
      OGX.Tabs.ADD   
      OGX.Tabs.REMOVE
+     OGX.Tabs.REORDER
      OGX.Tabs.CLOSE    
 
 ## Destoy
