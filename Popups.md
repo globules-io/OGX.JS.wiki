@@ -212,6 +212,12 @@
 
 > Note that `cfind` uses the app's cache, while `find` lookups down the tree of an object's nodes
 
+## Title
+
+> You can get/set the title at anytime using the `title` method
+
+     myPopup.title('new title');
+
 ## Icons
 
 > Popups can have a multiple icons. The top left corner icon of the popup is set with the property _icon_ of the _config_ (path to icon file). It is optional. You can also add interactive icons in the top right corner of the popup, by passing an array of _icons_ such as:
