@@ -1,14 +1,14 @@
 # Version 1.2
 
 ### New Features
-* [OML] added Uxi type node, to move to a new node an existing Uxi
-* [Overlay] added addGroupOverlay/removeGroupOverlay methods
+* [OML] added `Uxi` type node, to move to a new node an existing `Uxi`
+* [Overlay] added `addGroupOverlay`/`removeGroupOverlay` methods
 * [Tabs] added val method to get/set the tab by label
-* [Container] tap+hold+drag-up releases content into new popup
-* [Popup] added group flag in config. Drag-able popup merge into single Container popup if same group/parent
-* [Popup] added title method to set/get title, exposed z
-* [Popup] added icons method to set/get icons
-* [Popup] added OGX.Popup.GROUP event
+* [Container] `tap`+`hold`+`drag-up` releases content into new `Popup`
+* [Popup] added `group` flag in config. Drag-able popup merge into single `Container` popup if same group/parent
+* [Popup] added `title` method to set/get title, exposed z
+* [Popup] added `icons` method to set/get icons
+* [Popup] added `OGX.Popup.GROUP` event
 * [Touch] hold-drag now also returns relative movement
 
 ### Bug Fixes
