@@ -6,13 +6,13 @@
 * [Tabs] added val method to get/set the tab by label
 * [Container] `tap`+`hold`+`drag-up` releases content into new `Popup`
 * [Popup] added `group` flag in config. Drag-able popup merge into single `Container` popup if same group/parent
-* [Popup] added `title` method to set/get title, exposed z
+* [Popup] added `title` method to set/get title, exposed `z`
 * [Popup] added `icons` method to set/get icons
 * [Popup] added `OGX.Popup.GROUP` event
 * [Touch] hold-drag now also returns relative movement
 
 ### Bug Fixes
-* [Carousel] fixed addNode method
+* [Carousel] fixed `addNode` method
 * [Container] fixed
 
 
