@@ -64,7 +64,8 @@
 ## Events
    
      OGX.Tabs.SELECT
-     OGX.Tabs.ADD    
+     OGX.Tabs.ADD   
+     OGX.Tabs.REMOVE
      OGX.Tabs.CLOSE    
 
 ## Destoy
