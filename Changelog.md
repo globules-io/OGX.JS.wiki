@@ -7,7 +7,6 @@
 * [Container] tap+hold+drag-up releases content into new popup
 * [Popup] added group flag in config. Drag-able popup merge into single Container popup if same group/parent
 * [Popup] added title method to set/get title, exposed z
-* [Popup] added addGroupOverlay/removeGroupOverlay method
 * [Touch] hold-drag now also returns relative movement
 
 ### Bug Fixes
