@@ -10,6 +10,9 @@
 * [Popup] added `title` method to set/get title, exposed `z`
 * [Popup] added `icons` method to set/get icons
 * [Popup] added `OGX.Popup.GROUP` event
+* [Tabs] added `index` flag in config
+* [Carousel] added `index` flag in config
+* [Container] added `index` flag in config
 * [Touch] `hold`+`drag` now also returns relative movement
 
 ### Bug Fixes
