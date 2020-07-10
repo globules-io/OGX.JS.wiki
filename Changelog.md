@@ -1,5 +1,13 @@
 # Version 1.2
 
+### 1.2.1
+* [Switch] inverted default labels 
+* [OSE] better variable vs string detection
+* [Uxi] faster reveal, better topIndex
+* [Uxi] fix not added to cache after Popup group
+* [Popup] fix inverted tabs
+
+
 ### New Features
 * [OML] added `Uxi` type node, to move to a new node an existing `Uxi`
 * [Uxi] `gather` now returns an `OGX.List`
