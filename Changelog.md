@@ -7,7 +7,7 @@
 * [Uxi] fix not added to cache after Popup group
 * [Popup] fix inverted tabs
 
-
+### 1.2.0
 ### New Features
 * [OML] added `Uxi` type node, to move to a new node an existing `Uxi`
 * [Uxi] `gather` now returns an `OGX.List`
