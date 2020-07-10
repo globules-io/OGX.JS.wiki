@@ -5,7 +5,7 @@
 * [OSE] better variable vs string detection
 * [Uxi] faster reveal, better topIndex
 * [Uxi] fix not added to cache after Popup group
-* [Popup] fix inverted tabs
+* [Popup] group fix inverted tabs
 
 ### 1.2.0
 ### New Features
