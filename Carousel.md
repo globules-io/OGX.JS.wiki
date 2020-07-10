@@ -61,6 +61,8 @@
 
      carousel.showPanel(3, true);
 
+> `_ANIM_` defaults to `true`
+
 
 > To get the current displayed panel
 
