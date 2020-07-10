@@ -53,9 +53,14 @@
 
 ## Methods
 
-> To show/slide to a view, pass its position
+> To show/slide to a view, pass its position 
 
-     carousel.showPanel(_INT_);
+     carousel.showPanel(_INT_, _ANIM_);
+
+> such as
+
+     carousel.showPanel(3, true);
+
 
 > To get the current displayed panel
 
