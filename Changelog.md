@@ -1,5 +1,10 @@
 # Version 1.2
 
+### 1.2.2
+* [NPM] Restore missing install.js for npm
+* [Carousel] no anim on first show (via config.index)
+* [APP] Prevent multi UNGROUP trigger, Carousel added anim switch in showPanel
+
 ### 1.2.1
 * [Switch] inverted default labels 
 * [OSE] better variable vs string detection
