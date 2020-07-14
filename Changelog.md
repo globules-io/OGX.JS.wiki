@@ -1,4 +1,6 @@
 # Version 1.2
+### 1.2.3
+* [RouletteTree] fix disabled roulettes after init with disabled then enable
 
 ### 1.2.2
 * [NPM] Restore missing install.js for npm
