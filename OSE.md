@@ -93,12 +93,12 @@
         
 > The new variables: `image`, `index`, `property `and `value `will be accessible starting with `&`
 
-       echo '<div class="image" style="background-image:url(&image.url)"></div>';
+       echo <div class="image" style="background-image:url(&image.url)"></div>;
 
 > All together
       
       loop $images as index image {
-           echo '<div class="image"><span class="increment">&index</div><img src="&image.url" height="&image.height" width="&image.width">';
+           echo <div class="image"><span class="increment">&index</div><img src="&image.url" height="&image.height" width="&image.width">;
       }  
 
 ### mongogx
