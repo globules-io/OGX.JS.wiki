@@ -1,10 +1,9 @@
-# Version 1.3
-### 1.3.0
+# Version 1.2
+### 1.2.3
 * [Templater] template command now handled by Templater instead of OSE, allow template in template
 * [OSE] fix loop interpretation in some rare cases
 * [RouletteTree] fix disabled roulettes after init with disabled then enable
 
-# Version 1.2
 ### 1.2.2
 * [NPM] Restore missing install.js for npm
 * [Carousel] no anim on first show (via config.index)
