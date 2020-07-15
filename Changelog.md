@@ -39,6 +39,7 @@
 ### Misc
 * [CSS] base + base template updated
 
+***
 # Version 1.1
 
 ## 1.1.16
@@ -109,7 +110,6 @@
 * [Cache] fix sound cache
 * [Audio] fix sound get/play
 
-***
 ## 1.1.0
 
 ### New Features
