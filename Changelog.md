@@ -1,5 +1,6 @@
 # Version 1.2
-### 1.2.3
+### 1.3.0
+* [Templater] template command now handled by Templater instead of OSE, allow template in template
 * [OSE] fix loop interpretation in some rare cases
 * [RouletteTree] fix disabled roulettes after init with disabled then enable
 
