@@ -1,5 +1,6 @@
 # Version 1.2
 ### 1.2.3
+* [OSE] fix loop interpretation in some rare cases
 * [RouletteTree] fix disabled roulettes after init with disabled then enable
 
 ### 1.2.2
