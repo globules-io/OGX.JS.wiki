@@ -319,9 +319,9 @@
 
 > You can also rename a node using the `replaceNodeName` method.
 
-     OGX.OML.replaceNodeName(_NODE_, _SEARCH_, _REPLACE_);
+     OGX.OML.replaceNodeName(_NODE_, _REPLACE_, _SEARCH_);
 
-> Note that `_SEARCH_` and `_REPLACE_` can also be of type `Array`. In this case, both `_SEARCH_` and `_REPLACE_` are expected to be of type `Array`. Consider this node:
+> Note that `_SEARCH_` defaults to `default` as per OML default, hence passed last. Also note that `_SEARCH_` and `_REPLACE_` can also be of type `Array`. In this case, both `_SEARCH_` and `_REPLACE_` are expected to be of type `Array`. Consider this node:
 
      var myNode = {
           '.someclass .otherclass:Roulette':{
@@ -331,7 +331,7 @@
 
 > If you want to rename `.someclass .otherclass` with `#someid .otherclass`, do
 
-     var newNode = OGX.OML.replaceNodeName(myNode, '.someclass .otherclass:Roulette', '#someid .otherclass');
+     var newNode = OGX.OML.replaceNodeName(myNode, '#someid .otherclass', '.someclass .otherclass:Roulette');
 
 
      
