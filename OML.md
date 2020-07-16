@@ -315,5 +315,24 @@
      myObject.destroy();
 
 
+### Rename a node
+
+> You can also rename a node using the `replaceNodeName` method.
+
+     OGX.OML.replaceNodeName(_NODE_, _SEARCH_, _REPLACE_);
+
+> Note that `_SEARCH_` and `_REPLACE_` can also be of type `Array`. In this case, both `_SEARCH_` and `_REPLACE_` are expected to be of type `Array`. Consider this node:
+
+     var myNode = {
+          '.someclass .otherclass:Roulette':{
+               ...
+          } 
+     };
+
+> If you want to rename `.someclass .otherclass` with `#someid .otherclass`, do
+
+     var newNode = OGX.OML.replaceNodeName(myNode, '.someclass .otherclass:Roulette', '#someid .otherclass');
+
+
      
 
