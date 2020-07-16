@@ -1,5 +1,8 @@
 # Version 1.2
 ### 1.2.3
+* [OML] fix replaceNodeName not returning more than one node
+* [Bind] added support to path-to-property of remote_property
+* [OSE] added data support to template in template
 * [Templater] template command now handled by Templater instead of OSE, allow template in template
 * [OSE] fix loop interpretation in some rare cases
 * [RouletteTree] fix disabled roulettes after init with disabled then enable
