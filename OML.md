@@ -315,7 +315,7 @@
      myObject.destroy();
 
 
-### Rename a node
+### Renaming a node
 
 > You can also rename a node using the `replaceNodeName` method.
 
