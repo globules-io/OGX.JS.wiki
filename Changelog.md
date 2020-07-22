@@ -3,6 +3,7 @@
 * [OML] fix Uxi element & listeners not reinit after Uxi move
 * [Object] added uncache method
 * [Carousel] better handling of nodes indexes
+* [Tabs] fix wrong cache order after order change from drag
 
 ### 1.2.3
 * [Bind] added support to path-to-property of remote_property
