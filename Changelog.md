@@ -1,4 +1,7 @@
 # Version 1.2
+### 1.2.4
+* [OML] fix Uxi element & listeners not reinit after Uxi move
+
 ### 1.2.3
 * [Bind] added support to path-to-property of remote_property
 * [OML] fix replaceNodeName not returning more than one node
