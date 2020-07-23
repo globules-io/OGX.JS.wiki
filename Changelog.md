@@ -3,6 +3,7 @@
 * [OML] fix Uxi element & listeners not reinit after Uxi move
 * [Object] added uncache method
 * [Carousel] better handling of nodes indexes
+* [Carousel] fix node not focused after tab order swap via Container
 * [Tabs] fix wrong cache order after order change from drag
 
 ### 1.2.3
