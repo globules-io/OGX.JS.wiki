@@ -11,7 +11,7 @@
 * [OML] fix replaceNodeName not returning more than one node
 * [OSE] added data support to template in template
 * [OSE] fix loop interpretation in some rare cases
-* [Templater] template command now handled by Templater instead of OSE, allow data support of template in template
+* [Templater] OSE template command now handled by Templater instead of OSE, allow data support of template in template
 * [RouletteTree] fix disabled roulettes after init with disabled then enable
 
 ### 1.2.2
