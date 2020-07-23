@@ -1,4 +1,8 @@
 # Version 1.2
+### 1.2.5
+* [Uxi] added regex support for id to find and cfind methods
+* [Popup] ungroup reuses group icons
+
 ### 1.2.4
 * [OML] fix Uxi element & listeners not reinit after Uxi move
 * [Object] added uncache method
