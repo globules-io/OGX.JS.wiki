@@ -1,6 +1,6 @@
 # Version 1.2
 ### 1.2.5
-* [Carousel] prevent calling focus/blur on non init instance
+* [Carousel] prevent calling focus/blur on non init child instance
 * [Carousel] linkNodes now at construct (vs init)
 * [Uxi] added regex support for id to find and cfind methods
 * [Popup] ungroup reuses group icons
