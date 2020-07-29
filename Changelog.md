@@ -1,6 +1,6 @@
 # Version 1.2
 ### 1.2.5
-* [App] fix issue with getVisiblePopups
+* [App] fix broken getVisiblePopups
 * [Carousel] prevent calling focus/blur on non init child instance
 * [Carousel] linkNodes now at construct (vs init)
 * [Uxi] added regex support for id to find and cfind methods
