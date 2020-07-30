@@ -1,5 +1,6 @@
 # Version 1.2
 ### 1.2.5
+* [Object] fix recursive destroy cycling over already destroyed nodes
 * [App] fix broken getVisiblePopups
 * [Carousel] prevent calling focus/blur on non init child instance
 * [Carousel] linkNodes now at construct (vs init)
