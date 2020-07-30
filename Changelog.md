@@ -1,4 +1,7 @@
 # Version 1.2
+### 1.2.6
+* [RouletteTree] fix disabled at start in float objects
+
 ### 1.2.5
 * [Object] fix recursive destroy cycling over already destroyed nodes
 * [App] fix broken getVisiblePopups
