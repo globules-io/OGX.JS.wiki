@@ -27,7 +27,8 @@
           key:_STRING_, //Optional
           display:_DISPLAY_OBJECT_ //Optional,
           mode:_CONSTANT_ //Optional,
-          name:_STRING_ //Optional
+          name:_STRING_ //Optional,
+          required:_BOOLEAN_, //Optional, defaults to false
      };
 
 > To create from an OML node, from an object extending [[Uxi|Uxi]]
@@ -86,6 +87,9 @@
 
 ## Name
 > `Roulette` can also be used in a form. Use the `name` property to automatically create a hidden field with the name property as name attribute.
+
+## Required
+If you want to use a Roulette within a form, and have the form validate the Roulette as well, set the `required` flag to `true`
 
 ## Enable/Disable
 
