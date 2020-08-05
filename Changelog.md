@@ -2,6 +2,7 @@
 ### 1.2.6
 * [Window] hide anim param pass true to reuse original anim
 * [RouletteTree] fix disabled at start in float objects
+* [RouletteTree] consider string of length 0 as null value
 
 ### 1.2.5
 * [Object] fix recursive destroy cycling over already destroyed nodes
