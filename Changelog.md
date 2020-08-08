@@ -1,5 +1,6 @@
 # Version 1.2
 ### 1.2.7
+* [OSE] fix oml property interpreted as oml file
 * [Bind] force value as array if value is a OGX.List
 
 ### 1.2.6
