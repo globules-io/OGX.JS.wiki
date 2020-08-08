@@ -1,4 +1,7 @@
 # Version 1.2
+### 1.2.7
+* [Bind] force value as array if value is a OGX.List
+
 ### 1.2.6
 * [Window] hide anim param pass true to reuse original anim
 * [RouletteTree] fix disabled at start in float objects
