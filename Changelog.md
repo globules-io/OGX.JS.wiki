@@ -1,5 +1,7 @@
 # Version 1.2
 ### 1.2.7
+* [Prod] fix broken prod build from minifier update
+* [Debug] version now injected into debug builds
 * [Bind] fix local property when bound component value is an object
 * [OSE] fix oml property interpreted as oml file
 * [Bind] force value as array if value is a OGX.List
