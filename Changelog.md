@@ -1,4 +1,8 @@
 # Version 1.2
+### 1.2.8
+* [Uxi] prevent focusing all nodes along the tree when focusing a top parent with a disabled node along the tree
+
+
 ### 1.2.7
 * [Prod] fix broken prod build from minifier update
 * [Debug] version now injected into debug builds
