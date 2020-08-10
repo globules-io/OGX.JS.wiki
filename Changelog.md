@@ -1,5 +1,6 @@
 # Version 1.2
 ### 1.2.8
+* [Carousel] fix Uxi's created with scroll flag not receiving focus
 * [Uxi] prevent focusing all nodes along the tree when focusing a top parent with a disabled node along the tree
 
 
