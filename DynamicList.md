@@ -192,8 +192,11 @@
 
 > 2. If the objects of your list have the properties at object root, such as {country:"CA", state:"ON"} then you have to remap the properties, such as
 
-
      list.bind({property:['country', 'state'], object:my_roulette_tree, mode:'in'});
+
+> 3. If the objects of your list have the properties at object root but are different than the ones used in the component, remap them as well
+
+     list.bind({property:['country', 'state'], remote_property:['country', 'province'], object:my_roulette_tree, mode:'in'});
 
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[List|List]] under _Filtering modes_.
 
