@@ -176,13 +176,26 @@
 
 >In this example, we filter our list by matching the common property _price_ via an _input[type=range]_ using the option 'lt' (lesser than) as a price limit
 
-    list.bind({property:'price', object:'#my_input', mode'lt'});
+    list.bind({property:'price', object:'#my_input', mode:'lt'});
 
 >_DynamicList_ can be bound to another instance of _DynamicList_. The second list doesn't have to have the same properties. For instance, if you bind a _DynamicList_ to another _DynamicList_, you can specify a _remote_property_ property which is the property used in the 2nd list to filter out the first list.
 
     list_1.bind({property:'sex', object:list_2, remote_property:'gender', mode:'eq'});
 
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[List|List]] under _Filtering modes_.
+
+> If you bind a component that returns an object with multiple properties, such as a [[RouletteTree|RouletteTree]], you have two options.
+
+> 1. If the objects of your list have the properties inside an object, such as `{location:{country:"CA", state:"ON"}}` then you can directly bind the RouletteTree with it
+
+     list.bind({property:'location', object:my_roulette_tree, mode:'in'});
+
+> 2. If the objects of your list have the properties at object root, such as {country:"CA", state:"ON"} then you have to remap the properties, such as
+
+
+     list.bind({property:['country', 'state'], object:my_roulette_tree, mode:'in'});
+
+
 
 ## Reorder
 
