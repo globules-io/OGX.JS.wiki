@@ -1,4 +1,8 @@
 # Version 1.2
+### 1.2.9
+* [OML] refactor blur/focus sequence, fix issues related to objects not receiving focus
+* [RouletteTree] better handling of blur/focus for Roulettes
+
 ### 1.2.8
 * [Bind] refactor event handler, better handling of multi properties scenarios
 * [Prod] console disabled in production builds
