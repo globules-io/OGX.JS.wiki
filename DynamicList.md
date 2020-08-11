@@ -182,7 +182,7 @@
 
     list_1.bind({property:'sex', object:list_2, remote_property:'gender', mode:'eq'});
 
->__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[List|List]] under _Filtering modes_.
+#### Binding complex objects
 
 > If you bind a component that returns an object with multiple properties, such as a [[RouletteTree|RouletteTree]], you have two options.
 
@@ -195,7 +195,7 @@
 
      list.bind({property:['country', 'state'], object:my_roulette_tree, mode:'in'});
 
-
+>__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[List|List]] under _Filtering modes_.
 
 ## Reorder
 
