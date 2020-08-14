@@ -1,4 +1,7 @@
 # Version 1.2
+### 1.2.10
+* [Tags] added display_max flag to limit the number of suggestions
+
 ### 1.2.9
 * [OML] refactor blur/focus sequence, fix issues related to objects not receiving focus
 * [RouletteTree] better handling of blur/focus for Roulettes
