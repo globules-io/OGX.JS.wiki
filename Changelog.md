@@ -1,6 +1,7 @@
 # Version 1.2
 ### 1.2.10
 * [Tags] added display_max flag to limit the number of suggestions
+* [DynamicList] fix ghosts remaining in shadow copy of list after deletion if list is filtered
 
 ### 1.2.9
 * [OML] refactor blur/focus sequence, fix issues related to objects not receiving focus
