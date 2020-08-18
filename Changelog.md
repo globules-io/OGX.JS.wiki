@@ -1,4 +1,7 @@
 # Version 1.2
+### 1.2.11
+* [Router] force defaults options when options is null|false|undefined
+
 ### 1.2.10
 * [Tags] added display_max flag to limit the number of suggestions
 * [DynamicList] fix ghosts remaining in shadow copy of list after deletion if list is filtered
