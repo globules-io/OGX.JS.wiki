@@ -1,7 +1,9 @@
-# Version 1.2
-### 1.2.11
+# Version 1.3
+### 1.3.0
 * [Router] force defaults options when options is null|false|undefined
 * [Debug] additional debug messages
+* [App] added getOML method to retrieve loaded OML files from cache
+* [OML] node can be passed as a OSE script to load an OML file as node
 
 ### 1.2.10
 * [Tags] added display_max flag to limit the number of suggestions
