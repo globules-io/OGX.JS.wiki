@@ -7,6 +7,12 @@
 > The full specifications are being written and will be rendered available at our [dedicated website](https://oml.rocks). Here are the work in progress specifications that `OGX.JS` supports.
 
 
+### Loading and Caching
+
+> OML files can be loaded and cached using `app.json` and adding references to files in `/oml`. If you are hosting on IIS, you will need to add a MIME type for oml files of type `application/json`
+
+
+
 ### Nodes
 > OML is composed of JSON Nodes identified by a name of format _selector:Class_. A complete node looks like this
 
