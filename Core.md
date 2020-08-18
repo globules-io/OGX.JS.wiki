@@ -276,3 +276,12 @@
 
      app.toggleTheme();
 
+### Files
+
+> Get a loaded json file from the cache
+
+     app.getJSON('myfile');
+
+> Get a loaded oml file from the cache
+
+     app.getOML('myfile');
