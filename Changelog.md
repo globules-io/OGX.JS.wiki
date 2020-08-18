@@ -1,6 +1,7 @@
 # Version 1.2
 ### 1.2.11
 * [Router] force defaults options when options is null|false|undefined
+* [Debug] additional debug messages
 
 ### 1.2.10
 * [Tags] added display_max flag to limit the number of suggestions
