@@ -1,5 +1,6 @@
 # Version 1.3
-### 1.3.0
+
+### New Features
 * [Router] force defaults options when options is null|false|undefined
 * [Debug] additional debug messages
 * [App] added getOML method to retrieve loaded OML files from cache
