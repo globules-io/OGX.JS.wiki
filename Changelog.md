@@ -5,6 +5,7 @@
 * [App] added getOML method to retrieve loaded OML files from cache
 * [OML] node can be passed as a OSE script to load an OML file as node
 
+# Version 1.2
 ### 1.2.10
 * [Tags] added display_max flag to limit the number of suggestions
 * [DynamicList] fix ghosts remaining in shadow copy of list after deletion if list is filtered
