@@ -108,7 +108,7 @@
 
 > Then access the data directly
 
-     app.getJSON('my.json');
+     app.getJSON('my');
 
 
 ## Scope
