@@ -87,3 +87,10 @@
      {history:true, reload:false}
 
 > `reload` is only considered when the target url is the same as the current url. By default, the application will ignore going to the same route unless `reload` is set to `true`
+
+### Events
+
+> If no 404 or 403 error redirections are set in the router options, the router will fallback on events
+
+     OGX.Router.FORBIDDEN //404
+     OGX.Router.NOT_FOUND //403
