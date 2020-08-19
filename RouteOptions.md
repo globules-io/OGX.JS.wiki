@@ -27,7 +27,7 @@
 
 ### Events
 
-> If no 404 or 403 error redirections are set in the router options, the router will fallback on events
+> If no 404 or 403 error redirections are set in the router options, the router will fallback on triggering events
 
      OGX.Router.FORBIDDEN //404
      OGX.Router.NOT_FOUND //403
