@@ -5,6 +5,10 @@
                "history":true,
                "bookmark":true
            },
+           "errors":{
+                "404":"/errorstage/404",
+                "403":"/errorstage/403"
+           }
            ...
       }
            
