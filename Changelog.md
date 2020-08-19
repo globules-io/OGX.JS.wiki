@@ -2,6 +2,7 @@
 
 ### New Features
 * [Router] force defaults options when options is null|false|undefined
+* [Router] 403 and 404 fallback events if router.errors are not set
 * [Debug] additional debug messages
 * [App] added getOML method to retrieve loaded OML files from cache
 * [OML] node can be passed as a OSE script to load an OML file as node
