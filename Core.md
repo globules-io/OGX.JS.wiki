@@ -114,6 +114,10 @@
 ## Scope
 
 > An array of available scope for the entire application. If your application doesn't handle multiple types of users with different permissions, leave it to _["public"]_
+
+> If your app supports multiple user types and you use JWT tokens, you can change the scope of the app by passing the token and the issuer to OGX.Scope
+
+     OGX.Scope.setToken(JWT_TOKEN, ISSUER);
      
 
 ## Instantiate
