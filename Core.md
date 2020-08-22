@@ -118,6 +118,8 @@
 > If your app supports multiple user types and you use JWT tokens, you can change the scope of the app by passing the token and the issuer to OGX.Scope
 
      OGX.Scope.setToken(JWT_TOKEN, ISSUER);
+
+> Once verified, the scope is inherited from the value of the scope property of the token.
      
 
 ## Instantiate
