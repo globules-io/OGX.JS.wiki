@@ -119,7 +119,9 @@
 
      OGX.Scope.setToken(JWT_TOKEN, ISSUER);
 
-> Once verified, the scope is inherited from the value of the scope property of the token.
+> Once verified, the scope is inherited from the value of the scope property of the token. To retrieve the current scope, do
+
+     OGX.Scope.getScope();
      
 
 ## Instantiate
