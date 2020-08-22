@@ -1,3 +1,7 @@
+# Version 1.4
+### News Features & Breaking Changes
+> `app.scope` has been removed. Changing the scope for OGX.JS is now done by passing a JWT token and an issuer. The token is verified and the scope is inherited from the scope value of the token.
+
 # Version 1.3
 
 ### New Features
