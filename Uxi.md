@@ -71,11 +71,12 @@
 #### cfind
 > This method retrieves a list of nodes from the global cache, class and id must be set. `find` is more suited to look up a child, `cfind` to retrieve a node from anywhere knowing it's class/type and id.
 
-     let array = instance.cfind(class:string, id:string);
+     let array = instance.cfind(class:string, id:string|regexp);
 
 > Example
 
      let array = this.cfind('DynamicList', 'my_list');
+     let array = this.cfind('DynamicList', /my_/gi);
 
 
 
