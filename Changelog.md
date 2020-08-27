@@ -4,6 +4,9 @@
 
      OGX.Scope.setToken(JWT_TOKEN, ISSUER);
 
+### Bug Fixes
+* [OML] Fixed broken binds
+
 # Version 1.3
 
 ### New Features
