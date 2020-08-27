@@ -11,6 +11,8 @@
 ### Bug Fixes
 * [OML] Fixed broken binds
 
+***
+
 # Version 1.3
 
 ### New Features
@@ -19,6 +21,8 @@
 * [Debug] additional debug messages
 * [App] added getOML method to retrieve loaded OML files from cache
 * [OML] node can be passed as a OSE script to load an OML file as node
+
+***
 
 # Version 1.2
 ### 1.2.10
