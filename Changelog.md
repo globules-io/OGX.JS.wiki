@@ -221,8 +221,8 @@
 * [GridSwiper] fix swipe not working in Popup
 * [Calendar] fix display date not same as date when init with date, select date while swiping
 
-
 ***
+
 # Version 1.0
 
 ## 1.0.14
