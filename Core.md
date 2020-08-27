@@ -115,6 +115,8 @@
 
 > An array of available scope for the entire application. If your application doesn't handle multiple types of users with different permissions, leave it to `["public"]`
 
+### JWT tokens
+
 > If your app supports multiple user types and you use JWT tokens, you can change the scope of the app by passing the token and the issuer to OGX.Scope
 
      OGX.Scope.setToken(JWT_TOKEN, ISSUER);
@@ -122,6 +124,20 @@
 > Once verified, the scope is inherited from the value of the scope property of the token. To retrieve the current scope, do
 
      OGX.Scope.getScope();
+
+> To bind JWT tokens' scope to `OGX.Scope`, set the `jwt` flag to `true` in `app.json`.
+
+### Normal mode
+
+> If you set the `jwt` flag to `false` in `app.json`, then you can manually set the current scope by using
+
+     OGX.Scope.setScope(ARRAY);
+
+> such as
+
+     OGX.Scope.setScope(['user', 'support']);
+
+
      
 
 ## Instantiate
