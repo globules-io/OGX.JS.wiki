@@ -1,4 +1,7 @@
 # Version 1.4
+### 1.4.2
+* [Tags] Fix hidden value not stringified if max flag set to 1
+
 ### 1.4.1
 * [Core] Added JWT flag to config
 * [Scope] setScope method is jwt false (vs setToken)
