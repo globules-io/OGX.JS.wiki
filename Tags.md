@@ -32,7 +32,8 @@
           image:_URL, //image of the 'remove' icon embeddded in the tag
           mode:OGX.TagManager.MODE_STRING | OGX.TagManager.MODE_OBJECT | OGX.TagManager.MODE_ASCII, //Work with strings, objects or ascii
           placeholder:_STRING_ //The default text to display in the input field,
-          restrict:_BOOLEAN_ | _OBJECT_ //Optional, input restriction, see restrict
+          restrict:_BOOLEAN_ | _OBJECT_ //Optional, input restriction, see restrict,
+          strict:_BOOLEAN_ //Optional, defaults to false, see strict
      };
 
 ### Modes
@@ -53,6 +54,9 @@
 
 ### Restrict
 > If you wish to restrict the input to certain characters or length, you can either pass `true` (and use the default restrictions) or pass a restriction configuration object. For more information, see [[Form.restrictField|Form]].
+
+### Strict
+> In strict mode, when setting `strict:true` in config, the end user can only select a proposed tag and cannot create his own
 
 ## Methods
 
