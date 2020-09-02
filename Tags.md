@@ -26,6 +26,8 @@
           name:_STRING_, //optional, if set, generates an hidden field with updated value
           max:_INT_, //If set, the maximum number of tags that the user can add
           display_max:_INT_, //If set, the maximum number of suggestions to display
+          display_more:_BOOL_, //If set, adds a `+[int] other` at the end of the tag list,
+          click_more:_BOOL_, //If set with `display_more`, will show all tags on click,
           tags:_ARRAY_, //Array of available tags
           current_tags:_ARRAY_,  //Array of selected tags, defaults to []
           tags_ascii:_OBJECT_, //Optional, an key store object holding the ascii value of all tags for speed
