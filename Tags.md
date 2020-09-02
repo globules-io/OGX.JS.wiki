@@ -41,7 +41,7 @@
 
 >`Tags` offers different modes of operation when it comes to searching and proposing tags (autocomplete).
 
->If the operating mode is set to `string`, the component expects the array to be a simple array of strings. If the component is set to editable, meaning that the end user can add tags, the added tags will be stored as string as well.
+>If the operating mode is set to `string`, the component expects the array to be a simple array of strings. If the `add` flag is set to `true`, meaning that the end user can add tags, the added tags will be stored as string as well.
 
       ['Tornado', 'Hurricane', ...]
 
