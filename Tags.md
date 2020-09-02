@@ -21,7 +21,6 @@
      let config = {
           el:_SELECTOR_,
           editable:true|false, //Allow user to type to search for tag or add tags (see user_add)
-          add_new:true|false, //Allow user to add new tag that isn't in the list of tags of the component
           enabled:true|false,
           name:_STRING_, //optional, if set, generates an hidden field with updated value
           max:_INT_, //If set, the maximum number of tags that the user can add
