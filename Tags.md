@@ -30,7 +30,7 @@
           current_tags:_ARRAY_,  //Array of selected tags, defaults to []
           tags_ascii:_OBJECT_, //Optional, an key store object holding the ascii value of all tags for speed
           image:_URL, //image of the 'remove' icon embeddded in the tag
-          mode:OGX.TagManager.MODE_STRING | OGX.TagManager.MODE_OBJECT | OGX.TagManager.MODE_ASCII, //Work with strings, objects or ascii
+          mode:'string' |'object' |'ascii', //Work with strings, objects or ascii
           placeholder:_STRING_ //The default text to display in the input field,
           restrict:_BOOLEAN_ | _OBJECT_ //Optional, input restriction, see restrict,
           strict:_BOOLEAN_ //Optional, defaults to false, see strict
@@ -40,11 +40,11 @@
 
 >`Tags` offers different modes of operation when it comes to searching and proposing tags (autocomplete).
 
->If the operating mode is set to `OGX.Tags.MODE_STRING`, the component expects the array to be a simple array of strings. If the component is set to editable, meaning that the end user can add tags, the added tags will be stored as string as well.
+>If the operating mode is set to `string`, the component expects the array to be a simple array of strings. If the component is set to editable, meaning that the end user can add tags, the added tags will be stored as string as well.
 
       ['Tornado', 'Hurricane', ...]
 
->If the operating mode is set to `OGX.Tags.MODE_OBJECT`, the component expect the array to be a array of object, each object owning at least the property 'label'.
+>If the operating mode is set to `object`, the component expect the array to be a array of object, each object owning at least the property 'label'.
 
       [{label:'Tornado', date:'2017-05-12'}, {label:'Hurricane', date:'2017-05-15'} ...]
 
