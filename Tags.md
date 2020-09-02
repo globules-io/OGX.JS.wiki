@@ -21,7 +21,6 @@
      let config = {
           el:_SELECTOR_,
           editable:true|false, //Allow user to type to search for tag or add tags (see user_add)
-          enabled:true|false,
           name:_STRING_, //optional, if set, generates an hidden field with updated value
           max:_INT_, //If set, the maximum number of tags that the user can add
           display_max:_INT_, //If set, the maximum number of suggestions to display
