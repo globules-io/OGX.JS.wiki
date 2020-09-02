@@ -17,7 +17,7 @@
      OGX.Scope.setToken(JWT_TOKEN, ISSUER);
 
 ### Bug Fixes
-* [OML] Fixed broken `bind`
+* [OML] Fixed broken `Bind`
 
 ***
 
