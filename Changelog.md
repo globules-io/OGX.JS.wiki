@@ -1,5 +1,6 @@
 # Version 1.4
 ### 1.4.2
+* [Tags] Added `SELECT` event
 * [Tags] Added `display_more `and `click_more `flags
 * [Tags] Constants values for mode changed to `object`, `string`, `ascii`, constants unchanged
 * [Tags] Added `strict` flag
