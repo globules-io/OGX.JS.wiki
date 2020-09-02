@@ -1,7 +1,7 @@
 # Version 1.4
 ### 1.4.2
 * [Tags] Added `display_more `and `click_more `flags
-* [Tags] Constants values for mode changed to 'object', 'string', 'ascii', constants unchanged
+* [Tags] Constants values for mode changed to `object`, `string`, `ascii`, constants unchanged
 * [Tags] Added `strict` flag
 * [Tags] Fix issue when using object mode and clearing input
 * [Tags] Fix hidden value not stringified if `max` flag set to 1
