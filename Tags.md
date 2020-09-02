@@ -76,6 +76,7 @@
      OGX.Tags.TAG_ADDED //User tag added, broadcast added tag
      OGX.Tags.TAG_REMOVED //User tag removed, broadcast removed tag
      OGX.Tags.CHANGE //User tag added or removed, broadcast current tags
+     OGX.Tags.SELECT //User has touched a current tag
          
 
 ## Destroy
