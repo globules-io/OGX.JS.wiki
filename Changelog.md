@@ -1,5 +1,6 @@
 # Version 1.4
 ### 1.4.3
+* [Tags] clear suggestions when `val` method is passed data
 * [Tags] Fix `undefined` tag issue with `object` mode 
 
 ### 1.4.2
