@@ -1,6 +1,6 @@
 # Version 1.4
 ### 1.4.3
-* [Tags] Fixed undefined tag issue with `object` mode 
+* [Tags] Fix undefined tag issue with `object` mode 
 
 ### 1.4.2
 * [Tags] `TAG_REMOVED` event is dispatched with object if mode is `object`
