@@ -1,6 +1,6 @@
 # Version 1.4
 ### 1.4.3
-* [Form] now returns invalid if all fields are empty even if not required
+* [Form] now returns invalid if `validate` set to `true`  if all fields are empty even if not required
 * [Tags] clear suggestions when `val` method is passed data
 * [Tags] Fix `undefined` tag issue with `object` mode 
 
