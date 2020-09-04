@@ -213,6 +213,12 @@
      let obj = array.unset({name:{in:'Chad'}}, 1);
      let list = array.unset({name:{in:'Chad'}}, 5);  
 
+## Delete a common property **NEW**
+
+> You can delete a property from every item of the list, such as 
+
+     array.deleteProperty('whatever');
+
 ## Unique values 
 
 > You can retrieve unique values for a common property by doing
