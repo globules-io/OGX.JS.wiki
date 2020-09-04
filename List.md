@@ -32,6 +32,7 @@
     array.find(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Returns a OGX.list with all matched items(s)
     array.get(_QUERY_); //Returns a OGX.List with all matched items(s) based on a query object
     array.unset(_QUERY_); //Find and delete items matching a query
+    array.deleteProperty(_PROPERTY_); //Delete a property for every document, returns number of altered documents
     array.unique(_PROPERTY_, _MAP_); //Find unique values and remap (optional)
     array.last(); //Returns the last item of the list
     array.swap(_INDEX0_, _INDEX1_); //Swaps 2 items
@@ -205,7 +206,7 @@
 
       let res = array.get({"travel.start":{eq:"2018-10-10"}});   
 
-## Querying and deleting **NEW**
+## Querying and deleting
 
 > To delete from the list given a query, use the `unset` method, which returns a new OGX.List containing the deleted objects, or a single object if the limit is set to 1
 
