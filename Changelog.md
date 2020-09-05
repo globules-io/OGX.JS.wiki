@@ -30,7 +30,7 @@
 ***
 
 # Version 1.3
-
+### 1.3.0
 ### New Features
 * [Router] force defaults options when options is `null|false|undefined`
 * [Router] `403` and `404` fallback events if router.errors are not set
