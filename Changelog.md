@@ -38,6 +38,9 @@
 * [App] added `getOML` method to retrieve loaded OML files from cache
 * [OML] node can be passed as a OSE script to load an OML file as node
 
+### Breaking Changes
+> none
+
 ***
 
 # Version 1.2
