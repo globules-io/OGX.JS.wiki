@@ -16,7 +16,7 @@
 
 ### 1.4.1
 * [Core] Added `jwt` flag to config
-* [Scope] `setScope` method if `jwt` false (vs `setToken`)
+* [Scope] `setScope` method if `jwt` flag set to `false` (vs `setToken`)
 
 ### 1.4.0
 ### News Features & Breaking Changes
