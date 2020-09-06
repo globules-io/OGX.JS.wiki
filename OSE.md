@@ -113,15 +113,15 @@
 
       mongogx.my_project.users.find({});
 
-### Scope
+### scope
 > You can also test the scope of the app, and use another OSE script as a result of this condition
 
      scope admin manager ? template Manager : template Employee 
      scope admin manager ? #company.revenue : null
      ...
 
-### Screen
-> You can also test the screen width of the app, and use another OSE script as a result of this condition
+### screen
+> You can also test the screen **width** of the app, and use another OSE script as a result of this condition
 
      screen > 500 ? template Big : template Small
 
