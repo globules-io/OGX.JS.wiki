@@ -17,9 +17,7 @@
 
 > Variables starting with `$` refer to an optional object passed as `parameter object` to the script.
 
-> Variables starting with `#` refer to `global variables`.    
-
-> There are also 2 reserved variables, `scope` and `screen`
+> Variables starting with `#` refer to `global variables`.   
 
 ## Keywords
 > `OSE` only contains a few added keywords/methods
@@ -33,6 +31,8 @@
       uxi
       for cyclable as [index or object or value] [object or value] 
       mongogx
+      scope
+      screen
 
 ### template
 > The `template` keyword is used to load and return as string, a preloaded HTML template.
@@ -113,6 +113,17 @@
 
       mongogx.my_project.users.find({});
 
+### Scope
+> You can also test the scope of the app, and use another OSE script as a result of this condition
+
+     scope admin manager ? template Manager : template Employee 
+     scope admin manager ? #company.revenue : null
+     ...
+
+### Screen
+> You can also test the screen width of the app, and use another OSE script as a result of this condition
+
+     screen > 500 ? template Big : template Small
 
 ## Mixing commands
 
