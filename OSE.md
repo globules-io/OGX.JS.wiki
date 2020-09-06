@@ -19,6 +19,8 @@
 
 > Variables starting with `#` refer to `global variables`.    
 
+> There are also 2 reserved variables, `scope` and `screen`
+
 ## Keywords
 > `OSE` only contains a few added keywords/methods
 
