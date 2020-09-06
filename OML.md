@@ -340,5 +340,25 @@
      var newNode = OGX.OML.replaceNodeName(myNode, '#someid .otherclass', '.someclass .otherclass:Roulette');
 
 
+### Using OML sub files
+
+> If the routing node of your app.json file is being too big or you just want to organize things better, you can merge OML data to the routing, as such
+
+> In myview.oml
+
+      {"#myId:SomeObject":{...}}
+
+> In the route to get to that view, in app.json
+
+      {
+          "routing": {
+               "routes": {
+                      "mystage/myroute:OML":"myview"
+                }
+           }
+      }
+              
+
+
      
 
