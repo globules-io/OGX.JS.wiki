@@ -18,7 +18,7 @@
         }
 
 
-* [Router] routing added support to OML subfile via `:OML` tag, to split the routing into sub files, such a, for an OML file named `myOMLFile` and preloaded
+* [Router] routing added support to OML subfile via `:OML` tag, such a, for an OML file named `myOMLFile` and preloaded
 
       "mystage/myroute:OML":"myOMLFile"
 
