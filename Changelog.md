@@ -1,6 +1,23 @@
 # Version 1.5
 ### New Features
-* [Point] Can now be instantiated without an element, takes by default the parent element in the `OML` tree. `selector` becomes its id, like `Window` and `Popup`
+* [Point] Can now be instantiated without an element, takes by default the parent element in the `OML` tree. `selector` becomes its id, like `Window` and `Popup`, such as
+
+      "#view:Views.MyView":{
+       ...
+       "node:OML":{
+             ...,
+             "myPoint":{
+                   "0-768":{ 
+                         "default:Templates.MyTemplateA":{...}
+                    },
+                    "769-1024":{
+                          "default:Templates.MyTemplateB":{...}
+                    },
+                    ...
+              }
+        }
+
+
 * [Router] routing added support to OML subfile via `:OML` tag, such as 
 
       "mystage/myroute:OML":"myOMLFile"
