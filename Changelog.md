@@ -1,3 +1,12 @@
+# Version 1.5
+### New Features
+* [Point] Can now be instantiated without an element, takes by default the parent element in the OML tree
+
+### Breaking Changes
+* [Point] OML markup width range changed from, for instance, `0:768`, to `0-768`
+
+***
+
 # Version 1.4
 ### 1.4.3
 * [OSE] added `screen` and `scope` keywords
