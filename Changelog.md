@@ -1,6 +1,6 @@
 # Version 1.5
 ### New Features
-* [Point] Can now be instantiated without an element, takes by default the parent element in the OML tree. Selector becomes its id.
+* [Point] Can now be instantiated without an element, takes by default the parent element in the `OML` tree. Selector becomes its id.
 * [Router] routing added support to OML subfile via `:OML` tag
 
 ### Breaking Changes
