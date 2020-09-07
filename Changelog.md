@@ -18,9 +18,11 @@
         }
 
 
-* [Router] routing added support to OML subfile via `:OML` tag, such as 
+* [Router] routing added support to OML subfile via `:OML` tag, such a, for an OML file named `myOMLFile` and preloaded
 
       "mystage/myroute:OML":"myOMLFile"
+
+
 
 ### Breaking Changes
 * [Point] OML markup width range changed from `\d+\:\d+` to `\d+\-\d+`. In other words, `0:768` should now be `0-768`
