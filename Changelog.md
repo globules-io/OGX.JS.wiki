@@ -4,7 +4,7 @@
 * [Router] routing added support to OML subfile via `:OML` tag
 
 ### Breaking Changes
-* [Point] OML markup width range changed from, for instance, `0:768`, to `0-768`
+* [Point] OML markup width range changed from `XXX:XXX` to `XXX-XXX`, ie `0:768`, to `0-768`
 
 ***
 
