@@ -1,7 +1,9 @@
 # Version 1.5
 ### New Features
 * [Point] Can now be instantiated without an element, takes by default the parent element in the `OML` tree. `selector` becomes its id, like `Window` and `Popup`
-* [Router] routing added support to OML subfile via `:OML` tag
+* [Router] routing added support to OML subfile via `:OML` tag, such as 
+
+     "mystage/myroute:OML":"myOMLFile"
 
 ### Breaking Changes
 * [Point] OML markup width range changed from `\d+\:\d+` to `\d+\-\d+`. In other words, `0:768` should now be `0-768`
