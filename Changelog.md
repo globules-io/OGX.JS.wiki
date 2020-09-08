@@ -23,11 +23,11 @@
 
       "mystage/myroute:OML":"myOMLFile"
 
-### Bug Fixes
-* [OML] fix not finding objects to reuse due to hash leftover in `id`
-
 ### Breaking Changes
 * [Point] OML markup width range changed from `\d+\:\d+` to `\d+\-\d+`. In other words, `0:768` should now be `0-768`
+
+### Bug Fixes
+* [OML] fix not finding objects to reuse due to hash leftover in `id`
 
 ***
 
