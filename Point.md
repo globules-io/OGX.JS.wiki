@@ -11,10 +11,10 @@
 
      "myStage/MyRoute":{
            "#myDiv:Point":{
-                 "0-769":{
+                 "0-768":{
                     "default:Templates.MyTemplateA":{ ... }
                  },
-                 "768-1025":{
+                 "768-1024":{
                     "default:Templates.MyTemplateB":{ ... }
                  },
                  "1024-1920":{
