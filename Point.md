@@ -44,6 +44,25 @@
             }
       }
 
+## Live
+> `Point` allows you to set live components which will be reused and moved instead of being re-created when a new break point is reached. In the following example, a view is being relocated without being re-created
+
+       "#myDiv:Point":{
+             "live":["myView"],
+             "0-768":{
+                  "default:Views.MyView":{
+                         "id":"myView",
+                          ....
+                  }
+              },
+              "769-1024":{
+                  "#someDiv:Views.MyView":{
+                         "id":"myView",
+                          ....
+                  }
+              }
+        }
+
 
 
 ## Events
