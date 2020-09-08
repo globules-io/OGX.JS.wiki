@@ -24,7 +24,7 @@
       }
 
 ## Events
-> Point triggers a change event OGX.Point.CHANGE when a new break point has been reached. The information is dispatched as the range, such as
+> Point triggers a change event `OGX.Point.CHANGE` when a new break point has been reached. The information is dispatched as the range, such as
 
      {min:MIN_VALUE, max:MAX_VALUE}
 
