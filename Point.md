@@ -7,7 +7,7 @@
       Uxi
 
 ## OML
-> Point acts like a fork that returns the appropriate `OML` subtree based on the **screen width**. You can have as many break points that you desire, as long as set are set in a range.
+> `Point` acts like a fork that returns the appropriate `OML` subtree based on the **screen width**. You can have as many break points that you desire, as long as set are set in a range. In this example, Point is standalone.
 
      "myStage/MyRoute":{
            "#myDiv:Point":{
@@ -23,11 +23,34 @@
             }
       }
 
+> You can also attach a `Point` to another `Uxi`. In this case, `Point` is not standalone but instantiated as a child of the `Uxi` and won't create any markup.
+
+     "myStage/MyRoute":{
+           "#myDiv:Views.MyView":{
+                 "id":"myview",
+                 "node:OML":{
+                     "mypoint:Point":{
+                          "0-768":{
+                              "default:Templates.MyTemplateA":{ ... }
+                          },
+                          "769-1024":{
+                              "default:Templates.MyTemplateB":{ ... }
+                          },
+                          "1025-1920":{
+                              "default:Templates.MyTemplateC":{ ... }
+                          }
+                      }
+                 }
+            }
+      }
+
+
+
 ## Events
-> Point triggers a change event `OGX.Point.CHANGE` when a new break point has been reached. The information is dispatched as the range, such as
+> `Point` triggers a change event `OGX.Point.CHANGE` when a new break point has been reached. The information is dispatched as the range, such as
 
      {min:MIN_VALUE, max:MAX_VALUE}
 
-> In other words, when the screen resizes, for instance, to `825px`, Point will dispatch
+> In other words, when the screen resizes, for instance, to `825px`, `Point` will dispatch
 
      {min:769, max:1024}
