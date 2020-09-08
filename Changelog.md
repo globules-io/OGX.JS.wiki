@@ -7,7 +7,7 @@
        ...
        "node:OML":{
              ...,
-             "myPoint":{
+             "myPoint:Point":{
                    "0-768":{ 
                          "default:Templates.MyTemplateA":{...}
                     },
