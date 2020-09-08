@@ -11,7 +11,7 @@
                    "0-768":{ 
                          "default:Templates.MyTemplateA":{...}
                     },
-                    "769-1024":{
+                    "768-1024":{
                           "default:Templates.MyTemplateB":{...}
                     },
                     ...
