@@ -1,4 +1,4 @@
-> Point is an object that handles and returns `OML` data based on the screen width. It also dispatches when a break point has been reached. It can be instanced as a `Uxi` or as a `Uxi`'s child.
+> Point is an object that handles and returns an `OML` node based on the screen width. It also dispatches when a break point has been reached. It can be instanced as a `Uxi` or as a `Uxi`'s child.
 
 ## Stack
 
