@@ -23,6 +23,8 @@
             }
       }
 
+> Note that the `min` value is inclusive while the `max` value is non inclusive
+
 > You can also attach a `Point` to another `Uxi`. In this case, `Point` is not standalone but instantiated as a child of the `Uxi` and won't create any markup. Also note that Point here has been instanced with a name `myPoint` instead of a selector `#myDiv` in the previous example.
 
      "myStage/MyRoute":{
