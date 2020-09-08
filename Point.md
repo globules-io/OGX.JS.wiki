@@ -23,13 +23,13 @@
             }
       }
 
-> You can also attach a `Point` to another `Uxi`. In this case, `Point` is not standalone but instantiated as a child of the `Uxi` and won't create any markup.
+> You can also attach a `Point` to another `Uxi`. In this case, `Point` is not standalone but instantiated as a child of the `Uxi` and won't create any markup. Also note that Point here has been instanced with a name `myPoint` instead of a selector `#myDiv` in the previous example.
 
      "myStage/MyRoute":{
            "#myDiv:Views.MyView":{
                  "id":"myview",
                  "node:OML":{
-                     "mypoint:Point":{
+                     "myPoint:Point":{
                           "0-768":{
                               "default:Templates.MyTemplateA":{ ... }
                           },
