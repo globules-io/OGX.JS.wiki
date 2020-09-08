@@ -15,6 +15,7 @@
    * [[List|list]]  
    * [[Media|Media]] 
    * [[Overlay|Overlays]]
+   * [[Point|Point]]
    * [[Popup|Popups]]
    * [[Sound|Sounds]]
    * [[Stage|Stage]]      
