@@ -23,6 +23,11 @@
 
       "mystage/myroute:OML":"myOMLFile"
 
+* [OML] added support to `OML` subfile via `node:OML` tag with string as value, or as `OSE` expression. Both produce the same result
+
+       "node:OML":"myOMLFile"
+       "node:OML":"{{oml myOMLFile}}"
+
 ### Breaking Changes
 * [Point] OML markup width range changed from `\d+\:\d+` to `\d+\-\d+`. In other words, `0:768` should now be `0-768`
 
