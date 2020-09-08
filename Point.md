@@ -28,6 +28,6 @@
 
      {min:MIN_VALUE, max:MAX_VALUE}
 
-> In other words, when the screen resizes, for instance, to 825px, Point will dispatch
+> In other words, when the screen resizes, for instance, to `825px`, Point will dispatch
 
      {min:769, max:1024}
