@@ -1,5 +1,6 @@
 # Version 1.5
 ### New Features
+* [Point] now dispatches at its element when a break point is reached `{min:MIN_WIDTH, max:MAX_WIDTH}`
 * [Point] Can now be instantiated without an element, takes by default the parent element in the `OML` tree. `selector` becomes its id, like `Window` and `Popup`, such as
 
       "#view:Views.MyView":{
