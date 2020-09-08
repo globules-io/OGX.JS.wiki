@@ -28,7 +28,7 @@
 
 ### Bug Fixes
 * [OML] fix not finding objects to reuse due to hash leftover in `id`
-* [OML] fix cycling over children of reused object via Point
+* [OML] fix cycling over children of reused object via `Point`
 
 ***
 
