@@ -142,30 +142,7 @@
           "401-720":[OML node]
      }}
 
-> When a new point is reached when the `window` changes size, the `breakPoint` is going to render the appropriate OML Tree in its own element. When you have `live` nodes (that you wish to keep), you can add their `id` to the `live` array. When the OML Tree is going to be rendered in the point's element, it will reuse the objects (if they already exists) that are defined in the live array.
-
-     {"#mydiv:Point":{       
-          "live":["myView"],                             
-          "0-400":{
-               "myWindow:Window":{
-                    "head":"back",
-                    "width":"80%",
-                     "height":"100%",
-                     "node:OML":{
-                          "default:Views.MyView":{
-                                "id":"myView"
-                           }
-                      }
-                 }
-           },
-           "401-900":{
-                "default:Views.MyView":{
-                     "id":"myView"
-                 }
-           }
-     }
-
-> In this example, depending on the screen size, the view `MyView` will be located on the stage (at `#mydiv`) or will be located inside the `myWindow` Window.
+> For more information about using `Point`, check out the [dedicated section](https://github.com/globules-io/OGX.JS/wiki/Point)
 
 ### Binding
 > You can bind controls to DynamicList to act as a filtering control. You can use as many controls per property as you need.
