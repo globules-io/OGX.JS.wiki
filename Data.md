@@ -12,6 +12,7 @@
      OGX.Data.addDec(__n);
      OGX.Data.pad(__n, __length, __direction, __string);
      OGX.Data.stringToVal(__string);
+     OGX.Data.getBestSize(__dimension, __value);
 
 
 ### Merge
@@ -85,5 +86,11 @@
      OGX.Data.stringToVal('false'); //return false
      OGX.Data.stringToVal('1'); //return 1  
 
+### getBestSize
+
+> Computes the most appropriate size given a screen dimension and an expression. Expression must by piped and expect format `/\d+(px|%)?/`
+
+     let size = OGX.Data.getBestSize(1100, '100px|300|500|70%|100%');
+     //70%
 
 
