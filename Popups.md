@@ -86,6 +86,20 @@
 
 > Note that the `addPopup` method is only available on the `app` object
 
+## Size
+> Popup supports size expressions. Size can be passed as number or string (with or without unit).
+
+     width:100
+     width:'100'
+     width:'100px'
+     width:'100%'
+
+> Popup can also select the best size given an expression and compared to its parent size, such
+
+    width:'200px|400|80%'
+ 
+> In this case, Popup will get the width that fits the best inside its parent element (producing the least margins) 
+
 ## OML
 
 > To create more complex Popups, you can use the `node:OML` property and pass it an `OML` tree. Popups only generate a single placeholder. Configuration for 1 View in the body
