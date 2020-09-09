@@ -94,11 +94,11 @@
      width:'100px'
      width:'100%'
 
-> Popup can also select the best size given an expression and compared to its parent size, such
+> `Popup` can also select the best size given an expression and compared to its parent size, such
 
     width:'200px|400|80%'
  
-> In this case, Popup will get the width that fits the best inside its parent element (producing the least margins) 
+> In this case, `Popup` will get the `width` that fits the best inside its parent element (producing the least margins). This applies to `height` as well.
 
 ## OML
 
