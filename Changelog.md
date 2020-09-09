@@ -28,12 +28,16 @@
        "node:OML":"myOMLFile"
        "node:OML":"{{oml myOMLFile}}"
 
+* [Data] added `getBestSize` method
+* [Popup] added support to size expressions via `OGX.Data.getBestSize`
+
 ### Breaking Changes
 * [Point] OML markup width range changed from `\d+\:\d+` to `\d+\-\d+`. In other words, `0:768` should now be `0-768`
 
 ### Bug Fixes
 * [OML] fix not finding objects to reuse due to hash leftover in `id`
 * [OML] fix cycling over children of reused object via `Point`
+* [OML] fix issues with scrolling `Uxi` not properly destroyed
 
 ***
 
