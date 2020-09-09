@@ -35,6 +35,13 @@
         }         
      }  
 
+
+### Sub-files
+> Subfiles can be merged into any OML node, by settings the value of the `node:OML` as simple string, or as OSE expression. Both lines produce the same result
+
+     "node:OML":"myOMLFile"
+     "node:OML":"{{oml myOMLFile}}"
+
 ### Selectors 
 
 > Most of the time, a selector is a standard selector such as `#myDiv` or `.myClass` but there are also reserved selectors. Some objects do not require a selector, such as Popups and Windows because they are added by default to the object creating them.
