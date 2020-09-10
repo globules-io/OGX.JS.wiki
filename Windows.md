@@ -64,6 +64,11 @@
 
 > Note that you can also use the value of the constant for the animation, such as `'left'`, `'right'`, `'top'` or `'bottom'`. Using the constant is recommended though in case of future changes.
 
+## Size
+> Window supports size expressions. Size can be passed as number or string (with or without unit). For more info about this, check out the [Data component](https://github.com/globules-io/OGX.JS/wiki/Data#getbestsize).
+
+     width:'300px|600|100%';
+
 ## Content
 
 > Windows rely on `OML` to create a content inside of them. Each Window only has 1 `placeholder`, the body of the Window, into which, you can render any `OML` tree
