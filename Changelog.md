@@ -30,6 +30,7 @@
 
 * [Data] added `getBestSize` method
 * [Popup] added support to size expressions via `OGX.Data.getBestSize`
+* [Window] added support to size expressions via `OGX.Data.getBestSize`
 
 ### Breaking Changes
 * [Point] OML markup width range changed from `\d+\:\d+` to `\d+\-\d+`. In other words, `0:768` should now be `0-768`
