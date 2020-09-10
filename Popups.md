@@ -89,6 +89,8 @@
 ## Size
 > Popup supports size expressions. Size can be passed as number or string (with or without unit). For more info about this, check out the [Data component](https://github.com/globules-io/OGX.JS/wiki/Data#getbestsize).
 
+     width:'300px|600|100%';
+
 ## OML
 
 > To create more complex Popups, you can use the `node:OML` property and pass it an `OML` tree. Popups only generate a single placeholder. Configuration for 1 View in the body
