@@ -87,18 +87,7 @@
 > Note that the `addPopup` method is only available on the `app` object
 
 ## Size
-> Popup supports size expressions. Size can be passed as number or string (with or without unit).
-
-     width:100
-     width:'100'
-     width:'100px'
-     width:'100%'
-
-> `Popup` can also select the best size given an expression and compared to its parent size, such
-
-    width:'200px|400|80%'
- 
-> In this case, `Popup` will get the `width` that fits the best inside its parent element (producing the least margins). This applies to `height` as well.
+> Popup supports size expressions. Size can be passed as number or string (with or without unit). For more info about this, check out the [Data component](https://github.com/globules-io/OGX.JS/wiki/Data#getbestsize).
 
 ## OML
 
