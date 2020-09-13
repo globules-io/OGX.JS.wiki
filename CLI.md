@@ -14,6 +14,11 @@
       ogx help
       ogx help create
 
+### Init
+> To create the default folder structure
+
+     ogx init
+
 ### Create
 
 > To create files and set them up in your OGX.JS project
