@@ -1,5 +1,6 @@
 # Version 1.5
 ### 1.5.3
+* [OSE] Added support to callbacks and passing local, thread or temp object as parameter 
 * [Chat] Auto encode/decode URI components
 
 ### 1.5.2
