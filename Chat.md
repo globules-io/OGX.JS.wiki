@@ -82,7 +82,12 @@
      chatroom.userTyping(_BOOL_, _ID_); //Show a user as currently typing or not
      chatroom.setCompose(_STRING); //Prefill the body in the composer area
      chatroom.getScroller(); //Return the OGX.Scroller instance
-     chatroom.clear();  //Clear all messages    
+     chatroom.clear();  //Clear all messages   
+
+## Message Format
+> The expected message format is the following
+
+     {from:_USER_ID_, body:_STRING_, date:_STRING_}
 
 ## Events
 
@@ -96,6 +101,8 @@
      });
 
      chatroom.el.off(OGX.ChatRoom.SEND_MESSAGE);
+
+
 
 
 ## Destroy
