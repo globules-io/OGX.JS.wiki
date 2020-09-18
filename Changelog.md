@@ -1,4 +1,13 @@
 # Version 1.5
+### 1.5.3
+* [Chat] Auto encode/decode URI components
+
+### 1.5.2
+* [Theme] Default theme update
+
+### 1.5.1
+* [NPM] Better install procedure
+
 ### New Features
 * [Point] now dispatches at its element when a break point is reached `{min:MIN_WIDTH, max:MAX_WIDTH}`
 * [Point] Can now be instantiated without an element, takes by default the parent element in the `OML` tree. `selector` becomes its id, like `Window` and `Popup`, such as
