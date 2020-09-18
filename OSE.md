@@ -125,6 +125,11 @@
 
      screen > 500 ? template Big : template Small
 
+### callbacks
+> You can also use a callback and pass the local object `$`, thread object `&` or the temporary object `@`, such as
+
+     myCallBack($)
+
 ## Mixing commands
 
 > You can of course mix commands, for instance, to retrieve a file dynamically
