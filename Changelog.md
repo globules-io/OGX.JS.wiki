@@ -1,6 +1,7 @@
 # Version 1.5
 ### 1.5.3
 * [Scroller] changed position due to breaking on iOS
+* [Popup] center prevent centering out of view of parent if parent height is bigger than screen height
 * [DynamicList] now passes unselected object when triggering UNSELECT
 * [OSE] Added support to callbacks and passing local, thread or temp object as parameter 
 * [Chat] Auto encode/decode URI components
