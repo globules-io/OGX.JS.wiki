@@ -1,5 +1,6 @@
 # Version 1.5
 ### 1.5.3
+* [Scroller] changed position due to breaking on iOS
 * [DynamicList] now passes unselected object when triggering UNSELECT
 * [OSE] Added support to callbacks and passing local, thread or temp object as parameter 
 * [Chat] Auto encode/decode URI components
