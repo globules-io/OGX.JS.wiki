@@ -1,6 +1,6 @@
 # Version 1.5
 ### 1.5.4
-* [Switch] minor refactor
+* [Switch] minor refactor, trap touch down
 
 ### 1.5.3
 * [Scroller] changed position due to breaking on iOS
