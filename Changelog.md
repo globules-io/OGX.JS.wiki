@@ -1,4 +1,7 @@
 # Version 1.5
+### 1.5.4
+* [Switch] minor refactor
+
 ### 1.5.3
 * [Scroller] changed position due to breaking on iOS
 * [Popup] center prevent centering out of view of parent if parent height is bigger than screen height
