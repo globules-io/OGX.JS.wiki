@@ -42,7 +42,8 @@
           picture_key:_STRING_, //the common property for the picture in picture display mode
           restrict:_BOOLEAN_|_RESTRICT_OBJECT_, //the restriction configuration,
           date_format:_STRING_, //Moment.js compatible format, defaults to 'YYYY-MM-DD h:mm:ss A'
-          messages:_ARRAY_ //the array of objects representing the messages of the conversation
+          messages:_ARRAY_ //the array of objects representing the messages of the conversation,
+          url_encode:_BOOL_, //set to true to automatically url encode/decode the body of the message
      };
 
 > As an OML node
