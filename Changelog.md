@@ -1,5 +1,6 @@
 # Version 1.5
 ### 1.5.4
+* [Chat] message url encoded/decoded via flag url_encode
 * [Switch] minor refactor, trap touch down
 
 ### 1.5.3
