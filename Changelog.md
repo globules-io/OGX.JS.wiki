@@ -1,5 +1,8 @@
 # Version 1.5
 ### 1.5.4
+* [OML] prevent adding to cache reused uxi via Uxi tag
+* [Theme] update for Popup
+* [Popup] enableButton & disableButton methods
 * [Chat] message url encoded/decoded via flag url_encode
 * [Switch] minor refactor, trap touch down
 
