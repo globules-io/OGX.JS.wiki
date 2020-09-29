@@ -183,6 +183,12 @@
      app.cfind('Popup', _ID_).enableButtons();
      app.cfind('Popup', _ID_).disableButtons();
 
+> or by targeting a single button passing its zero-based index
+
+     app.cfind('Popup', _ID_).enableButton(0);
+     app.cfind('Popup', _ID_).disableButton(0);
+
+
 ## Scroll
 
 > Popups can also be scroll-able, just like views. It is recommended to use the scroll component of the popup if the content of your popup will be a simple HTML or a template (without a view to interact with the display). If you need to have a view instanced in the popup, it is then recommended to enable the scroll at view level instead.
