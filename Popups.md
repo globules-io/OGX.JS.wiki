@@ -135,11 +135,11 @@
 
 #### Set Buttons
 
-> You can add buttons to your popup either by passing an array of strings (labels of buttons) or an array of objects. If you use strings, you will need to listen to the events of the popup, such as
+> You can add buttons to your popup by passing an array of objects.
 
       app.addPopup({
          ...
-         buttons:['OK', 'Cancel']
+         buttons:[{label:'OK'}, 'label':'Cancel'}]
       });
 
       $(document).on(OGX.Popup.CLICK_BUTTON, function(__event, __data){
