@@ -1,15 +1,16 @@
 # Version 1.5
 ### 1.5.4
+* [DynamicList] `mode` `multi` `SELECT`/`UNSELECT` event now broadcasted with item (vs selection), use `getSelection` to get full selection
 * [OML] prevent adding to cache reused uxi via Uxi tag
 * [Theme] update for Popup
-* [Popup] enableButton & disableButton methods
-* [Chat] message url encoded/decoded via flag url_encode
+* [Popup] `enableButton` & `disableButton` methods
+* [Chat] message url encoded/decoded via flag `url_encode`
 * [Switch] minor refactor, trap touch down
 
 ### 1.5.3
 * [Scroller] changed position due to breaking on iOS
 * [Popup] center prevent centering out of view of parent if parent height is bigger than screen height
-* [DynamicList] now passes unselected object when triggering UNSELECT
+* [DynamicList] now passes unselected object when triggering `UNSELECT`
 * [OSE] Added support to callbacks and passing local, thread or temp object as parameter 
 * [Chat] Auto encode/decode URI components
 
