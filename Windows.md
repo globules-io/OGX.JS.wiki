@@ -230,3 +230,4 @@
      OGX.Window.OPENING;
      OGX.Window.OPEN;
      OGX.Window.HIT_ICON;
+     OGX.Window.HIT_BACK;
