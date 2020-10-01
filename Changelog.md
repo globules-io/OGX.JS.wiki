@@ -4,6 +4,7 @@
 * [DynamicList] `mode` `multi` `SELECT`/`UNSELECT` event now broadcasted with item (vs selection), use `getSelection` to get full selection
 * [OML] prevent adding to cache reused uxi via Uxi tag
 * [Theme] update for Popup
+* [Popup] trigger `CLICK_BUTTON` even if callback was passed
 * [Popup] `enableButton` & `disableButton` methods
 * [Chat] message url encoded/decoded via flag `url_encode`
 * [Switch] minor refactor, trap touch down
