@@ -1,5 +1,6 @@
 # Version 1.5
 ### 1.5.4
+* [Window] added `HIT_BACK` event triggered when main back icon is touched and Window hides when `head` is set to `back`
 * [DynamicList] `mode` `multi` `SELECT`/`UNSELECT` event now broadcasted with item (vs selection), use `getSelection` to get full selection
 * [OML] prevent adding to cache reused uxi via Uxi tag
 * [Theme] update for Popup
