@@ -1,4 +1,8 @@
 # Version 1.5
+### 1.5.5
+* [NestList] fixed preferred position not respected if index is 0
+* [GroupedList] fixed replaceItem, group not removed if group becomes empty
+
 ### 1.5.4
 * [Window] added `HIT_BACK` event triggered when main back icon is touched and Window hides when `head` is set to `back`
 * [DynamicList] `mode` `multi` `SELECT`/`UNSELECT` event now broadcasted with item (vs selection), use `getSelection` to get full selection
