@@ -1,7 +1,7 @@
 # Version 1.5
 ### 1.5.5
 * [NestList] fixed preferred position not respected if index is 0
-* [GroupedList] fixed mode of DynamicList in NestList not passed when creating group
+* [GroupedList] fixed `mode` of DynamicList in NestList not passed when creating group
 * [GroupedList] fixed `replaceItem`, group not removed if group becomes empty
 
 ### 1.5.4
