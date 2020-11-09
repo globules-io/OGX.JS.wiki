@@ -63,6 +63,16 @@
 > You can limit the number of suggestions by setting the `display_max` flag to true. In this case, the last tag will be the number of remaining tags expressed as `+32 other` if the number of remaining tags was `32`.
 > You can also make this _+other_ tag clickable by setting the `click_more` flag to true. In, this case, when the end user clicks/taps this tags, the component will then render all tags.
 
+### Get/Set
+> To set the current user tag(s)
+     tags.val(_ARRAY_);
+
+> To set the current user tag using lookup
+     tags.val(_PROP_, _VAL);
+
+> To get the current user tag(s)
+     tags.val();
+
 ## Methods
 
      tags.tags(_ARRAY_); //Get/Set auto complete tags
