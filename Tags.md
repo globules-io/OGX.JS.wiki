@@ -65,12 +65,15 @@
 
 ### Get/Set
 > To set the current user tag(s)
+
      tags.val(_ARRAY_);
 
 > To set the current user tag using lookup
+
      tags.val(_PROP_, _VAL);
 
 > To get the current user tag(s)
+
      tags.val();
 
 ## Methods
