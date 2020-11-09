@@ -3,6 +3,10 @@
 * [NestList] fixed preferred position not respected if index is 0
 * [GroupedList] fixed `mode` of DynamicList in NestList not passed when creating group
 * [GroupedList] fixed `replaceItem`, group not removed if group becomes empty
+* [Router] fixed 404 and 403 as int instead of string
+* [Tags] current tag can be set by passing prop val to find via val method
+* [Tags] fixed disabled after clear
+* [Tags] fixed hidden value not empty after clear
 
 ### 1.5.4
 * [Window] added `HIT_BACK` event triggered when main back icon is touched and Window hides when `head` is set to `back`
