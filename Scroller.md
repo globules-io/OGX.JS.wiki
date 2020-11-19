@@ -62,7 +62,9 @@
           OGX.Scroller.READY |
           OGX.Scroller.TOP  |
           OGX.Scroller.BOTTOM |
-          OGX.Scroller.SCROLL
+          OGX.Scroller.SCROLL |
+          OGX.Scroller.START | 
+          OGX.Scroller.END
      );
           
 
