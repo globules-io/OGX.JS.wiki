@@ -49,23 +49,16 @@
      scroller.mute();
      scroller.vocal();
 
-## Listening
+## Events
 
-     scroller.el.on(
-          OGX.Scroller.READY |
-          OGX.Scroller.TOP  |
-          OGX.Scroller.BOTTOM |
-          OGX.Scroller.SCROLL, function(__event, __data){
-     });
+   
+    OGX.Scroller.READY |
+    OGX.Scroller.TOP  |
+     OGX.Scroller.BOTTOM |
+     OGX.Scroller.SCROLL |
+     OGX.Scroller.START | 
+     OGX.Scroller.END
 
-     scroller.el.off(
-          OGX.Scroller.READY |
-          OGX.Scroller.TOP  |
-          OGX.Scroller.BOTTOM |
-          OGX.Scroller.SCROLL |
-          OGX.Scroller.START | 
-          OGX.Scroller.END
-     );
           
 
 ## Scrolling
