@@ -31,6 +31,7 @@
     array.findIndex(_PROPERTY_, _VALUE_); //Find index of the first element matching the property/value pair 
     array.find(_PROPERTY_, _VALUE_, _INT_LIMIT_); //Returns a OGX.list with all matched items(s)
     array.get(_QUERY_); //Returns a OGX.List with all matched items(s) based on a query object
+    array.update(_QUERY_, _OBJECT_, _BOOL_STRICT_, _LIMIT_) //Update items found with search query
     array.unset(_QUERY_); //Find and delete items matching a query
     array.deleteProperty(_PROPERTY_); //Delete a property for every document, returns number of altered documents
     array.unique(_PROPERTY_, _MAP_); //Find unique values and remap (optional)
