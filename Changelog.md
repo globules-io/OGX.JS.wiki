@@ -4,10 +4,10 @@
 * [OML] return when Html exceed render time, ensures rendering
 * [Touch] swipe stop propagation on move
 * [Scroller] scroll stop propagation
-* [Geo] clearMap deprecated, use clearRoute
-* [List] added update method
-* [Display] CSS conditions based on OSE now
-* [Window] disabled when Scroller bubbles up
+* [Geo] `clearMap` deprecated, use `clearRoute`
+* [List] added `update` method
+* [Display] CSS conditions based on `OSE` now
+* [Window] disabled when `Scroller` bubbles up
 * [DynamicList] Fix unselect if id value is int as string, convert back to string
 
 ### 1.5.5
