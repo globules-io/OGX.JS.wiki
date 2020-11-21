@@ -35,3 +35,9 @@
       "drag":BOOL, //click drag panels          
       "node:OML":ARRAY|STRING,
       "flatten":INT //Width at which the container flattens
+
+## Methods
+
+      showIndex(_INDEX_)
+      show(_TYPE_, _ID_)
+
