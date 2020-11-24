@@ -1,4 +1,9 @@
 # Version 1.5
+### 1.5.7
+* [Geo] remove marker on route option of drawRoute
+* [DynamicList] fix delete when list is not filtered
+* [List] findUpdate, findDelete and findReplace now support path to property
+
 ### 1.5.6
 * [Form] can now be muted via enable/disable
 * [OML] return when Html exceed render time, ensures rendering
