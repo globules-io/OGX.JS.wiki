@@ -115,6 +115,8 @@
 
 > An array of available scope for the entire application. If your application doesn't handle multiple types of users with different permissions, leave it to `["public"]`
 
+> The general rule for scope is that, if it is defined as array for a node, the end user must have at least one of the expected scope to see this node. If the scope of the node is declared as string, then the scope must be exact.
+
 #### JWT mode
 
 > If your app supports multiple user types and you use JWT tokens, you can change the scope of the app by passing the token and the issuer to OGX.Scope
