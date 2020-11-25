@@ -1,5 +1,6 @@
 # Version 1.5
 ### 1.5.7
+* [Scope] strict mode
 * [Geo] remove marker on route option of `drawRoute`
 * [DynamicList] fix `delete` when list is not filtered
 * [List] `findUpdate`, `findDelete` and `findReplace` now support path to property
