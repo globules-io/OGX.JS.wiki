@@ -73,7 +73,9 @@
 
       {
           css:{             
-               conditions:[_OSE_SCRIPT, _OBJECT_]
+               conditions:[
+                   [_OSE_SCRIPT, _OBJECT_]
+               ]
           }
       }
 
@@ -82,7 +84,7 @@ A practical example
 
       {
           css:{             
-               conditions:['{{$has_flag}}', {add:'SomeFlag'}]
+               conditions:[['{{$has_flag}}', {add:'SomeFlag'}]]
           }
       }
 
