@@ -223,6 +223,21 @@
 
 >Removes the overlay
 
+## Icons
+
+> Windows can have a multiple icons. The top left corner icon of the popup is set with the property _icon_ of the _config_ (path to icon file). It is optional. You can also add interactive icons in the top right corner of the popup, by passing an array of _icons_ such as:
+
+     let config = {..., icon:'path_to_image', icons:[
+         {icon:'path_to_imageA', callback:_FUNCTION_},
+         {icon:'path_to_imageB', callback:_FUNCTION_},
+     ]};
+
+> The function linked to the callback parameter will be called when the end user hits it.   
+
+> You can also get/set icons on the fly using the `icons` method
+
+     myWindow.icons([{icon:'path_to_imageA', callback:_FUNCTION_},{icon:'path_to_imageA', callback:_FUNCTION_}]);
+
 ## Events
 
      OGX.Window.CLOSING;
