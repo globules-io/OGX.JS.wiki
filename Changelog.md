@@ -1,4 +1,10 @@
 # Version 1.5
+### 1.5.8
+* [GroupedList] fixed not properly cleared on re-render
+* [Window] added `icons` methods to set/change icons on the fly
+* [Geo] return false if directions are not found
+* [App] better `findWindow` method
+
 ### 1.5.7
 * [Scope] strict mode
 * [Geo] remove marker on route option of `drawRoute`
