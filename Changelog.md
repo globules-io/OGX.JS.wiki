@@ -1,5 +1,7 @@
 # Version 1.5
 ### 1.5.8
+* [GroupedList] fixed mask not updating after a list's nest has changed length
+* [GroupedList] fixed broken updateItem when changing group
 * [GroupedList] fixed not properly cleared on re-render
 * [Window] added `icons` methods to set/change icons on the fly
 * [Geo] return `false` if directions are not found
