@@ -34,7 +34,9 @@
                    OGX.Window.ANIM_RIGHT | 
                    OGX.Window.ANIM_TOP | 
                    OGX.Window.ANIM_BOTTOM, //Optional, default to 
-        zindex: _INT_ ///Optional
+        zindex: _INT_ ///Optional,
+        icon:_STRING_ //Optional,
+        icons:_ARRAY_ //Optional
      }; 
      let win = app.addWindow(config);
 
