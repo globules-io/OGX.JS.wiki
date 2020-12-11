@@ -38,6 +38,20 @@
           }
      }
 
+## OSE
+
+> Note that all css expressions support OSE expressions, to evaluate or calculate a value based on the properties of the object.
+
+      var config = {
+          template:{
+               bind:'{{!$group ? $type : $group}}'
+          },
+          css:{
+               add:'{{$price > 1000 ? "expensive" : "cheat"}}'
+          }
+     }
+
+
 ## HTML
 
 > If you'd rather use the same HTML markup for every item and not store anything in the templater, you can use the _html_ property instead, such as
