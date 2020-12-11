@@ -1,7 +1,7 @@
 # Version 1.5
 ### 1.5.9
 * [Display] fixed `css` `bind` with `OSE` expression
-* [GroupedList] fixed `updateItem` induicing a group change
+* [GroupedList] fixed `updateItem` inducing a group change
 * [GroupedList] fixed group ordering ignored at init
 * [GroupedList] `updateItem` `strict` is now `false` by default
 * [List] fixed `findUpdate` limit
