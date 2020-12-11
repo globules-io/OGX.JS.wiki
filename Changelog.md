@@ -1,4 +1,9 @@
 # Version 1.5
+### 1.5.9
+* [Display] fixed `css` `bind` with OSE expression
+* [GroupedList] `updateItem` `strict` is now `false` by default
+* [List] fixed `findUpdate` limit
+
 ### 1.5.8
 * [Display] `css` now supports `OSE` expressions
 * [GroupedList] fixed mask not updating after a list's nest has changed length
