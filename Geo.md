@@ -21,7 +21,7 @@
 
 ## Geo Methods
 
-> Get distance in meters between two locations
+> Get distance in km between two locations
 
      geo.getDistance(__lat0, __lng0, __lat1, __lng1);
 
