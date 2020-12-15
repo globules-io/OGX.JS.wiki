@@ -1,6 +1,8 @@
 # Version 1.5
 ### 1.5.9
 * [Display] fixed `css` `bind` with `OSE` expression
+* [DynamicList] fixed `findDelete` returning List instead of item is limit is 1
+* [GroupedList] fixed `updateItem` inducing a group change
 * [GroupedList] fixed `replaceItem` inducing a group change
 * [GroupedList] fixed `updateItem` inducing a group change
 * [GroupedList] fixed group ordering ignored at init
