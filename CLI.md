@@ -20,6 +20,16 @@
 
      ogx init
 
+### Version
+> To check the installed vs latest version of OGX.JS and OGX.CLI
+
+     ogx version
+
+### Install/Update
+> To install or update to the latest version of OGX.JS (`--force` is optional)
+
+     ogx update --force
+
 ### Create
 
 > To create files and set them up in your OGX.JS project
