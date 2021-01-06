@@ -23,13 +23,18 @@
 > The easiest way to get started with _OGX.JS_ is to check out the [[demo app|https://github.com/globules-io/OGX.Demo]] and also check out the [[quick start-up guide|https://github.com/globules-io/OGX.JS/wiki/Quick-start-up-guide]]
 
 ## Installation
-> To install the CLI then the framework in the `www` folder of your project (recommended)
+> To install the CLI (recommended)
 
      npm i @globules-io/ogx.cli -g
 
-> Or, to install the framework only (without CLI) in the `www` folder of your project
+> Then, to install the framework in the `www` folder of your project
+
+     ogx update --force
+
+> Or, you can do it via npm
 
      npm i @globules-io/ogx.js
+
 
 > If you are building apps with [[Cordova|https://github.com/apache/cordova]] and/or [[Electron|https://github.com/electron/electron|https://github.com/electron/electron]] you can streamline the installation/creation by doing
 
@@ -37,6 +42,7 @@
      cd myfolder
      cordova platform add electron //if you use electron via cordova
      npm i @globules-io/ogx.cli -g
+     ogx update --force
 
 > All necessary files will be copied in the `www` folder. You can of course use this framework for a webapp by pointing your vhost root to the `www` folder.
 
