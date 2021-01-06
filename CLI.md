@@ -4,6 +4,7 @@
 
       npm init
       npm -i @globules-io/ogx.cli -g
+      ogx update --force
 
 
 ## Commands
