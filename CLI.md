@@ -1,6 +1,8 @@
 > `OGX.CLI` is a command line interpreter for OGX.JS. Note that upon installation, it will download the latest version of OGX.JS. The CLI is the all around toolbox to work with files in OGX.JS without having to create/delete/link anything by hand, for both dev and prod builds.
 
 ## Install
+> The CLI requires NPM/Node.JS 
+
 
       //init npm package
       npm init 
