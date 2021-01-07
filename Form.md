@@ -193,9 +193,9 @@
 
 > You can also populate a form given an object. Note that all _input_ elements of the form must have a name attribute declared that matches a property of the given object. Also note that _select_ isn't supported mainly because it is replaced by [[Roulette|Roulette]]
 
-     OGX.Form.populateForm('#myForm', obj);   
+     OGX.Form.populate('#myForm', obj);   
 
-> Note that `populateForm` also supports _deep paths_, such as
+> Note that `populate` also supports _deep paths_, such as
 
      <input type="text" name="created.date">
 
@@ -207,7 +207,7 @@
 
 > You can also validate a form if the native HTML5 validation is not available (like on iOS Webview at the time this documentation is being written). Note that it still requires the `pattern` and required `attributes`.
 
-      let validation = OGX.Form.validateForm(_SELECTOR_);
+      let validation = OGX.Form.validate(_SELECTOR_);
       
 > Will return an object composed by names of failing fields as properties, such as
 
