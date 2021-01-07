@@ -1,6 +1,6 @@
 # Version 1.6
 ### 1.6.0
-* [Bind] fixed binds with `remote_protery`
+* [Bind] fixed binds with `remote_property`
 * [Form] `populate` force values as string
 * [Form] `populateForm` marked as deprecated and removed from production builds, use `populate`
 * [Form] `validateForm` marked as deprecated and removed from production builds, use `validate`
