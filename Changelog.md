@@ -4,6 +4,7 @@
 * [Form] `populate` force values as string
 * [Form] `populateForm` marked as deprecated and removed from production builds, use `populate`
 * [Form] `validateForm` marked as deprecated and removed from production builds, use `validate`
+* [Form] `formToObj` marked as deprecated and removed from production builds, use `toObj`
 
 ### 1.5.9
 * [Display] fixed `css` `bind` with `OSE` expression
