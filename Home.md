@@ -1,6 +1,6 @@
 # Welcome to the OGX.JS wiki!
 
-![alt](https://repository-images.githubusercontent.com/76366703/6b5aa000-113d-11ea-8801-2949c79dabef)
+![alt](https://repository-images.githubusercontent.com/76366703/c8e52600-39fa-11eb-8403-16e6472d7c57)
 
 ## Concept
 > _OGX.JS_ (or **OrganixJS**) is a JavaScript framework to rapidly create web and mobile (via webview) applications, built by [[globules.io|https://globules.io]]. Made for web applications or mobile webview applications using [[Apache Cordova|https://github.com/apache/cordova]] and/or [[Electron|https://github.com/electron/electron]] or any other platform using a webview.
