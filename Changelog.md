@@ -1,4 +1,10 @@
-# Version 1.5
+# Version 1.6
+### 1.6.0
+* [Bind] fixed binds with `remote_protery`
+* [Form] `populate` force values as string
+* [Form] `populateForm` marked as deprecated and removed from production builds, use `populate`
+* [Form] `validateForm` marked as deprecated and removed from production builds, use `validate`
+
 ### 1.5.9
 * [Display] fixed `css` `bind` with `OSE` expression
 * [DynamicList] fixed `findDelete` returning List instead of item is limit is 1
