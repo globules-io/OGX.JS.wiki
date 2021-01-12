@@ -52,3 +52,9 @@
 ## Documentation
 > Right now the most updated documentation is the one is the demo app. It will be fully merged into the wiki very soon
 
+## Dependencies
+* [jQuery](https://github.com/jquery/jquery)
+* [Moment](https://github.com/moment/moment)
+* [Howler](https://github.com/goldfire/howler.js)
+
+
