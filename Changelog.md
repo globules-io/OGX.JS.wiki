@@ -9,6 +9,7 @@
 * [Form] `formToObj` marked as deprecated and removed from production builds, use `toObj`
 * [Switch] fixed `change` not always triggered
 
+# Version 1.5
 ### 1.5.9
 * [Display] fixed `css` `bind` with `OSE` expression
 * [DynamicList] fixed `findDelete` returning List instead of item is limit is 1
