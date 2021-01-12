@@ -1,5 +1,7 @@
 # Version 1.6
 ### 1.6.0
+* [Audio] now relies on Howler.JS
+* [Dependency] added Howler.JS
 * [Bind] fixed binds with `remote_property`
 * [Form] `populate` force values as string
 * [Form] `populateForm` marked as deprecated and removed from production builds, use `populate`
