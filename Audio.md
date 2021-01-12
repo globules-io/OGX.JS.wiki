@@ -2,7 +2,7 @@
 
 ## Play
 
-> To play a cached sound (`_LOOP_` is false by default and `_VOLUME_` set to 1).
+> To play a cached sound (`_LOOP_` is `false` by default and `_VOLUME_` set to `1`).
 
      OGX.Audio.play(_ID_, _LOOP_, _VOLUME_);
 
