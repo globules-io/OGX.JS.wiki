@@ -4,11 +4,11 @@
 
 > To play a cached sound (`_LOOP_` is `false` by default and `_VOLUME_` set to `1`).
 
-     OGX.Audio.play(_ID_, _LOOP_, _VOLUME_);
+     OGX.Audio.play(_ID_, _VOLUME_, _LOOP_);
 
 >A practical example
 
-     OGX.Audio.play('click', false, 0.5);
+     OGX.Audio.play('click', 0.5);
 
 ## Get
 
