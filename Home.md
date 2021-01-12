@@ -47,9 +47,6 @@
 ## Components in depth
 > To get more information about each component and how to use them, check them out individually from the right navigation pane.
 
-## Documentation
-> Right now the most updated documentation is the one is the demo app. It will be fully merged into the wiki very soon
-
 ## Dependencies
 * [jQuery](https://github.com/jquery/jquery)
 * [Moment](https://github.com/moment/moment)
