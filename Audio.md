@@ -1,4 +1,4 @@
-> `OGX.Audio` is an object that makes the link between stored audio files in `OGX.Cache` and `Howler.js`. All sounds added to the `preload` tag of `app.json` will be stored in OGX.JS's cache and can be accessed or played using `OGX.Audio`.
+> `OGX.Audio` is an object that makes the link between stored audio files in `OGX.Cache` and `Howler.js`. All sounds added to the `preload` tag of `app.json` will be stored in OGX.JS's cache and can be accessed or played using `OGX.Audio`. All sounds are played via Howler.
 
 ## Play
 
