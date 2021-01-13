@@ -18,7 +18,6 @@
    * [[Overlay|Overlays]]
    * [[Point|Point]]
    * [[Popup|Popups]]
-   * [[Sound|Sounds]]
    * [[Stage|Stage]]      
    * [[Theater|Theater]]
    * [[Touch|Touch]]   
