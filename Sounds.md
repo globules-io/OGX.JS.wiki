@@ -18,12 +18,8 @@
      $(document).on(OGX.App.READY, function(){
           //everything has been preloaded, you can play a sound
 
-           OGX.Audio.play('click');
-           //or 
-           OGX.Audio.get('click').play();
-           //or
-           OGX.Cache.get('snd', 'click').play();     
+           OGX.Audio.play('click');           
 
      });
 
-> Note that file names must be unique across all preloaded folders. Also note that browser and webviews do not allow sounds to be play before any user interaction.
+> All sounds are played via the [Audio](https://github.com/globules-io/OGX.JS/wiki/Audio) class using Howler.js
