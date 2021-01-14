@@ -1,4 +1,7 @@
 # Version 1.6
+### New Features
+* All sounds are now handled via Howler.JS and has been added as dependency.
+
 ### 1.6.0
 * [Audio] now relies on Howler.JS
 * [Dependency] added Howler.JS
@@ -8,6 +11,9 @@
 * [Form] `validateForm` marked as deprecated and removed from production builds, use `validate`
 * [Form] `formToObj` marked as deprecated and removed from production builds, use `toObj`
 * [Switch] fixed `change` not always triggered
+
+
+
 
 # Version 1.5
 ### 1.5.9
