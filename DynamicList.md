@@ -283,7 +283,7 @@
 
 ## Example
 
->In this example, we are displaying the name and the gender of every element of our list, using straight up HTML as template and the _'user'_ css class to style the template, inside a _'#list'_ HTML element of a page. Then we listen for user interactions over an item of the list.
+>In this example, we are creating at runtime and displaying the name and the gender of every element of our list, using straight up HTML as template and the _'user'_ css class to style the template, inside a _'#list'_ HTML element of a page. Then we listen for user interactions over an item of the list.
 
      let dlist = this.create('DynamicList', {
           el:'#list',
@@ -319,10 +319,16 @@
 
 > You don't have to store and pass data to the list if you are fetching the data from a remote call. `"list:OSE":"{{json users}}"` is optional. You can then get the instance of the DynamicList from your view by doing
 
-     app.cfind('DynamicList', 'list');
+     var list = app.cfind('DynamicList', 'list');
 
 > Or by looking up in the view's OML nodes
 
-     this.find('DynamicList', 'list');
+     var list =  this.find('DynamicList', 'list');
+
+> and then you can pass it your data
+
+     list.val(my_array);
+
+     
 
 
