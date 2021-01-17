@@ -285,7 +285,7 @@
 
 >In this example, we are displaying the name and the gender of every element of our list, using straight up HTML as template and the _'user'_ css class to style the template, inside a _'#list'_ HTML element of a page. Then we listen for user interactions over an item of the list.
 
-     let dlist = new OGX.Object.create('DynamicList', {
+     let dlist = this.create('DynamicList', {
           el:'#list',
           key:'id',
           display:{html:'<span class="name">{{$name}}</span><span class="gender">{{$gender}}</span>', css:'user'},
