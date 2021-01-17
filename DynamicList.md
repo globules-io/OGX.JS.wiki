@@ -316,3 +316,13 @@
                 }
            }
       }
+
+> You don't have to store and pass data to the list if you are fetching the data from a remote call. `"list:OSE":"{{json users}}"` is optional. You can then get the instance of the DynamicList from your view by doing
+
+     app.cfind('DynamicList', 'list');
+
+> Or by looking up in the view's OML nodes
+
+     this.find('DynamicList', 'list');
+
+
