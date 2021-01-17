@@ -15,6 +15,10 @@
 
 > `npm init` is only required for a new installation/project
 
+> Install / update framework from CLI
+
+     ogx update --force
+
 ## Themes
 
 > OGX.JS supports themes (dark & light mode) and comes with a basic skin `io-globules-ogx`. You can explore and clone other themes in the repo dedicated to them [here](https://github.com/globules-io/OGX.Themes).
