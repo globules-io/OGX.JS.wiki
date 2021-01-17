@@ -295,3 +295,24 @@
      dlist.el.on(OGX.DynamicList.SELECT, function(__event, __data){
           //__data is the complete item of the list that was clicked
      });
+
+> Same result but using a route and OML in `app.json` and storing users in a json document
+
+      ...,
+      "stage/myroute": {
+                "#view:Views.MyView": {
+                    "id": "#list",
+                    "template": "MyTemplate",
+                    "node:OML":{
+                          "#myselector:DynamicList":{
+                               "key":"id",
+                               "display":{
+                                    "html":"<span class="name">{{$name}}</span><span class="gender">{{$gender}}</span>",
+                                    "css":"user"
+                               },
+                               "list:OSE":"{{json users}}"
+                          }
+                    }
+                }
+           }
+      }
