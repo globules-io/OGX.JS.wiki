@@ -91,7 +91,7 @@
 
 ## Sounds
 
-> Sounds have their on page, go [[here|Sounds]]
+> Sounds have their on page, go [[here|Audio]]
 
 ## JSON
 
