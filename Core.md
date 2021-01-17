@@ -323,3 +323,12 @@
 > Get a loaded oml file from the cache
 
      app.getOML('myfile');
+
+## Reserved Keywords
+
+> OGX.JS has some reserved keywords out of the OGX namespace, that one should not attempt to overwrite.
+
+     require
+     construct
+
+
