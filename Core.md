@@ -29,6 +29,10 @@
 
      let app = new OGX.App({encrypted:true});  
 
+> To create an app without encryption
+
+     let app = new OGX.App();
+
 
 ## Routing
 
