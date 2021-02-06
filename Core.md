@@ -27,6 +27,9 @@
 
 > If you have encrypted `app.json` via the CLI, you need to set a `ogx_key` cookie with your encryption key as value. The cookie will be detected and deleted and `app.json` will be decrypted. Note that this is only relevant in a web environment.
 
+     let app = new OGX.App({encrypted:true});  
+
+
 ## Routing
 
 > The routing for the entire application must be defined in this file. To learn more about the routing system, out the [[page dedicated|Routes]] to this.
