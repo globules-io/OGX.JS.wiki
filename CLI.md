@@ -163,6 +163,18 @@
 
      ogx prod
 
+### Encrypt
+
+> To encrypt `app.json`
+
+     ogx encrypt my_secret_key
+
+### Decrypt
+
+> To decrypt `app.json`
+
+     ogx dencrypt my_secret_key
+
 ### Build
 
 > To build via external tool
