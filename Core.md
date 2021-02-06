@@ -91,7 +91,7 @@
               "files":{
                    "Stage1":"template.Stage1.html",
                    "News":"template.News.html",
-                   User":"template.User.html",
+                   "User":"template.User.html",
                    ...         
                }
          },
