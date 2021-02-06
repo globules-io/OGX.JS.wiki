@@ -14,7 +14,7 @@
 
 > Note that if you use a release build _ogx.min.js_, you do not have to worry about including any other file (but the css).
 
-> _OGX.App_ requires a configuration file _app.config_ that must exist in the www folder of your project. If you are using the [[CLI|CLI]], the file is automatically created when initialiazing the project by doing _ogx init_. Otherwise, create that file by hand, here is the skeleton
+> _OGX.App_ requires a configuration file `app.json` that must exist in the www folder of your project. If you are using the [[CLI|CLI]], the file is automatically created when initialiazing the project by doing _ogx init_. Otherwise, create that file by hand, here is the skeleton
 
      {
          "routing":{},
