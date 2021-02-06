@@ -173,7 +173,7 @@
 
 > To decrypt `app.json`
 
-     ogx dencrypt my_secret_key
+     ogx decrypt my_secret_key
 
 ### Build
 
