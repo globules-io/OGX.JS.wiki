@@ -1,6 +1,6 @@
 # Version 1.6
 ### 1.6.2
-- [Touch] added `OGX.Touch.Click` replacement performance for `click` event
+* [Touch] added `OGX.Touch.Click` replacement performance for `click` event
 
 ### 1.6.1
 * [Core] added support to AES encrypted app.json
