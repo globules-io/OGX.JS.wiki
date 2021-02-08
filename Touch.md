@@ -73,16 +73,12 @@
 > Default configuration for hold
 
      {
-         x:true,
-         y:true,  
-         min:10,   
-         limit_x:null,
-         limit_y:null,
-         target:false,
-         cb_down:false,
-         cb_drag:false,
-         cb_up:false,
-         border:10
+         cb_hold:false,   //callback on hold
+         cb_up:false,     //callback on release
+         cb_move:false,   //callback on move
+         time:1000,       //min time in ms before is a hold
+         el:this.el,      //listening element
+         target:false     //target element
      };
 
 #### Click
