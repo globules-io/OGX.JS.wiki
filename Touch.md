@@ -1,7 +1,7 @@
 > Touch is a helper object that brings some prefabricated touch behaviors. Every object extending the Touch class will receive a touch object, composed of the following properties and methods.
 
 ### Events
-> Touch automatically computes the appropriate touch mode. It is recommended to use these events when listening for user interaction, instead of use `touchstart` or `mousedown`;
+> Touch automatically computes the appropriate touch mode. It is recommended to use these events when listening for user interaction, instead of use `touchstart` or `mousedown`
 
      this.touch.down;
      this.touch.up;
