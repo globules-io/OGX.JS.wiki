@@ -1,6 +1,9 @@
 # Version 1.6
-### New Features
-* All sounds are now handled via Howler.JS and has been added as dependency.
+### 1.6.2
+- [Touch] added `OGX.Touch.Click` replacement performance for `click` event
+
+### 1.6.1
+* [Core] added support to AES encrypted app.json
 
 ### 1.6.0
 * [Audio] now relies on Howler.JS
@@ -11,6 +14,9 @@
 * [Form] `validateForm` marked as deprecated and removed from production builds, use `validate`
 * [Form] `formToObj` marked as deprecated and removed from production builds, use `toObj`
 * [Switch] fixed `change` not always triggered
+
+### New Features
+* All sounds are now handled via Howler.JS and has been added as dependency.
 
 
 
