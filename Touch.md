@@ -71,4 +71,29 @@
 
 #### Hold
 > Default configuration for hold
+
+     {
+         x:true,
+         y:true,  
+         min:10,   
+         limit_x:null,
+         limit_y:null,
+         target:false,
+         cb_down:false,
+         cb_drag:false,
+         cb_up:false,
+         border:10
+     };
+
+#### Click
+> `OGX.Touch.CLick` provides a performance oriented replacement for the `click` event when displaying a lot of elements of the same class, to be used from any `Uxi`
+
+      let myclick = new OGX.Touch.Click(this, '.myclass', myCallback);
+
+> Replaces
+
+      this.el.on('click', '.myClass', myCallback);
+
+      
+
      
