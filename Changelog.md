@@ -4,7 +4,7 @@
 * [Touch] added `OGX.Touch.Click` replacement performance for `click` event over a class with a lot of instances
 
 ### 1.6.1
-* [Core] added support to AES encrypted app.json
+* [Core] added support to AES encrypted app.json via CLI encrypt command
 
 ### 1.6.0
 * [Audio] now relies on Howler.JS
