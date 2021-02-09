@@ -1,6 +1,7 @@
 # Version 1.6
 
 ### 1.6.2
+* [Window] added support to callbacks when icon set as object
 * [Theme] default theme updated to `1.2.0.15`
 * [Touch] added `OGX.Touch.Click` replacement performance for `click` event over a class with a lot of instances
 
