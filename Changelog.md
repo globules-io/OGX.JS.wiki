@@ -19,6 +19,7 @@
 
 ### New Features
 * All sounds are now handled via Howler.JS and has been added as dependency.
+* `app.json` encryption (1.6.1)
 
 ***
 
