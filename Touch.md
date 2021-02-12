@@ -24,6 +24,12 @@
 
 > To enable those behaviors, you have to set their configuration.
 
+### Configuration
+
+> To override the default configuration for touch, for instance drag
+
+     this.touch.drag.set({limit_x:50, ...});
+
 #### Swipe
 > Swipe returns a set of points and directions to help creating swipe effects. Default configuration for swipe
 
