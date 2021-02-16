@@ -5,6 +5,7 @@
 * [Window] added support to callbacks when `config.icons` are set as objects
 * [Theme] default theme updated to `1.2.0.15`
 * [Carousel] added `capture` parameter to config for drag touch setup
+* [Carousel] exposed `drag` method to enable/disable drag or retrieve drag status
 * [Scroller] untrap move event
 * [Touch] added `capture` config parameter to trap event
 * [Touch] added `OGX.Touch.Click` replacement performance for `click` event over a class with a lot of instances
