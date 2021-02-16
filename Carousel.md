@@ -96,6 +96,12 @@
 
      carousel.swapPanels(_INDEXA_, _INDEXB_);
 
+> To enable/disable or get current drag status
+
+     carousel.drag(); //returns true or false depending if drag is enabled
+     carousel.drag(true); //enables drag/swipe
+     carousel.drag(false); //disables drag/swipe
+
 
 ## Events
 
