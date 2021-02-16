@@ -37,9 +37,10 @@
         speed:10, //interval speed
         x:true, //X axis
         y:false, //Y axis
-        cb_down:false, //Function, callback
+        cb_down:false,  //Function, callback
         cb_swipe:false, //Function, callback
-        cb_up:false //Function, callback
+        cb_up:false,    //Function, callback,
+        capture:false   //Boolean, if true, event is trapped and doesn't bubble up
     };
 
 > Object returned on the cb_swipe callback
@@ -60,12 +61,13 @@
      {
         x:true,  //X axis
         y:true, //Y axis      
-        limit_x:null, //distance on X after which the drag stops
-        limit_y:null, //distance on Y after which the drag stops
-        target:false, //target if not main object
+        limit_x:null,  //distance on X after which the drag stops
+        limit_y:null,  //distance on Y after which the drag stops
+        target:false,  //target if not main object
         cb_down:false, //Function, callback
         cb_drag:false, //Function, callback
-        cb_up:false //Function, callback
+        cb_up:false    //Function, callback,
+        capture:false  //Boolean, if true, event is trapped and doesn't bubble up
     };
 
 > Object returned in the cb_drag callback
@@ -84,7 +86,8 @@
          cb_move:false,   //callback on move
          time:1000,       //min time in ms before is a hold
          el:this.el,      //listening element
-         target:false     //target element
+         target:false     //target element,
+         capture:false    //Boolean, if true, event is trapped and doesn't bubble up
      };
 
 ### Click
