@@ -43,7 +43,7 @@
 
 ### Rendertime
 
-> The rendering of an OML tree is automatically halted if it exceeds `max_render_time` and defaults to 300ms. You can override this value by passing a new value when creating the app, such as
+> The rendering of an OML tree is automatically halted if it exceeds `max_render_time` and defaults to 300ms. You can override this value by passing a new value when creating the app, which can be useful for debugging purposes
 
      let app = new OGX.App({max_render_time:400});  
 
