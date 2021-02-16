@@ -23,7 +23,8 @@
          "scope":["public"]         
      }
 
-## Encryption
+## Options 
+### Encryption
 
 > If you have encrypted `app.json` via the CLI, you need to set a `ogx_key` cookie with your encryption key as value. The cookie will be detected and deleted and `app.json` will be decrypted. Note that this is only relevant in a web environment.
 
@@ -32,6 +33,12 @@
 > To create an app without encryption
 
      let app = new OGX.App();
+
+### Rendertime
+
+> The rendering of an OML tree is automatically halted if it exceeds `max_render_time` and defaults to 300ms. You can override this value by passing a new value when creating the app, such as
+
+     let app = new OGX.App({max_render_time:400});  
 
 
 ## Routing
