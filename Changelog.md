@@ -1,6 +1,7 @@
 # Version 1.6
 
 ### 1.6.2
+* [Scroller] untrap move event
 * [Touch] added `capture` config parameter to trap event
 * [OML] `max_render_time` is now available for override
 * [Window] added support to callbacks when `config.icons` are set as objects
