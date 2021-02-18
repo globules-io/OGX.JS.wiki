@@ -1,10 +1,12 @@
 # Version 1.6
 
 ### 1.6.2
+* [Form] added mask support to autofill
 * [OML] `max_render_time` is now available for override
 * [Window] added support to callbacks when `config.icons` are set as objects
 * [Theme] default theme updated to `1.2.0.15`
-* [Carousel] added `capture` parameter to config for drag touch setup
+* [Roulette] added `capture` parameter to config for drag touch setup
+* [GridSwiper] added `capture` parameter to config for drag touch setup
 * [Carousel] exposed `drag` method to enable/disable drag or retrieve drag status
 * [Scroller] untrap move event
 * [Touch] added `capture` config parameter to trap event
