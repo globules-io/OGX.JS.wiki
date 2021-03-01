@@ -67,5 +67,5 @@
 
      scroller.top();
      scroller.bottom();
-     scroller.scroll(_INT_);
+     scroller.scroll(_INT_); //ie scroller.scroll(150);
 
