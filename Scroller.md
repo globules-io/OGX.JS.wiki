@@ -67,4 +67,5 @@
 
      scroller.top();
      scroller.bottom();
+     scroller.scroll(_INT_);
 
