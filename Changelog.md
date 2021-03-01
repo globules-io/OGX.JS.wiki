@@ -1,4 +1,7 @@
 # Version 1.6
+### 1.6.3
+* [Audio] Better `Howl` caching
+* [Scroller] `scroll` method
 
 ### 1.6.2
 * [Form] added mask support to autofill
