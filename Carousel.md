@@ -18,7 +18,8 @@
 > Example
 
       "#selector:Carousel":{ 
-           "id":"someid"             
+           "id":"someid"     
+           "index":0,        
            "node:OML":[
                 {"default:Views.Dummy":{
                      "id":"viewA", 
