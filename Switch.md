@@ -53,7 +53,7 @@
 ## Get/Set
 
      switch.val(); //Retrieve value
-     switch.val(__value); //Set value
+     switch.val(__value, __trigger); //Set value, trigger 'change' is true
      
 
 ## Destroy
