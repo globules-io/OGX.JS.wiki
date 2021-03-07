@@ -62,8 +62,8 @@
 
      { 
           "history":true,
-          "data":null
-
+          "data":null,
+          "reload":false
      }
 
 > To navigate to another route
