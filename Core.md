@@ -58,6 +58,14 @@
      app.unlock();
      app.isLocked(); //Returns true or false
 
+> Default options
+
+     { 
+          "history":true,
+          "data":null
+
+     }
+
 > To navigate to another route
 
      app.goto(_URL_, _OPTIONS_);
