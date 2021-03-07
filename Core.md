@@ -60,11 +60,11 @@
 
 > To navigate to another route
 
-     app.goto(_URL_);
+     app.goto(_URL_, _OPTIONS_);
 
 > Example
 
-     app.goto('stage/welcome');
+     app.goto('stage/welcome', {history:true, data:user});
 
 > To get the current URL. Returns the URL of the stage in use.
 
