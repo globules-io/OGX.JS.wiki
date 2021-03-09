@@ -2,7 +2,7 @@
 ### 1.7.0
 * [Router] fix issue with routing data
 * [Scope] new event `CHANGE`
-* [DynamicList] items of list are now scope sensitive via `OGX.Scope` if turned on, and scope change
+* [DynamicList] items of list are now scope sensitive via `OGX.Scope` if turned on, and scope `CHANGE`
 * [Audio] Better `Howl` caching
 * [Scroller] `scroll` method
 
