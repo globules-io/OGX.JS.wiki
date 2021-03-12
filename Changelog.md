@@ -1,5 +1,6 @@
 # Version 1.6
 ### 1.6.3
+* [Form] fix issue with `max`
 * [Router] fix issue with routing data
 * [Scope] new event `CHANGE`
 * [DynamicList] items of list are now scope sensitive via `OGX.Scope` if turned on, and scope `CHANGE`
