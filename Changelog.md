@@ -1,5 +1,6 @@
 # Version 1.6
 ### 1.6.3
+* [DynamicList] added `selection` flag in `config`, expects array of ids to select
 * [Form] fix issue with `max`
 * [Router] fix issue with routing data
 * [Scope] new event `CHANGE`
