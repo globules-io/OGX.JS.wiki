@@ -27,6 +27,7 @@
         el:_SELECTOR_,  //mandatory
         display:_OBJECT_,  //mandatory, the display object to use, see Display Object
         mode:'single|multi|toggle|hit|static',  //optional, defaults to 'single',
+        reselect:_BOOLEAN_, //Optional, only applicable to 'mode:single', triggers select again even if item is already selected
         reorder:_BOOLEAN_, //Optional, if the user can tap-hold-drag an item to change its position, defaults to false
         swipe:_BOOLEAN_, //Optional, if list items are swipe-able, see swipe subsection, defaults to false
         trigger:true|false,  //optional, triggers on rendering, defaults to false
