@@ -1,6 +1,6 @@
 # Version 1.6
 ### 1.6.3
-* [Scope] fixed issue with non scoped items
+* [DynamicList] fixed issue with non scoped items
 * [JSON] `app.getJSON` now returns a clone
 * [OML] `app.getOML` now returns a clone
 * [DynamicList] added `selection` flag in `config`, expects array of ids to select
