@@ -5,10 +5,10 @@
 * [OML] `app.getOML` now returns a clone
 * [DynamicList] added `selection` flag in `config`, expects array of ids to select
 * [DynamicList] added `reselect` flag in `config`
+* [DynamicList] items of list are now scope sensitive via `OGX.Scope` if turned on, and scope `CHANGE`
 * [Form] fix issue with `max`
 * [Router] fix issue with routing data
 * [Scope] new event `CHANGE`
-* [DynamicList] items of list are now scope sensitive via `OGX.Scope` if turned on, and scope `CHANGE`
 * [Audio] Better `Howl` caching
 * [Scroller] `scroll` method
 
