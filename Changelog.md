@@ -3,6 +3,7 @@
 * [JSON] `app.getJSON` now returns a clone
 * [OML] `app.getOML` now returns a clone
 * [DynamicList] added `selection` flag in `config`, expects array of ids to select
+* [DynamicList] added `reselect` flag in `config`
 * [Form] fix issue with `max`
 * [Router] fix issue with routing data
 * [Scope] new event `CHANGE`
