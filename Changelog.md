@@ -1,5 +1,6 @@
-# Version 1.6
-### 1.6.3
+# Version 1.7
+
+### 1.7.0
 * [JSON] `app.getJSON` now returns a clone
 * [OML] `app.getOML` now returns a clone
 * [DynamicList] added `selection` flag in `config`, expects array of ids to select
@@ -10,6 +11,10 @@
 * [DynamicList] items of list are now scope sensitive via `OGX.Scope` if turned on, and scope `CHANGE`
 * [Audio] Better `Howl` caching
 * [Scroller] `scroll` method
+
+***
+
+# Version 1.6
 
 ### 1.6.2
 * [Form] added mask support to autofill
