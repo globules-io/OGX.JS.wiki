@@ -1,5 +1,8 @@
 # Version 1.7
 
+### New Features
+* Objects sensitive to scope change, when applicable. For now supported only by `DynamicList`, more support incoming.
+
 ### 1.7.0
 * [JSON] `app.getJSON` now returns a clone
 * [OML] `app.getOML` now returns a clone
