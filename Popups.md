@@ -84,16 +84,6 @@
           template:'MyPopupTemplate'
       }, this); 
 
-> If you are storing the OML content of your popup
-
-    app.addPopup({
-          id:'MyPopup', 
-          width:400, 
-          height:300,          
-          anim:'fade', 
-          'node:OML':'{{oml myFile}}'
-      }, this); 
-
 > Note that the `addPopup` method is only available on the `app` object
 
 ## Size
@@ -139,6 +129,15 @@
                   }
            }]
      });
+
+> If you are storing the `OML` content of your popup
+
+    app.addPopup({
+          id:'myPopup',
+          "width":200, 
+          "height":300,    
+          'node:OML':'{{oml myFile}}'
+      }); 
 
 
 ## Buttons
