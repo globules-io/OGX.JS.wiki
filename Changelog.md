@@ -7,6 +7,7 @@
 * [Placeholder] added support to `node:OML` as `OML` or `JSON` file via `OSE` script i.e. `'node:OML':'{{oml myfile}}'`
 * [JSON] `app.getJSON` now returns a clone
 * [OML] `app.getOML` now returns a clone
+* [DynamicList] fix initial rendering happening in a different thread, breaking OML in complexe cases
 * [DynamicList] added `selection` flag in `config`, expects array of ids to select
 * [DynamicList] added `reselect` flag in `config`
 * [DynamicList] items of list are now scope sensitive via `OGX.Scope` if turned on, and scope `CHANGE`
