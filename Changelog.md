@@ -4,7 +4,7 @@
 * Objects sensitive to scope change, when applicable. For now supported only by `DynamicList`, more support incoming.
 
 ### 1.7.0
-* [Placeholder] added support to `node:OML` as OML/JSON file via `OSE` script i.e. `'node:OML':'{{oml myfile}}'`
+* [Placeholder] added support to `node:OML` as `OML` or `JSON` file via `OSE` script i.e. `'node:OML':'{{oml myfile}}'`
 * [JSON] `app.getJSON` now returns a clone
 * [OML] `app.getOML` now returns a clone
 * [DynamicList] added `selection` flag in `config`, expects array of ids to select
