@@ -108,6 +108,16 @@
          ]    
      };  
      let win = app.addWindow(config);
+
+> `OML` content as `OML` file
+
+     let config = {       
+        id:'myWindow',
+        head: 'back',
+        width:'50%',
+        'node:OML':'{{oml myFile}}'  
+     };  
+     let win = app.addWindow(config);
    
 
 ## Get/Set
