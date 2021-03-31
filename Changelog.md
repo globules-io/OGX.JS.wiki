@@ -16,6 +16,7 @@
 * [Scope] new event `CHANGE`
 * [Audio] Better `Howl` caching
 * [Scroller] `scroll` method
+* [Scroller] better handling of button fade animation
 
 ***
 
