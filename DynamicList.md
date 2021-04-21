@@ -330,6 +330,32 @@
 
      list.val(my_array);
 
+
+### Using dynamic data
+
+> In this example, we render a list of subscriptions, with a Switch in each and every one of them.
+> the id of every object (templates and switches) is generated based on the item's id of the list.
+
+`"#subscriptions > .list:DynamicList":{
+                "id":"subscriptions",
+                "mode":"static",
+                "as":"sub",
+                "display":{
+                    "oml":{
+                        "default:Templates.Subscription":{    
+                            "css" : "subscription",                        
+                            "id:OSE":"#{{&sub._id}}",
+                            "data:OSE": "{{&sub}}",
+                            "node:OML":{
+                                "#{{&sub._id}} .switch:Switch":{
+                                    "id:OSE":"#{{&sub._id}}_switch"
+                                }
+                            }
+                        }
+                    }   
+                }
+            }`
+
      
 
 
