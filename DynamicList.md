@@ -334,7 +334,7 @@
 ### Using dynamic data
 
 > In this example, we render a list of subscriptions, with a Switch in each and every one of them.
-> the id of every object (templates and switches) is generated based on the item's id of the list.
+> the id of every object (templates and switches) is generated based on the item's id of the list. The important property is `as` which defines the mirror of the object off of the list, and then can be used in the `OML` tree using `OSE` scripting.
 
       "#subscriptions > .list:DynamicList":{
            "id":"subscriptions",
@@ -355,6 +355,7 @@
                }   
            }
        }
+
 
      
 
