@@ -1,7 +1,6 @@
 # Version 1.7
 
 ### 1.7.1
-* [Form] fix `populate` triggering `change`
 * [NET] fix sounds not preloading if tab is blurred
 
 
