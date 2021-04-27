@@ -1,7 +1,7 @@
 # Version 1.7
 
 ### 1.7.1
-* [DynamicList] list is cloned if no `key` set in config
+* [DynamicList] list is now cloned if no `key` set in config
 * [NET] fix sounds not preloading if tab is blurred
 
 
