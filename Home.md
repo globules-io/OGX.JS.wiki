@@ -45,6 +45,7 @@
      cordova platform add electron //if you use electron via cordova
      npm i @globules-io/ogx.cli -g
      ogx update --force
+     ogx init
 
 > All necessary files will be copied in the `www` folder. You can of course use this framework for a webapp by pointing your vhost root to the `www` folder.
 
