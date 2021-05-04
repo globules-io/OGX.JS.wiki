@@ -56,5 +56,6 @@
 * [jQuery](https://github.com/jquery/jquery)
 * [Moment](https://github.com/moment/moment)
 * [Howler](https://github.com/goldfire/howler.js)
+* [CrytpoJS](https://code.google.com/archive/p/crypto-js/)
 
 
