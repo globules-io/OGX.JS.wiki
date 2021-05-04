@@ -33,6 +33,10 @@
 
      npm i @globules-io/ogx.js
 
+> Create default structure
+
+     ogx init
+
 
 > If you are building apps with [[Cordova|https://github.com/apache/cordova]] and/or [[Electron|https://github.com/electron/electron|https://github.com/electron/electron]] you can streamline the installation/creation by doing
 
