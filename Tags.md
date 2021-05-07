@@ -27,6 +27,7 @@
           display_max:_INT_, //If set, the maximum number of suggestions to display
           display_more:_BOOL_, //If set, adds a `+[int] other` at the end of the tag list,
           click_more:_BOOL_, //If set with `display_more`, will show all tags on click,
+          hide_input_on_disable:_BOOL_, //Hide the input field when the component is disabled
           tags:_ARRAY_, //Array of available tags
           current_tags:_ARRAY_,  //Array of selected tags, defaults to []
           tags_ascii:_OBJECT_, //Optional, an key store object holding the ascii value of all tags for speed
