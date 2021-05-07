@@ -1,6 +1,7 @@
 # Version 1.7
 
 ### 1.7.1
+* [Tags] Added `hide_input_on_disable` flag
 * [DynamicList] `getSelection` now returns a single object (or false) if the `mode` is set to `single`
 * [DynamicList] list is now cloned if no `key` set in config
 * [NET] fix sounds not preloading if tab is blurred
