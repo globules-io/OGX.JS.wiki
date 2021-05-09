@@ -10,6 +10,7 @@
 * [DynamicList] list is now cloned if no `key` set in config
 * [NET] fix sounds not preloading if tab is blurred
 
+***
 
 ### New Features
 * Objects sensitive to scope change, when applicable. For now supported only by `DynamicList`, more support incoming.
