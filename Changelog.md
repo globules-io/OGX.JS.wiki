@@ -15,7 +15,7 @@
 * [Tags] Added `hide_input_on_disable` flag
 * [DynamicList] `resetSelection` called upon calling `val`
 * [DynamicList] list is now cloned if no `key` set in config
-* [NET] fix sounds not preloading if tab is blurred
+* [NET] fix sounds not preloading if browser tab is blurred
 
 ***
 
