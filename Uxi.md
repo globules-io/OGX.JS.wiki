@@ -138,4 +138,14 @@
 
      instance.focusNodes();
 
+#### detach
+> This is an internal method that you should not override. It detaches the object from its parent
+
+     instance.detach();
+
+#### attach
+> This is an internal method that you should not override. It attaches the object to a new parent
+
+     instance.attach(_NEW_PARENT_, _SELECTOR_);
+
 
