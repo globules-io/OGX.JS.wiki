@@ -357,6 +357,12 @@
 
      app.getOML('myfile');
 
+### Nodes
+
+> Move a Uxi from one parent Uxi to the other
+
+     app.moveNode(_UXI_, _NEW_PARENT_UXI_, _SELECTOR_);
+
 ## Reserved Keywords
 
 > OGX.JS has some reserved keywords out of the OGX namespace, that one should not attempt to overwrite.
