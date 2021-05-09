@@ -1,12 +1,14 @@
 # Version 1.7
 
+### 1.7.5
+
 ### New Features
 * Ability to detach/attach/move Uxi's
 
 ### Breaking Changes
 * DynamicList `getSelection` now returns a single object (or false) if the `mode` is set to `single`
 
-### 1.7.5
+### All Changes
 * [App] Added `moveNode` method
 * [Uxi] Added `attach` and `detach` methods
 * [Switch] Removed strict evaluation
