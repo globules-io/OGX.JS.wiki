@@ -3,14 +3,14 @@
 ### 1.7.5
 
 ### New Features
-* Ability to detach/attach/move `Uxi`'s
+* [Uxi] Ability to detach/attach/move via `detach` & `attach` methods and `moveNode`
+* [OML] Now supports passing fully formed Uxi as node in OML tree
 
 ### Breaking Changes
 * DynamicList `getSelection` now returns a single object (or false) if the `mode` is set to `single`
 
 ### Other Changes
 * [App] Added `moveNode` method
-* [Uxi] Added `attach` and `detach` methods
 * [Switch] Removed strict evaluation
 * [Tags] Added `hide_input_on_disable` flag
 * [DynamicList] `resetSelection` called upon calling `val`
