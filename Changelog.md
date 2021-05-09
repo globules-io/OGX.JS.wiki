@@ -1,6 +1,8 @@
 # Version 1.7
 
 ### 1.7.1
+* [App] Added `moveNode` method
+* [Uxi] Added `attach` and `detach` methods
 * [Switch] Removed strict evaluation
 * [Tags] Added `hide_input_on_disable` flag
 * [DynamicList] `resetSelection` called upon calling `val`
