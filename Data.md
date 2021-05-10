@@ -12,6 +12,7 @@
      OGX.Data.addDec(__n);
      OGX.Data.pad(__n, __length, __direction, __string);
      OGX.Data.stringToVal(__string);
+     OGX.Data.dateToLocale(__date|__string);
      OGX.Data.getBestSize(__dimension, __value);
 
 
@@ -85,6 +86,13 @@
      OGX.Data.stringToVal('true'); //return true
      OGX.Data.stringToVal('false'); //return false
      OGX.Data.stringToVal('1'); //return 1  
+
+### dateToLocale
+
+> Converts a date or a parse-ale string into a locale date as string
+
+    let str = OGX.dateToLocale('2021-02-28');
+
 
 ### getBestSize
 
