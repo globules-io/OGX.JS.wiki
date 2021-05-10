@@ -3,7 +3,7 @@
 ### 1.7.5
 
 ### New Features
-* [Uxi] Ability to detach/attach/move via `detach` & `attach` methods and `moveNode`
+* [Uxi] Ability to detach/attach/move via `detach` & `attach` methods and `app.moveNode`
 * [OML] Now supports passing fully formed Uxi as node in OML tree via `:Uxi` tag
 * [Placeholder] objects in `default` placeholders can be now be declared as string to link to OML file
 
