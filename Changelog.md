@@ -10,6 +10,7 @@
 * [DynamicList] `getSelection` now returns a single object (or false) if the `mode` is set to `single`
 
 ### Other Changes
+* [Calendar] fix not resetting to proper date on new `val`
 * [Data] Added `stringToLocale` method
 * [Theme] default update to `1.2.0.25`
 * [App] Added `moveNode` method
