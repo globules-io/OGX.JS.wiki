@@ -172,8 +172,9 @@
 
 ### Set/Get Date
 
-      calendar.val(); //get date
-      calendar.val('2010-10-01'); //set date
+      calendar.val(); //get selected date
+      calendar.val('2010-10-01'); //set selected date
+      calendar.display('2010-09-01'); //set display date
 
 
 
