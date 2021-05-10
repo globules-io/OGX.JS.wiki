@@ -5,6 +5,7 @@
 ### New Features
 * [Uxi] Ability to detach/attach/move via `detach` & `attach` methods and `moveNode`
 * [OML] Now supports passing fully formed Uxi as node in OML tree via `:Uxi` tag
+* [Placeholder] objects in `default` placeholders can be now be declared as string to link to OML file
 
 ### Breaking Changes
 * [DynamicList] `getSelection` now returns a single object (or false) if the `mode` is set to `single`
