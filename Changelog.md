@@ -10,6 +10,7 @@
 * DynamicList `getSelection` now returns a single object (or false) if the `mode` is set to `single`
 
 ### Other Changes
+* [Data] Added `stringToLocale` method
 * [Theme] default update to `1.2.0.25`
 * [App] Added `moveNode` method
 * [Switch] Removed strict evaluation
