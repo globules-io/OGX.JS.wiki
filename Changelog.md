@@ -11,7 +11,7 @@
 * [DynamicList] `getSelection` now returns a single object (or false) if the `mode` is set to `single`
 
 ### Other Changes
-* [Form] enhanced compatibility with `Roulette`, `Switch`, `Tags` when used as pure HTML form
+* [Form] enhanced compatibility with `Roulette`, `Switch`, `Tags` when used as pure HTML form via `populate`
 * [List] can now compare and skip different value types
 * [OSE] fix not returning clone of `oml` or `json` file
 * [Calendar] fix not resetting to proper date on new `val`
