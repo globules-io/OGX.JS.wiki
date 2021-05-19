@@ -103,6 +103,8 @@
      OGX.Form.bindForm(_CONFIG_);
      OGX.Form.unbindForm(_SELECTOR_);
 
+> Note that omitting to pass a selector to `unbindForm` will unbind all forms
+
 ### Config
 
       {
