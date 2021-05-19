@@ -12,6 +12,7 @@
 
 ### Other Changes
 * [Theme] updated default theme
+* [Form] added `unbindAll` method
 * [Form] enhanced compatibility with `Roulette`, `Switch`, `Tags` when used as pure HTML form via `populate`
 * [List] can now compare and skip different value types
 * [OSE] fix not returning clone of `oml` or `json` file
