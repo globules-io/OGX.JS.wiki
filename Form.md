@@ -5,7 +5,9 @@
 > Binding a <b>text</b> field (and variants such as tel, email, password...) is generally used if you want to save the information that was entered by the end user, without requiring to tap/click on a button or any other step to save the data.
 
      OGX.Form.bindField(_CONFIG_);
-     OGX.Form.unbindField(_SELECTOR_);
+     OGX.Form.unbindField(_SELECTOR_); //if `_SELECTOR_` is not passed, the method acts as a shortcut to `unbindAll('field')`
+     OGX.Form.unbindAll('field');
+
 
 ### Config
 
@@ -101,7 +103,8 @@
 > You can also bind a form to `Form` which will prevent the default _submit_ behavior.
 
      OGX.Form.bindForm(_CONFIG_);
-     OGX.Form.unbindForm(_SELECTOR_);
+     OGX.Form.unbindForm(_SELECTOR_); //If `_SELECTOR_` is not passed, the method acts as a shortcut to `unbindAll('form')`
+     OGX.Form.unbindAll('form');
 
 > Note that omitting to pass a selector to `unbindForm` will unbind all forms
 
