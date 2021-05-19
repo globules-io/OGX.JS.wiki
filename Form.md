@@ -235,6 +235,6 @@
 
 > Unbind everything
 
-     OGX.Form.unbindAll(_TYPE_); 
+     OGX.Form.unbindAll(_TYPE_); //String
 
 > The expected `_TYPE_` is either `all`, `form` or `field`
