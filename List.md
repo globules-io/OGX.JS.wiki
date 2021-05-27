@@ -59,7 +59,7 @@
 
 >To change the salary and the age of _'Chad'_, do
 
-    array.findUpdate('name', 'Chad', {age:16, salary:1000}, 1);
+    array.findUpdate('name', 'Chad', {age:16, salary:1000}, false, 1);
 
 ## Sorting
 
