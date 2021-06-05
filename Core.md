@@ -36,7 +36,7 @@
 
 > If you have encrypted `app.json` via the CLI, you need to set a `ogx_key` cookie with your encryption key as value. The cookie will be detected and deleted and `app.json` will be decrypted. Note that this is only relevant in a web environment.
 
-     let app = new OGX.App({encrypted:true, ...});  
+     let app = new OGX.App({encrypted:true});  
 
 > To create an app without encryption
 
@@ -46,13 +46,13 @@
 
 > The rendering of an OML tree is automatically halted if it exceeds `max_render_time` and defaults to 300ms. You can override this value by passing a new value when creating the app, which can be useful for debugging purposes
 
-     let app = new OGX.App({max_render_time:400, ...});  
+     let app = new OGX.App({max_render_time:400});  
 
 ### Disable Context
 
 > Context menu upon right click can be disabled by setting `disable_context`
 
-     let app = new OGX.App({disable_context:true, ...});  
+     let app = new OGX.App({disable_context:true});  
 
 
 ## Routing
