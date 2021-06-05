@@ -28,7 +28,8 @@
  
      {
           encrypted:bool,
-          max_render_time:int
+          max_render_time:int,
+          disable_context:bool
      }
 
 ### Encryption
@@ -46,6 +47,10 @@
 > The rendering of an OML tree is automatically halted if it exceeds `max_render_time` and defaults to 300ms. You can override this value by passing a new value when creating the app, which can be useful for debugging purposes
 
      let app = new OGX.App({max_render_time:400});  
+
+### Disable Context
+
+> Context menu upon right click can be disabled by setting `disable_context` to `true`
 
 
 ## Routing
