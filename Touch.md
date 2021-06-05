@@ -91,9 +91,13 @@
      };
 
 #### Right Click
-> Test if an event if a right click
+> Test if an event if a right click, in this example, we test over a Calendar from inside a view
 
-     OGX.Touch.isRightClick(_EVENT_); //returns true or false
+     myCalendar.el.on(this.touch.right, function(__e){
+          myCalendar.touch.isRightClick(__e); //returns true or false
+     });
+
+     
 
       
 
