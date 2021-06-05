@@ -47,6 +47,10 @@
 > Retrieve some `Uxi`'s passing a query. See querying in [[List|List]].
 
       OGX.Object.get(_QUERY_, _SORT_, _LIMIT_);
+
+## Instancing
+
+> To create a new instance of any OGX objects, please see the [section dedicated to this](https://github.com/globules-io/OGX.JS/wiki/OML#using-oml-vs-object) in OML
   
 
      
