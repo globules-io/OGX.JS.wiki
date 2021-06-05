@@ -90,7 +90,7 @@
          capture:false    //Boolean, if true, event is trapped and doesn't bubble up
      };
 
-### Right Click
+#### Right Click
 > Test if an event if a right click
 
      OGX.Touch.isRightClick(_EVENT_); //returns true or false
