@@ -11,6 +11,7 @@
 * [DynamicList] `getSelection` now returns a single object (or false) if the `mode` is set to `single`
 
 ### Other Changes
+* [Touch] added `touch.right` event and `touch.isRightClick` method
 * [Theme] updated default theme
 * [Form] added `unbindAll` method
 * [Form] enhanced compatibility with `Roulette`, `Switch`, `Tags` when used as pure HTML form via `populate`
