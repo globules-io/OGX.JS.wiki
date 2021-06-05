@@ -90,13 +90,14 @@
          capture:false    //Boolean, if true, event is trapped and doesn't bubble up
      };
 
-#### Right Click
+#### Right Click / Context Menu
 > Test if an event if a right click, in this example, we test over a Calendar from inside a view
 
      myCalendar.el.on(myCalendar.touch.right, function(__e){
           myCalendar.touch.isRightClick(__e); //returns true or false
      });
 
+> To disable the context menu, set `disable_context` to `true` when creating the app
      
 
       
