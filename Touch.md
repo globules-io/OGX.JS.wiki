@@ -90,14 +90,10 @@
          capture:false    //Boolean, if true, event is trapped and doesn't bubble up
      };
 
-### Click
-> `OGX.Touch.CLick` provides a performance oriented replacement for the `click` event when displaying a lot of elements of the same class, to be used from any `Uxi`
+### Right Click
+> Test if an event if a right click
 
-      let myclick = new OGX.Touch.Click(this, '.myclass', myCallback);
-
-> Replaces
-
-      this.el.on('click', '.myClass', myCallback);
+     OGX.Touch.isRightClick(_EVENT_); //returns true or false
 
       
 
