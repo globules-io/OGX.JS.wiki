@@ -93,7 +93,7 @@
 #### Right Click
 > Test if an event if a right click, in this example, we test over a Calendar from inside a view
 
-     myCalendar.el.on(this.touch.right, function(__e){
+     myCalendar.el.on(myCalendar.touch.right, function(__e){
           myCalendar.touch.isRightClick(__e); //returns true or false
      });
 
