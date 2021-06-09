@@ -14,6 +14,7 @@
      OGX.Data.stringToVal(__string);
      OGX.Data.dateToLocale(__date|__string, __options);
      OGX.Data.getBestSize(__dimension, __value);
+     OGX.Data.sameObjects(__objectA, __objectB, __deep);
 
 
 ### Merge
@@ -104,4 +105,10 @@
      //70%
 
 > Note that `size expressions` are supported by `Window` and `Popup`
+
+### sameObjects
+
+> Compares two objects for complete similarities and returns true or false. Set the last parameter to `true` if you want to deep compare all properties
+
+     OGX.Data.sameObjects({whatever:true}, {whatever:100}, false);  //false
 
