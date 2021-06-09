@@ -99,10 +99,13 @@
 
 ### getBestSize
 
-> Computes the most appropriate size given a screen dimension and a `size expression`. Expression must by piped and expect format `/\d+(px|%)?/`
+> Computes the most appropriate size given a screen dimension and a `size expression` by returning the size that generates the most or least margin, depending on the expression. Expression must by piped and expect format `/\d+(px|%)?/`. The last character of the expression must either be `+` (the most margin) or `-` (the least margin). If omitted, it will default to `+`.
 
-     let size = OGX.Data.getBestSize(1100, '100px|300|500|70%|100%');
+     let size = OGX.Data.getBestSize(1100, '100px|300|500|70%|100%+');
      //70%
+
+     let size = OGX.Data.getBestSize(1100, '100px|300|500|70%|100%-');
+     //100
 
 > Note that `size expressions` are supported by `Window` and `Popup`
 
