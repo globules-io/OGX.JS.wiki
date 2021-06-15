@@ -1,7 +1,7 @@
 # Version 1.7
 
 ### 1.7.6
-* [Switch] fix default value if no value is passed and data is different than default data
+* [Switch] fix default value if no `value` is passed and `data` is different than default data
 
 ### 1.7.5
 
