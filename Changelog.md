@@ -2,7 +2,7 @@
 
 ### 1.7.6
 * [Switch] fix default value if no `value` is passed and `data` is different than default data
-* [Form] fix `mask` when end user presses `backspace` or `suppr`
+* [Form] fix `mask` when end user presses `backspace` or `suppr` in the middle of the string
 
 ### 1.7.5
 
