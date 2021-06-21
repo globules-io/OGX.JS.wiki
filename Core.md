@@ -202,6 +202,10 @@
 
 > This object also brings some shortcuts to creating, removing object and other time savers.
 
+> Check if app is running on iOS device
+
+     app.iOS();
+
 ### Stages
 
 > Add a stage to the app
