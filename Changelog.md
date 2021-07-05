@@ -5,6 +5,7 @@
 * [Form] fix `mask` when end user presses `backspace` or `suppr` in the middle of the string
 * [App] added `iOS` method to check if the app is currently running on iOS or not
 * [OSE] improved parsing
+* [Data] added `clipboard` method
 
 ### 1.7.5
 
