@@ -15,12 +15,13 @@
 
 ## Instantiate 
      let config = {  
-        id:_UNIQUE_STRING_, //Required, name of window
+        id:_UNIQUE_STRING_, //Required, name of window       
         width: _WIDTH_% | _WIDTH_px, //Required
         min_width:_INT_, //Optional,
         max_width:_INT_, //Optional
         min_height:_INT_, //Optional
         max_height:_INT_, //Optional
+        title:_STRING_, //optional,
         scroll: true|false, //Optional, defaults to false,       
         blur: true|false, //Optional, defaults to true, if the Window handles views blur/focus       
         html: _STRING_, //Optional, HTML string to append to the view of the window
