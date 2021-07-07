@@ -292,6 +292,10 @@
 
      app.removeWindow(__id);
 
+> Find and remove multiple windows
+
+     app.removeWindows(__array_of_ids);
+
 > Find and remove all window, parameter is optional
 
      app.removeAllWindows(__array_of_ids_to_skip);
