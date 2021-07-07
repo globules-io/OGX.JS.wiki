@@ -1,7 +1,6 @@
 # Version 1.7
 
 ### 1.7.7
-* [App] fix `removePopups` method
 * [Popup] better handling of animations
 * [Form] removed deprecated methods
 * [Loading] fix issue with `Popup`
