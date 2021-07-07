@@ -2,6 +2,7 @@
 
 ### 1.7.7
 * [App] fixed `removeWindows` method
+* [Form] removed deprecated methods
 
 ### 1.7.6
 * [Switch] fix default value if no `value` is passed and `data` is different than default data
