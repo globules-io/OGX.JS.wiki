@@ -8,6 +8,8 @@
 
      let html = OGX.Templater.make(_STRING_, _OBJECT_);
 
+> Since `1.8.0` the `templatize` has been deprecated and replaced by `make`
+
 ## Simple echo
 
 >To simply output the value of a property, do 
