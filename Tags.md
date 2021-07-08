@@ -82,8 +82,8 @@
      tags.tags(_ARRAY_); //Get/Set auto complete tags
      tags.val(_ARRAY_); //Get/Set user tags
      tags.clear(); //Removes all user tags
-     tags.addTag(_STRING_);  //Add a user tag
-     tags.removeTag(_STRING_);  //Add a user tag
+     tags.add(_STRING_);  //Add a user tag
+     tags.remove(_STRING_);  //Add a user tag
 
 ## Events
   
