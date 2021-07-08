@@ -5,7 +5,7 @@
 * [Templater] `getTemplate` deprecated, use `get`
 * [Templater] `templatize` deprecated, use `make`
 * [OML] `replaceNodeName` deprecated, use `rename`
-* [Tags] `addTag` and `removeTag` deprecated, use `add` and `remove`
+* [Tags] `addTag` , `removeTag` deprecated, use `add` , `remove`
 * [Tags] `renderTags` deprecated, use `render`
 * [Tabs] `addTab` , `addTabAt` , `removeTab` , `removeTabAt` deprecated, use `add` , `addAt`, `remove` , `removeAt`
 * [Tabs] `selectTabAt`, `removeCurrentTab` , `selectTab` deprecated, use `selectAt` , `removeCurrent` , `select`
