@@ -1,7 +1,7 @@
 # Version 1.8
 
 ### Deprecations
-* [Templater] `getTemplate` replaced by `get`
+* [Templater] `getTemplate` deprecated, use `get`
 
 ### 1.8.0
 * [Popup] better handling of animations
