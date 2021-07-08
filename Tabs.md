@@ -55,10 +55,9 @@
      tabs.addAt(_OBJECT_, _INDEX_);
      tabs.removeCurrent();
      tabs.removeAt(_INDEX_);
-     tabs.selectAt(_INDEX_);
      tabs.select(_TAB_NAME_);
-     tabs.getTab(); //Get object of the current/selected tab
-     tabs.getTabIndex(); //Get index of current/selected tab
+     tabs.val(); //Get object of the current/selected tab
+     tabs.index(_INDEX_); //Set or Get index of current/selected tab
      tabs.order(_STRING_, _NUMBER_);
 
 ## Events
