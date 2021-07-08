@@ -172,6 +172,10 @@ You can also use a callback instead of an event, such as
            //console.log('all loaded!');
      }
 
-To retrieve a template (as HTML string), do
+Since `1.8.0`, To retrieve a template (as HTML string), do
+
+     let template = OGX.Templater.get(__name);
+
+Prior to `1.8.0` (**deprecated**)
 
      let template = OGX.Templater.getTemplate(__name);
