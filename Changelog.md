@@ -1,10 +1,17 @@
-# Version 1.7
+# Version 1.8
 
-### 1.7.7
+### Depracations
+* [Templater] `getTemplate` replaced by `get`
+
+### 1.8.0
 * [Popup] better handling of animations
 * [Form] removed deprecated methods
 * [Loading] fix issue with `Popup`
 * [Misc] minor enhancements 
+
+***
+
+# Version 1.7
 
 ### 1.7.6
 * [Switch] fix default value if no `value` is passed and `data` is different than default data
