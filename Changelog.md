@@ -2,6 +2,7 @@
 
 ### Deprecations
 * [Templater] `getTemplate` deprecated, use `get`
+* [Templater] `templatize` deprecated, use `make`
 
 ### 1.8.0
 * [Popup] better handling of animations
