@@ -1,6 +1,6 @@
 # Version 1.8
 
-### Depracations
+### Deprecations
 * [Templater] `getTemplate` replaced by `get`
 
 ### 1.8.0
