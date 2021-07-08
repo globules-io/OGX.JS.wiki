@@ -300,9 +300,11 @@
 
 ### Renaming a node
 
-> You can also rename a node using the `replaceNodeName` method.
+> Since `1.8.0` the method `replaceNodeName` has been deprecated and replaced by `rename`
 
-     OGX.OML.replaceNodeName(_NODE_, _REPLACE_, _SEARCH_);
+> You can also rename a node using the `rename` method.
+
+     OGX.OML.rename(_NODE_, _REPLACE_, _SEARCH_);
 
 > Note that `_SEARCH_` defaults to `default` as per OML default, hence passed last. Also note that `_SEARCH_` and `_REPLACE_` can also be of type `Array`. In this case, both `_SEARCH_` and `_REPLACE_` are expected to be of type `Array`. Consider this node:
 
@@ -314,7 +316,7 @@
 
 > If you want to rename `.someclass .otherclass` with `#someid .otherclass`, do
 
-     var newNode = OGX.OML.replaceNodeName(myNode, '#someid .otherclass', '.someclass .otherclass:Roulette');
+     var newNode = OGX.OML.rename(myNode, '#someid .otherclass', '.someclass .otherclass:Roulette');
 
 
 ### Using OML sub files
