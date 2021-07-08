@@ -7,6 +7,8 @@
 * [OML] `replaceNodeName` deprecated, use `rename`
 * [Tags] `addTag` and `removeTag` deprecated, use `add` and `remove`
 * [Tags] `renderTags` deprecated, use `render`
+* [Tabs] `addTab` , `addTabAt` , `removeTab` , `removeTabAt` deprecated, use `add` , `addAt`, `remove` , `removeAt`
+* [Tabs] `selectTabAt`, `removeCurrentTab` , `selectTab` deprecated, use `selectAt` , `removeCurrent` , `select`
 
 ### 1.8.0
 * [Popup] better handling of animations
