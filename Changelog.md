@@ -4,6 +4,7 @@
 * [Popup] better handling of animations
 * [Form] removed deprecated methods
 * [Loading] fix issue with `Popup`
+* [Misc] minor enhancements 
 
 ### 1.7.6
 * [Switch] fix default value if no `value` is passed and `data` is different than default data
