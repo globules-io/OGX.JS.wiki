@@ -51,12 +51,12 @@
    
      tabs.enable();
      tabs.disable();
-     tabs.addTab(_OBJECT_);
-     tabs.addTabAt(_OBJECT_, _INDEX_);
-     tabs.removeCurrentTab();
-     tabs.removeTabAt(_INDEX_);
-     tabs.selectTabAt(_INDEX_);
-     tabs.selectTab(_TAB_NAME_);
+     tabs.add(_OBJECT_);
+     tabs.addAt(_OBJECT_, _INDEX_);
+     tabs.removeCurrent();
+     tabs.removeAt(_INDEX_);
+     tabs.selectAt(_INDEX_);
+     tabs.select(_TAB_NAME_);
      tabs.getTab(); //Get object of the current/selected tab
      tabs.getTabIndex(); //Get index of current/selected tab
      tabs.order(_STRING_, _NUMBER_);
