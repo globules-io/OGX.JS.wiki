@@ -10,6 +10,7 @@
 * [Tabs] `addTab` , `addTabAt` , `removeTab` , `removeTabAt` deprecated, use `add` , `addAt`, `remove` , `removeAt`
 * [Tabs] `selectTabAt`, `removeCurrentTab` , `selectTab` deprecated, use `selectAt` , `removeCurrent` , `select`
 * [Scope] `setScope`, `getScope`, `setToken` deprecated, use `scope`, `token`
+* [StackerTree] `setTree` deprecated, use `val`
 
 ### 1.8.0
 * [Popup] better handling of animations
