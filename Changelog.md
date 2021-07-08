@@ -8,7 +8,7 @@
 * [Tags] `addTag` , `removeTag` deprecated, use `add` , `remove`
 * [Tags] `renderTags` deprecated, use `render`
 * [Tabs] `addTab` , `addTabAt` , `removeTab` , `removeTabAt` deprecated, use `add` , `addAt`, `remove` , `removeAt`
-* [Tabs] `selectTabAt`, `removeCurrentTab` , `selectTab` deprecated, use `selectAt` , `removeCurrent` , `select`
+* [Tabs] `selectTabAt`, `removeCurrentTab` , `selectTab` deprecated, use `index` , `removeCurrent` , `select`
 * [Scope] `setScope`, `getScope`, `setToken` deprecated, use `scope`, `token`
 * [StackerTree] `setTree` deprecated, use `val`
 
