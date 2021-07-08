@@ -7,7 +7,6 @@
 
 ### 1.8.0
 * [Popup] better handling of animations
-* [Form] removed deprecated methods
 * [Loading] fix issue with `Popup`
 * [Misc] minor enhancements 
 
