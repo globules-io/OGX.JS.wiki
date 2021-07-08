@@ -6,6 +6,7 @@
 * [Templater] `templatize` deprecated, use `make`
 * [OML] `replaceNodeName` deprecated, use `rename`
 * [Tags] `addTag` and `removeTag` deprecated, use `add` and `remove`
+* [Tags] `renderTags` deprecated, use `render`
 
 ### 1.8.0
 * [Popup] better handling of animations
