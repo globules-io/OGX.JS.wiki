@@ -9,6 +9,7 @@
 * [Tags] `renderTags` deprecated, use `render`
 * [Tabs] `addTab` , `addTabAt` , `removeTab` , `removeTabAt` deprecated, use `add` , `addAt`, `remove` , `removeAt`
 * [Tabs] `selectTabAt`, `removeCurrentTab` , `selectTab` deprecated, use `selectAt` , `removeCurrent` , `select`
+* [Scope] `setScope`, `getScope`, `setToken` deprecated, use `scope`, `token`
 
 ### 1.8.0
 * [Popup] better handling of animations
