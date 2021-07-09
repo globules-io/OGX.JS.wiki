@@ -13,9 +13,11 @@
 * [StackerTree] `setTree` deprecated, use `val`
 
 ### 1.8.0
+* [Uxi] scroller now exposed and available via `uxi.scroller`
 * [Popup] better handling of animations
 * [Loading] fix issue with `Popup`
 * [Misc] minor enhancements 
+
 
 ***
 
