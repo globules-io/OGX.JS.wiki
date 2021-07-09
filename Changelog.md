@@ -1,7 +1,7 @@
 # Version 1.8
 
 ### Deprecations
-* All deprecations will be removed in `1.9.0`
+> All deprecations will be removed in `1.9.0`
 * [Templater] `getTemplate` deprecated, use `get`
 * [Templater] `templatize` deprecated, use `make`
 * [OML] `replaceNodeName` deprecated, use `rename`
