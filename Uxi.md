@@ -14,7 +14,7 @@
 
       Scroller
 
-> If a Uxi has the property `scroll` set to `true`, a Scroller will be instanciated whithin the Uxi and added to its nodes.
+> If a Uxi has the property `scroll` set to `true`, a Scroller will be instanciated whithin the Uxi and added to its nodes. Then the scroller object will be available as `scroller`.     
 
 ## Methods
 
@@ -148,4 +148,9 @@
 
      instance.attach(_NEW_PARENT_, _SELECTOR_);
 
+
+### scroller
+> Only set if `scroll` is set to `true`, the scroller object will be available at
+
+     instance.scroller
 
