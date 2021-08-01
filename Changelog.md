@@ -10,7 +10,8 @@
 * [Tabs] `addTab` , `addTabAt` , `removeTab` , `removeTabAt` deprecated, use `add` , `addAt`, `remove` , `removeAt`
 * [Tabs] `selectTabAt`, `removeCurrentTab` , `selectTab` deprecated, use `index` , `removeCurrent` , `select`
 * [Scope] `setScope`, `getScope`, `setToken` deprecated, use `scope`, `token`
-* [StackerTree] `setTree` deprecated, use `val`
+* [StackedTree] `setTree` deprecated, use `val`
+* [Audio, Net] workaround new Android webview limitation of 40 (pre)loaded sounds
 
 ### 1.8.0
 * [Uxi] scroller now exposed and available via `uxi.scroller`
