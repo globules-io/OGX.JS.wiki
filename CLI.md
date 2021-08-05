@@ -10,6 +10,9 @@
       //install CLI globally
       npm -i @globules-io/ogx.cli -g
 
+      //or, depending on your node version
+      npm install @globules-io/ogx.cli -g
+
       //install or update OGX.JS for current project/folder
       ogx update --force
 
