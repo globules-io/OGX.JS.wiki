@@ -8,7 +8,7 @@
       npm init 
 
       //install CLI globally
-      npm -i @globules-io/ogx.cli -g
+      npm i @globules-io/ogx.cli -g
 
       //or, depending on your node version
       npm install @globules-io/ogx.cli -g
