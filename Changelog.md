@@ -1,5 +1,8 @@
 # Version 1.8
 
+### 1.8.1
+* [Build] Hotfix deprecations removed early in production build
+
 ### Deprecations
 > All deprecations will be removed in `1.9.0`
 * [Templater] `getTemplate` deprecated, use `get`
