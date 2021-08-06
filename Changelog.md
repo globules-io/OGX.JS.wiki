@@ -1,5 +1,8 @@
 # Version 1.8
 
+### 1.8.2
+* [Container] exposed tabs object as `.tabs` and carousel as `.carousel`
+
 ### 1.8.1
 * [Build] Hotfix deprecations removed early in production build
 
