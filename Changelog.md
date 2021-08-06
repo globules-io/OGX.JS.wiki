@@ -4,7 +4,7 @@
 * [Container] exposed tabs object as `.tabs` and carousel as `.carousel`
 
 ### 1.8.1
-* [Build] Hotfix deprecations removed early in production build
+* [Build] `Hotfix` deprecations removed early in production build
 
 ### Deprecations
 > All deprecations will be removed in `1.9.0`
