@@ -38,6 +38,8 @@
 
 ## Methods
 
-      showIndex(_INDEX_)
-      show(_TYPE_, _ID_)
+      showIndex(_INDEX_) //show tab & object given index
+      show(_TYPE_, _ID_) //show tab & object given object type and id
+      tabs() //returns the OGX.Tabs
+      carousel() //returns the OGX.Carousel
 
