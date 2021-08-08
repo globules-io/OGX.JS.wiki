@@ -4,6 +4,7 @@
 * [Tabs] auto go to previous index upon remove tab
 * [Carousel] fixed issue with animation when removing first panel
 * [Container] exposed tabs object as `.tabs` and carousel as `.carousel`
+* [MISC] minor optimizations 
 
 ### 1.8.1
 * [Build] `Hotfix` deprecations removed early in production build
