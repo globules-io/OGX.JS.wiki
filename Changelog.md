@@ -1,7 +1,9 @@
 # Version 1.8
 
 ### 1.8.2
-* [Tabs] auto go to previous index upon remove tab
+* [Uxi] added optional parameters to be passed to `observe` callback
+* [Popup] fixes `getBestSize` after user resize
+* [Tabs] auto go to previous `index` upon remove tab
 * [Carousel] fixed issue with animation when removing first panel
 * [Container] exposed tabs object as `.tabs` and carousel as `.carousel`
 * [MISC] minor optimizations 
