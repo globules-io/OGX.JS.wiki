@@ -143,6 +143,13 @@ _$colors.$_ means value of the current position in the loop of the color propert
 
 > Operations can be inserted anywhere within a template, they are removed from the template once processed. But the loop operators will generate the sub template in its place.
 
+## Templating a JSON document
+
+> Starting at version `1.8.2` it is also possible to replace variables and objects inside a JSON object. The only supported operator is `$`
+
+      OGX.Templater.jmake(JSON_OBJECT, OBJECT);
+
+
 ## Debugging
 
 > _OGX.Templater_ `make` method accepts a third parameter that is set to false by default. If you set it to true, the templater will not remove failed echos, failed operations and failed loops.
@@ -181,3 +188,4 @@ Since `1.8.0`, To retrieve a template (as HTML string), do
 Prior to `1.8.0` (**deprecated**)
 
      let template = OGX.Templater.getTemplate(__name);
+
