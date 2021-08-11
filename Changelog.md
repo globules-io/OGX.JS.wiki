@@ -1,6 +1,7 @@
 # Version 1.8
 
 ### 1.8.2
+* [Templater] added `jmake` method to templatize inside JSON
 * [App] better handling of `moveNode`
 * [OML] better handling of `max_render_time`
 * [Uxi] added optional parameters to be passed to `observe` callback
