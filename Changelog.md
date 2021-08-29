@@ -1,6 +1,7 @@
 # Version 1.8
 
 ### 1.8.3
+* [OML] added `getNodeById` method
 
 
 ### 1.8.2
