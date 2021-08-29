@@ -323,9 +323,12 @@
 > You can lookup a node given its id, the node can be nested as deep as you want
 
      let myNode = {
-          '.someclass .otherclass:Roulette':{
-               id:'my_roulette'
-          } 
+          ..., 
+          'node:OML';
+               '.someclass .otherclass:Roulette':{
+                    id:'my_roulette'
+               } 
+           }
      };
 
     let obj = OGX.OML.getNodeById(myNode, 'my_roulette');
