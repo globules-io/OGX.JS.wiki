@@ -1,5 +1,8 @@
 # Version 1.8
 
+### 1.8.3
+
+
 ### 1.8.2
 * [Templater] added `jmake` method to templatize inside JSON outside of `OSE`
 * [App] better handling of `moveNode`
