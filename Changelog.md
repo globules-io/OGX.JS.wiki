@@ -1,6 +1,7 @@
 # Version 1.8
 
 ### 1.8.3
+* [Carousel] tightened selector for possible nesting issue
 * [OML] added `getNodeById` method
 
 
