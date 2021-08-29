@@ -2,7 +2,7 @@
 
 ### 1.8.3
 * [Carousel] tightened internal selectors for possible nesting issue
-* [OML] nodes can now be declared array of OSE scripts
+* [OML] nodes can now be declared as array of OSE scripts
 * [OML] added `getNodeById` method
 
 
