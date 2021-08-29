@@ -318,7 +318,7 @@
 
      let newNode = OGX.OML.rename(myNode, '#someid .otherclass', '.someclass .otherclass:Roulette');
 
-### Getting node by id
+### Getting node by id `1.8.3+`
 
 > You can lookup a node given its id, the node can be nested as deep as you want
 
