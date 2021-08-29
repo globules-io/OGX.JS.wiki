@@ -308,7 +308,7 @@
 
 > Note that `_SEARCH_` defaults to `default` as per OML default, hence passed last. Also note that `_SEARCH_` and `_REPLACE_` can also be of type `Array`. In this case, both `_SEARCH_` and `_REPLACE_` are expected to be of type `Array`. Consider this node:
 
-     var myNode = {
+     let myNode = {
           '.someclass .otherclass:Roulette':{
                ...
           } 
@@ -316,7 +316,19 @@
 
 > If you want to rename `.someclass .otherclass` with `#someid .otherclass`, do
 
-     var newNode = OGX.OML.rename(myNode, '#someid .otherclass', '.someclass .otherclass:Roulette');
+     let newNode = OGX.OML.rename(myNode, '#someid .otherclass', '.someclass .otherclass:Roulette');
+
+### Getting node by id
+
+> You can lookup a node given its id, the node can be nested as deep as you want
+
+     let myNode = {
+          '.someclass .otherclass:Roulette':{
+               id:'my_roulette'
+          } 
+     };
+
+    let obj = OGX.OML.getNodeById(myNode, 'my_roulette');
 
 
 ### Using OML sub files
