@@ -1,6 +1,8 @@
 # Version 1.8
 
 ### 1.8.3
+* [MISC] Minor improvements 
+* [Tags] Fixed escaped value if `limit` is 1
 * [Carousel] tightened internal selectors for possible nesting issue
 * [OML] nodes can now be declared as array of OSE scripts
 * [OML] added `getNodeById` method
