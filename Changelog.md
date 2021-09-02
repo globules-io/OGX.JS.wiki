@@ -2,6 +2,7 @@
 
 ### 1.8.3
 * [MISC] Minor improvements 
+* [DynamicList] added `index`, `replaceAt`, `refreshAt` methods
 * [Tags] Fixed escaped value if `limit` is 1
 * [Carousel] tightened internal selectors for possible nesting issue
 * [OML] nodes can now be declared as array of `OSE` scripts
