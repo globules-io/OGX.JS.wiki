@@ -110,7 +110,9 @@
     list.findDelete(_PROPERTY_, _VALUE_, _LIMIT_); //Find and delete items, returns array of deleted items
     list.findReplace(_PROPERTY_, _VALUE_, _NEW_OBJECT_); //Finds and replace first match, returns true|false
     list.findUpdate(_PROPERTY_, _VALUE_, _NEW_OBJECT_, _STRICT_, _LIMIT_); //Finds and updates first match with a partial or complete object, returns number of updated items    
-    list.findIndex(_PROPERTY_, _VALUE_) //Find the index of the first object containing the property/value combination
+    list.findIndex(_PROPERTY_, _VALUE_) //Find the index of the first object containing the property/value combination    
+    list.replaceAt(_INDEX_, _OBJ_) //Replace an object given index
+    list.refreshAt(_INDEX_) //Renders item at index
 
 ## Select
     list.select(_PROPERTY_, _VALUE_); //Adds items to selection array and return it (or object if single mode)
@@ -120,6 +122,8 @@
     list.getSelection(_BOOLEAN_);  //Get selected objects. If set to true, get selected elements instead. Default false.
     list.resetSelection();
     list.getElement(_PROPERTY_, _VALUE_); //Return HTML element of first found property/value combo
+    list.index(_INDEX_) //Retrieve or select index, if no index passed, it returns selectedIndex
+
 
 >Matches a property/value pair to select item(s), to select a user based on his id equal to 100, do
 
