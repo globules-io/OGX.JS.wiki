@@ -1,4 +1,6 @@
 # Version 1.8
+### 1.8.4
+* [Carousel] Added `dragLeft`, `dragRight` methods and `drag_left`, `drag_right` config flags
 
 ### 1.8.3
 * [MISC] Minor improvements 
