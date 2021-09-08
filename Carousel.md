@@ -41,7 +41,7 @@
           views: _ARRAY_, //Requited, an array,
           drag:_BOOL_, //Optional, if the user can swipe between panels, default to true
           drag_left:_bOOL_, //Optional, if the user can swipe left between panels, default to true 
-          drag_right:_bOOL_, //Optional, if the user can swipe rightbetween panels, default to true 
+          drag_right:_bOOL_, //Optional, if the user can swipe right between panels, default to true 
           blur:_BOOL_, //Optional, defaults to true, if the component should blur views out of display,
           index:_INT_ //Optional, index to show at start
      };
