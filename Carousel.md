@@ -106,6 +106,15 @@
      carousel.drag(true); //enables drag/swipe
      carousel.drag(false); //disables drag/swipe
 
+> To enable/disable dragging in one direction  
+
+    carousel.dragRight(false); //Can't swipe/drag in the right direction
+    carousel.dragRight(true); //Can now drag in the right direction again
+    carousel.dragLeft(false); //Can't swipe/drag in the left direction
+    carousel.dragLeft(true); //Can now drag in the left  direction again
+
+> Note that drag must be enabled to use `dragRight` and `dragLeft`
+
 
 ## Events
 
