@@ -1,5 +1,6 @@
 # Version 1.8
 ### 1.8.4
+* [OSE] fixes the use of `&&` in OSE expressions
 * [Switch] Better handling of omitted default value with custom data
 * [Carousel] Added `dragLeft`, `dragRight` methods and `drag_left`, `drag_right` config flags
 
