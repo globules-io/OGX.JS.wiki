@@ -195,7 +195,7 @@
 > The callback or event is going to also be fired when a field of the form changes (via bindField)
 
 
-### Get & Update
+### Get & Update `1.8.4+`
 
 > You can also update a bind configuration at runtime. To look up a bind, use
 
