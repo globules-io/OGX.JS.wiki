@@ -194,6 +194,24 @@
 
 > The callback or event is going to also be fired when a field of the form changes (via bindField)
 
+
+### Get & Update
+
+> You can also update a bind configuration at runtime. To look up a bind, use
+
+     let bind = OGX.Form.getBind(SEARCH_STRING);
+
+> Note that `SEARCH_STRING` searches over selectors.
+
+> To update a bind configuration
+
+    OGX.Form.updateBind(SEARCH_STRING, OBJECT);
+
+> A practical example
+
+    OGX.Form.updateBind('zip', {mask:'%%% %%%'});
+
+
 ### Populate
 
 > You can also populate a form given an object. Note that all _input_ elements of the form must have a name attribute declared that matches a property of the given object. Also note that _select_ isn't supported mainly because it is replaced by [[Roulette|Roulette]]
