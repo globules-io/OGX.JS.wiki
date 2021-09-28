@@ -1,4 +1,7 @@
 # Version 1.8
+### 1.8.5
+* [Calendar] fix selectable overwritten after swipe
+
 ### 1.8.4
 * [Form] added `getBind` and `updateBind` methods
 * [OSE] fixes the use of `&&` in OSE expressions
