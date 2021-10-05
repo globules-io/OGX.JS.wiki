@@ -1,4 +1,7 @@
 # Version 1.8
+### 1.8.6 - 1.8.8
+* [Install] better upgrade path
+
 ### 1.8.5
 * [Calendar] fix selectable overwritten after swipe
 * [Install] fix broken path
