@@ -1,6 +1,8 @@
 # Version 1.9
 ### 1.9.0
-* [Deprecations] All deprecations removed
+* [Deprecations] All deprecated methods removed
+
+***
 
 # Version 1.8
 ### 1.8.6 - 1.8.8
