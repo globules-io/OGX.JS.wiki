@@ -43,7 +43,7 @@
      cordova create myfolder com.company.myapp
      cd myfolder
      cordova platform add electron //if you use electron via cordova
-     npm i @globules-io/ogx.cli -g
+     npm install @globules-io/ogx.cli -g
      ogx update --force
      ogx init
 
