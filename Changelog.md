@@ -1,6 +1,7 @@
 # Version 1.9
 ### 1.9.0
 * [Deprecations] All deprecated methods removed
+* [Calendar] Added refresh method
 
 ***
 
