@@ -23,7 +23,7 @@
 ## Installation
 > To install the CLI (recommended)
 
-     npm i @globules-io/ogx.cli -g
+     npm install @globules-io/ogx.cli -g
 
 > Then, to install the framework in the `www` folder of your project
 
@@ -31,7 +31,7 @@
 
 > Or, you can do it via npm
 
-     npm i @globules-io/ogx.js
+     npm install @globules-io/ogx.js
 
 > Create default structure
 
