@@ -1,3 +1,7 @@
+# Version 1.9
+### 1.9.0
+* [Deprecations] All deprecations removed
+
 # Version 1.8
 ### 1.8.6 - 1.8.8
 * [Install] better upgrade path
