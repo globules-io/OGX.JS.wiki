@@ -3,6 +3,7 @@
 * [Deprecations] All `deprecated methods` removed
 * [Calendar] Added `refresh` method
 * [Uxi] `css` is now set at `Uxi` level, all components inheriting it
+* [OML] Can now handle `OSE` expression in selectors
 
 ***
 
