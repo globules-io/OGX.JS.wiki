@@ -1,6 +1,7 @@
 ## Welcome
 
 > To get started with OGX.JS, I recommend you to clone the [demo repo](https://github.com/globules-io/OGX.Demo) to get a first look and explore.
+> You can also watch our video tutorial via our [YouTube channel](https://www.youtube.com/channel/UCs0FYA68fXriJ1vN6-Lz1Rg) and clone the [tutorial repo](https://github.com/globules-io/OGX.Tutorials).
 
 ## Setup
 > To install the whole framework including the CLI (recommended), do
