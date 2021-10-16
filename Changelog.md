@@ -1,9 +1,9 @@
 # Version 1.9
 ### 1.9.0
-* [Deprecations] All `deprecated methods` removed
-* [Calendar] Added `refresh` method
+* [Deprecations] all `deprecated methods` removed
+* [Calendar] added `refresh` method
 * [Uxi] `css` is now set at `Uxi` level, all components inheriting it
-* [OML] Can now handle `OSE` expressions in selectors
+* [OML] now handles `OSE` expressions in selectors
 
 ***
 
