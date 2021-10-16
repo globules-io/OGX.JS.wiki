@@ -2,7 +2,7 @@
 ### 1.9.0
 * [Deprecations] All `deprecated methods` removed
 * [Calendar] Added `refresh` method
-* [Uxi] `css` is now set at Uxi level, all components inherit
+* [Uxi] `css` is now set at `Uxi` level, all components inheriting it
 
 ***
 
