@@ -282,7 +282,9 @@
          }
      }}
 
-> Note that the `data:OML` property has to be passed inside the OML node, and that `Component` is just generic naming used for the sake of the example and is not actually a valid object.
+> The same result can be achieved using `OGX.Templater.jmake` without using `data:OML`, by pre-replacing values.
+
+> Note that the `data:OML` property has to be passed inside the OML node, and that `Component` is just generic naming used for the sake of the example and is not actually a valid object. 
 
 
 
