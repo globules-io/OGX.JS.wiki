@@ -282,7 +282,7 @@
          }
      }}
 
-> The same result can be achieved using `OGX.Templater.jmake` without using `data:OML`, by pre-replacing values.
+> The same result can be achieved by pre-replacing values using [OGX.Templater.jmake](https://github.com/globules-io/OGX.JS/wiki/Templater#templating-a-json-document) without using `data:OML`.
 
 > Note that the `data:OML` property has to be passed inside the OML node, and that `Component` is just generic naming used for the sake of the example and is not actually a valid object. 
 
