@@ -282,6 +282,8 @@
          }
      }}
 
+> Note that the `data:OML` property has to be passed inside the OML node
+
 
 
 ### Creation
