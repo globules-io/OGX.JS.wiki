@@ -84,13 +84,18 @@
       "data:OSE":""
     
 
-> **NEW** Get data from db (mongogx)
+> Get data from db (mongogx)
 
      someString:Database
 
 > OML Node
 
       node:OML
+
+> data for dynamic selectors
+
+      data:OML
+
 
           
 
