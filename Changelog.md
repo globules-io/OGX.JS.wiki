@@ -3,7 +3,7 @@
 * [Deprecations] all `deprecated methods` removed
 * [Calendar] added `refresh` method
 * [Uxi] `css` is now set at `Uxi` level, all components inheriting it
-* [OML] now handles `OSE` expressions in selectors
+* [OML] now handles `OSE` expressions in selectors via `data:OML` tag
 * [Dependency] `HowlerJS` updated to v2.2.3
 * [Dependency] `MomentJS` updated to v2.29.1
 
