@@ -269,6 +269,21 @@
 
 > Also note that the first `DynamicList `id:"subscription_list" isn't passed any data. We would pass some data to that list later on and it would render all the objects based on that oml.
 
+### Dynamic Selectors `1.9.0+`
+
+> Dynamic selectors can also be resolved using the `data:OML` property. For instance, if you dynamically create an id and want to target the HTML element created dynamically within `OML`, you can target any property with `data:OML`.
+
+     {'#mydiv > .something:Views.MyViews':{
+         id:'#myview_'+__someobject.id,
+         'node:OML':{
+              '#myview_{{$id}}:Component':{
+                   'data:OML':__someobject
+              }
+         }
+     }}
+
+
+
 ### Creation
 
 > OML nodes can be added at anytime! Every UI Object in OGX.JS that extend the [[Uxi|Uxi]] Class can add node to itself. To create a tree of objects from, for instance, a [[View|View]]
