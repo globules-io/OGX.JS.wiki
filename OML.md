@@ -282,7 +282,7 @@
          }
      }}
 
-> Note that the `data:OML` property has to be passed inside the OML node
+> Note that the `data:OML` property has to be passed inside the OML node, and that `Component` is just generic naming used for the sake of the example and is not actually a valid object.
 
 
 
