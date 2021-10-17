@@ -126,7 +126,7 @@
 #### focus
 > This is an internal method that you should not override. It enables/focus itself and all the nodes of its tree. Blur/focus is automatic and you do not have to worry about this method.
 
-     instance.blur();
+     instance.focus();
 
 #### blurNodes
 > This is an internal method that you should not override. It enables/focus all the nodes of its tree. Blur/focus is automatic and you do not have to worry about this method.
