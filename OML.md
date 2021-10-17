@@ -92,7 +92,7 @@
 
       node:OML
 
-> data for dynamic selectors
+> data for dynamic selectors `1.9.0+`
 
       data:OML
 
