@@ -5,6 +5,7 @@
 * [Uxi] `css` is now set at `Uxi` level, all components inheriting it
 * [OML] now handles `OSE` expressions in selectors
 * [Dependency] `HowlerJS` updated to v2.2.3
+* [Dependency] `MomentJS` updated to v2.29.1
 
 ***
 
