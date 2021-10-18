@@ -103,7 +103,7 @@
      instance.clear();
 
 #### reveal
-> This method finds the path to a Uxi and shows all instances along the path to reveal the final Uxo
+> This method finds the path to a Uxi and shows all instances along the path to reveal the final Uxi
 
      instance.reveal();
 
