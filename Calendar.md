@@ -186,9 +186,9 @@
 
 ## Inherited Events
 
-       OGX.GridSwiper.SWIPE_LEFT
-       OGX.GridSwiper.SWIPE_RIGHT
-       OGX.GridSwiper.SWIPE_UP
-       OGX.GridSwiper.SWIPE_DOWN
-       OGX.GridSwiper.SWIPE_START
-       OGX.GridSwiper.SWIPE_END
+      OGX.GridSwiper.SWIPE_LEFT
+      OGX.GridSwiper.SWIPE_RIGHT
+      OGX.GridSwiper.SWIPE_UP
+      OGX.GridSwiper.SWIPE_DOWN
+      OGX.GridSwiper.SWIPE_START
+      OGX.GridSwiper.SWIPE_END
