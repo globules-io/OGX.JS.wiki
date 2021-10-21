@@ -214,7 +214,7 @@
      let obj = array.unset({name:{in:'Chad'}}, 1);
      let list = array.unset({name:{in:'Chad'}}, 5);  
 
-## Delete a common property **NEW**
+## Delete a common property
 
 > You can delete a property from every item of the list, such as 
 
