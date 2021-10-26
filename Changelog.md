@@ -1,4 +1,7 @@
 # Version 1.9
+### 1.9.1
+* [OSE] fix OSE scripts in loop
+
 ### 1.9.0
 * [Deprecations] all `deprecated methods` removed
 * [Calendar] added `refresh` method
