@@ -2,6 +2,7 @@
 ### 1.9.1
 * [OSE] fix `OSE` scripts in loop
 * [NestList] better handling of `scroller`
+* [Carousel] fix `Uxi` with no name set not focusing
 
 ### 1.9.0
 * [Deprecations] all `deprecated methods` removed
