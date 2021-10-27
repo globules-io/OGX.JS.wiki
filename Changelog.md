@@ -1,4 +1,7 @@
 # Version 1.9
+### 1.9.2
+* [Tags] added `required` flag
+
 ### 1.9.1
 * [OSE] fix `OSE` scripts in loop
 * [NestList] better handling of `scroller`
