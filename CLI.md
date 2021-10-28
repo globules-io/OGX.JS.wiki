@@ -46,6 +46,15 @@
       ogx create stage MyStage
       ogx create controller MyController
 
+### Rename
+
+> To rename files and update them up in your OGX.JS project
+
+      ogx rename view MyView MyNewName
+      ogx rename template MyTemplate MyNewName
+      ogx rename stage MyStage MyNewName
+      ogx rename controller MyController MyNewName
+
 ### Delete
 
 > To delete files and unset from in your OGX.JS project
