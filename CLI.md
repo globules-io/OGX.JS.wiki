@@ -1,5 +1,7 @@
 > `OGX.CLI` is a command line interpreter for OGX.JS. The CLI is the all around toolbox to work with files in OGX.JS without having to create/delete/link anything by hand, for both dev and prod builds.
 
+> Since version `1.7.2`, upon installation, [uglifyjs-folder@3.0.0](https://github.com/ionutvmi/uglifyjs-folder) is also installed globally. The compress command relies on this package.
+
 ## Install
 > The CLI requires NPM/Node.JS 
 
