@@ -1,7 +1,7 @@
 # Version 1.9
 ### 1.9.2-dev
 * [Tags] added `required` flag
-* [List] `getSelection` now returns a `List` if `mode` isn't `single` (vs array)
+* [List] `getSelection` now returns a `List` (vs array) if `mode` isn't `single` 
 
 ### 1.9.1
 * [OSE] fix `OSE` scripts in loop
