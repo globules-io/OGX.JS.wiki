@@ -2,7 +2,7 @@
 ### 1.9.2-dev
 * [OSE] logs invalid scripts in console
 * [Tags] added `required` flag
-* [DynamicList] `getSelection` now returns a `List` (vs array) if `mode` isn't `single` 
+* [DynamicList] `getSelection` now returns a `List` (vs `array`) if `mode` isn't `single` 
 
 ### 1.9.1
 * [OSE] fix `OSE` scripts in loop
