@@ -1,5 +1,6 @@
 # Version 1.9
 ### 1.9.2-dev
+* [Roulette] fix internal `mode` not reset after changing list type (`string` vs `object`)
 * [OSE] logs invalid scripts in `console`
 * [Tags] added `required` flag
 * [DynamicList] `getSelection` now returns a `List` (vs `array`) if `mode` isn't `single` 
