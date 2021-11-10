@@ -34,7 +34,8 @@
         key:'_UNIQUE_OBJ_KEY_'  //optional but recommended,
         as:_STRING_, //optional, a keyword for scope targeting in oml rendering, defaults to 'item',
         scope:_BOOLEAN_, //optional, if the list is sensitive to scope, defaults to true
-        list:_ARRAY_, //optional , the data as array as objects
+        list:_ARRAY_, //optional, the data as array as objects,
+        selection:_ARRAY //optional, an array of object represented by `key:value` to select at start
     };
 
 > As an OML node
