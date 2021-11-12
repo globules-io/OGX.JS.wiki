@@ -66,7 +66,7 @@
 
       let config = {
           ..., 
-          display_mode:OGX.ChatRoom.DISPLAY_PICTURE,
+          display_mode:OGX.Chat.DISPLAY_PICTURE,
           picture_key:'image',
           ...
      };
