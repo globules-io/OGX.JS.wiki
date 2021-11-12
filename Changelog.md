@@ -1,5 +1,5 @@
 # Version 1.9
-### 1.9.2-dev
+### 1.9.2
 * [Chat] fix `prependMessages` not keeping scroll position
 * [Roulette] fix internal `mode` not reset after changing list type (`string` vs `object`)
 * [OSE] logs invalid scripts in `console`
