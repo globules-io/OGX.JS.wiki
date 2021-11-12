@@ -97,11 +97,11 @@
 
 > Example
 
-     chatroom.el.on(OGX.ChatRoom.SEND_MESSAGE, function(__event, __data){
+     chatroom.el.on(OGX.Chat.SEND_MESSAGE, function(__event, __data){
           //__data: {from:_USER_ID_, body:_STRING_, date:_STRING_}
      });
 
-     chatroom.el.off(OGX.ChatRoom.SEND_MESSAGE);
+     chatroom.el.off(OGX.Chat.SEND_MESSAGE);
 
 
 
