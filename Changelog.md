@@ -1,5 +1,5 @@
 # Version 1.9
-### 1.9.3
+### 1.9.3-dev
 * [Scroller] fix not always triggering `TOP` event
 
 ### 1.9.2
