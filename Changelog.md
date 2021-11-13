@@ -2,7 +2,7 @@
 ### 1.9.3-dev
 * [Scroller] fix not always triggering `TOP` event
 * [Form] fix `restrict` for `textarea`
-* [Chat] `input` characters now unrestricted by default
+* [Chat] `input` now unrestricted by default (characters)
 
 ### 1.9.2
 * [Chat] fix `prependMessages` not keeping scroll position
