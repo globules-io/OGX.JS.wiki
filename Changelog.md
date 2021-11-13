@@ -1,7 +1,7 @@
 # Version 1.9
 ### 1.9.3-dev
 * [Scroller] fix not always triggering `TOP` event
-* [Form] fix `restrict` for `textarea`
+* [Form] fix `paste` for `textarea`
 * [Chat] character input now `unrestricted` by default
 
 ### 1.9.2
