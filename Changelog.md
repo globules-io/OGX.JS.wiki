@@ -1,6 +1,7 @@
 # Version 1.9
 ### 1.9.3-dev
 * [Scroller] fix not always triggering `TOP` event
+* [Form] fix `restrict` for `textarea`
 
 ### 1.9.2
 * [Chat] fix `prependMessages` not keeping scroll position
