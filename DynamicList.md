@@ -105,7 +105,7 @@
 
 
 ## Edit
-    list.insert(_OBJECT_, _INDEX_); //If index is not specified, the object will be added at the end of the list
+    list.insert(_OBJECT_|_ARRAY_, _INDEX_); //If index is not specified, the object will be added at the end of the list
     list.delete(_INDEX_); //This is the display index here, must be displayed
     list.deleteSelection(); //Delete the selected items
     list.findDelete(_PROPERTY_, _VALUE_, _LIMIT_); //Find and delete items, returns array of deleted items
