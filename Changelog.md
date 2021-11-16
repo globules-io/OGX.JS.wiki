@@ -1,5 +1,6 @@
 # Version 1.9
 ### 1.9.3-dev
+* [Window] Drag can now be enabled/disabled at runtime with the `drag` method
 * [Scroller] fix not always triggering `TOP` event
 * [Form] fix `paste` for `textarea`
 * [Chat] character input now `unrestricted` by default
