@@ -164,7 +164,7 @@
      app.showWindow(_ID_, _ANIM_, _CALLBACK_, _PARAMS_);
 
      //Find then show
-     app.find(OGX.Window.NAME, _ID_).show();
+     app.find('Window', _ID_).show();
 
 ## Close
 
@@ -192,7 +192,7 @@
 
 > Find then hide using set animation
 
-     app.find(OGX.Window.NAME, _ID_).hide();
+     app.find('Window', _ID_).hide();
 
 ## Remove
 
@@ -214,6 +214,12 @@
      app.swapWindows(_WINDOW_A_, _WINDOW_B_);
 
 >Swaps the z-index between two windows.
+
+## Drag `1.9.3+`
+> You can set up your Window to be draggable from the config and/or override it at runtime
+
+     app.cfind('Window', _ID_).drag(true|false);
+    
 
 ## Overlay
 
