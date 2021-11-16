@@ -3,7 +3,7 @@
      require('MyComponent', 'Uxi', 'Touch');
      OGX.MyComponent = function(__config){
           construct(this, 'MyComponent');
-	  'use strict';   
+          'use strict';   
 
            //here you can override all the method from Uxi such as enable, disable, contruct... 
 
