@@ -53,6 +53,7 @@
    * [[Tags|Tags]]
    * [[Tree|Tree]]
    * [[TreedList|TreedList]]   
+   * [[CustomComponent|CustomCompoent]]
 * Helpers
    * [[Color|Color]]
    * [[Data|Data]]
