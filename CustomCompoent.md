@@ -3,8 +3,12 @@
      require('MyComponent', 'Uxi', 'Touch');
      OGX.MyComponent = function(__config){
           construct(this, 'MyComponent');
-	  'use strict';           
+	  'use strict';    
+
+           this.name =  OGX.MyComponent.NAME;               
      }
+
+     OGX.MyComponent.NAME = 'MyComponent';
 
 
 
