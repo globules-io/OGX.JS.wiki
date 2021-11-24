@@ -4,7 +4,7 @@
 * [Scroller] fix not always triggering `TOP` event
 * [Form] fix `paste` for `textarea`
 * [Chat] character input now `unrestricted` by default
-* [DynamicList] fix issue with scoped list not triggering proper item
+* [DynamicList] fix issue with `scope` not triggering proper item
 
 ### 1.9.2
 * [Chat] fix `prependMessages` not keeping scroll position
