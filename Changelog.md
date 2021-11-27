@@ -1,6 +1,7 @@
 # Version 1.9
 ### 1.9.4
 * [DynamicList] fix possible issue when using `key` that can be both interpreted as `string` or `int`
+* [Core, Uxi] fix issue with `app.moveNode`
 
 ### 1.9.3
 * [Window] Drag can now be enabled/disabled at runtime with the `drag` method
