@@ -1,5 +1,6 @@
 # Version 1.9
 ### 1.9.4
+* [DynamicList] fix broken `index` method
 * [DynamicList] fix possible issue when using `key` that can be both interpreted as `string` or `int`
 * [Core, Uxi] fix issue with `app.moveNode`
 
