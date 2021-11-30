@@ -1,5 +1,6 @@
 # Version 1.9
 ### 1.9.4
+* [Roulette] minor optimization
 * [Popup] fix `width` `height` interpreted as size expression upon `resize` when they're not
 * [DynamicList] fix broken `index` method
 * [DynamicList] fix possible issue when using `key` that can be both interpreted as `string` or `int`
