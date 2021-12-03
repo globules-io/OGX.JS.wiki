@@ -34,7 +34,7 @@
           swipeable:_BOOL_ //Optional, defaults to true
           mode:_STRING_, //Optional, either 'select' or 'toggle' defaults to 'select', 
           layouts:_ARRAY_ //Optional, an array of layout,
-          layout:_INT_ //Optonal, the default layout
+          layout:_INT_ //Optonal, the default layout, defaults to 0
      };
 
      //stand alone
