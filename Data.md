@@ -4,6 +4,7 @@
 
      OGX.Data.merge(__master, __slave, __overwrite, __copy, __strict);
      OGX.Data.weld(__master, __slave, __overwrite, __copy);
+     OGX.Data.diff(__master, __slave, __strict);
      OGX.Data.props(__obj, __array);
      OGX.Data.clone(__obj);
      OGX.Data.isOML(__obj);
@@ -33,6 +34,13 @@
 > Similar to `merge` but with deep update as `merge` only supports a single depth. The `weld` method does not support the `__strict` flag.
 
      let new_object = OGX.Data.weld(objectA, objectB, true, true);
+
+
+### diff `1.9.5+`
+
+> Retrieve an object composed of the values that are different between a master and a slave object
+
+    let diff = OGX.Data.diff(objectA, objectB, true);
 
 ### Props
 
