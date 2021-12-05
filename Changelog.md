@@ -1,4 +1,7 @@
 # Version 1.9
+### 1.9.5
+* [Data] added 'diff' method
+
 ### 1.9.4
 * [Form] added `different` flag for a field
 * [Roulette] minor optimization
