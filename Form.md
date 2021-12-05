@@ -26,7 +26,7 @@
           input_cb:false, //Optional, the callback to call upon input change 
           change_cb:false, //Optional, the callback to call upon field value change 
           wait:1000, //Optional, the delay before a change is considered a change      
-          different:true, //Optional, only triggers change if the field value after wait differs  
+          diff:true, //Optional, only triggers change if the field value after wait differs  
           max:2500, //Optional, the max length for the value
           type:'string|number|int|bool', //Optional, forces a type
           params:null, //Optional extra parameters
