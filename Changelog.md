@@ -3,7 +3,7 @@
 * [Data] added `diff` method
 
 ### 1.9.4
-* [Form] added `different` flag for a field
+* [Form] added `diff` flag for a field
 * [Roulette] minor optimization
 * [Popup] fix `width` `height` interpreted as size expression upon `resize` when they're not
 * [DynamicList] fix broken `index` method
