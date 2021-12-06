@@ -118,6 +118,7 @@
           change_cb:_FUNCTION_, //Optional, callback fired upon change
           submit_cb:_FUNCTION_ //Optional, callback fired upon submit,
           validate:_BOOL_, //Optional, validates the form on submit,
+          diff:_BOOL_, //Optional, if set to true, only triggers a change when a value of the form changes,
           elem_types:_ARRAY_, //Optional, the list of element types to consider a child of the form, defaults to ['input', 'textarea'],
           wait:_INT_, //Optional, overwrite the field wait time globally
       }
