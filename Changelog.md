@@ -3,7 +3,7 @@
 * [Core] minor enhancements
 * [Data] enhanced `same` method to also compare non arrays or objects
 * [Data] added `diff` method
-* [Form] added `diff` flag
+* [Form] added `diff` flag for a form
 
 ### 1.9.4
 * [Form] added `diff` flag for a field
