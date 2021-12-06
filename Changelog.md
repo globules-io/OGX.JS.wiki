@@ -1,5 +1,6 @@
 # Version 1.9
 ### 1.9.5
+* [Data] enhanced `same` method to also compare non arrays or objects
 * [Data] added `diff` method
 
 ### 1.9.4
