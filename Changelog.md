@@ -1,4 +1,4 @@
-# Version 1.9
+# Version 1.10
 ### 1.10.0
 * [Net] added support to `.pak` files via the CLI's pack command
 * [Core] minor enhancements
@@ -6,6 +6,9 @@
 * [Data] added `diff` method
 * [Form] added `diff` flag for a form
 
+***
+
+# Version 1.9
 ### 1.9.4
 * [Form] added `diff` flag for a field
 * [Roulette] minor optimization
