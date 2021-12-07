@@ -1,5 +1,6 @@
 # Version 1.9
 ### 1.10.0
+* [Net] added support to `.pak` files via the CLI's pack command
 * [Core] minor enhancements
 * [Data] enhanced `same` method to also compare non arrays or objects
 * [Data] added `diff` method
