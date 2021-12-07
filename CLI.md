@@ -192,6 +192,18 @@
 
      ogx build android debug
 
+### Pack
+
+> Packs all files into one
+
+     ogx pack templates
+
+### Unpack
+
+> Unpacks a pak file into multiple files
+
+     ogx unpack templates
+
 ### Deploy
 
 > To deploy a build to a device
