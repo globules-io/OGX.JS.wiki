@@ -194,7 +194,7 @@
 
 ### Pack
 
-> Packs all files into one
+> Packs multiple files into one. Once packed, all files are still available within the framework as if they were unpacked.
 
      ogx pack templates
      ogx pack jsons
@@ -202,7 +202,7 @@
 
 ### Unpack
 
-> Unpacks a pak file into multiple files
+> Unpacks a pak file into multiple files.
 
      ogx unpack templates
      ogx unpack jsons
