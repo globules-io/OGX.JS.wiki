@@ -197,12 +197,17 @@
 > Packs all files into one
 
      ogx pack templates
+     ogx pack jsons
+     ogx pack omls
 
 ### Unpack
 
 > Unpacks a pak file into multiple files
 
      ogx unpack templates
+     ogx unpack jsons
+     ogx unpack omls
+     
 
 ### Deploy
 
