@@ -200,6 +200,10 @@
      ogx pack jsons
      ogx pack omls
 
+> To pack all supported file types
+
+     ogx pack all
+
 ### Unpack
 
 > Unpacks a pak file into multiple files.
@@ -207,6 +211,10 @@
      ogx unpack templates
      ogx unpack jsons
      ogx unpack omls
+
+> To unpack all supported file types
+
+     ogx unpack all
      
 
 ### Deploy
@@ -220,12 +228,15 @@
 > The proper simplified workflow to release a production build
 
      ogx prod  /* tell the CLI to use production build of OGX */
-     ogx pack templates /* pack all HTML files into a single file */
+     ogx pack all /* pack all supported files into a single file */
      ogx prepare /* prepare index */
      ogx compress /* compress files and update index */
+     ogx encrypt [key] /* encrypts app.json */
 
 > To switch back to dev/debug
      
      ogx restore  /* restore uncompressed files */
+     ogx unpack all /* pack all supported files into a single file */
      ogx dev  /* tell the CLI to use dev build of OGX */
      ogx prepare /* rebuild index file */  
+     ogx decrypt [key] /* decrypt app.json */
