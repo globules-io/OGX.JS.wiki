@@ -1,4 +1,7 @@
 # Version 1.10
+### 1.10.1
+* [Poly] `String.substr` is now polyfilled since it has been deprecated
+
 ### 1.10.0
 * [Net] added support to `.pak` files (`oml`, `json` and `templates`) via the CLI's pack command
 * [Core] minor enhancements
