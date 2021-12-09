@@ -220,6 +220,7 @@
 > The proper simplified workflow to release a production build
 
      ogx prod  /* tell the CLI to use production build of OGX */
+     ogx pack templates /* pack all HTML files into a single file */
      ogx prepare /* prepare index */
      ogx compress /* compress files and update index */
 
