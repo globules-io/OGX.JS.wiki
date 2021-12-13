@@ -307,19 +307,18 @@
 
       ...,
       "stage/myroute": {
-                "#view:Views.MyView": {
-                    "id": "#list",
-                    "template": "MyTemplate",
-                    "node:OML":{
-                          "#myselector:DynamicList":{
-                               "key":"id",
-                               "display":{
-                                    "html":"<span class="name">{{$name}}</span><span class="gender">{{$gender}}</span>",
-                                    "css":"user"
-                               },
-                               "list:OSE":"{{json users}}"
-                          }
-                    }
+           "#view:Views.MyView": {
+                "id": "#list",
+                "template": "MyTemplate",
+                "node:OML":{
+                     "#myselector:DynamicList":{
+                          "key":"id",
+                          "display":{
+                               "html":"<span class="name">{{$name}}</span><span class="gender">{{$gender}}</span>",
+                               "css":"user"
+                           },
+                           "list:OSE":"{{json users}}"                         
+                      }
                 }
            }
       }
