@@ -1,7 +1,7 @@
 # Version 1.10
 ### 1.10.1
 * [Poly] `String.substr` is now polyfilled since it has been deprecated
-* [Popup] fix `drag` flag passed function not calling with `group` flag is set
+* [Popup] fix `drag` flag set as function not calling it if `group` flag is set
 
 ### 1.10.0
 * [Net] added support to `.pak` files (`oml`, `json` and `templates`) via the CLI's pack command
