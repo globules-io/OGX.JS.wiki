@@ -4,6 +4,7 @@
 * [Popup] fix `drag` flag set as function not calling it if `group` flag is set
 * [Core] better handling of grouping popups
 * [Uxi] fix `blur` and `focus` when detached attached
+* [Carousel] link nodes to panels performance improvement
 
 ### 1.10.0
 * [Net] added support to `.pak` files (`oml`, `json` and `templates`) via the CLI's pack command
