@@ -3,7 +3,7 @@
 * [Poly] `String.substr` is now polyfilled since it has been deprecated
 * [Popup] fix `drag` flag set as function not calling it if `group` flag is set
 * [Core] better handling of grouping popups
-* [Uxi] fix `blur` and `focus` when detached attached
+* [Uxi] better handling of `blur` and `focus` when `detach` or `attach` is called
 * [Carousel] link nodes to panels performance improvement
 
 ### 1.10.0
