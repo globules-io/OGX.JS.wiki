@@ -94,7 +94,9 @@
 
 > To remove a panel and its node (if any)
 
-     carousel.removePanel(_INDEX_);
+     carousel.removePanel(_INDEX_, _BOOL_);
+
+> `_BOOL_` is an optional boolean to indicate if the node should be destroyed (true) or detached (false).
 
 > To swap 2 panels given their index
 
