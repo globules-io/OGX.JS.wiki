@@ -1,6 +1,6 @@
 # Version 1.10
 ### 1.10.2
-* [Uxi, Carousel, Iceberg, GridSwiper] Tweaks around `focus` and `blur`
+* [Uxi, Carousel, Iceberg, GridSwiper] Tweaks around `focus` and `blur` over subtree
 
 ### 1.10.1
 * [Poly] `String.substr` is now polyfilled since it has been deprecated
