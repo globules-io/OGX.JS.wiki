@@ -1,4 +1,7 @@
 # Version 1.10
+### 1.10.2
+* [Uxi, Carousel, Iceberg, GridSwiper] Tweaks around `focus` and `blur`
+
 ### 1.10.1
 * [Poly] `String.substr` is now polyfilled since it has been deprecated
 * [Popup] fix `drag` flag set as function not calling it if `group` flag is set
