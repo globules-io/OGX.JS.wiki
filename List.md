@@ -211,7 +211,7 @@
 
 > Besides finding and updating records looking for a property/value pair, you can also update using a search query.
 
-array.update({age:{gte:50, lte:78}, name:{in:'Chad'}}, {name:'Chael'});
+      array.update({age:{gte:50, lte:78}, name:{in:'Chad'}}, {name:'Chael'});
 
 ## Querying and deleting
 
