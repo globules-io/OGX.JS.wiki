@@ -207,6 +207,12 @@
 
       let res = array.get({"travel.start":{eq:"2018-10-10"}});   
 
+## Updating
+
+> Besides finding and updating records looking for a property/value pair, you can also update using a search query.
+
+array.update({age:{gte:50, lte:78}, name:{in:'Chad'}}, {name:'Chael'});
+
 ## Querying and deleting
 
 > To delete from the list given a query, use the `unset` method, which returns a new OGX.List containing the deleted objects, or a single object if the limit is set to 1
