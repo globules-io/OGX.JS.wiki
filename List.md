@@ -209,7 +209,11 @@
 
 ## Updating
 
-> Besides finding and updating records looking for a property/value pair, you can also update using a search query.
+> You can update one of more records matching a property/value pair
+
+      array.findUpdate('name', 'Chad', {name:'Chael'});
+
+> You can also update one of more records using a search query.
 
       array.update({age:{gte:50, lte:78}, name:{in:'Chad'}}, {name:'Chael'});
 
