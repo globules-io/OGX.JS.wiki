@@ -2,7 +2,8 @@
 ### 1.10.2
 * [Templater] `jmake` added support to global variables
 * [Popup] fix possible issue with incorrect size of child nodes at start
-* [Uxi] `observe` now buffered, waits the end of the rendering before triggering a change
+* [Uxi] `observe` now buffered, waits the end of the rendering before triggering a change.
+* [Uxi] `find` now accepts `type + id` or `type || id` as parameters
 * [Uxi, Carousel, Iceberg, GridSwiper] Tweaks around `focus` and `blur` over subtree
 
 ### 1.10.1
