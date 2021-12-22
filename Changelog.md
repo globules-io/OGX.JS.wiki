@@ -1,6 +1,6 @@
 # Version 1.10
 ### 1.10.2
-* [Templater] `jmake` added support to global objects
+* [Templater] `jmake` added support to global variables
 * [Uxi, Carousel, Iceberg, GridSwiper] Tweaks around `focus` and `blur` over subtree
 
 ### 1.10.1
