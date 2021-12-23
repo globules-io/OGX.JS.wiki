@@ -154,3 +154,8 @@
 
      instance.scroller
 
+### stage
+> To get the stage a Uxi is currently attached to, going up the tree
+
+     instance.stage();
+
