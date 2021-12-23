@@ -149,12 +149,12 @@
      instance.attach(_NEW_PARENT_, _SELECTOR_);
 
 
-### scroller
+#### scroller
 > Only set if `scroll` is set to `true`, the scroller object will be available at
 
      instance.scroller
 
-### stage
+#### stage
 > To get the stage a Uxi is currently attached to, going up the tree
 
      instance.stage();
