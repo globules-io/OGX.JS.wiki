@@ -4,6 +4,7 @@
 * [Popup] fix possible issue with incorrect size of childnodes at start
 * [Uxi] `observe` now buffered, waits the end of the rendering before triggering a change.
 * [Uxi] `find` now accepts `type && id` or `type || id` as parameters
+* [Uxi] added method `stage` to lookup stage from any `Uxi`
 * [Uxi, Carousel, Iceberg, GridSwiper] Tweaks around `focus` and `blur` over subtree
 
 ### 1.10.1
