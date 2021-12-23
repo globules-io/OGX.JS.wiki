@@ -335,5 +335,13 @@
 
 > Deleting a popup will also call the _destroy_ method of any view embedded inside the popup. Note that if you want to remove a popup with no animation, you can pass `false` or `OGX.Popup.NOANIM`. If no _animation_ value is passed, the popup will be removed reusing the animation used to show that popup. 
 
+## Events
+
+     OGX.Popup.HIDE;
+     OGX.Popup.SHOW;
+     OGX.Popup.CLOSE;
+     OGX.Popup.GROUP;
+     OGX.Popup.UNGROUP;
+
 
 
