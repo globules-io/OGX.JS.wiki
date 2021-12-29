@@ -30,11 +30,11 @@
 ## Config
 
       "id":STRING, 
-      "tabs":BOOL|STRING, //config for tabs
-      "index":INT, //index to select  
-      "drag":BOOL, //click drag panels          
+      "tabs":BOOL|OBJECT, //config for tabs, optional
+      "carousel":OBJECT,  //config for carousel, optional
+      "index":INT, //index to select         
       "node:OML":ARRAY|STRING,
-      "flatten":INT //Width at which the container flattens
+      "flatten":INT //Width at which the container flattens, optional
 
 ## Methods
 
