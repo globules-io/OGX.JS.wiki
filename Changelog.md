@@ -1,5 +1,6 @@
 # Version 1.10
 ### 1.10.2
+* [OML, OSE] `OSE` scripts are now evaluated recursively
 * [Templater] `jmake` added support to global variables
 * [Popup] fix possible issue with incorrect size of childnodes at start
 * [Uxi] `observe` now buffered, waits the end of the rendering before triggering a change.
