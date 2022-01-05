@@ -1,5 +1,6 @@
 # Version 1.10
 ### 1.10.2
+* [Chat] Emoji bar via `config.emojis`
 * [OML, OSE] `OSE` scripts are now evaluated recursively
 * [Templater] `jmake` added support to global variables
 * [Popup] fix possible issue with incorrect size of childnodes at start
