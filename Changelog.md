@@ -1,7 +1,7 @@
 # Version 1.11
 ### 1.11.0
 * [Chat] Emoji bar via `config.emojis`
-* [OML, OSE] `OSE` scripts are now evaluated recursively with a depth of 2
+* [OML, OSE] `OSE` scripts are now evaluated recursively with a max depth of 2
 * [Templater] `jmake` added support to global variables
 * [Popup] fix possible issue with incorrect size of childnodes at start
 * [Uxi] `observe` now buffered, waits the end of the rendering before triggering a change.
