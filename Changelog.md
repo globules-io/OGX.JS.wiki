@@ -1,5 +1,5 @@
-# Version 1.10
-### 1.10.2
+# Version 1.11
+### 1.11.0
 * [Chat] Emoji bar via `config.emojis`
 * [OML, OSE] `OSE` scripts are now evaluated recursively
 * [Templater] `jmake` added support to global variables
@@ -8,6 +8,10 @@
 * [Uxi] `find` now accepts `type && id` or `type || id` as parameters
 * [Uxi] added method `stage` to lookup stage from any `Uxi`
 * [Uxi, Carousel, Iceberg, GridSwiper] Tweaks around `focus` and `blur` over subtree
+
+***
+
+# Version 1.10
 
 ### 1.10.1
 * [Poly] `String.substr` is now polyfilled since it has been deprecated
