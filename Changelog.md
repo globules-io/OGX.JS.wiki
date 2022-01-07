@@ -1,6 +1,6 @@
 # Version 1.11
 ### Deprecations
-* [Scope] `match` has been deprecated in favor to `eval` which supports scope expressions
+* [Scope] `match` has been deprecated in favor to `eval` which supports `scope expressions`
 
 ### 1.11.0
 * [Fork] added support to `ose scripts`
