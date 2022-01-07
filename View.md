@@ -13,18 +13,31 @@
 
     OGX.Views.NAME_OF_YOUR_VIEW = function(){
 
-           construct(this, 'Views.NAME_OF_YOUR_VIEW');
+         construct(this, 'Views.NAME_OF_YOUR_VIEW');
 
-           'use strict';
+         'use strict';
       
-           this.construct = function(){
-                
-           };       
-	
-	   this.destroy = function(){
+         //@Override
+         this.construct = function(){
+               //called when the view has done building
+         };  
+
+         //@Override
+         this.enable = function(){
+              //called when the view focuses
+         };   
+
+         //@Override
+         this.disable = function(){
+              //called when the view blurs
+         };    
+
+        
+	 //@Override
+	 this.destroy = function(){
                //destroy anything here that is not a Uxi node that you have created
-	   };	
-     };	
+	 };	
+};	
 
 ## OML
 
@@ -42,8 +55,7 @@
                     id:"my_switch"
                } 
           }
-     }}
-  
+     }}  
 
 ## Instantiate 
 
