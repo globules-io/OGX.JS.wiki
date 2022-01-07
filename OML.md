@@ -243,7 +243,7 @@
 #### OSE Scripts `1.11.0+`
 >You can also use `Fork` as a condition where you can pass an `OSE` script and an object, such as
 
-     {"$has_comments:Fork":{
+     {"{{$has_comments}}:Fork":{
           "data":{"has_comments":true},
           "values":{
                "true:Boolean":[OML A],
