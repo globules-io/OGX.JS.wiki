@@ -1,5 +1,9 @@
 # Version 1.11
+### Breaking Changes
+* [Scope] `match` has been deprecated in favor to `eval` which supports scope expressions
+
 ### 1.11.0
+* [Scope, Fork] added support to `scope expressions`
 * [Chat] Emoji bar via `config.emojis`
 * [OML] `max_depth` is now an optional parameter in app config
 * [OML, OSE] `OSE` scripts are now evaluated recursively with a `max_depth`
