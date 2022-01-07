@@ -65,9 +65,9 @@
 
       scope:Fork
 
-> OSE Expression Fork
+> OSE Script Fork
 
-      some_os_expression:Fork
+      some_OSE_script:Fork
 
 > Bind a property with a controller
 
@@ -240,7 +240,20 @@
           }
      }}
 
-> In this previous example, if the end-user has `permA, permB, permC` as current scope, then the second node will be matched
+#### OSE Scripts `1.11.0+`
+>You can also use `Fork` as a condition where you can pass an `OSE` script and an object, such as
+
+     {"$has_comments:Fork":{
+          "data":{"has_comments":true},
+          "values":{
+               "true:Boolean":[OML A],
+               "false:Boolean":[OML B]
+          }
+     }}
+
+> You can use `:Boolean` or `:Number` to convert the value from a string
+
+
 
 ### Accessing Data
 
