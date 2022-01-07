@@ -65,6 +65,10 @@
 
       scope:Fork
 
+> OSE Expression Fork
+
+      some_os_expression:Fork
+
 > Bind a property with a controller
 
       property:Bind
