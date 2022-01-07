@@ -135,6 +135,19 @@
 
 > Here we have created a Popup with tabs that holds 2 templates. Clicking each tab will reveal the associated template.
 
+> By default, `View` and `HTML` (templates) both extend the `Placeholder` Class. It will look for `default` declarations in its nodes and replace them by the direct selector of the class. 
+> For instance, if you create a view that has a dynamic id and a template such as
+
+     {"#something:Views.MyView":{
+          "id":"#"+some_generated_id,
+          "template":"MyTemplate",
+          "node:OML":{
+                "default .class_in_template:DynamicList":{...}
+          }
+      }};
+
+> Instead of writing the selector as `"#"+some_generated_id+"default .class_in_template"`, we use `default .class_in_template` to refer to an element of class `class_in_template`
+
 > With OML you can create a virtually unlimited tree of Objects.
 
 ### Break Points
