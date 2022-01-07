@@ -5,6 +5,7 @@
 * [OML, OSE] `OSE` scripts are now evaluated recursively with a `max_depth`
 * [Templater] `jmake` added support to global variables
 * [Popup] fix possible issue with incorrect size of childnodes at start
+* [View, Html] now extend `Placeholder` and automatically converts `default` selector in children nodes in `node:OML` 
 * [Uxi] `observe` now buffered, waits the end of the rendering before triggering a change.
 * [Uxi] `find` now accepts `type && id` or `type || id` as parameters
 * [Uxi] added method `stage` to lookup stage from any `Uxi`
