@@ -13,16 +13,16 @@
 
     OGX.Views.NAME_OF_YOUR_VIEW = function(){
 
-          construct(this, 'Views.NAME_OF_YOUR_VIEW');
+           construct(this, 'Views.NAME_OF_YOUR_VIEW');
 
-          'use strict';
+           'use strict';
       
            this.construct = function(){
                 
            };       
 	
 	   this.destroy = function(){
-               //destroy anything here that is not a Uxi node           
+               //destroy anything here that is not a Uxi node that you have created
 	   };	
      };	
 
@@ -31,6 +31,18 @@
 > The OML node of a View 
 
      {"selector:Views.NAME_OF_MY_VIEW':__config}
+
+> Example : create a view that uses a template then create a switch for an element in that template
+
+     {"#my_stage .my_main_zone:Views.MyView":{
+          id:"my_view",
+          template:"My_Template",
+          "node:OML":{
+               "default .my_template_switch:Switch":{
+                    id:"my_switch"
+               } 
+          }
+     }}
   
 
 ## Instantiate 
