@@ -1,5 +1,5 @@
 # Version 1.11
-### Breaking Changes
+### Deprecations
 * [Scope] `match` has been deprecated in favor to `eval` which supports scope expressions
 
 ### 1.11.0
