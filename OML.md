@@ -63,7 +63,7 @@
 
 > Scope Fork
 
-      fork:Scope
+      scope:Fork
 
 > Bind a property with a controller
 
