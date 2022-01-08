@@ -121,7 +121,7 @@
   
     carousel.empty();
 
-> To render new children 
+> To render new children `1.11.0+`
 
     carousel.render(OML, DATA); 
 
