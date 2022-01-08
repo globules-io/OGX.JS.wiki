@@ -15,6 +15,7 @@
 * [Uxi] `find` now accepts `type && id` or `type || id` as parameters
 * [Uxi] added method `stage` to lookup stage from any `Uxi`
 * [Uxi, Carousel, Iceberg, GridSwiper] Tweaks around `focus` and `blur` over subtree
+* [Carousel] `empty` and `render` methods
 
 ***
 
