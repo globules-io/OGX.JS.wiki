@@ -117,6 +117,14 @@
 
 > Note that drag must be enabled to use `dragRight` and `dragLeft`
 
+> To remove all panels/nodes
+  
+    carousel.empty();
+
+> To render new children 
+
+    carousel.render(OML, DATA); 
+
 
 ## Events
 
