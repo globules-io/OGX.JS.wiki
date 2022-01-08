@@ -39,7 +39,7 @@
 
 > Tabs must respect the following format
 
-      {label:_STRING_, icon:_STRING_}
+      {label:_STRING_, icon:_STRING_, enabled:_BOOL_}
 
 > or
 
@@ -53,8 +53,10 @@
      tabs.disable();
      tabs.add(_OBJECT_);
      tabs.addAt(_OBJECT_, _INDEX_);
-     tabs.removeCurrent();
      tabs.removeAt(_INDEX_);
+     tabs.removeCurrent();
+     tabs.enableTab(_INDEX_);
+     tabs.disableTab(_INDEX_);
      tabs.select(_TAB_NAME_);
      tabs.val(); //Get object of the current/selected tab
      tabs.index(_INDEX_); //Set or Get index of current/selected tab
