@@ -1,6 +1,7 @@
 # Version 1.11
 ### Deprecations
 * [Scope] `match` has been deprecated in favor to `eval` which supports `scope expressions`
+* [Container] `showIndex` has been deprecated in favor to `index`
 
 ### 1.11.0
 * [Fork] added support to `ose scripts`
