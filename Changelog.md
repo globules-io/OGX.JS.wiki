@@ -17,6 +17,7 @@
 * [Uxi] added method `stage` to lookup stage from any `Uxi`
 * [Uxi, Carousel, Iceberg, GridSwiper] Tweaks around `focus` and `blur` over subtree
 * [Carousel] `empty` and `render` methods
+* [Tabs] added `enableTab` and `disableTab` methods
 
 ***
 
