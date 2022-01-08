@@ -6,6 +6,7 @@
 * [Fork] added support to `ose scripts`
 * [Fork] added support to `scope expressions`
 * [Chat] Emoji bar via `config.emojis`
+* [OML, Placeholder] added support to `OML nodes` declared as `string` or `ose script`
 * [OML] `max_depth` is now an optional parameter in app config
 * [OML, OSE] `OSE` scripts are now evaluated recursively with a `max_depth`
 * [Templater] `jmake` added support to global variables
