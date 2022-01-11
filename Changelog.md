@@ -7,7 +7,7 @@
           placeholder:'#my_element'
      }}
 
-> This change is expressed in the routing by changing the existing route from
+> This change is expressed in the routing, by changing the existing target element of the route, from
 
      'my_stage/my_route':{
            '#my_element:SomeObject':{
