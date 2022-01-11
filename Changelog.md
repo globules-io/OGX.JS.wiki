@@ -7,6 +7,22 @@
           placeholder:'#my_element'
      }}
 
+> This change is expressed in the routing by changing the existing route from
+
+     'my_stage/my_route':{
+           '#my_element:SomeObject':{
+                ...
+           }
+      }
+
+> To
+
+     'my_stage/my_route':{
+           'default:SomeObject':{
+                ...
+           }
+      }
+
 
 ***
 
