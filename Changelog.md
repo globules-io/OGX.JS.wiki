@@ -23,6 +23,11 @@
            }
       }
 
+### 1.12.0
+* [Router] fix routing issues introduced in 1.11.0
+* [OML] minor refactoring, speed improvement 
+* [Placeholder] added support to `default` for Stage
+
 
 ***
 
