@@ -1,3 +1,15 @@
+# Version 1.12
+## Breaking Changes
+> Stage now only supports one routing element and the selector of the element must be set in the Stage OML such as
+
+     {'my_stage:Stage':{
+          ...,
+          placeholder:'#my_element'
+     }}
+
+
+***
+
 # Version 1.11
 ### Deprecations
 * [Scope] `match` has been deprecated in favor to `eval` which supports `scope expressions`
