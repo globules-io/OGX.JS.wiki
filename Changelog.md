@@ -15,7 +15,7 @@
            }
       }
 
-> To
+> To this new version. We set the element once in the Stage, and then we just use `default` for all the routes
 
      'my_stage/my_route':{
            'default:SomeObject':{
