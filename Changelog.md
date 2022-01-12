@@ -32,6 +32,7 @@
 * [Popup] fix animation not working on popups with heavy content
 * [Stage] now extends `Placeholder`
 * [Object] internal, better handling of `uxi.kill`
+* [OML] `Controller` are now constructed last (in the entire tree)
 
 
 ***
