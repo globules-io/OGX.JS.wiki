@@ -27,6 +27,9 @@
 * [Router] fix routing issues introduced in 1.11.0
 * [OML] minor refactoring, speed improvement 
 * [Placeholder] added support to `default` for Stage
+* [Point] now extends `Placeholder`
+* [Router] faster renderer
+* [Object] internal, better handling of `uxi.kill`
 
 
 ***
