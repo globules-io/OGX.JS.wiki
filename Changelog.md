@@ -28,7 +28,7 @@
 * [OML] minor refactoring, speed improvement 
 * [Placeholder] added support to `default` for Stage
 * [Point] now extends `Placeholder`
-* [Router] faster renderer
+* [Router] faster clearing of existing nodes
 * [Object] internal, better handling of `uxi.kill`
 
 
