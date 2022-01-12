@@ -25,11 +25,12 @@
 
 ### 1.12.0
 * [Router] fix routing issues introduced in 1.11.0
+* [Router] faster clearing of existing nodes
 * [OML] minor refactoring, speed improvement 
 * [Placeholder] added support to `default` for Stage
 * [Point] now extends `Placeholder`
+* [Popup] fix animation not working on popups with heavy content
 * [Stage] now extends `Placeholder`
-* [Router] faster clearing of existing nodes
 * [Object] internal, better handling of `uxi.kill`
 
 
