@@ -24,6 +24,7 @@
       }
 
 ### 1.12.0
+* [Form] minor improvements 
 * [Router] fix routing issues introduced in 1.11.0
 * [Router] faster clearing of existing nodes
 * [OML] minor refactoring, speed improvement 
