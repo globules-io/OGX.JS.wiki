@@ -26,6 +26,7 @@
       }
 
 ### 1.12.0
+* [Switch] fix `toggle` not triggering update for `Form` when stressing it
 * [Form] minor improvements 
 * [Router] fix routing issues introduced in 1.11.0
 * [Router] faster clearing of existing nodes
