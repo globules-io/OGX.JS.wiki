@@ -114,6 +114,7 @@
     list.findIndex(_PROPERTY_, _VALUE_) //Find the index of the first object containing the property/value combination    
     list.replaceAt(_INDEX_, _OBJ_) //Replace an object given index
     list.refreshAt(_INDEX_) //Renders item at index
+    list.getElement(_PROPERTY_, _VALUE_); //Return HTML element of first found property/value combo
 
 ## Select
     list.select(_PROPERTY_, _VALUE_); //Adds items to selection array and return it (or object if single mode)
@@ -121,8 +122,7 @@
     list.selectIndex(_INDEX_); //In the displayed list only
     list.unselectIndex(_INDEX_); //In the displayed list only  
     list.getSelection(_BOOLEAN_);  //Get selected objects. If set to true, get selected elements instead. Default false.
-    list.resetSelection();
-    list.getElement(_PROPERTY_, _VALUE_); //Return HTML element of first found property/value combo
+    list.resetSelection();   
     list.index(_INDEX_) //Retrieve or select index, if no index passed, it returns selectedIndex
 
 
