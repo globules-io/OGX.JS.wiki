@@ -87,6 +87,18 @@
           class:string|regex|array
      );
 
+> For instance, to gather all Carousels from a certain Uxi, do
+
+     instance.gather('Carousel');
+
+> you can also gather Views
+
+     instance.gather('View');
+
+> or a specific view `1.12.1+`
+
+     instance.gather('Views.MyView');
+
 #### add 
 > This method adds a node to the object's own tree
 
