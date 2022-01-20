@@ -119,6 +119,10 @@
 
      instance.reveal();
 
+> Note that when targeting a `Popup` or a `Window`, an animation can be passed
+
+    instance.reveal('scale');
+
 #### resize
 > Override this method to create your resize hide behavior. This method is called by the parent node holding the instance, and then upon all nodes of the tree.
 
