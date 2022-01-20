@@ -1,6 +1,6 @@
 # Version 1.12
 ### 1.12.1
-* [Uxi] `reveal` can now be passed an animation constant, only applicable when targetting a `Popup` or `Window`
+* [Uxi] `reveal` can now be passed an animation constant, only applicable when targeting a `Popup` or `Window`
 * [Uxi] `gather` can now lookup subclasses of Views, Controllers and Stage, such as `Views.Myiew` vs `View`
 
 ### 1.12.0
