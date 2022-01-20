@@ -1,6 +1,6 @@
 # Version 1.12
 ### 1.12.1
-[Uxi] `gather` can now lookup subclasses of Views, Controllers and Stage, such as `Views.Myiew` vs 'View'
+* [Uxi] `gather` can now lookup subclasses of Views, Controllers and Stage, such as `Views.Myiew` vs 'View'
 
 ### 1.12.0
 * [DynamicList] fix `mode` live change not allowing selection
