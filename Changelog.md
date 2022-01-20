@@ -3,6 +3,8 @@
 * [Uxi] `reveal` can now be passed an animation constant, only applicable when targeting a `Popup` or `Window`
 * [Uxi] `gather` can now lookup subclasses of Views, Controllers and Stage, such as `Views.Myiew` vs `View`
 
+***
+
 # Version 1.12
 ### 1.12.0
 * [DynamicList] fix `mode` live change not allowing selection
