@@ -2,7 +2,19 @@
 ### 1.12.1
 [Uxi] `gather` can now lookup subclasses of Views, Controllers and Stage, such as `Views.Myiew` vs 'View'
 
-***
+### 1.12.0
+* [DynamicList] fix `mode` live change not allowing selection
+* [Switch] fix `toggle` not triggering update for `Form` when stressing it
+* [Form] minor improvements 
+* [Router] fix routing issues introduced in 1.11.0
+* [Router] faster clearing of existing nodes
+* [OML] minor refactoring, speed improvement 
+* [Placeholder] added support to `default` for Stage
+* [Point] now extends `Placeholder`
+* [Popup] fix animation not working on popups with heavy content
+* [Stage] now extends `Placeholder`
+* [Object] internal, better handling of `uxi.kill`
+* [OML] `Controller` are now constructed last (in the entire tree)
 
 ## Breaking Changes
 > Stage now only supports one routing element and the selector of the element must be set in the Stage OML such as
@@ -29,21 +41,6 @@
                 ...
            }
       }
-
-### 1.12.0
-* [DynamicList] fix `mode` live change not allowing selection
-* [Switch] fix `toggle` not triggering update for `Form` when stressing it
-* [Form] minor improvements 
-* [Router] fix routing issues introduced in 1.11.0
-* [Router] faster clearing of existing nodes
-* [OML] minor refactoring, speed improvement 
-* [Placeholder] added support to `default` for Stage
-* [Point] now extends `Placeholder`
-* [Popup] fix animation not working on popups with heavy content
-* [Stage] now extends `Placeholder`
-* [Object] internal, better handling of `uxi.kill`
-* [OML] `Controller` are now constructed last (in the entire tree)
-
 
 ***
 
