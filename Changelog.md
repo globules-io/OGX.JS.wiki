@@ -16,7 +16,7 @@
 * [Object] internal, better handling of `uxi.kill`
 * [OML] `Controller` are now constructed last (in the entire tree)
 
-## Breaking Changes
+### Breaking Changes
 > Stage now only supports one routing element and the selector of the element must be set in the Stage OML such as
 
      {'my_stage:Stage':{
