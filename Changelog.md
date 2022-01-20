@@ -3,6 +3,7 @@
 [Uxi] `gather` can now lookup subclasses of Views, Controllers and Stage, such as `Views.Myiew` vs 'View'
 
 
+
 ## Breaking Changes
 > Stage now only supports one routing element and the selector of the element must be set in the Stage OML such as
 
