@@ -156,6 +156,12 @@
      www/js/controllers
      www/js/stages
 
+### Purge
+
+> Looks up for unused files and prompts to remove them.
+
+     ogx purge [stages|views|controllers|templates|images|all]
+
 ### Set
 
 > To change an option of the CLI, such as the default index page from index.html to index.php, do
