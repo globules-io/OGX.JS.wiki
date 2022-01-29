@@ -16,6 +16,7 @@
      OGX.Data.dateToLocale(__date|__string, __options);
      OGX.Data.getBestSize(__dimension, __value);
      OGX.Data.same(__objectA, __objectB, __deep);
+     OGX.Data.eval(__obj, __prop, __val);
 
 
 ### Merge
@@ -122,4 +123,13 @@
 > Compares two objects for complete similarities and returns true or false. Set the last parameter to `true` if you want to deep compare all properties
 
      OGX.Data.same({whatever:true}, {whatever:100}, false);  //false
+
+### eval
+
+> Sets or returns the value of the property of an object, when the property is a path to a property
+
+     OGX.Data.eval({id:'123', geo:{zip:'A1A 1A1'}}, 'geo.zip'); //returns 'A1A 1A1'
+     OGX.Data.eval({id:'123', geo:{zip:'A1A 1A1'}}, 'geo.zip', 'Z9Z 9Z9'); //sets geo.zip to 'Z9Z 9Z9'
+
+
 
