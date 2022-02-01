@@ -1,7 +1,7 @@
 # Version 1.13
 ### 1.13.0
 * [Data] added `eval` method
-* [OSE] fix issues with `OSE` scripts not evaluated
+* [OSE] fix issues with some `OSE` scripts not evaluated
 * [Form] removed obsolete polyfill used for `validate`
 * [Form] fix `change` not triggered when backspace or delete on a field
 * [Uxi] `reveal` can now be passed an animation constant, only applicable when targeting a `Popup` or `Window`
