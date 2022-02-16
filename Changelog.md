@@ -1,5 +1,6 @@
 # Version 1.13
 ### 1.13.0
+* [Stage] template is now script interpreted
 * [Data] added `eval` method
 * [OSE] fix issues with some `OSE` scripts not evaluated
 * [Form] removed obsolete polyfill used for `validate`
