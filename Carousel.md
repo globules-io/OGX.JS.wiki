@@ -102,6 +102,14 @@
 
      carousel.swapPanels(_INDEXA_, _INDEXB_);
 
+> To go to the previous panel `1.14.0+`
+
+     carousel.prev();
+
+> To go to the next panel `1.14.0+`
+
+     carousel.next();
+
 > To enable/disable or get current drag status
 
      carousel.drag(); //returns true or false depending if drag is enabled
