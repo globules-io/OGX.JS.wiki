@@ -1,3 +1,9 @@
+# Version 1.14
+### 1.14.0
+* [Carousel] added `prev` and `next` method
+
+***
+
 # Version 1.13
 ### 1.13.0
 * [Stage] template is now script interpreted
