@@ -1,5 +1,6 @@
 # Version 1.14
 ### 1.14.0
+* [Scope] scope to test can now be declared as a `regular expression`
 * [Carousel] added `prev` and `next` method
 
 ***
