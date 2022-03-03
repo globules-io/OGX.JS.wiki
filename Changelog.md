@@ -1,5 +1,7 @@
 # Version 1.14
 ### 1.14.0
+* [Router] scoping now supports `scope expressions`
+* [DynmicList] scoping now supports `scope expressions`
 * [Scope] scope to test can now be declared as a `regular expression`
 * [Carousel] added `prev` and `next` method
 
