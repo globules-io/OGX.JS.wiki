@@ -6,7 +6,8 @@
 * [Carousel] added `prev` and `next` method
 
 ### Deprecations
-* [Scope] `check` has been marked as deprecated
+* [Scope] `check` has been marked as deprecated in favor to `eval`
+* [Scope] `match` has been marked as deprecated in favor to `eval`
 
 > All scoping must be declared as scope expression vs previously array. This change impacts `Router` and `DynamicList`.
 > Previous route scope
