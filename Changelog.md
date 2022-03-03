@@ -5,6 +5,24 @@
 * [Scope] scope to test can now be declared as a `regular expression`
 * [Carousel] added `prev` and `next` method
 
+### Deprecations
+* [Scope] `check` has been marked as deprecated
+
+> All scoping must be declared as scope expression vs previously array. This change impacts `Router` and `DynamicList`.
+> Previous route scope
+     
+     {"mystage/myroute":{
+          ...
+          scope : ['public'] 
+     }
+
+> New format
+
+     {"mystage/myroute":{
+          ...
+          scope : 'public'
+     }
+
 ***
 
 # Version 1.13
