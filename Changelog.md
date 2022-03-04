@@ -1,6 +1,6 @@
 # Version 1.14
 ### 1.14.0
-* [Router] added `eval` options to handle custom navigation permissions
+* [Router] added `eval` option to handle custom navigation permissions
 * [Router] scoping now supports `scope expressions`
 * [DynmicList] scoping now supports `scope expressions`
 * [Scope] scope to test can now be declared as a `regular expression`
