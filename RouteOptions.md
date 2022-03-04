@@ -39,7 +39,7 @@
 
      "eval" : "MyFunction"
 
-function MyFunction(__route_obj){
-     //evaluate if the user can go there, return true or false
-     return true;
-}
+     function MyFunction(__route_obj){
+          //evaluate if the user can go there, return true or false
+          return true;
+     }
