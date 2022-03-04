@@ -2,7 +2,7 @@
 ### 1.14.0
 * [Router] added `eval` option to handle custom navigation permissions
 * [Router] scoping now supports `scope expressions`
-* [DynmicList] scoping now supports `scope expressions`
+* [DynamicList] scoping now supports `scope expressions`
 * [Scope] scope to test can now be declared as a `regular expression`
 * [Carousel] added `prev` and `next` method
 
