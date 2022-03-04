@@ -15,14 +15,14 @@
      
      {"mystage/myroute":{
           ...
-          scope : ['public'] 
+          scope : ['public', 'user'] 
      }
 
 > New format
 
      {"mystage/myroute":{
           ...
-          scope : 'public'
+          scope : 'public user'
      }
 
 ***
