@@ -36,8 +36,10 @@
 ### Eval `1.14.0+`
 
 > If case you cannot rely on `scope` due to some additional permissions verification, you can set a function available globally to evaluated a route before it is travelled to. The function or method must return `true` or `false`
-
-     "eval" : "MyFunction"
+  
+     "options":{
+           "eval" : "MyFunction"
+     }
 
      function MyFunction(__route_obj){
           //evaluate if the user can go there, return true or false
