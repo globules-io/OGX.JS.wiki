@@ -35,7 +35,7 @@
 
 ### Eval `1.14.0+`
 
-> If case you cannot rely on `scope` due to some additional permissions verification, you can set a function available globally to evaluated a route before it is travelled to. The function or method must return `true` or `false`
+> If case you cannot rely on `scope` due to some additional permissions verification, you can set a function available globally to evaluate a route before it is travelled to. The function or method must return `true` or `false`
   
      "options":{
            "eval" : "MyFunction"
