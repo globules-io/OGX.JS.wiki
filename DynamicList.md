@@ -142,7 +142,7 @@
 
     list.resetSelection();
 
->Select also support selecting multi items at once
+>Select also support selecting multi items at once `1.14.0+`
 
      list.select('_id', ['100', '101']);
 
