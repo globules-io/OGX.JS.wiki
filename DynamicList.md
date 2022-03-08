@@ -142,6 +142,10 @@
 
     list.resetSelection();
 
+>Select also support selecting multi items at once
+
+     list.select('_id', ['100', '101']);
+
 ## Rendering
 
     list.render(); //Renders the whole list
