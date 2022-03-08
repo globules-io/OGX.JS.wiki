@@ -1,6 +1,7 @@
 # Version 1.14
 ### 1.14.0
 * [DynamicList] `select` now supports array if selection mode is `multi`
+* [List] `in` and `nin` added support to `number` to x comparison
 * [Router] added `eval` option to handle custom navigation permissions
 * [Router] scoping now supports `scope expressions`
 * [DynamicList] scoping now supports `scope expressions`
