@@ -1,3 +1,9 @@
+# Version 1.15
+### 1.15.0
+* [Form] added optional `map` parameter to `populate`
+
+***
+
 # Version 1.14
 ### 1.14.0
 * [DynamicList] `select` now supports array if selection mode is `multi`
