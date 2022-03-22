@@ -1,5 +1,6 @@
 # Version 1.15
 ### 1.15.0
+* [Popup] added `maximize` and `normalize` methods
 * [Form] added optional `map` parameter to `populate`
 
 ***
