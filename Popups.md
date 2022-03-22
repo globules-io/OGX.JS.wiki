@@ -20,6 +20,8 @@
           id:_STRING_, //Required, must be unique
           width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
+          x:_NUMBER_, //Optional, the x position at start
+          y:_NUMBER_, //Optional, the x position at start
           title:_STRING_, //Optional, the title of the popup,
           buttons:_ARRAY_, //Optional, an array of strings or objects    
           tabs:_ARRAY_, //Optional, an array of objects as required for OGX.Tabs
