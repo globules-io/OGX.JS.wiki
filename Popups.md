@@ -218,7 +218,7 @@
 
 ## Normalize
 
-> To restore a popup to its former size before `maximize`
+> To restore a popup to its former size (size before `maximize`)
 
     app.cfind('Popup', __ID__).normalize();
 
