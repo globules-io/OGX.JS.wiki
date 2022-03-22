@@ -210,6 +210,16 @@
 
     app.resizePopup(_ID_, _WIDTH_, _HEIGHT_);
 
+## Maximize & Normalize
+
+> To have a popup take the entire width and height of its parent
+
+    app.cfind('Popup', __ID__).maximize();
+
+> To restore a popup to its former size before `maximize`
+
+    app.cfind('Popup', __ID__).normalize();
+
 ## Tabs
 
 > Popups can also be tabbed and hold multiple views. It uses [[Tabs|Tabs]] and [[Carousel|Carousel]] to create tabs and containers, and binds them together. If you wish to use tabs, you must pass a _tabs_ array as well as a _views_ array, such as
