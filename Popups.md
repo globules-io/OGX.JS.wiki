@@ -210,13 +210,13 @@
 
     app.resizePopup(_ID_, _WIDTH_, _HEIGHT_);
 
-## Maximize
+## Maximize `1.15.0+`
 
 > To have a popup take the entire width and height of its parent
 
     app.cfind('Popup', __ID__).maximize();
 
-## Normalize
+## Normalize `1.15.0+`
 
 > To restore a popup to its former size before `maximize`
 
