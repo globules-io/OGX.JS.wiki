@@ -228,6 +228,11 @@
 
      {created:{date:'1980-01-01'}, ...}
 
+> Populate also supports an optional `map` object to be used to transform data before populating. Each value of the map object must be a function. Here we add decimals to a total. `1.15.0+`
+
+     OGX.Form.populate('#myForm', {total:100}, {total:OGX.Data.addDec});   
+
+
 ### Validate 
 
 > You can also validate a form if the native HTML5 validation is not available (like on iOS Webview at the time this documentation is being written). Note that it still requires the `pattern` and required `attributes`.
