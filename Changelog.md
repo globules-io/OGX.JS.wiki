@@ -3,6 +3,7 @@
 * [Router] fix issue with dynamic routes and `:OML` links
 * [Popup] added `maximize` and `normalize` methods
 * [Form] added optional `map` parameter to `populate`
+* [Form] added optional `params` parameter to `bindForm`
 
 ***
 
