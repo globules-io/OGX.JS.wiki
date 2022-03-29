@@ -1,10 +1,21 @@
 # Version 1.15
 ### 1.15.0
-* [Uxi] added shortcuts `on` & `off` into prototype over `el`
 * [Router] fix issue with dynamic routes and `:OML` links
 * [Popup] added `maximize` and `normalize` methods
 * [Form] added optional `map` parameter to `populate`
 * [Form] added optional `params` parameter to `bindForm`
+* [Uxi] added shortcuts `on` & `off` into prototype over `el`
+
+> Any object extending the `Uxi` class can now be listened to directly on the component as well. Both methods remain valid
+
+     const list = app.cfind('DynamicList', 'my_list');
+
+     //Previously
+     list.el.on(OGX.DynamicList.SELECT, ...);
+
+     //Now can also be 
+     list.on(OGX.DynamicList.SELECT, ...);
+    
 
 ***
 
