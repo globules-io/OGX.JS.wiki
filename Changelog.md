@@ -10,10 +10,10 @@
 
      const list = app.cfind('DynamicList', 'my_list');
 
-     //Previously has to listen over `el`
+     //Previously has to listen over el
      list.el.on(OGX.DynamicList.SELECT, ...);
 
-     //Now can also be listened directly at compobebt
+     //Now can also be listened directly at component
      list.on(OGX.DynamicList.SELECT, ...);
     
 
