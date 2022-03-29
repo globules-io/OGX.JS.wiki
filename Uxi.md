@@ -175,3 +175,10 @@
 
      instance.stage();
 
+#### listening
+> To listen to a Uxi for events
+
+     instance.on(_EVENT_, _FUNCTION_);
+     instance.off(_EVENT_, _FUNCTION_);
+
+
