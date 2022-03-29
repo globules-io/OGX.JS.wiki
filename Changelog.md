@@ -1,6 +1,6 @@
 # Version 1.15
 ### 1.15.0
-* [Calendar] added `browseable` flag, fixed unplugged `swipeable` flag
+* [Calendar] added `browse` flag, `swipeable` flag deprecated in favor to `swipe`
 * [Router] fix issue with dynamic routes and `:OML` links
 * [Popup] added `maximize` and `normalize` methods
 * [Form] added optional `map` parameter to `populate`
