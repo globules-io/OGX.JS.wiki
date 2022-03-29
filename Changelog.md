@@ -22,6 +22,9 @@
 
      //Now can be listened directly at Uxi level
      this.on(this.touch.down, ...);    
+
+### Deprecations
+* [Calendar] `swipeable` has been marked as deprecated in favor to `swipe`
     
 
 ***
