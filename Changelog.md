@@ -13,8 +13,14 @@
      //Previously has to listen over el
      list.el.on(OGX.DynamicList.SELECT, ...);
 
-     //Now can also be listened directly at component
+     //Now can also be listened directly at component level
      list.on(OGX.DynamicList.SELECT, ...);
+
+     //Also usable over this, previously
+     this.el.on(this.touch.down, ...);
+
+     //Now can be listened directly at Uxi level
+     this.on(this.touch.down, ...);    
     
 
 ***
