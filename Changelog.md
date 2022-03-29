@@ -1,5 +1,6 @@
 # Version 1.15
 ### 1.15.0
+* [Uxi] added shortcuts `on` & `off` into prototype over `el`
 * [Router] fix issue with dynamic routes and `:OML` links
 * [Popup] added `maximize` and `normalize` methods
 * [Form] added optional `map` parameter to `populate`
