@@ -54,8 +54,7 @@
 > By default, OGX.Calendar uses a single layout, _MONTH_DAYS_, paired with the _DAY_NUMBER_ engine, which results in a standard calendar displaying days per month. Swiping left or right decrements/increments the month.
 
 #### Options
-> The `swipeable` option sets the ability to swipe
-> The `browseable` option displays or hide the navigation buttons
+> The `swipeable` option sets the ability to swipe. The `browseable` option displays or hide the navigation buttons.
 
 ### Multiple layouts
 
