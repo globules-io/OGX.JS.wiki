@@ -6,14 +6,14 @@
 * [Form] added optional `params` parameter to `bindForm`
 * [Uxi] added shortcuts `on` & `off` into prototype over `el`
 
-> Any object extending the `Uxi` class can now be listened to directly on the component as well. Both methods remain valid
+> Any object extending the `Uxi` class can now be listened to directly at component level as well. Both methods remain valid.
 
      const list = app.cfind('DynamicList', 'my_list');
 
-     //Previously
+     //Previously has to listen over `el`
      list.el.on(OGX.DynamicList.SELECT, ...);
 
-     //Now can also be 
+     //Now can also be listened directly at compobebt
      list.on(OGX.DynamicList.SELECT, ...);
     
 
