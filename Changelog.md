@@ -1,5 +1,6 @@
 # Version 1.15
 ### 1.15.0
+* [DynamicList] better handling of `selection` at start-up
 * [Calendar] added `browse` flag, `swipeable` flag deprecated in favor to `swipe`
 * [Router] fix issue with dynamic routes and `:OML` links
 * [Popup] added `maximize` and `normalize` methods
