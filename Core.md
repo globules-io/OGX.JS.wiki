@@ -20,7 +20,7 @@
          "routing":{},
          "vapps":{},
          "templates":{},
-         "scope":["public"]         
+         "scope":"public"        
      }
 
 ## Options 
