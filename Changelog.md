@@ -1,4 +1,7 @@
 # Version 1.15
+### 1.15.1
+* [Scope] Fix rare issues with `eval`, performance improvements 
+
 ### 1.15.0
 * [DynamicList] better handling of `selection` at start-up
 * [Calendar] added `browse` flag, `swipeable` flag deprecated in favor to `swipe`
