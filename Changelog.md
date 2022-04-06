@@ -1,6 +1,8 @@
 # Version 1.15
 ### 1.15.1
-* [Scope] Fix rare issues with `eval`, performance improvements 
+* [Media] prevent elements init if attributes already set, performance improvements
+* [Media] buffered observer
+* [Scope] fix rare issues with `eval`, performance improvements 
 
 ### 1.15.0
 * [DynamicList] better handling of `selection` at start-up
