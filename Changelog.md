@@ -1,6 +1,6 @@
 # Version 1.15
 ### 1.15.1
-* [Media] prevent elements init if attributes already set, performance improvements
+* [Media] prevent elements re-init, performance improvements
 * [Media] buffered observer
 * [Scope] fix rare issues with `eval`, performance improvements 
 
