@@ -1,6 +1,6 @@
 # Version 1.15
 ### 1.15.1
-* [Dependency] jquery updated to version `3.6.1`
+* [Dependency] jquery custom updated to version `3.6.1`
 * [Dependency] moment updated to version `2.29.2`
 * [Media] prevent elements re-init, performance improvements
 * [Media] buffered observer
