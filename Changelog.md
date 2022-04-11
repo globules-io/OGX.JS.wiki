@@ -1,3 +1,16 @@
+
+
+# Version 1.16
+### 1.16.0
+* Some methods are now chainable (mainly around UX)
+
+     app.cfind('Popup', 'my_popup').disableButtons().addLoading();
+     app.cfind('DynamicList', 'my_list').disable().addLoading();
+     app.cfind('DynamicList', 'my_list').insert({...), 0).enable().removeLoading();
+
+
+***
+
 # Version 1.15
 ### 1.15.1
 * [Dependency] jquery updated to version `3.6.1`
