@@ -4,9 +4,9 @@
 ### 1.16.0
 * Some methods are now chainable (mainly around UX)
 
-     app.cfind('Popup', 'my_popup').disableButtons().addLoading();
-     app.cfind('DynamicList', 'my_list').disable().addLoading();
-     app.cfind('DynamicList', 'my_list').insert({...), 0).enable().removeLoading();
+      app.cfind('Popup', 'my_popup').disableButtons().addLoading();
+      app.cfind('DynamicList', 'my_list').disable().addLoading();
+      app.cfind('DynamicList', 'my_list').insert({...), 0).enable().removeLoading();
 
 
 ***
