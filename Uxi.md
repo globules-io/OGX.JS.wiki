@@ -98,7 +98,7 @@
 
      instance.gather('Views.MyView');
 
-#### scions
+#### children
 
 > to retrieve direct children given a type (**non recursive**)
 
@@ -106,7 +106,11 @@
 
 > to get all DynamicList that are direct children
 
-    let array = instance.scions('DynamicList');
+    let array = instance.children('DynamicList');
+
+> to retrieve all children
+
+    let array = instance.children();
 
 
 #### add 
