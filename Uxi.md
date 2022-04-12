@@ -61,7 +61,7 @@
      instance.create(class, config);
 
 #### find
-> This method retrieves a list of nodes from the object's tree (recursive)
+> This method retrieves a list of nodes from the object's tree (**recursive**)
 
      let array = instance.find(
           class:string|regex|false, //Optional, the class of the object, will be faster if provided
@@ -80,7 +80,7 @@
 
 
 #### gather
-> This method retrieves a list of nodes given one or more types/classes, from the object's tree (recursive)
+> This method retrieves a list of nodes given one or more types/classes, from the object's tree (**recursive**)
 
      let array = instance.gather(
           class:string|regex|array
@@ -100,7 +100,7 @@
 
 #### scions
 
-> to retrieve direct children given a type
+> to retrieve direct children given a type (**non recursive**)
 
      instance.scions(__TYPE__, __LIMIT__);
 
