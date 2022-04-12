@@ -61,7 +61,7 @@
      instance.create(class, config);
 
 #### find
-> This method retrieves a list of nodes from the object's tree.
+> This method retrieves a list of nodes from the object's tree (recursive)
 
      let array = instance.find(
           class:string|regex|false, //Optional, the class of the object, will be faster if provided
@@ -79,9 +79,8 @@
      let array = this.cfind('DynamicList', /my_/gi);
 
 
-
 #### gather
-> This method retrieves a list of nodes given one or more types/classes, from the object's tree
+> This method retrieves a list of nodes given one or more types/classes, from the object's tree (recursive)
 
      let array = instance.gather(
           class:string|regex|array
@@ -98,6 +97,17 @@
 > or a specific view `1.12.1+`
 
      instance.gather('Views.MyView');
+
+#### scions
+
+> to retrieve direct children given a type
+
+     instance.scions(__TYPE__, __LIMIT__);
+
+> to get all DynamicList that are direct children
+
+    let array = instance.scions('DynamicList');
+
 
 #### add 
 > This method adds a node to the object's own tree
