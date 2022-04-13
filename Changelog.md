@@ -4,7 +4,7 @@
 ### 1.16.0
 * [OML] value of selector property can now be expressed as an OSE script
 
-      {"#my_selector .my_class:Views.MyView":"{{oml some_file}}"
+      {"#my_selector .my_class:Views.MyView":"{{oml some_file}}"}
 
 * Some methods are now chainable (mainly around UX)
 
