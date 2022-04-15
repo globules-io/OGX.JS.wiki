@@ -2,6 +2,7 @@
 
 # Version 1.16
 ### 1.16.0
+* [Dependency] removed deprecated jquery selectors
 * [OML] value of selector property can now be expressed as an OSE script
 
       {"#my_selector .my_class:Views.MyView":"{{oml some_file}}"}
