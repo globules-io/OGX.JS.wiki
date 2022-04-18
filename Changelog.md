@@ -4,6 +4,8 @@
 * [Dependency] removed deprecated jquery selectors across the entire framework
 * [OML] value of selector property can now be expressed as an OSE script
 
+> Test
+
       {"#my_selector .my_class:Views.MyView":"{{oml some_file}}"}
 
 * Some methods are now chainable (mainly around UX)
