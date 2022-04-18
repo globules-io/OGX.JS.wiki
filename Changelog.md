@@ -4,7 +4,7 @@
 * [Dependency] removed deprecated jquery selectors across the entire framework
 * [OML] value of selector property can now be expressed as an OSE script
 
-> The configuration for a object can be reused
+> The configuration for a object can be reused via an oml file
 
       {"#my_selector .my_class:Views.MyView":"{{oml some_file}}"}
 
