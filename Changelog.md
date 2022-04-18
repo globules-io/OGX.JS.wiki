@@ -1,5 +1,3 @@
-
-
 # Version 1.16
 ### 1.16.0
 * [Router] fix issue with navigation history with empty views
@@ -7,14 +5,14 @@
 * [OML] value of selector property can now be expressed as an OSE script
 
 
-      `{"#my_selector .my_class:Views.MyView":"{{oml some_file}}"}`
+      {"#my_selector .my_class:Views.MyView":"{{oml some_file}}"}
 
 
 * Some methods are now chainable (mainly around UX)
 
-      `app.cfind('Popup', 'my_popup').disableButtons().addLoading();`
-      `app.cfind('DynamicList', 'my_list').disable().addLoading();`
-      `app.cfind('DynamicList', 'my_list').insert({...), 0).enable().removeLoading();`
+      app.cfind('Popup', 'my_popup').disableButtons().addLoading();
+      app.cfind('DynamicList', 'my_list').disable().addLoading();
+      app.cfind('DynamicList', 'my_list').insert({...), 0).enable().removeLoading();
 
 
 ***
