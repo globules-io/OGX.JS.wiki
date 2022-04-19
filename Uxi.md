@@ -102,15 +102,25 @@
 
 > to retrieve direct children given a type (**non recursive**)
 
-     instance.scions(__TYPE__, __LIMIT__);
+     instance.children(__TYPE__, __LIMIT__);
 
-> to get all DynamicList that are direct children
+> to get all `DynamicList` that are direct children
 
     let array = instance.children('DynamicList');
 
 > to retrieve all children
 
     let array = instance.children();
+
+#### parents
+
+> to retrieve all parents given a type (**recursive**)
+
+     instance.parents(__TYPE__, __LIMIT__);
+
+> to get all parent `Container`
+
+    let array = instance.parents('Container');
 
 
 #### add 
