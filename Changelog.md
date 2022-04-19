@@ -1,5 +1,6 @@
 # Version 1.16
 ### 1.16.0
+* [Uxi] added `parents` method
 * [Router] fix issue with navigation history with empty views
 * [Dependency] removed deprecated jquery selectors across the entire framework
 * [OML] value of selector property can now be expressed as an OSE script
