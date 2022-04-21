@@ -1,6 +1,6 @@
 # Version 1.16
 ### 1.16.0
-* [Form] change callback now buffered, preventing multiple events when autofill multiple fields at once
+* [Form] `change_cb` callback now buffered, preventing multiple events when autofilling multiple fields at once
 * [Uxi] added `parents` method
 * [Router] fix issue with navigation history with empty views
 * [Dependency] removed deprecated jquery selectors across the entire framework
