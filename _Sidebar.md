@@ -30,7 +30,6 @@
    * [[Display|Display]]
 * Routing
    * [[Router|Router]]
-   * [[Options|RouteOptions]]
    * [[Routes|Routes]]
 * Controllers
    * [[Controllers|Controllers]]
