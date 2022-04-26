@@ -1,5 +1,3 @@
-## Router
-
 ### Options
 
 > You can set the router default behavior in the app.json at the routing node
