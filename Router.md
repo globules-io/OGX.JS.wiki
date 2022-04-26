@@ -1,6 +1,6 @@
 ### Navigation
 
-> Check out the routes subsection to know how to navigate between sections
+> Check out the [Routes](https://github.com/globules-io/OGX.JS/wiki/Routes) subsection to know how to navigate between sections
 
 ### Methods
 
