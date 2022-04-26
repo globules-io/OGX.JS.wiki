@@ -5,7 +5,7 @@
 ## Adding
 
     this.addOverlay(
-          _CLOSE_ON_CLICK_, //Bool, if the overlay hides itself on click/tap
+          _CLOSE_ON_CLICK_, //Bool or Function, if the overlay hides itself on click/tap
           _ANIMATION_, //The animation to use to show/hide the overlay, 
           _DELAY_, //The timeout/delay defore the animation starts
      );
