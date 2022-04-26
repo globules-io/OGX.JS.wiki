@@ -1,12 +1,8 @@
+### Navigation
+
+> Check out the routes subsection to know how to navigate between sections
+
 ### Methods
-
-> To navigate to another page/route (object is optional)
-
-     app.goto(URL, OBJ);
-
-> being a shortcut to
-
-     app.router.goto(URL, OBJ);
 
 > To retrieve the request associated with the original GET, and the route found for this request, do
 
