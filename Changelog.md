@@ -2,6 +2,7 @@
 ### 1.16.0
 * [Overlay] `close_on_click` flag can now be passed a callback
 * [Router] Fix issue with `bookmark` option when using multiple stages
+* [Router] Added `request` method
 * [Form] `change_cb` callback now buffered, preventing multiple events when autofilling multiple fields at once
 * [Uxi] added `parents` method
 * [Router] fix issue with navigation history with empty views
