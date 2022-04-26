@@ -1,4 +1,4 @@
-### Method
+### Methods
 
 > To retrieve the request associated with the original GET, and the route found for this request, do
 
