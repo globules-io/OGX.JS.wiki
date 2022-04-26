@@ -1,1 +1,51 @@
 ## Router
+
+### Options
+
+> You can set the router default behavior in the app.json at the routing node
+
+     "routing":{
+          "options":{
+               "history":true,
+               "bookmark":true,
+               "eval":"someFunction" 
+           },
+           "errors":{
+                "404":"/errorstage/404",
+                "403":"/errorstage/403"
+           }
+           ...
+      }
+           
+
+### History
+
+> If you want to use the history mode (back button) with your app, set it to true
+
+      "history":true
+
+### Bookmark
+
+> If you want your app to be bookmark-able, set the bookmark property to true. Otherwise every user will be redirected to the home page at every session
+
+      "bookmark":true
+
+### Events
+
+> If no 404 or 403 error redirections are set in the router options, the router will fallback on triggering events
+
+     OGX.Router.FORBIDDEN //404
+     OGX.Router.NOT_FOUND //403
+
+### Eval `1.14.0+`
+
+> If case you cannot rely on `scope` due to some additional permissions verification, you can set a function available globally to evaluate a route before it is travelled to. The function or method must return `true` or `false`
+  
+     "options":{
+           "eval" : "MyFunction"
+     }
+
+     function MyFunction(__route_obj){
+          //evaluate if the user can go there, return true or false
+          return true;
+     }
