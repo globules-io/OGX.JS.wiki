@@ -1,3 +1,9 @@
+### Method
+
+> To retrieve the request associated with the original GET, and the route found for this request, do
+
+     const req = app.router.request();
+
 ### Options
 
 > You can set the router default behavior in the app.json at the routing node
