@@ -1,5 +1,6 @@
 # Version 1.16
 ### 1.16.0
+* [Router] Fix issue with `bookmark` option when using multiple stages
 * [Form] `change_cb` callback now buffered, preventing multiple events when autofilling multiple fields at once
 * [Uxi] added `parents` method
 * [Router] fix issue with navigation history with empty views
