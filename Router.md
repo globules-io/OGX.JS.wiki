@@ -40,7 +40,11 @@
 
 ### Links
 
-> Using standard `a` links to navigate between routes work but it makes the page reload to go to the new route. To solve this issue, you can use internal links. They must be declared starting with format `app:stage/route` . 
+> Using standard `a` links to navigate between routes work but it makes the page reload to go to the new route.
+
+     <a href="/app#mystage/myroute" title="view my route">My Route</a>
+
+> To solve this issue, you can use internal links. They must be declared starting with format `app:stage/route` . 
 
      <a href="app:mystage/myroute" title="view my route">My Route</a>
 
