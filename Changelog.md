@@ -7,6 +7,7 @@
 * [Uxi] added `parents` method
 * [Router] fix issue with navigation history with empty views
 * [Dependency] removed deprecated jquery selectors across the entire framework
+* [Router] Internal `a` links are now supported, must start by `app:`
 * [OML] value of selector property can now be expressed as an OSE script
 
 > The configuration for a object can be reused via an oml file
@@ -18,6 +19,8 @@
       app.cfind('Popup', 'my_popup').disableButtons().addLoading();
       app.cfind('DynamicList', 'my_list').disable().addLoading();
       app.cfind('DynamicList', 'my_list').insert({...), 0).enable().removeLoading();
+
+
 
 
 ***
