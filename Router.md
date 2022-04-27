@@ -14,8 +14,9 @@
 
      "routing":{
           "options":{
-               "history":true,
-               "bookmark":true,
+               "history": true,
+               "bookmark": true,
+               "jail": true,
                "eval":"someFunction" 
            },
            "errors":{
@@ -30,23 +31,31 @@
 
 > If you want to use the history mode (back button) with your app, set it to true
 
-      "history":true
+      "history": true
 
 ### Bookmark
 
 > If you want your app to be bookmark-able, set the bookmark property to true. Otherwise every user will be redirected to the home page at every session
 
-      "bookmark":true
+      "bookmark": true
+
+### Jail
+
+> In `jail` mode, the  user is prevented from opening an internal link in a new tab/window 
+
+     "jail": true
 
 ### Links
 
-> Using standard `a` links to navigate between routes work but it makes the page reload to go to the new route.
+> Using standard `a` links
 
-     <a href="/app#mystage/myroute" title="view my route">My Route</a>
+     <a href="/mystage/myroute" title="view my route">My Route</a>
 
-> To solve this issue, you can use internal links. They must be declared starting with format `app:stage/route` . 
+> is the equivalent to 
 
-     <a href="app:mystage/myroute" title="view my route">My Route</a>
+     app.goto('mystage/myroute');
+
+> Note that all internal links must be written as `/stage/route`. In case `jail` is `false`, the URL will be rewritten and a new instance of the app will open in a new tab/window.
 
 
 ### Events
