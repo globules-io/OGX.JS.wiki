@@ -38,6 +38,13 @@
 
       "bookmark":true
 
+### Links
+
+> Using standard `a` links to navigate between routes work but it makes the page reload to go to the new route. To solve this issue, you can use internal links. They must be declared starting with format `app:stage/route` . 
+
+     <a href="app:mystage/myroute" title="view my route">My Route</a>
+
+
 ### Events
 
 > If no 404 or 403 error redirections are set in the router options, the router will fallback on triggering events
