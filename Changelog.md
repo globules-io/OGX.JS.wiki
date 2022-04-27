@@ -3,7 +3,8 @@
 * [Overlay] `close_on_click` flag can now be passed a callback
 * [Router] Fix issue with `bookmark` option when using multiple stages
 * [Router] Added `request` method
-* [Router] Internal `a` links are now supported, must start by `app:`
+* [Router] Added `jail` config flag
+* [Router] Internal `a` links are now supported, format `/stage/route`
 * [Router] fix issue with navigation history with empty views
 * [Form] `change_cb` callback now buffered, preventing multiple events when autofilling multiple fields at once
 * [Uxi] added `parents` method
