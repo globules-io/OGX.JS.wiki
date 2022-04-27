@@ -4,9 +4,9 @@
 * [Router] Fix issue with `bookmark` option when using multiple stages
 * [Router] Added `request` method
 * [Router] Internal `a` links are now supported, must start by `app:`
+* [Router] fix issue with navigation history with empty views
 * [Form] `change_cb` callback now buffered, preventing multiple events when autofilling multiple fields at once
 * [Uxi] added `parents` method
-* [Router] fix issue with navigation history with empty views
 * [Dependency] removed deprecated jquery selectors across the entire framework
 * [OML] value of selector property can now be expressed as an OSE script
 
