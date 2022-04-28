@@ -12,7 +12,6 @@
 * [Router] Internal `a` links are now supported, format `/stage/route`
 * [Form] `change_cb` callback now buffered, preventing multiple events when autofilling multiple fields at once
 * [Uxi] added `parents` method
-* [Dependency] removed deprecated jquery selectors across the entire framework
 * [OML] value of selector property can now be expressed as an OSE script
 
 > The configuration for a object can be reused via an oml file
