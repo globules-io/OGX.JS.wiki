@@ -2,6 +2,7 @@
 ### 1.16.0
 #### Bug Fixes
 * [DynamicList] fix `css` not updated when using `findReplace` or `replaceAt` methods while using binds
+* [DynamicList] fix `findUpdate` not keeping selection css class
 * [Router] Fix issue with `bookmark` option when using multiple stages
 * [Router] fix issue with navigation history with empty views
 
