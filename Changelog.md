@@ -1,11 +1,15 @@
 # Version 1.16
 ### 1.16.0
-* [Overlay] `close_on_click` flag can now be passed a callback
+#### Bug Fixes
+* [DynamicList] fix `css` not updated when using `findReplace` or `replaceAt` methods while using binds
 * [Router] Fix issue with `bookmark` option when using multiple stages
+* [Router] fix issue with navigation history with empty views
+
+#### New Features
+* [Overlay] `close_on_click` flag can now be passed a callback
 * [Router] Added `request` method
 * [Router] Added `jail` config flag
 * [Router] Internal `a` links are now supported, format `/stage/route`
-* [Router] fix issue with navigation history with empty views
 * [Form] `change_cb` callback now buffered, preventing multiple events when autofilling multiple fields at once
 * [Uxi] added `parents` method
 * [Dependency] removed deprecated jquery selectors across the entire framework
