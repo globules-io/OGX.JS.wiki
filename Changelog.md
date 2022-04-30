@@ -1,4 +1,7 @@
 # Version 1.16
+### 1.16.1
+* [Calendar] added `BROWSE` event, triggered when user navigates with top arroww buttons
+
 ### 1.16.0
 #### Bug Fixes
 * [DynamicList] fix `css` not updated when using `findReplace` or `replaceAt` methods while using binds
