@@ -188,6 +188,7 @@
 
       OGX.Calendar.SELECT 
       OGX.Calendar.UNSELECT 
+      OGX.Calendar.BROWSE
 
 ## Inherited Events
 
