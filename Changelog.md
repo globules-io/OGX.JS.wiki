@@ -1,6 +1,6 @@
 # Version 1.16
 ### 1.16.1
-* [Calendar] added `BROWSE` event, triggered when user navigates with top arroww buttons
+* [Calendar] added `BROWSE` event, triggered when user navigates with top arrow buttons
 
 ### 1.16.0
 #### Bug Fixes
