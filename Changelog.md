@@ -18,7 +18,7 @@
 
 
 ### Deprecations
-*[Uxi] `render` has been deprecated with no replacement
+* [Uxi] `render` has been deprecated with no replacement
 
 
 ***
