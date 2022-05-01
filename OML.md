@@ -92,14 +92,17 @@
 
      someString:Database
 
+> Render an OML sub node based on the result of a promise returned by a global function
+
+     some_global_function:Function
+
 > OML Node
 
       node:OML
 
-> data for dynamic selectors `1.9.0+`
+> data for dynamic selectors
 
       data:OML
-
 
           
 
