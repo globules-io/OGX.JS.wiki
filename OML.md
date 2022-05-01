@@ -277,6 +277,8 @@
 
       "data:OSE": "{{result myFnc}}"
 
+> Note that once the result is retrieved once, it is removed from memory and not accessible anymore
+
 ### Accessing Data
 
 > If some of your nodes generate by themselves other OML node dynamically, such as with a [[DynamicList|DynamicList]], you can still access the relative objects of the list and their properties by using `{{&item}}` to target the current element of the list. Note that it relies on the `as` property of the config of the `DynamicList`, which by default is `"item"`.
