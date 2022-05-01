@@ -230,7 +230,7 @@
 
 > When this node is reached, it will fork towards the `admin` node if the user has the admin scope, or support if the user has the `support` scope. 
 
-#### Function
+#### Function `1.17.0+`
 
 > The `Function` node behave like a `Fork` but is intended to use with `Promises`. Here `MyFunction` must be a globally available function (name/path) that must return a `Promise`
 
@@ -240,6 +240,13 @@
            "success" : OML,
            "error" : OTHER_OML
       }}
+
+> Here's a dummy function available globally
+
+      function MyFunction(args){
+           let promise = new Promise(function(success, error){...});
+           return promise;
+      }
 
 > To retrieve the result passed to each callback (success or error), you can then use down the OML tree, the `OSE` tag
 
