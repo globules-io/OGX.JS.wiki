@@ -3,7 +3,6 @@
 * [Calendar] added `BROWSE` event, triggered when user navigates with top arrow buttons
 * [OML] added `Function` tag, which calls a user function that returns a `Promise`. Based on resolve, a different OML node will be rendered
 
-
       {"my_global_function:Function":{
            "data" : {...},
            "success" : [SOME OML],
