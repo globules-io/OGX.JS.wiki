@@ -103,7 +103,6 @@
 > data for dynamic selectors
 
       data:OML
-
           
 
 ### Placeholders
@@ -230,6 +229,22 @@
      }}
 
 > When this node is reached, it will fork towards the `admin` node if the user has the admin scope, or support if the user has the `support` scope. 
+
+#### Function
+
+> The `Function` node behave like a `Fork` but is intended to use with `Promises`.
+
+      {"MyFunction:Function":{
+           "id" : "myFnc",
+           "data" : {...},
+           "success" : OML,
+           "error" : OTHER_OML
+      }}
+
+> To retrieve the result passed to each callback (success or error), you can then use down the OML tree, the `OSE` tag
+
+      "data:OSE": "{{result myFnc}}"
+ 
 
 #### Scope Expression `1.11.0+`
 > Note that the scope can also be declared as a `scope expression`. In this case the scope is computed based on the current scope and the expression that is passed. It then returns the first matching expression
