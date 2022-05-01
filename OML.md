@@ -230,29 +230,6 @@
 
 > When this node is reached, it will fork towards the `admin` node if the user has the admin scope, or support if the user has the `support` scope. 
 
-#### Function `1.17.0+`
-
-> The `Function` node behave like a `Fork` but is intended to use with `Promises`. Here `MyFunction` must be a globally available function (name/path) that must return a `Promise`
-
-      {"MyFunction:Function":{
-           "id" : "myFnc",
-           "data" : {...},
-           "success" : OML,
-           "error" : OTHER_OML
-      }}
-
-> Here's a dummy function available globally
-
-      function MyFunction(args){
-           let promise = new Promise(function(success, error){...});
-           return promise;
-      }
-
-> To retrieve the result passed to each callback (success or error), you can then use down the OML tree, the `OSE` tag
-
-      "data:OSE": "{{result myFnc}}"
- 
-
 #### Scope Expression `1.11.0+`
 > Note that the scope can also be declared as a `scope expression`. In this case the scope is computed based on the current scope and the expression that is passed. It then returns the first matching expression
 
@@ -278,7 +255,27 @@
 
 > You can use `:Boolean` or `:Number` to convert the value from a string
 
+### Function `1.17.0+`
 
+> The `Function` node behave like a `Fork` but is intended to use with `Promises`. Here `MyFunction` must be a globally available function (name/path) that must return a `Promise`
+
+      {"MyFunction:Function":{
+           "id" : "myFnc",
+           "data" : {...},
+           "success" : OML,
+           "error" : OTHER_OML
+      }}
+
+> Here's a dummy function available globally
+
+      function MyFunction(args){
+           let promise = new Promise(function(success, error){...});
+           return promise;
+      }
+
+> To retrieve the result passed to each callback (success or error), you can then use down the OML tree, the `OSE` tag
+
+      "data:OSE": "{{result myFnc}}"
 
 ### Accessing Data
 
