@@ -232,7 +232,7 @@
 
 #### Function
 
-> The `Function` node behave like a `Fork` but is intended to use with `Promises`.
+> The `Function` node behave like a `Fork` but is intended to use with `Promises`. `MyFunction` must be a globally available function (name/path)
 
       {"MyFunction:Function":{
            "id" : "myFnc",
