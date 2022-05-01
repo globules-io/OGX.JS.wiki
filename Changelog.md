@@ -1,7 +1,19 @@
-# Version 1.16
-### 1.16.1
+### 1.17.0
+### New Features
 * [Calendar] added `BROWSE` event, triggered when user navigates with top arrow buttons
+* [OML] added `Function` tag, which calls a user function that returns a `Promise`. Based on resolve, a different OML node will be rendered.
 
+     {"my_global_function:Function":{
+          "data" : {...},
+          "success" : [SOME OML],
+          "error" : [OTHER OML]
+        }
+     }
+
+
+***
+
+# Version 1.16
 ### 1.16.0
 #### Bug Fixes
 * [DynamicList] fix `css` not updated when using `findReplace` or `replaceAt` methods while using binds
