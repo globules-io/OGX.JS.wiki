@@ -17,6 +17,10 @@
      "data:OSE" : "{{result my_fnc}}"
 
 
+### Deprecations
+*[Uxi] `render` has been deprecated with no replacement
+
+
 ***
 
 # Version 1.16
