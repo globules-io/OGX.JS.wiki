@@ -1,6 +1,6 @@
 # Version 1.17
 ### 1.17.0
-### New Features
+#### New Features
 * [Calendar] added `BROWSE` event, triggered when user navigates with top arrow buttons
 * [OML] added `Function` tag, which calls a user function that returns a `Promise`. Based on resolve, a different OML node will be rendered
 
@@ -17,7 +17,7 @@
      "data:OSE" : "{{result my_fnc}}"
 
 
-### Deprecations
+#### Deprecations
 * [Uxi] `render` has been deprecated with no replacement
 
 
