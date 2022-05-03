@@ -20,6 +20,7 @@
 
 #### Bug Fixes
 * [Router] fix issues with capturing variable in dynamic routes with multiple dynamic routes
+* [Form] fix issue with `bindField` over `textarea` with new lines and `restrict`
 
 #### Deprecations
 * [Uxi] `render` has been deprecated with no replacement
