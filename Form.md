@@ -15,7 +15,7 @@
 
      {
           el:false, //Mandatory, the selector
-          allowed:/[a-z0-9\\!\\.\\?\\#\\@\\$\\-\\:\\(\\)\\/_,;%'"’ ]/, //Optional, allowed chars
+          allowed:Regex, //Optional, allowed chars, defaults to /[0-9a-zA-Z‘’'"à-úÀ-Ú\\!\\.\\?\\#\\@\\$\\:\\(\\)\\/_,;%'\\- ]/
           forbidden:false, //Optional, regex, forbidden chars 
           mask:false, //Optional, see masking
           mask_char:_STRING_, //Optional, the char to use for the masking, see masking
