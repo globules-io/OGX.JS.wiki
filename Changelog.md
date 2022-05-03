@@ -16,6 +16,8 @@
  
      "data:OSE" : "{{result my_fnc}}"
 
+#### Bug Fixes
+* [Router] fix issues with capturing variable in dynamic routes with multiple dynamic routes
 
 #### Deprecations
 * [Uxi] `render` has been deprecated with no replacement
