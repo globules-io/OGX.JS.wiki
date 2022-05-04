@@ -11,7 +11,8 @@
 
 > Converts RGB to HEX. Expect either an array of RGB values, an object of format `{r:0, g:0, b0}`, or any string with 3 separated values
 
-     OGX.Color.rgbToHex([10,20,30]);
+     OGX.Color.rgbToHex(10, 20, 30);
+     OGX.Color.rgbToHex([10, 20, 30]);
      OGX.Color.rgbToHex({r:10, g:20, b:30});
      OGX.Color.rgbToHex('10, 20, 30');
      OGX.Color.rgbToHex('rgb(10, 20, 30)');
@@ -20,6 +21,7 @@
 
 > Converts RGB to HSL. Expect either an array of RGB values, an object of format `{r:0, g:0, b0}`, or any string with 3 separated values
 
+     OGX.Color.rgbToHsl(10, 20, 30);
      OGX.Color.rgbToHsl([10,20,30]);
      OGX.Color.rgbToHsl({r:10, g:20, b:30});
      OGX.Color.rgbToHsl('10, 20, 30');
@@ -29,7 +31,8 @@
 
 > Convert HSL to RGB. Expect either an array of RGB values, an object of format `{h:0, s:0, l:0}`, or any string with 3 separated values
 
-    OGX.Color.hslToRgb([0.1,0.2,0.3]);
+    OGX.Color.hslToRgb(0.1, 0.2, 0.3);
+    OGX.Color.hslToRgb([0.1, 0.2, 0.3]);
     OGX.Color.hslToRgb({h:0.1, s:0.2, l:0.3});
     OGX.Color.hslToRgb('0.1, 0.2, 0.3');
     OGX.Color.hslToRgb('hsl(0.1, 0.2, 0.3)');
