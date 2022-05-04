@@ -7,9 +7,16 @@
      let hsl = OGX.Color.rgbToHsl(*);
      let rgb = OGX.Color.hslToRgb(*); 
 
+### hexToRgb
+
+> Converts HEX to RGB. Expects a string 
+
+     OGX.Color.hexToRgb('#00CCFF');
+
+
 ### rgbToHex
 
-> Converts RGB to HEX. Expect either an array of RGB values, an object of format `{r:0, g:0, b0}`, or any string with 3 separated values
+> Converts RGB to HEX. Expects either an array of RGB values, an object of format `{r:0, g:0, b0}`, or any string with 3 separated values
 
      OGX.Color.rgbToHex(10, 20, 30);
      OGX.Color.rgbToHex([10, 20, 30]);
@@ -19,7 +26,7 @@
 
 ### rgbToHsl
 
-> Converts RGB to HSL. Expect either an array of RGB values, an object of format `{r:0, g:0, b0}`, or any string with 3 separated values
+> Converts RGB to HSL. Expects either an array of RGB values, an object of format `{r:0, g:0, b0}`, or any string with 3 separated values
 
      OGX.Color.rgbToHsl(10, 20, 30);
      OGX.Color.rgbToHsl([10,20,30]);
@@ -29,7 +36,7 @@
 
 ### hslToRgb
 
-> Convert HSL to RGB. Expect either an array of RGB values, an object of format `{h:0, s:0, l:0}`, or any string with 3 separated values
+> Convert HSL to RGB. Expects either an array of RGB values, an object of format `{h:0, s:0, l:0}`, or any string with 3 separated values
 
     OGX.Color.hslToRgb(0.1, 0.2, 0.3);
     OGX.Color.hslToRgb([0.1, 0.2, 0.3]);
