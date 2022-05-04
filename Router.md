@@ -64,6 +64,7 @@
 
      OGX.Router.FORBIDDEN //404
      OGX.Router.NOT_FOUND //403
+     OGX.Router.GOTO //when an internal link is encountered
 
 ### Eval `1.14.0+`
 
