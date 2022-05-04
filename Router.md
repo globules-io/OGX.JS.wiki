@@ -55,7 +55,7 @@
 
      app.goto('mystage/myroute');
 
-> Note that all internal links must be written as `/stage/route`. In case `jail` is `false`, the URL will be rewritten and a new instance of the app will open in a new tab/window.
+> Note that all internal links must be written as `/stage/route`. In case `jail` is `false`, the URL will be rewritten and a new instance of the app will open in a new tab/window. Also, the router will trigger `OGX.Router.GOTO` upon navigation to the target of the link while passing back the url.
 
 
 ### Events
