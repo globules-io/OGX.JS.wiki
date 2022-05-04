@@ -2,8 +2,8 @@
 
 ## Methods
 
-     let rgb = OGX.ColorTools.hexToRgb(__hex); //Converts HEX to RGB
-     let hex = OGX.ColorTools.rgbToHex(__r, __g, __b); //Converts RGB to HEX
-     let hsl = OGX.ColorTools.rgbToHsl(__rgb); //Converts RBG to HSL
-     let rgb = OGX.ColorTools.hslToRgb(__h, __s, __l); //Converts HSL to RGB
+     let rgb = OGX.Color.hexToRgb(__hex); //Converts HEX to RGB
+     let hex = OGX.Color.rgbToHex(__r, __g, __b); //Converts RGB to HEX
+     let hsl = OGX.Color.rgbToHsl(__rgb); //Converts RBG to HSL
+     let rgb = OGX.Color.hslToRgb(__h, __s, __l); //Converts HSL to RGB
 
