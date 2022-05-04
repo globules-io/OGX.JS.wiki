@@ -7,3 +7,11 @@
      let hsl = OGX.Color.rgbToHsl(__rgb); //Converts RBG to HSL
      let rgb = OGX.Color.hslToRgb(__h, __s, __l); //Converts HSL to RGB
 
+### rgbToHsl
+
+> Converts RGB to HSL. Expect either an array of RGB values, an object of format {r:0, g:0, b0}, or any string with 3 separated values
+
+     OGX.Color.rgbToHsl([10,20,30]);
+     OGX.Color.rgbToHsl({r:10, g:20, b:30});
+     OGX.Color.rgbToHsl('10, 20, 30');
+     OGX.Color.rgbToHsl('rgb(10, 20, 30)');
