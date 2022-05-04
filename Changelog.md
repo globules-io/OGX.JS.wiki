@@ -1,6 +1,7 @@
 # Version 1.17
 ### 1.17.0
 #### New Features
+* [Router] added `OGX.Router.GOTO` event, triggered upon internal link
 * [Calendar] added `BROWSE` event, triggered when user navigates with top arrow buttons
 * [Form] `bindField` `allowed` flag now defaults to `/[0-9a-zA-Z‘’'"à-úÀ-Ú\\-\\!\\.\\?\\#\\@\\$\\:\\(\\)\\/_,;%' ]/`
 * [OML] added `Function` tag, which calls a user function that returns a `Promise`. Based on resolve, a different OML node will be rendered
