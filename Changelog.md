@@ -27,6 +27,7 @@
 
 #### Deprecations
 * [Uxi] `render` has been deprecated with no replacement
+* [DynamicList] `clear` ha been deprecated and replaced with `wipe`
 
 
 ***
