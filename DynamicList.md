@@ -151,11 +151,11 @@
 
 > You can prevent some items of the list from being selected, by setting the `no_selection` flag in the config, such as
 
-     "no_selection" : {prop: OBJECT_PROPERTY, val:OBJECT_PROPERTY_VALUE};
+     "no_selection" : {enabled:_BOOL_, prop: OBJECT_PROPERTY, val:OBJECT_PROPERTY_VALUE};
 
 > For instance, if your items have a property named "selectable" with a value of 0 to prevent selection, and 1 to allow selection, you would write
 
-     "no_selection" : {prop: "selectable", val:1};
+     "no_selection" : {enabled:true, prop: "selectable", val:1};
 
 ## Rendering
 
