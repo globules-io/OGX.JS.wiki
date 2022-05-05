@@ -167,6 +167,10 @@
 
      list.noSelection('can_select_me', 1);
 
+> You can also set the entire object at once
+
+     list.noSelection({enabled:true, prop:'color', val:'red'});
+
 ## Rendering
 
     list.render(); //Renders the whole list
