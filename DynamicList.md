@@ -125,6 +125,7 @@
     list.getSelection(_BOOLEAN_);  //Get selected objects. If set to true, get selected elements instead. Default false.
     list.resetSelection();   
     list.index(_INDEX_) //Retrieve or select index, if no index passed, it returns selectedIndex
+    list.noSelection(*) //Sets, enable or disable the no selection option
 
 
 >Matches a property/value pair to select item(s), to select a user based on his id equal to 100, do
@@ -156,6 +157,15 @@
 > For instance, if your items have a property named "selectable" with a value of 0 to prevent selection, and 1 to allow selection, you would write
 
      "no_selection" : {enabled:true, prop: "selectable", val:1};
+
+> You can turn it on/off any time by doing
+
+     list.noSelection(true);
+     list.noSelection(false);
+
+> And update the property/value pair
+
+     list.noSelection('can_select_me', 1);
 
 ## Rendering
 
