@@ -36,6 +36,7 @@
         scope:_BOOLEAN_, //optional, if the list is sensitive to scope, defaults to true
         list:_ARRAY_, //optional, the data as array as objects,
         selection:_ARRAY //optional, an array of object represented by `key:value` to select at start
+        no_selection:_OBECT_ //optional, an object to define what items cannot be selected
     };
 
 > As an OML node
@@ -145,6 +146,16 @@
 >Select also support selecting multi items at once `1.14.0+`
 
      list.select('_id', ['100', '101']);
+
+## No Select
+
+> You can prevent some items of the list from being selected, by setting the `no_selection` flag in the config, such as
+
+     "no_selection" : {prop: OBJECT_PROPERTY, val:OBJECT_PROPERTY_VALUE};
+
+> For instance, if your items have a property named "selectable" with a value of 0 to prevent selection, and 1 to allow selection, you would write
+
+     "no_selection" : {prop: "selectable", val:1};
 
 ## Rendering
 
