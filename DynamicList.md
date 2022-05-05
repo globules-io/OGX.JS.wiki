@@ -170,7 +170,7 @@
 ## Rendering
 
     list.render(); //Renders the whole list
-    list.clear(); //Clears the display
+    list.wipe(); //Clears the display
 
 >To update a selected object in the list from a partial object and without rendering the entire list, do
 
