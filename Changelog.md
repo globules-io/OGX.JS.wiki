@@ -8,7 +8,9 @@
 * [Form] `bindField` `allowed` flag now defaults to `/[0-9a-zA-Z‘’'"à-úÀ-Ú\\-\\!\\.\\?\\#\\@\\$\\:\\(\\)\\/_,;%' ]/`
 * [Templater, OSE] dynamic templating with custom object is now possible via `OSE`
 >
-     {{template $template $sub_object}}
+     {{template STRING|VARIABLE PATH_TO_OBJECT}}
+     {{template $type $sub_object}}
+     {{template article #article}}
 
 * [OML] added `Function` tag, which calls a user function that returns a `Promise`. Based on resolve, a different OML node will be rendered
 >
