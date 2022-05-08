@@ -143,6 +143,15 @@ _$colors.$_ means value of the current position in the loop of the color propert
 
 > Operations can be inserted anywhere within a template, they are removed from the template once processed. But the loop operators will generate the sub template in its place.
 
+## Templating recursive
+
+> Starting at version `1.17.0`, you can compose the inner html of a template with another template while using another object, using `OSE`
+
+     {{template STRING|VARIABLE PATH_TO_OBJECT}}
+     {{template $type $sub_object}}
+     {{template article #article}}
+     
+
 ## Templating a JSON document
 
 > Starting at version `1.8.2` it is also possible to replace variables and objects inside a JSON object. The only supported operator is `$`
