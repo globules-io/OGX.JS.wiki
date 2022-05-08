@@ -6,7 +6,7 @@
 * [Router] added `OGX.Router.GOTO` event, triggered upon internal link
 * [Calendar] added `BROWSE` event, triggered when user navigates with top arrow buttons
 * [Form] `bindField` `allowed` flag now defaults to `/[0-9a-zA-Z‘’'"à-úÀ-Ú\\-\\!\\.\\?\\#\\@\\$\\:\\(\\)\\/_,;%' ]/`
-* [Templater, OSE] dynamic templating with custom object is now possible via `OSE`
+* [Templater, OSE] recursive dynamic templating with custom object is now possible via `OSE`
 >
      {{template STRING|VARIABLE PATH_TO_OBJECT}}
      {{template $type $sub_object}}
