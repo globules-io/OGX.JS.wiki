@@ -17,7 +17,7 @@
                "history": true,
                "bookmark": true,
                "jail": true,
-               "ibernate" : false,
+               "cache" : false,
                "eval":"someFunction" 
            },
            "errors":{
@@ -58,12 +58,12 @@
 
 > Note that all internal links must be written as `/stage/route`. In case `jail` is `false`, the URL will be rewritten and a new instance of the app will open in a new tab/window. Also, the router will trigger `OGX.Router.GOTO` upon navigation to the target of the link while passing back the url.
 
-### Ibernate `1.17.0+`
+### Cache `1.17.0+`
 
-> When navigating from one route to the other, the default behavior is to destroy the top most Uxi in the stage's `placeholder` element. If you wish to re-use the `Uxi` instead of recreating it, you can turn on `ibernate` by setting an array of `URL`.
+> When navigating from one route to the other, the default behavior is to destroy the top most Uxi in the stage's `placeholder` element. If you wish to re-use the `Uxi` instead of recreating it, you can turn on the `cache` by setting an array of `URL`.
 
      {"options":{
-          "ibernate": ['stage/home', 'stage/about']
+          "cache": ['stage/home', 'stage/about']
      }}
 
 
