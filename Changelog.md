@@ -8,7 +8,7 @@
 * [OSE] added additional debugging messages if the script fails
 * [Router] added `OGX.Router.GOTO` event, triggered upon internal link
 * [Router] Added `cache` feature, allow to reuse complete routes from Cache instead of re-rendering
-  
+>
      "cache": [{"url": "stage/home", "expiration": 100}, {"url": "stage/about", "expiration": 300}]    
 
 * [Templater, OSE] recursive dynamic templating with custom object is now possible via `OSE`
