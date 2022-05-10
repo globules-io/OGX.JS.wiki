@@ -6,6 +6,7 @@
 * [Calendar] added `BROWSE` event, triggered when user navigates with top arrow buttons
 * [Form] `bindField` `allowed` flag now defaults to `/[0-9a-zA-Z‘’'"à-úÀ-Ú\-\!\.\?#@$\:\(\)\/_,;%' ]/`
 * [OSE] added additional debugging messages if the script fails
+* [Uxi] Added optional flag `name`, and `gatherByName` method
 * [Router] added `OGX.Router.GOTO` event, triggered upon internal link
 * [Router] Added `cache` feature, allow to reuse complete routes from Cache instead of re-rendering
 >
