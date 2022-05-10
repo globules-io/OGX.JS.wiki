@@ -61,7 +61,7 @@
 
 ### Cache `1.17.0+`
 
-> When navigating from one route to the other, the default behavior is to destroy the top most Uxi in the stage's `placeholder` element. If you wish to re-use the render of a route (url), you can cache it and set an expiration length in seconds (in how long the cache will expire). In the example bellow, 2 routes (or urls) are cached. First the one for 100s and the second one for 300.
+> When navigating from one route to the other, the default behavior is to destroy the top most Uxi in the stage's `placeholder` element. If you wish to re-use the render of a route (url), you can cache it and set an expiration length in seconds (in how long the cache will expire). In the example bellow, 2 routes (or urls) are cached. First the one for 100s and the second one for 300s.
   
      "cache": [{"url": "stage/home", "expiration": 100}, {"url": "stage/about", "expiration": 300}]     
 
