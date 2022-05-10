@@ -9,7 +9,7 @@
 * [Router] added `OGX.Router.GOTO` event, triggered upon internal link
 * [Router] Added `cache` feature, allow to reuse complete routes from Cache instead of re-rendering
 >
-     "cache": [{"url": "stage/home", "expiration": 100}, {"url": "stage/profile/user:([a-z0-9]{24})", "expiration": 300}]    
+     "cache": [{"url": "stage/home", "expiration": 100}, {"url": "stage/about", "expiration": 300}]    
 
 * [Templater, OSE] recursive dynamic templating with custom object is now possible via `OSE`
 >
