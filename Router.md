@@ -65,6 +65,8 @@
   
      "cache": [{"url": "stage/home", "expiration": 100}, {"url": "stage/about", "expiration": 300}]     
 
+> Note that if you set the expiration to `0`, the cache never expires.
+
 
 ### Events
 
