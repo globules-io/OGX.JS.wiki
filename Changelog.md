@@ -4,10 +4,10 @@
 * [DynamicList] added `no_selection` flag and `noSelection` method
 * [Color]  `rgbToHex`, `rgbToHsl` nd `hslToRgb` now accept any variation of arguments (string, array, object and arguments)
 * [Router] added `OGX.Router.GOTO` event, triggered upon internal link
+* [Router] Stage default `Uxi` can now be re-used upon navigation via `cache` flag
 * [Calendar] added `BROWSE` event, triggered when user navigates with top arrow buttons
 * [Form] `bindField` `allowed` flag now defaults to `/[0-9a-zA-Z‘’'"à-úÀ-Ú\-\!\.\?#@$\:\(\)\/_,;%' ]/`
 * [OSE] added additional debugging messages if the script fails
-* [Router] Stage default `Uxi` can now be re-used upon navigation via `ibernate` flag
 * [Templater, OSE] recursive dynamic templating with custom object is now possible via `OSE`
 >
      {{template STRING|VARIABLE PATH_TO_OBJECT}}
