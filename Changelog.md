@@ -4,7 +4,7 @@
 * [DynamicList] added `no_selection` flag and `noSelection` method
 * [Color]  `rgbToHex`, `rgbToHsl` nd `hslToRgb` now accept any variation of arguments (string, array, object and arguments)
 * [Router] added `OGX.Router.GOTO` event, triggered upon internal link
-* [Router] Added `cache` features, allow to reuse complete routes from Cache instead of re-rendering
+* [Router] Added `cache` feature, allow to reuse complete routes from Cache instead of re-rendering
 * [Calendar] added `BROWSE` event, triggered when user navigates with top arrow buttons
 * [Form] `bindField` `allowed` flag now defaults to `/[0-9a-zA-Z‘’'"à-úÀ-Ú\-\!\.\?#@$\:\(\)\/_,;%' ]/`
 * [OSE] added additional debugging messages if the script fails
