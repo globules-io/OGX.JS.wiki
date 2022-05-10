@@ -98,6 +98,11 @@
 
      instance.gather('Views.MyView');
 
+#### Gather by name
+> This method retrieves **recursively ** all the children with a given name. Note that `name` is an optional flag for a `Uxi`. Using `id` to identify a Uxi is preferred.
+
+     instance.gatherByName('my_list');
+
 #### children
 
 > to retrieve direct children given a type (**non recursive**)
