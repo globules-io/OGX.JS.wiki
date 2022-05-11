@@ -1,4 +1,8 @@
 # Version 1.17
+### 1.17.1
+* [Router] added `expire` method to clear the cache for a given url
+
+
 ### 1.17.0
 #### New Features
 * [DynamicList] added `no_selection` flag and `noSelection` method
