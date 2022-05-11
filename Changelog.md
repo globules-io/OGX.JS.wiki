@@ -40,6 +40,8 @@
 #### Deprecations
 * [Uxi] `render` has been deprecated with no replacement
 * [DynamicList] `clear` has been deprecated and replaced with `wipe`
+* [Tags] `clear` has been deprecated and replaced with `wipe`
+* [Chat] `clear` has been deprecated and replaced with `wipe`
 
 
 ***
