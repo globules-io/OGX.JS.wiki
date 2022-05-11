@@ -65,7 +65,9 @@
   
      "cache": [{"url": "stage/home", "expiration": 100}, {"url": "stage/about", "expiration": 300}]     
 
-> Note that if you set the expiration to `0`, the cache never expires.
+> Note that if you set the expiration to `0`, the cache never expires. To clear the cache for a given URL, do 
+
+     app.router.expire(URL);
 
 
 ### Events
