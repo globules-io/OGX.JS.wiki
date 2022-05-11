@@ -2,7 +2,7 @@
 
 > Check out the [Routes](https://github.com/globules-io/OGX.JS/wiki/Routes) subsection to know how to navigate between sections
 
-### Methods
+### Request
 
 > To retrieve the request associated with the original GET, and the route found for this request, do
 
