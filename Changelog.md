@@ -1,7 +1,7 @@
 # Version 1.18
 ### 1.18.0
 #### New Features
-* [OSE] Data coming from a route capture now has its own variable `%`
+* [OSE] Data coming from a route-capture now has its own variable `%`
 
 ***
 
