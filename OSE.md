@@ -15,7 +15,7 @@
 
 > Variables starting with `@` refer to the `script's data object`.
 
-> Variables starting with `$` refer to an optional object passed as `parameter object` to the script.
+> Variables starting with `$` refer to an optional `data object`.
 
 > Variables starting with `%` refer to the `route's data object`.
 
