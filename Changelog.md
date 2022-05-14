@@ -1,3 +1,10 @@
+# Version 1.18
+### 1.18.0
+#### New Features
+* [OSE] Data coming from a route capture now has its own variable `%`
+
+***
+
 # Version 1.17
 ### 1.17.1
 * [Router] added `expire` method to clear the cache for a given url
