@@ -1,7 +1,7 @@
 # Version 1.18
 ### 1.18.0
 #### New Features
-* [OSE] Data coming from a route-capture (route data) now has its own variable `%`
+* [OSE] data coming from a route-capture (route data) now has its own variable `%`
 * [Tree] has been overhauled and now supports `OML` rendering and `Display`
 
 ***
