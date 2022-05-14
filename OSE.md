@@ -21,6 +21,8 @@
 
 > Variables starting with `#` refer to `global variables`.   
 
+> Note that variables have to start with `[a-zA-Z_]`
+
 ## Keywords
 > `OSE` only contains a few added keywords/methods
 
