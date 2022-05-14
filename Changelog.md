@@ -5,7 +5,7 @@
 * [Tree] has been overhauled and now supports `OML` rendering and `Display`
 
 #### Breaking changes
-* [Tree] `setIconSize` has been removed, now handle via `CSS`
+* [Tree] `setIconSize` has been removed, now handled via `CSS`
 
 
 ***
