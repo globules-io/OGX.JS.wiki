@@ -9,13 +9,15 @@
 > Scripts start with `{{` and end with `}}`. For readability, they are omitted in the rest of this page.
 
 ## Variables
-> `OSE` uses different types of variables. They either start by `@ # & $`. 
+> `OSE` uses different types of variables. They either start by `@ # & $ %`. 
 
 > Variables starting with `&` refer to the `thread's data object`.
 
 > Variables starting with `@` refer to the `script's data object`.
 
 > Variables starting with `$` refer to an optional object passed as `parameter object` to the script.
+
+> Variables starting with `%` refer to the `route's data object`.
 
 > Variables starting with `#` refer to `global variables`.   
 
@@ -56,7 +58,7 @@
       ose MyPreloadedScript
 
 ### crumb
-> The `crumb` keyword is used to retrieve a property from an object generated from the route url
+> The `crumb` keyword is used to retrieve a property from an object generated from the route-capture. It is equivalent to `%` 
 
       crumb id
 
