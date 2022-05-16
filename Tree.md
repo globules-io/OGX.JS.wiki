@@ -137,7 +137,8 @@
 ### addItem
 > The 2nd parameter is optional. If no `ID` is passed, it will fallback onto the selected item of the tree
 
-     tree.addItem({_id:'123', label:'Hello'});
+     tree.addItem({_id:'a123', label:'Hello'});
+     tree.addItem({_id:'a124', label:'Hello'}, 'a123');
 
 
 ## Events
