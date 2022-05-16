@@ -2,7 +2,7 @@
 ### 1.18.0
 #### New Features
 * [OSE] data coming from a route-capture (route data) now has its own variable `%`
-* [Tree] has been overhauled and now supports `OML` rendering and `Display`
+* [Tree] was the last component not hooked to `OML`, has been overhauled and now supports `OML` rendering and `Display`
 
 #### Breaking changes
 * [Tree] `setIconSize` has been removed, now handled via `CSS`
