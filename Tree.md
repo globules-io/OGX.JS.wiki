@@ -119,7 +119,7 @@
 
 ## Methods
 
-     tree.addItem(_OBJECT_); //Add item as child to selected node
+     tree.addItem(_OBJECT_, _ID_); //Add item as child to selected node
      tree.selectItemByPropVal(_STRING_, *); //Select item given a property and value to match with the data object
      tree.selectItemByPath(_STRING_); //Select the first item matching a path (path contains target label)
      tree.updateSelectedItemDataProperty(_STRING_, *); //Update a property of the data object of the selected node
@@ -133,7 +133,12 @@
      tree.setTree(_OBJECT_); //Set the data tree 
      tree.setData(_OBJECT_); //Set both data tree and types with the same object
      tree.newTree(); //Remove/empty previous tree
-     tree.setIconSize(_NUMBER_); //Change the icon size and the arrow relatively
+
+### addItem
+> The 2nd parameter is optional. If no `ID` is passed, it will fallback onto the selected item of the tree
+
+     tree.addItem({_id:'123', label:'Hello'});
+
 
 ## Events
 
