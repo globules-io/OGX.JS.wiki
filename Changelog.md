@@ -4,6 +4,9 @@
 * [OSE] data coming from a route-capture (route data) now has its own variable `%`
 * [Tree] was the last component not hooked to `OML`, has been overhauled and now supports `OML` rendering and `Display`
 
+#### Bug fixes
+* [OSE] better data support to recursive template in template 
+
 #### Breaking changes
 * [Tree] `setIconSize` has been removed, now handled via `CSS`
 
