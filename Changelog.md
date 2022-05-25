@@ -4,6 +4,7 @@
 * [OSE] data coming from a route-capture (route data) now has its own variable `%`
 * [Tree] was the last component not hooked to `OML`, has been overhauled and now supports `OML` rendering and `Display`
 * [DynamicList] added support to `whitespace` in ids
+* [DynamicList] added events `SELECT_FILTERED` and `SELECT_UNFILTERED`
 
 #### Bug fixes
 * [OSE] better data support in recursive template in template 
