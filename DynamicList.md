@@ -236,6 +236,15 @@
 
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[List|List]] under _Filtering modes_.
 
+#### Binding with OML
+> You can also use OML to setup your binds
+
+     "user.first_name:Bind": {
+          "object": "#my_filters input[name=\"first_name\"]",
+          "mode": "in"
+      }
+
+
 ## Reorder
 
 > _DynamicList_ supports reordering. If you set the reorder flag to _true_, the end user will have the possibility to tap and hold an item of the list, to make it float, then drag and drop the item at a new position.
