@@ -310,12 +310,14 @@
      OGX.DynamicList.DELETE 
      OGX.DynamicList.SWIPE_LEFT
      OGX.DynamicList.SWIPE_RIGHT 
-     OGX.DynamicList.BACK_HIT    //Triggered when an item has been SIDED and user tap the background
-     OGX.DynamicList.SIDED       //Triggered when an item has been set aside in SWIPE_MODE_SIDE
-     OGX.DynamicList.HOLD        //Triggered when the end user inits a drag after tap holding an item for 2 sec
-     OGX.DynamicList.DROP        //Triggered when the end user ends a drag/reorders the list
-     OGX.DynamicList.RENDER      //Triggered when the list has rendered. Can also be used to track filtering actions
-     OGX.DynamicList.READY       //Triggered once when the component is ready
+     OGX.DynamicList.BACK_HIT           //Triggered when an item has been SIDED and user tap the background
+     OGX.DynamicList.SIDED              //Triggered when an item has been set aside in SWIPE_MODE_SIDE
+     OGX.DynamicList.HOLD               //Triggered when the end user inits a drag after tap holding an item for 2 sec
+     OGX.DynamicList.DROP               //Triggered when the end user ends a drag/reorders the list
+     OGX.DynamicList.RENDER             //Triggered when the list has rendered. Can also be used to track filtering actions
+     OGX.DynamicList.READY              //Triggered once when the component is ready
+     OGX.DynamicList.SELECT_FILTERED    //Triggered when the selection has changed due to filtering/binding
+     OGX.DynamicList.SELECT_UNFILTERED  //Triggered when the selection has resetted due to filtering/binding
        
 
 ## Reset
