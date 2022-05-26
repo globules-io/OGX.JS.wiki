@@ -74,7 +74,7 @@
 
       echo 'hey ';
       /* do some other stuff */
-      echo ho;
+      echo 'ho';
 
 > The end of the script would return
 
