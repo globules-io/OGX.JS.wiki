@@ -5,7 +5,7 @@
 * [Tree] was the last component not hooked to `OML`, has been overhauled and now supports `OML` rendering and `Display`
 * [DynamicList] added support to `whitespace` in ids
 * [DynamicList] added events `SELECT_FILTERED` and `SELECT_UNFILTERED`
-* [DynamicList] `getSelection` now returns filtered selection if the list is filtered
+* [DynamicList] `getSelection` now returns filtered selection if the list has been filtered after a selection
 
 #### Bug fixes
 * [OSE] better data support in recursive template in template 
