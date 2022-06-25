@@ -1,6 +1,6 @@
 # Version 1.18
 ### 1.18.1
-* [Router] component not always rendered when instanced at stage default
+* [OML] change rendering priority, `controllers` init last
 
 ### 1.18.0
 #### New Features
