@@ -1,4 +1,8 @@
 # Version 1.18
+### 1.18.1
+#### Bug fixes
+* [Router] component not always rendered when instanced at stage default
+
 ### 1.18.0
 #### New Features
 * [OSE] data coming from a route-capture (route data) now has its own variable `%`
