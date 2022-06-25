@@ -1,5 +1,6 @@
 # Version 1.18
 ### 1.18.1
+* [Scope] fix `eval` deprecation in production build
 * [OML] fix `controllers` rendering priority
 
 ### 1.18.0
