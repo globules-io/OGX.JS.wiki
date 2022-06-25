@@ -1,6 +1,6 @@
 # Version 1.18
 ### 1.18.1
-* [OML] change rendering priority, `controllers` init last
+* [OML] fix `controllers` rendering priority
 
 ### 1.18.0
 #### New Features
