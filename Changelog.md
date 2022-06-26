@@ -1,6 +1,6 @@
 # Version 1.18
 ### 1.18.1
-* [StackedTree] fix back button
+* [StackedTree] fix `DynamicList` overriding back button
 * [Scope] fix `eval` deprecation in production build
 * [OML] fix `controllers` rendering priority
 
