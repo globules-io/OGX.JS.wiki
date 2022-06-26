@@ -1,5 +1,6 @@
 # Version 1.18
 ### 1.18.1
+* [Window] prevent `drag` when `hide` has been called
 * [StackedTree] fix `DynamicList` overriding back button
 * [Scope] fix `eval` deprecation in production build
 * [OML] fix `controllers` rendering priority
