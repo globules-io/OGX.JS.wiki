@@ -1,4 +1,7 @@
 # Version 1.18
+### 1.18.2
+* [Router] fix route not destroying object vs view
+
 ### 1.18.1
 * [Window] prevent `drag` when `hide` has been called
 * [StackedTree] fix `DynamicList` overriding back button
