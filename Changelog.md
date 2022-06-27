@@ -1,5 +1,6 @@
 # Version 1.18
 ### 1.18.1
+#### Bug fixes
 * [Window] prevent `drag` when `hide` has been called
 * [StackedTree] fix `DynamicList` overriding back button
 * [Scope] fix `eval` deprecation in production build
@@ -23,6 +24,7 @@
 ***
 
 # Version 1.17
+#### New Features
 ### 1.17.1
 * [Router] added `expire` method to clear the cache for a given url
 
