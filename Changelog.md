@@ -24,8 +24,9 @@
 ***
 
 # Version 1.17
-#### New Features
+
 ### 1.17.1
+#### New Features
 * [Router] added `expire` method to clear the cache for a given url
 
 
