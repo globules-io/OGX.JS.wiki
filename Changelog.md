@@ -1,6 +1,6 @@
 # Version 1.18
 ### 1.18.2
-* [Router] fix route not destroying object vs view
+* [Placeholder] fix issue `stage placeholder` not init 
 
 ### 1.18.1
 * [Window] prevent `drag` when `hide` has been called
