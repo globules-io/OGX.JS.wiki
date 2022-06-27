@@ -1,7 +1,4 @@
 # Version 1.18
-### 1.18.2
-* [Placeholder] fix issue `stage placeholder` not init 
-
 ### 1.18.1
 * [Window] prevent `drag` when `hide` has been called
 * [StackedTree] fix `DynamicList` overriding back button
