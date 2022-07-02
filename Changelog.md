@@ -6,6 +6,8 @@
 * [Net] un-jQueryfy `ajax` methods
 * [Lib] slimmer jQuery custom build
 
+***
+
 # Version 1.18
 ### 1.18.1
 #### Bug fixes
