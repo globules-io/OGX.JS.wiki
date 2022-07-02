@@ -1,7 +1,7 @@
 # Version 1.19
 ### 1.19.1
 #### Breaking changes
-> starting at version 1.19, `ajax` is removed from the custom jQuery build. OGX.JS now uses `fetch` all across the framework. If you wish to continue using jQuery's ajax methods, feel free to overwrite the jQuery build with the full production version.
+> starting at version 1.19, `ajax` is removed from the custom jQuery build. OGX.JS now uses `fetch` all across the framework. If you wish to continue using jQuery's ajax methods, feel free to overwrite the jQuery build in` www/lib/jquery` with the full production version.
 
 * [Net] un-jQueryfy `ajax` methods
 
