@@ -21,6 +21,7 @@
      this.touch.swipe
      this.touch.drag
      this.touch.hold
+     this.touch.dist
 
 > To enable those behaviors, you have to set their configuration.
 
@@ -85,10 +86,23 @@
          cb_up:false,     //callback on release
          cb_move:false,   //callback on move
          time:1000,       //min time in ms before is a hold
-         el:this.el,      //listening element
          target:false     //target element,
          capture:false    //Boolean, if true, event is trapped and doesn't bubble up
      };
+
+#### Dist
+> Default configuration for dist
+
+     {
+         x:true,  //X axis
+         y:true, //Y axis  
+         cb_down: false,   //callback on hold
+         cb_up: false,     //callback on release
+         cb_move: false,   //callback on move        
+         target: false     //target element,
+         capture: false    //Boolean, if true, event is trapped and doesn't bubble up
+     };
+
 
 #### Right Click / Context Menu
 > Test if an event if a right click, in this example, we test over a Calendar from inside a view
