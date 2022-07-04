@@ -7,6 +7,9 @@
 * [Lib] slimmer `jQuery` custom build 3.6.1
 * [Lib] `moment.js` updated to 2.29.2
 
+### Other changes
+* [Core] Small refactor around class names, smaller builds and performance improvements
+
 ***
 
 # Version 1.18
