@@ -12,7 +12,7 @@
 * [Core] object names constants have been remove as they were not useful anymore
 
 ### New Features
-* [touch] added `this.touch.dist` method to callback the distance between the start position and current mouse/touch position
+* [Touch] added `dist` method to callback the distance between the start position and current mouse/touch position
 
 ***
 
