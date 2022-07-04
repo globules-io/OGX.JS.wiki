@@ -9,6 +9,7 @@
 
 #### Other changes
 * [Core] refactor around object naming and instantiation, smaller builds and performance improvements
+* [Core] object names constants have been remove as they were not useful anymore
 
 ### New Features
 * [touch] added `this.touch.dist` method to callback the distance between the start position and current mouse/touch position
