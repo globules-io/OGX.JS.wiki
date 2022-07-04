@@ -8,7 +8,10 @@
 * [Lib] `moment.js` updated to 2.29.2
 
 #### Other changes
-* [Core] Small refactor around object naming and instantiation, smaller builds and performance improvements
+* [Core] refactor around object naming and instantiation, smaller builds and performance improvements
+
+### New Features
+* [touch] added `this.touch.dist` method to callback the distance between the start position and current mouse/touch position
 
 ***
 
