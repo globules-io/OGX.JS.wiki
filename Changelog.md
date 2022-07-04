@@ -8,7 +8,7 @@
 * [Lib] `moment.js` updated to 2.29.2
 
 #### Other changes
-* [Core] Small refactor around class names, smaller builds and performance improvements
+* [Core] Small refactor around object naming and instantiation, smaller builds and performance improvements
 
 ***
 
