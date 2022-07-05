@@ -15,16 +15,6 @@
 
 > You must enable or disable these methods from the `enable` and `disable` methods of your main object. There methods require different configurations.
 
-### Behaviors
-> And also composed with behavioral objects.
-
-     OGX.Touches.Swipe
-     OGX.Touches.Drag
-     OGX.Touches.Hold
-     OGX.Touches.Move
-
-> To enable those behaviors, you have to set their configuration.
-
 ### Creating
 
 > To override the default configuration for touch, for instance drag
@@ -40,6 +30,16 @@
 > To remove all behaviors
 
      this.touch.wipe();
+
+### Behaviors
+> And also composed with behavioral objects.
+
+     OGX.Touches.Swipe
+     OGX.Touches.Drag
+     OGX.Touches.Hold
+     OGX.Touches.Move
+
+> To enable those behaviors, you have to set their configuration.
 
 #### Swipe
 > Swipe returns a set of points and directions to help creating swipe effects. Default configuration for swipe
