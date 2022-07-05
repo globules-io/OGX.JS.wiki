@@ -17,7 +17,7 @@
 
 #### Other changes
 * [Core] refactor around object naming and instantiation, smaller builds and performance improvements
-* [Core] object names constants have been remove as they were not useful anymore
+* [Core] object names constants have been removed as they were not useful anymore
 
 ***
 
