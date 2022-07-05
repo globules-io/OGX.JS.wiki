@@ -225,6 +225,8 @@
 
      instance.observe(false);
 
+> Note that the observer is buffered, and will only callback when no other changes have happened for 10ms
+
 #### observeOnce
 > A shortcut to observing then turning it off right away
 
