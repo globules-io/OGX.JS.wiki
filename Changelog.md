@@ -7,13 +7,16 @@
 * [Lib] slimmer `jQuery` custom build 3.6.1
 * [Lib] `moment.js` updated to 2.29.2
 
+#### Breaking changes
+* [Touch] does not add by default an instance of `Drag`, `Move` and `Swipe`, they now must be added ondemand.
+
+#### New features
+* [Touch] added `dist` method to callback the distance between the start position and current mouse/touch position
+* [Touch] added `state` optional parameter with values `auto` or `manual`
+
 #### Other changes
 * [Core] refactor around object naming and instantiation, smaller builds and performance improvements
 * [Core] object names constants have been remove as they were not useful anymore
-
-#### New Features
-* [Touch] added `dist` method to callback the distance between the start position and current mouse/touch position
-* [Touch] added `state` optional parameter with values `auto` or `manual`
 
 ***
 
