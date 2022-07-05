@@ -115,8 +115,11 @@
 #### Using multiple Touch objects
 > You can also declare more than one Touch objects depending on your needs. 
 
-     this.touch.dist2 = new OGX.Touches.Dist(this);
+     this.touch.dist2 = new OGX.Touches.Move(this);
      this.touch.dist2.set({...});
+
+> Note that `this.touch.dist` is an instance of `OGX.Touches.Move`. Other available objects are `OGX.Touches.Hold`, `OGX.Touches.Swipe` and `OGX.Touches.Drag`
+
 
 #### Right Click / Context Menu
 > Test if an event if a right click, in this example, we test over a Calendar from inside a view
