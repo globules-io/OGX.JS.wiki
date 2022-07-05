@@ -18,10 +18,10 @@
 ### Behaviors
 > And also composed with behavioral objects.
 
-     this.touch.swipe
-     this.touch.drag
-     this.touch.hold
-     this.touch.dist
+     OGX.Touches.Swipe
+     OGX.Touches.Drag
+     OGX.Touches.Hold
+     OGX.Touches.Move
 
 > To enable those behaviors, you have to set their configuration.
 
@@ -29,7 +29,7 @@
 
 > To override the default configuration for touch, for instance drag
 
-     this.touch.drag.set({limit_x:50, ...});
+     let mytouch = this.touch.add('Drag', {limit_x:50, ...});
 
 #### Swipe
 > Swipe returns a set of points and directions to help creating swipe effects. Default configuration for swipe
@@ -109,14 +109,14 @@
 #### State `1.19.0+`
 > If you do not want to worry about enabling and disabling the touch listeners, leave the state to `auto`. Setting `state` to `manual` will have you control when to enable and disable them, using the following code
    
-     this.touch.dist.enable();
-     this.touch.dist.disable();
+     mytouch.enable();
+     mytouch.disable();
 
 #### Using multiple Touch objects
 > You can also declare more than one Touch objects depending on your needs. 
 
-     this.touch.dist2 = new OGX.Touches.Move(this);
-     this.touch.dist2.set({...});
+     let myothertouch = new OGX.Touches.Move(this);
+     myothertouch .set({...});
 
 > Note that `this.touch.dist` is an instance of `OGX.Touches.Move`. Other available objects are `OGX.Touches.Hold`, `OGX.Touches.Swipe` and `OGX.Touches.Drag`
 
