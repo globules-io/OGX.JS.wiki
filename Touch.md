@@ -20,6 +20,7 @@
 > To override the default configuration for touch, for instance drag
 
      let mytouch = this.touch.add('Drag', {limit_x:50, ...});
+     let othertouch = this.touch.add('Move', {x: true, y: false, ...});
 
 ### Removing
 
