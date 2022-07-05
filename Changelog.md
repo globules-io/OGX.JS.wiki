@@ -8,7 +8,7 @@
 * [Lib] `moment.js` updated to 2.29.2
 
 #### Breaking changes
-* [Touch] does not add by default an instance of `Drag`, `Move` and `Swipe`, they now must be added ondemand.
+* [Touch] does not add by default an instance of `Drag`, `Move` and `Swipe` to components using `Touch`, they now must be added ondemand.
 
 #### New features
 * [Touch] added `dist` method to callback the distance between the start position and current mouse/touch position
