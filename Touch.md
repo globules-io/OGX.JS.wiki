@@ -103,6 +103,11 @@
          capture: false    //Boolean, if true, event is trapped and doesn't bubble up
      };
 
+#### Using multiple Touch objects
+> You can also declare more than one Touch objects depending on your needs. 
+
+     this.touch.dist2 = new OGX.Touches.Dist(this);
+     this.touch.dist2.set({...});
 
 #### Right Click / Context Menu
 > Test if an event if a right click, in this example, we test over a Calendar from inside a view
