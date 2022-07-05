@@ -15,6 +15,9 @@
 * [Touch] added `state` optional parameter with values `auto` or `manual`
 * [Uxi] added `observeOnce` as proxy to `observe`, turned off automatically once observation completes
 
+#### Bug fixes
+* [DynamicList] fix broken `reorder`
+
 #### Other changes
 * [Core] refactor around object naming and instantiation, smaller builds and performance improvements
 * [Core] object names constants have been removed as they were not useful anymore
