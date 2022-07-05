@@ -210,4 +210,29 @@
      instance.on(_EVENT_, _FUNCTION_);
      instance.off(_EVENT_, _FUNCTION_);
 
+#### observe
+> To observe for a change over this instance
+
+     instance.observe(_BOOL_, _CONFIG_, _CALLBACK_, _CALLBACK_PARAMS_, _TARGET_);
+
+> A practical example
+
+     instance.observe(true, {childList:true, subtree:true}, function(){
+         //my content has changed!
+     });
+
+> Later on, turn it off
+
+     instance.observe(false);
+
+#### observeOnce
+> A shortcut to observing then turning it off right away
+
+     instance.observeOnce({childList:true, subtree:true}, function(){
+         //my content has changed once!
+     });
+
+    
+
+
 
