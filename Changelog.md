@@ -13,6 +13,7 @@
 
 #### New Features
 * [Touch] added `dist` method to callback the distance between the start position and current mouse/touch position
+* [Touch] added `state` optional parameter with values `auto` or `manual`
 
 ***
 
