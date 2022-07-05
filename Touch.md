@@ -42,6 +42,7 @@
         cb_swipe:false, //Function, callback
         cb_up:false,    //Function, callback,
         capture:false   //Boolean, if true, event is trapped and doesn't bubble up
+        state: 'auto'   //If set to manual, you have to enable/disable in your code, otherwise falls back onto the view functions
     };
 
 > Object returned on the cb_swipe callback
@@ -69,6 +70,7 @@
         cb_drag:false, //Function, callback
         cb_up:false    //Function, callback,
         capture:false  //Boolean, if true, event is trapped and doesn't bubble up
+        state: 'auto'  //If set to manual, you have to enable/disable in your code, otherwise falls back onto the view functions
     };
 
 > Object returned in the cb_drag callback
