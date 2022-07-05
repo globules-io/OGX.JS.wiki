@@ -13,6 +13,7 @@
 #### New features
 * [Touch] added `dist` method to callback the distance between the start position and current mouse/touch position
 * [Touch] added `state` optional parameter with values `auto` or `manual`
+* [Uxi] added `observeOnce` as proxy to `observe`, turned off automatically once observation complete
 
 #### Other changes
 * [Core] refactor around object naming and instantiation, smaller builds and performance improvements
