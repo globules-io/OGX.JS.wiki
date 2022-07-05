@@ -17,7 +17,7 @@
 
 ### Creating
 
-> To override the default configuration for touch, for instance drag
+> Create new instances of `OGX.Touches.Drag` and `OGX.Touches.Move`
 
      let mytouch = this.touch.add('Drag', {limit_x:50, ...});
      let othertouch = this.touch.add('Move', {x: true, y: false, ...});
