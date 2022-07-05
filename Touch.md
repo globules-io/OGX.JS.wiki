@@ -101,7 +101,14 @@
          cb_move: false,   //callback on move        
          target: false     //target element,
          capture: false    //Boolean, if true, event is trapped and doesn't bubble up
+         state: 'auto'     //If set to manual, you have to enable/disable in your code, otherwise falls back onto the view functions
      };
+
+#### State `1.19.0+`
+> If you do not want to worry about enabling and disabling the touch listeners, leave the state to `auto`. Setting `state` to `manual` will have you control when to enable and disable them, using the following code
+   
+     this.touch.dist.enable();
+     this.touch.dist.disable();
 
 #### Using multiple Touch objects
 > You can also declare more than one Touch objects depending on your needs. 
