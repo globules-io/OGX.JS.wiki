@@ -14,6 +14,7 @@
 * [Touch] added `Move` method to callback the distance between the start position and current mouse/touch position
 * [Touch] added `state` optional parameter with values `auto` or `manual`
 * [Uxi] added `observeOnce` as proxy to `observe`, turned off automatically once observation completes
+* [DynamicList] added 'ogx_dynamic_list_drag' CSS class, applied when an item of the list is being reordered
 
 #### Bug fixes
 * [DynamicList] fix broken `reorder`
