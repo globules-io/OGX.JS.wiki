@@ -61,9 +61,17 @@
 
       let date = calendar.val();
 
+> To set the selected date
+
+      calendar.val('2023-04-05');    
+
 > Retrieve displayed date
 
       let date = calendar.display();
+
+> To set the displayed date
+
+      calendar.display('2023-04-05');
 
 > To lock the axis (if set at multiple layouts)
 
