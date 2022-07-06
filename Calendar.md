@@ -200,12 +200,6 @@
          return el;   
      };
 
-### Set/Get Date
-
-      calendar.val(); //get selected date
-      calendar.val('2010-10-01'); //set selected date
-      calendar.display('2010-09-01'); //set display date
-
 ## Events
 
       OGX.Calendar.SELECT 
