@@ -35,6 +35,6 @@
 
 ## Building
 
-> OGX.JS relies on Cordova and Electron to generate binaries for Mobile and Desktop. For the web, you can simply prepare your build by doing, via the CLI
+> OGX.JS relies on Cordova and Electron to generate binaries for Mobile and Desktop. For the web, you can simply prepare your build by doing, via the [CLI](https://github.com/globules-io/OGX.JS/wiki/CLI) 
 
       ogx compress
