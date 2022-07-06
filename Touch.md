@@ -92,7 +92,7 @@
      }
 
 #### Hold
-> Default configuration for hold
+> Default configuration for Hold
 
      {
          cb_hold:false,   //callback on hold
@@ -103,8 +103,8 @@
          capture:false    //Boolean, if true, event is trapped and doesn't bubble up
      };
 
-#### Dist
-> Default configuration for dist
+#### Move
+> Default configuration for Move
 
      {
          x:true,  //X axis
