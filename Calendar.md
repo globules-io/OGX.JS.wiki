@@ -28,6 +28,7 @@
 ## Instantiate
 
      let config = {
+          id:_*_, //Unique ID
           el:_SELECTOR_ , //Required, The selector for the target HTML element   
           date:_DATE_ ,  //Optional, the current date, either a parse-able date or JS Date object,
           selectable:_BOOL_ //Optional, defaults to true,
@@ -49,6 +50,9 @@
 
      //from OGX.Object
      let calendar = OGX.Object.create('Calendar', config);    
+
+     //retrieve
+     let calendar = app.cfind('Calendar', 'mycalendar');
      
 
 > By default, OGX.Calendar uses a single layout, _MONTH_DAYS_, paired with the _DAY_NUMBER_ engine, which results in a standard calendar displaying days per month. Swiping left or right decrements/increments the month.
