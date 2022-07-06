@@ -25,11 +25,7 @@
 
 ## Templating operations
 
->OGX.JS templating system supports operations such as
-     
-     let template = ' {{calc $age>30?$css="grey":$css="blue"}}<div class="user {{$css}}"><span class="age">{{$age}}</span></div>';
-
-> The calc operator works this way
+>OGX.JS templating system uses OSE as scripting engine. Check out the OSE page dedicated to it
 
       {{OSE expression}}
 
