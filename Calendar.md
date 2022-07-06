@@ -58,12 +58,15 @@
 
 ### Methods
 > Retrieve selected date
+
       let date = calendar.val();
 
 > Retrieve displayed date
+
       let date = calendar.display();
 
 > To lock the axis (if set at multiple layouts)
+
       calendar.axis(_x_as__bool_, _y_as_bool_);
 
 
