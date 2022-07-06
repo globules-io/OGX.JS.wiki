@@ -71,73 +71,27 @@
 
 ### Using `$` vs `@` 
 
-> OGX.Templater allows to create on the fly some properties as a result of a `OSE` expression, but there is a difference between _$_ and _@_: 
+> OGX.Templater allows to create on the fly some properties as a result of a `OSE` expression, but there is a difference between `$` and `@`: 
 
-> _$_ means that the property will be set over the original object that you pass, but _@_ will be set over a temporary object, only used for calculations and display.
+> `$` means that the property will be set over the original object that you pass, but `@` will be set over a temporary object, only used for calculations and display.
 
 > Consider the following `OSE` expression where we'd like to hide the display of the age of a person if it's higher than 30, but we do not want to alter our source object and overwrite the property, instead, we want to use a temporary object to store the calculated value.
 
-     {{$age > 30 ? @age= '' : @age = $age }}
+     {{$age > 30 ? @age= '' : @age = $age}}
 
-> Here we have set over a temporary object, the property age using _@_. This means that we will be echoing this temporary property instead of the real property of the object, by doing
+> Here we have set over a temporary object, the property age using `@`. This means that we will be echoing this temporary property instead of the real property of the object, by doing
 
      {{@age}}
 
 ### Using `#`
 
-> You can also reference global variables, in the case, you must put _#_ in front of your object. For instance, if you have a globally declared _user_, and want to output _first_name_, you would do
+> You can also reference global variables, in the case, you must put `#` in front of your object. For instance, if you have a globally declared `user`, and want to output `first_name`, you would do
 
     {{#user.first_name}}
 
 ### (Not) Using `&`
 
 > It's very important to note that variable starting with `&` are reserved by `OML` to point to a previous object of the tree. Therefor it does not work inside a template.   
-
-## Loops
-
-> _OGX.Templater_ supports loops based on a property of type array. Please consider the following dataset.
-
-     let array = [{name:'blue', colors:['#0000FF', '#0011FF', '#0022FF']}, {name:'red', colors:['#FF0000', '#FF0011', '#FF0022']}];
-
-> Consider the following template
-
-      let template = '<span>{{$name}}</span><ul>{{loop $colors <li style="background-color:$colors.$"></li>)$</ul>';
-
-> The loop operator works this way
-
-      {{loop array_to_loop_on template_to_use}}
-
-> The resulting html is the following
-
-      <span>blue</span><ul><li style="background-color:#0000FF"></li><li style="background-color:#0011FF"></li><li style="background-color:#0022FF"></li></ul><span>red</span><ul><li style="background-color:#FF0000"></li><li style="background-color:#FF0011"></li><li style="background-color:#FF0022"></li></ul>
-
-_$colors.$_ means value of the current position in the loop of the color property (array[i].colors[j])    
-
-> _OGX.Templater_ also supports loops based on a property of an object inside an array. Please consider the following dataset
-
-      let array = [
-           {name:'Lemon', images:[{src:'a.jpg', width:100, height:100}, {src:'b.jpg', width:100, height:100}]},
-           {name:'Orange', images:[{src:'c.jpg', width:100, height:100}]},
-           {name:'Apple', images:[]}
-      ]
-
-> Consider the following template
-
-      let template = '<span>{{$name}}</span><ul>{{loop $images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>}}</ul>';
-
-> So by doing 
-
-      {{loop $images <li><img src="$images.$.src" width="$images.$.width" height="$images.$.height"></li>}}
-
-> We are looping on the array _images_ of the object and for each image, we add the markup while replacing the corresponding values.
-
-     <img src="$images.$.src" width="$images.$.width" height="$images.$.height"> 
-
->The final HTML look like (if  you _templatize_ every object of the array)
-
-     <span>Lemon</span><ul><li><img src="a.jpg" width="100" height="100"></li><li><img src="b.jpg" width="100" height="100"></li></ul><span>Orange</span><ul><li><img src="c.jpg" width="100" height="100"></ul><span>Apple</span><ul></ul>
-
-> Operations can be inserted anywhere within a template, they are removed from the template once processed. But the loop operators will generate the sub template in its place.
 
 ## Templating recursive
 
