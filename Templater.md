@@ -25,7 +25,7 @@
 
 ## Templating operations
 
->OGX.JS templating system uses OSE as scripting engine. Check out the OSE page dedicated to it
+>OGX.JS templating system uses [OSE](https://github.com/globules-io/OGX.JS/wiki/OSE) as scripting engine. Check out the OSE page dedicated to it
 
       {{OSE expression}}
 
