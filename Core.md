@@ -115,12 +115,11 @@
 
      {
          ...
-         "templates":{
-              "path":"html/templates/",
-              "files":{
-                   "Stage1":"template.Stage1.html",
-                   "News":"template.News.html",
-                   "User":"template.User.html",
+         "preload":{           
+              "html":{
+                   "template.Stage1.html",
+                   "template.News.html",
+                   "template.User.html",
                    ...         
                }
          },
