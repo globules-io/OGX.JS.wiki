@@ -79,11 +79,11 @@
 
 > So to restrict to letters only with a max of 100 characters, pass
 
-     let config = {el:'input[name="first_name"]', allowed:/^[a-zA-Z]$/g, max:100}; 
+     let config = {el:'input[name="first_name"]', allowed:/[a-zA-Z]/, max:100}; 
 
 > If you'd rather work with forbidden chars, use the forbidden parameter instead and omit the allowed parameter
 
-     let config = {el:'input[name="first_name"]', forbidden:/^[<>]$/g, max:100}; 
+     let config = {el:'input[name="first_name"]', forbidden:/[<>]/, max:100}; 
 
 > Note that if _allowed_ if set, forbidden will be ignored.
 
