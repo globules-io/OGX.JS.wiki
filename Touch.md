@@ -111,7 +111,8 @@
          y:true, //Y axis  
          cb_down: false,   //callback on hold
          cb_up: false,     //callback on release
-         cb_move: false,   //callback on move        
+         cb_move: false,   //callback on move      
+         cb_click: false,  //callback after touch down + up and no move  
          target: false     //target element,
          capture: false    //Boolean, if true, event is trapped and doesn't bubble up
          state: 'auto'     //If set to manual, you have to enable/disable in your code, otherwise falls back onto the view functions
