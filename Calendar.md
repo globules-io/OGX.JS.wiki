@@ -96,6 +96,12 @@
 
 > You can have as many layout/engine pairs as you want. Note that config is an extra object passed to the engine.
 
+### Change layouts `1.19.0+`
+
+> You can change on the fly the layouts configuration 
+
+     calendar.layouts([...]);
+
 ## Layouts
 
 > Out of the box, OGX.Calendar comes with a bunch of predefined layouts.
