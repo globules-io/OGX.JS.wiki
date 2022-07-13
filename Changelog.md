@@ -15,6 +15,7 @@
 * [Touch] added `state` optional parameter with values `auto` or `manual`
 * [Uxi] added `observeOnce` as proxy to `observe`, turned off automatically once observation completes
 * [DynamicList] added `ogx_dynamic_list_drag` CSS class, applied when an item of the list is being reordered
+* [Calendar] added `layouts` method to change the layout configuration on the fly
 
 #### Bug fixes
 * [DynamicList] fix broken `reorder`
