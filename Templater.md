@@ -8,7 +8,7 @@
            ]
      }
 
-> Note that this is automatic with the (CLI)[https://github.com/globules-io/OGX.JS/wiki/CLI], using `ogx create template TEMPLATE_NAME`
+> Note that this is automatic with the [CLI](https://github.com/globules-io/OGX.JS/wiki/CLI), using `ogx create template TEMPLATE_NAME`
 
 >Consider the following list of objects
 
