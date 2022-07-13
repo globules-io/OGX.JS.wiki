@@ -347,7 +347,7 @@
 
       ...,
       "stage/myroute": {
-           "#view:Views.MyView": {
+           "default:Views.MyView": {
                 "id": "#list",
                 "template": "MyTemplate",
                 "node:OML":{
