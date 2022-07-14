@@ -46,69 +46,69 @@
 > Swipe returns a set of points and directions to help creating swipe effects. Default configuration for swipe
 
      {
-        speed:10, //interval speed
-        x:true, //X axis
-        y:false, //Y axis
-        cb_down:false,  //Function, callback
-        cb_swipe:false, //Function, callback
-        cb_up:false,    //Function, callback,
-        capture:false   //Boolean, if true, event is trapped and doesn't bubble up
+        speed: 10, //interval speed
+        x: true, //X axis
+        y: false, //Y axis
+        cb_down: false,  //Function, callback
+        cb_swipe: false, //Function, callback
+        cb_up: false,    //Function, callback,
+        capture: false,   //Boolean, if true, event is trapped and doesn't bubble up
         state: 'auto'   //If set to manual, you have to enable/disable in your code, otherwise falls back onto the view functions
     };
 
 > Object returned on the cb_swipe callback
 
     {
-        pt0:Point, //start point 
-        pt1:Point, //end point
-        distX:Int, //distance on X 
-        distY:Int, //distance on Y
-        dist:dist, //distance
-        dirX:1|0|-1, //direction X
-        dirY:1|0|-1 //direction Y
+        pt0: Point, //start point 
+        pt1: Point, //end point
+        distX: Int, //distance on X 
+        distY: Int, //distance on Y
+        dist: dist, //distance
+        dirX: 1|0|-1, //direction X
+        dirY: 1|0|-1 //direction Y
     }
 
 #### Drag
 > Drag will actually produce a drag,  unlike Swipe which only returns calculated information. Default configuration for drag
 
      {
-        x:true,  //X axis
-        y:true, //Y axis      
-        limit_x:null,  //distance on X after which the drag stops
-        limit_y:null,  //distance on Y after which the drag stops
-        target:false,  //target if not main object
-        cb_down:false, //Function, callback
-        cb_drag:false, //Function, callback
-        cb_up:false    //Function, callback,
-        capture:false  //Boolean, if true, event is trapped and doesn't bubble up
+        x: true,  //X axis
+        y: true, //Y axis      
+        limit_x: null,  //distance on X after which the drag stops
+        limit_y: null,  //distance on Y after which the drag stops
+        target: false,  //target if not main object
+        cb_down: false, //Function, callback
+        cb_drag: false, //Function, callback
+        cb_up: false    //Function, callback,
+        capture: false  //Boolean, if true, event is trapped and doesn't bubble up
         state: 'auto'  //If set to manual, you have to enable/disable in your code, otherwise falls back onto the view functions
     };
 
 > Object returned in the cb_drag callback
 
      {
-         distX:Int, //Distance of the drag on X
-         distY:Int  //Distance of the drag on Y
+         distX: Int, //Distance of the drag on X
+         distY: Int  //Distance of the drag on Y
      }
 
 #### Hold
 > Default configuration for Hold
 
      {
-         cb_hold:false,   //callback on hold
-         cb_up:false,     //callback on release
-         cb_move:false,   //callback on move
-         time:1000,       //min time in ms before is a hold
-         target:false     //target element,
-         capture:false    //Boolean, if true, event is trapped and doesn't bubble up
+         cb_hold: false,   //callback on hold
+         cb_up: false,     //callback on release
+         cb_move: false,   //callback on move
+         time: 1000,       //min time in ms before is a hold
+         target: false     //target element,
+         capture: false    //Boolean, if true, event is trapped and doesn't bubble up
      };
 
 #### Move
 > Default configuration for Move
 
      {
-         x:true,  //X axis
-         y:true, //Y axis  
+         x: true,  //X axis
+         y: true, //Y axis  
          cb_down: false,   //callback on hold
          cb_up: false,     //callback on release
          cb_move: false,   //callback on move      
