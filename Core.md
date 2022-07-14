@@ -92,22 +92,20 @@
      {
          ...
          "vapps":{
-              "stage:Stages.Stage":{"template":"Stage", "use":true, "home":"login", "scope":["public"], "theater":false}
+              "stage:Stages.Stage":{
+                   "template": "Stage", 
+                   "use": true, 
+                   "home": "login", 
+                   "placeholder": "#view",
+                   "scope": "public", 
+                   "theater": false
+              }
          },
          ...
      }
 
-> Or if you prefer
 
-     {
-         ...
-         "vapps":{
-              "_ID_OF_STAGE_:_CLASS_OF_STAGE_":{"template":_TEMPLATE_NAME_, "observe":_BOOL_, "use":_BOOL_, "home":_DEFAULT_URL_}
-         }
-         ...
-     }
-
-> The _home_ attribute defines the default route upon start of the application. It MUST have a default route.
+> The `home` attribute defines the default route upon start of the application. It MUST have a default route. `placeholder` defines the HTML selector of the template that will be used by the stage to display content.
 
 ## Templates
 
