@@ -136,9 +136,7 @@
 
       {...,
            preload:{
-                json:{
-                     path:"json/",
-                     files:["my.json"]
+                json:["my.json"]
                 }
            }, ...
      }
