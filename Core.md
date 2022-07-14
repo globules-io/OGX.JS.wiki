@@ -114,12 +114,12 @@
      {
          ...
          "preload":{           
-              "html":{
+              "html":[
                    "template.Stage1.html",
                    "template.News.html",
                    "template.User.html",
                    ...         
-               }
+               ]
          },
          ...
      }
@@ -158,7 +158,13 @@
           "scope":"admin manager"
      }}
 
-> Loose scope example (must have as least one)
+> Using scope expressions
+
+     {"something:Something":{
+          "scope":"(admin|manager)|(support+accessA)"
+     }}
+
+> Loose scope example (must have as least one), `deprecated`
 
      {"something:Something":{
           "scope":["admin", "manager"]
