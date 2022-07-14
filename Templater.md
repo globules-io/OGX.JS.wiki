@@ -14,7 +14,7 @@
 
      let array = [
           {age:20, age_hidden:false, name:'Paul', home:{state:'ON'}}, 
-          {age:50, age_hidden:true, name:'Gillian', home:{state:'BC'}}}
+          {age:50, age_hidden:true, name:'Gillian', home:{state:'BC'}}
      ];
 
 ## Templating an object
