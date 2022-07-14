@@ -33,7 +33,10 @@
 
      let template = '<span>{{$name}}</span><span>{{$age}}</span><span>{{$home.state}}</span>';
      let html = OGX.Templater.make(template, array[0]);
-     //<span>Paul</span><span>20</span><span>ON</span>
+
+> `html` becomes
+
+     <span>Paul</span><span>20</span><span>ON</span>
 
 
 ## Templating operations
