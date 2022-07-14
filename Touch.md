@@ -92,7 +92,7 @@
      }
 
 #### Hold
-> Default configuration for Hold
+> Default configuration for Hold. Hold can act as a drag and drop, as well.
 
      {
          cb_hold: false,   //callback on hold
