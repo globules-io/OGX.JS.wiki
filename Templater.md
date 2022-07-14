@@ -1,6 +1,6 @@
 >_OGX.JS_ contains its own templating engine, _OGX.Templater_ crafted into a separate component that is used by more than one component ([[OGX.DynamicList|DynamicList]], [[OGX.GroupedList|GroupedList]]...). It can also be used on demand to render _templatized_ objects. 
 
-> Templates can be stored and then pre-loaded and accessible throughout the app, by settings them in `app.json`. Check out this page for more info about preloading.
+> Templates can be stored and then pre-loaded and accessible throughout the app, by settings them in `app.json`. Check out [this page](https://github.com/globules-io/OGX.JS/wiki/Core) for more info about preloading.
 
      "preload": {
           "/html": [
