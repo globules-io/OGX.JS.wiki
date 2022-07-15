@@ -22,6 +22,13 @@
      let mytouch = this.touch.add('Drag', {limit_x:50, ...});
      let othertouch = this.touch.add('Move', {x: true, y: false, ...});
 
+> Note that you can assign an `id` to your touch if you want to get it from the touch list later on
+
+     this.touch.add('Drag', {id: 'myDrag'});
+
+     let touch = this.touch.get('myDrag');
+   
+
 ### Removing
 
 > To remove a touch behavior
