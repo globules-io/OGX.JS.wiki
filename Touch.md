@@ -33,7 +33,7 @@
 
 > To remove a touch behavior
 
-     this.touch.remove(mytouch);
+     this.touch.remove(touch_instance or touch_id);
 
 > To remove all behaviors
 
