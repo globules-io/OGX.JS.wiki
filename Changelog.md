@@ -1,6 +1,6 @@
 # Version 1.19
 ### 1.19.1
-### New Features
+#### New Features
 * [Touch] `Move` added additional properties in callback object (x, y, distX, distY, dirX, dirY)
 
 
