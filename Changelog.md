@@ -1,4 +1,9 @@
 # Version 1.19
+### 1.19.1
+### New Features
+* [Touch] `Move` added additional properties in callback object (x, y, distX, distY, dirX, dirY)
+
+
 ### 1.19.0
 #### Dependency revision
 > Starting at version 1.19, `ajax` is removed from the custom jQuery build. OGX.JS now uses `fetch` all across the framework. If you wish to continue using jQuery's ajax methods, feel free to overwrite the jQuery build in `www/js/lib/jquery` with the full production version. The custom build does NOT include these modules : `ajax, css/showHide, deprecated, wrap, effects and deferred`. This is a non breaking change unless you rely on these features within your own code.
