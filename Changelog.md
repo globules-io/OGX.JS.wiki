@@ -1,7 +1,7 @@
 # Version 1.19
 ### 1.19.1
 #### New Features
-* [Touch] `Move` and `Hold + Move` added additional attributes in callback object (x, y, distX, distY, dirX, dirY)
+* [Touch] `Move` and `Hold + Move` added additional attributes in callback object `x, y, distX, distY, dirX, dirY`
 
 
 ### 1.19.0
