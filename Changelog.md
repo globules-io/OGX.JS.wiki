@@ -2,6 +2,7 @@
 ### 1.19.1
 #### New Features
 * [Touch] `Move` and `Hold + Move` added additional attributes `x, y, distX, distY, dirX, dirY` in callback object
+* [List] added support to deep path sorting ie `list.order('travel.start', -1);`
 
 
 ### 1.19.0
