@@ -125,6 +125,17 @@
          state: 'auto'     //If set to manual, you have to enable/disable in your code, otherwise falls back onto the view functions
      };
 
+> Callback object
+
+     {
+        x: Point, //x coord 
+        y: Point, //y coord
+        distX: Int, //distance on X 
+        distY: Int, //distance on Y
+        dirX: 1|0|-1, //direction X
+        dirY: 1|0|-1 //direction Y
+    }
+
 #### State `1.19.0+`
 > If you do not want to worry about enabling and disabling the touch listeners, leave the state to `auto`. Setting `state` to `manual` will have you control when to enable and disable them, using the following code
    
