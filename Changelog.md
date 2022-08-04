@@ -1,7 +1,7 @@
 # Version 1.20
 ### 1.20.0
 #### New Features
-* [Calendar] `format` and `labels` of built in `layouts` can now be overridden in the config of the layout
+* [Calendar] `format` and `labels` of built-in `layouts` can now be overridden in the config of the layout
 
 #### Breaking Changes
 > Calendar layout and engine setup format has changed to allow custom parameters to a built-in layouts, without the need to create a custom layout. Before 1.20, only the engine could receive data via a config object
