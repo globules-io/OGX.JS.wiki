@@ -8,7 +8,7 @@
 
     {"layout":"WEEK_DAYS", "engine":"CUSTOM_ENGINE", "config":{}}
 
-> Since 1.20, both the layout and engine can be passed a custom object
+> Since 1.20, both the layout and engine can be passed a custom object. The layout and the engine must be declared by name now.
 
     {"layout":{"name":"WEEK_DAYS", "config":{}}, "engine":{"name":"CUSTOM_ENGINE", "config":{}}}
 
