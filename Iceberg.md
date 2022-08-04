@@ -56,9 +56,8 @@
           right:{width:"200px", "node:OML":{"default:Views.MyView":{html:'<div class="myclass"></div>'}}}
      };
 
-     let iceberg = this.create('Iceberg', config);
-     
-> Note that in this case you will have to pass the instance of the app/core to the component so the app can instantiate views in it.
+     let iceberg = this.create('Iceberg', config);     
+
 
 ## Events
    
