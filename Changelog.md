@@ -7,11 +7,11 @@
 > Calendar layout and engine setup format has changed to allow custom parameters to a built-in layout, without the need to create a custom layout
 > Before 1.20, only the engine could receive data via a config object
 
-  {"layout":"WEEK_DAYS", "engine":"CUSTOM_ENGINE", "config":{}}
+    {"layout":"WEEK_DAYS", "engine":"CUSTOM_ENGINE", "config":{}}
 
 > Since 1.20, both the layout and engine can be passed a custom object
 
-   {"layout":{"name":"WEEK_DAYS", "config":{}}, "engine":{"name":"CUSTOM_ENGINE", "config":{}}}
+    {"layout":{"name":"WEEK_DAYS", "config":{}}, "engine":{"name":"CUSTOM_ENGINE", "config":{}}}
 
 ***
 
