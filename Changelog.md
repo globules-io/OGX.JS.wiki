@@ -1,9 +1,11 @@
-# Version 1.19
-### 1.19.2
+# Version 1.20
+### 1.20.0
 #### New Features
 * [Calendar] `format` and `labels` of built in `layouts` can now be overridden in the config of the layout
 
+***
 
+# Version 1.19
 ### 1.19.1
 #### New Features
 * [Touch] `Move` and `Hold + Move` added additional attributes `x, y, distX, distY, dirX, dirY` in callback object
