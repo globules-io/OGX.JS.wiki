@@ -51,9 +51,9 @@
 
      let config = {
           el:_SELECTOR_, 
-          left:{width:"50%", "node:OML":{"default:Views.MyView":{template:"SomeTemplate"}}       
+          left:{width:"50%", "node:OML":{"default:Views.MyView":{template:"SomeTemplate"}}},      
           main:{"node:OML":{"default:Views.MyView":{template:"SomeTemplate"}}},
-          right:{width:"200px", "node:OML":{"default:Views.MyView":{html:'<div class="myclass"></div>'}
+          right:{width:"200px", "node:OML":{"default:Views.MyView":{html:'<div class="myclass"></div>'}}}
      };
 
      let iceberg = this.create('Iceberg', config);
