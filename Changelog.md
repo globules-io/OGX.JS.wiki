@@ -1,6 +1,6 @@
 # Version 1.19
 ### 1.19.2
-### New Features
+#### New Features
 * [Calendar] `format` and `labels` of built in `layouts` can now be overridden in the config of the layout
 
 
