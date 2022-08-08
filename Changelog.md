@@ -1,7 +1,7 @@
 # Version 1.20
 ### 1.20.0
 #### Experimental Features
-* [Workers] New object to create and execute `WebWorkers` on the fly
+* [Workers] New object to manage and execute `WebWorkers` on the fly
 
 #### New Features
 * [Calendar] `format` of built-in `layouts` can now be overridden in the config of the layout
