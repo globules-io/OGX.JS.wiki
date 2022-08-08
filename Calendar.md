@@ -81,6 +81,10 @@
 
       calendar.axis(_x_as__bool_, _y_as_bool_);
 
+> To re-render/refresh the Calendar
+
+     calendar.refresh();
+
 
 ### Multiple layouts
 
