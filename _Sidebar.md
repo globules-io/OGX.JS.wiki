@@ -25,6 +25,7 @@
    * [[Uxi|Uxi]]
    * [[View|View]]  
    * [[Window|Windows]]    
+   * [[Workers|Workers]]
 * Templating
    * [[Templater|Templater]]
    * [[Display|Display]]
