@@ -31,5 +31,10 @@
 
      OGX.Workers.remove(worker_id);
 
+### Limitations
+
+> No outside references can be used within the function. The function cannot be a class method referencing variables from within the class.
+
+
 
 
