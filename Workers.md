@@ -1,4 +1,4 @@
-> Starting at version 1.20, OGX.JS supports live `WebWorkers`. They can be used to run code in the background, declared in the foreground (with limitation). This feature is experimental.
+> Starting at version 1.20, OGX.JS supports live `WebWorkers`. They can be used to run code in the background, declared in the foreground (with limitations). This feature is experimental.
 
 > For now, no references to libraries or objects are supported. The function's scope is locked to itself.
 
@@ -11,7 +11,7 @@
 ### Create a worker
 
     const my_function = function(...){
-         //your code here
+         //your long and slow code here
     };
     const worker_id = OGX.Workers.add(my_function);
 
