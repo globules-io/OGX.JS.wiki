@@ -12,6 +12,7 @@
 
     const my_function = function(...){
          //your slow code here that you want to run in the background instead
+         return sometinng;
     };
     const worker_id = OGX.Workers.add(my_function);
 
