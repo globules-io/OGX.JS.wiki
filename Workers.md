@@ -13,6 +13,10 @@
     };
     const worker_id = OGX.Workers.add(my_function);
 
+> You can also specify a unique id when creating a worker
+
+    OGX.Workers.add(my_function, 'my_id');
+
 ### Call/Execute a worker
 
 > Depending on your function, you can pass parameters when calling a worker
