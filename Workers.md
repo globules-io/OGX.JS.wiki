@@ -11,7 +11,7 @@
 ### Create a worker
 
     const my_function = function(...){
-         //your long and slow code here
+         //your slow code here that you want to run in the background instead
     };
     const worker_id = OGX.Workers.add(my_function);
 
