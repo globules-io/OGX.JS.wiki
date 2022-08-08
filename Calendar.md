@@ -83,7 +83,7 @@
 
 > To re-render/refresh the Calendar
 
-     calendar.refresh();
+      calendar.refresh();
 
 
 ### Multiple layouts
