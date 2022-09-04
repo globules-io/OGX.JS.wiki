@@ -31,6 +31,13 @@
 
     OGX.Workers.add(myFunction, 'my_id', ['myfile.js']);
 
+> And you can also call a main file instead
+
+   OGX.Workers.add('my_script', 'my_id');
+
+> Note that in that case, your worker file should handle the parameters and sources on its own
+    
+
 ### Call/Execute a worker
 
 > Depending on your function, you can pass parameters when calling a worker
