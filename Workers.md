@@ -6,7 +6,7 @@
 
      OGX.Workers.add(_FUNCTION_, _OPTIONAL_ID_);
      OGX.Workers.remove(_ID_);
-     OGX.Workers.call(_ID_, _PARAMS_, _CALLBACK_);
+     OGX.Workers.call(_ID_, _CALLBACK_, _PARAMS_);
 
 ### Create a worker
 
