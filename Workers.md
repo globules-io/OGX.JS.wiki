@@ -33,7 +33,7 @@
 
 > And you can also call a main file instead
 
-   OGX.Workers.add('my_script', 'my_id');
+    OGX.Workers.add('my_script', 'my_id');
 
 > Note that in that case, your worker file should handle the parameters and sources on its own
     
