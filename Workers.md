@@ -27,7 +27,7 @@
 
     OGX.Workers.add(myFunction, 'my_id');
 
-> You can also reference some files or scripts in your worker (array expected)
+> You can also reference some files or scripts in your worker (array of file-path expected)
 
     OGX.Workers.add(myFunction, 'my_id', ['myfile.js']);
 
