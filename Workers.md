@@ -4,7 +4,7 @@
 
 ### Methods
 
-     OGX.Workers.add(_FUNCTION_, _OPTIONAL_ID_);
+     OGX.Workers.add(_FUNCTION_, _OPTIONAL_ID_, _OPTIONAL_SCRIPTS_);
      OGX.Workers.remove(_ID_);
      OGX.Workers.call(_ID_, _FNC_PARAMS_, _OPTIONAL_CALLBACK_, _OPTIONAL_PARAMS_);
 
@@ -26,6 +26,10 @@
     function myFunction(object){ ... }
 
     OGX.Workers.add(myFunction, 'my_id');
+
+> You can also reference some files or scripts in your worker (array exoected)
+
+    OGX.Workers.add(myFunction, 'my_id', ['myfile.js']);
 
 ### Call/Execute a worker
 
