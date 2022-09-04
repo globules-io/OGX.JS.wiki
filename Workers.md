@@ -28,7 +28,7 @@
           //do whatever with result
     }, optional_data);
 
-> Note that `optional_data` is only use function when using non anonymous functions
+> Note that `optional_data` is only useful when using non anonymous functions
 
 > `optional_data` is the optional parameter `_OPTIONAL_PARAMS_` when calling the worker
     
