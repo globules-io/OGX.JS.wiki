@@ -10,7 +10,8 @@
 
 ### Create a worker
 
-    const my_function = function(...){
+    const my_function = function(object){
+         //object is _FNC_PARAMS_
          //your slow code here that you want to run in the background instead
          return something;
     };
@@ -18,11 +19,11 @@
 
 > You can also specify a unique id when creating a worker
 
-    OGX.Workers.add(function(){...}, 'my_id');
+    OGX.Workers.add(function(object){...}, 'my_id');
 
 > You can also use non anonymous functions
 
-    function myFunction(){ ... }
+    function myFunction(object){ ... }
 
     OGX.Workers.add(myFunction, 'my_id');
 
