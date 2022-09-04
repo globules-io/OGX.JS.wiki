@@ -18,15 +18,21 @@
 
 > You can also specify a unique id when creating a worker
 
-    OGX.Workers.add(my_function, 'my_id');
+    OGX.Workers.add(function(){...}, 'my_id');
+
+> You can also use non anonymous functions
+
+    function myFunction(){ ... }
+
+    OGX.Workers.add(myFunction, 'my_id');
 
 ### Call/Execute a worker
 
 > Depending on your function, you can pass parameters when calling a worker
 
-    OGX.Workers.call(worker_id, 'whatever', function(result, optional_data){
+    OGX.Workers.call(worker_id, 'whatever', function(result){
           //do whatever with result
-    }, optional_data);
+    });
 
 > Note that `optional_data` is only useful when using non anonymous functions
 
