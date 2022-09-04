@@ -6,7 +6,7 @@
 
      OGX.Workers.add(_FUNCTION_, _OPTIONAL_ID_);
      OGX.Workers.remove(_ID_);
-     OGX.Workers.call(_ID_, _FNC_PARAMS_, _CALLBACK_, _CB_PARAMS_);
+     OGX.Workers.call(_ID_, _FNC_PARAMS_, _OPTIONAL_CALLBACK_, _OPTIONAL_PARAMS_);
 
 ### Create a worker
 
@@ -24,9 +24,13 @@
 
 > Depending on your function, you can pass parameters when calling a worker
 
-    OGX.Workers.call(worker_id, 'whatever', function(result){
+    OGX.Workers.call(worker_id, 'whatever', function(result, optional_data){
           //do whatever with result
-    });
+    }, optional_data);
+
+> Note that `optional_data` is only use function when using non anonymous functions
+
+> `optional_data` is the optional parameter `_OPTIONAL_PARAMS_` when calling the worker
     
 ### Destroy/Remove a Worker
 
