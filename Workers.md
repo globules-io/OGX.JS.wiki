@@ -1,5 +1,6 @@
 > Starting at version 1.20, OGX.JS supports live `WebWorkers`. They can be used to run code in the background, declared in the foreground (with limitations). 
->All paths are relative to root.The function's scope is locked to itself. This feature is experimental.
+
+>All paths are relative to root. The function's scope is locked to itself. This feature is experimental.
 
 ### Methods
 
