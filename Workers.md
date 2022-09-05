@@ -52,9 +52,3 @@
 ### Destroy/Remove a Worker
 
      OGX.Workers.remove(worker_id);
-
-### Limitations
-
-> No outside references can be used within the function. The function cannot be a class method referencing variables from within the class. Libraries cannot be referenced, even OGX.JS classes. Both anonymous and named functions are supported.
-
-
