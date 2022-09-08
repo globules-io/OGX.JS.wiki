@@ -25,6 +25,7 @@
 * [App] fix issue if App is created without config object
 * [Tree] fix issue when creating an empty Tree
 * [Tree] fix issue with selection and icons
+* [Tree] fix issue with scroller on new tree
 
 ***
 
