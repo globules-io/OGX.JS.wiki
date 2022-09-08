@@ -26,6 +26,7 @@
 * [Tree] fix issue when creating an empty `Tree`
 * [Tree] fix issue with selection and icons
 * [Tree] fix issue with `Scroller` on new tree
+* [Tree] `icons` now handled via `css`
 
 ***
 
