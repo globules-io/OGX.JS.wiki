@@ -47,29 +47,35 @@
      
      {  
           mode:_OPERATING_MODE_, //Either file (doesn't have children) or folder
-          icons:{open:_CSS_CLASS_, close:_CSS_CLASS_}}, //Either icons or icon, read bellow
-          icon:_CSS_CLASS_
      }
         
-> If your item is operating as a `folder`, meaning it can have children, you can either use the `icons` property to store the icons for this item for its two different states, open or close. If you wish to use the same icon, or don't change the icon based on the state, use `icon` instead. Note that if your operating mode is `file` then you must use `icon` and not `icons` since the `file` operating mode only has one state.
-
 > Here is a basic `types` configuration for a simple folder and files tree.
 
      let types = {
-          root:{mode:"folder", icons:{open:"folder_opened", close:"folder_closed"}},
-          folder:{mode:"folder", icons:{open:"folder_opened", close:"folder_closed"}},
-          file:{mode:"file", icon:"file"}
+          root:{mode:"folder"},
+          folder:{mode:"folder"},
+          file:{mode:"file"}
      };
 
 > A third optional `empty` icon property is available for items of `folder` mode, which can be used to display a closed and empty item. In this case, the icons property is to be defined as follow:
 
-     folder:{mode:"folder", icons:{open:"folder_opened", close:"folder_closed", empty:"folder_closed_empty"}}
+     folder:{mode:"folder"}} 
 
-> Note that since icon states are declared as CSS classes, your icons should be set as background images in the CSS class, such as
+> You can use the `data-compound` attribute, to style your items
 
-     .folder_opened{
-          background-image:url('folder_opened.svg');
-     }     
+     .ogx_tree_item[data-compound="root-open"] .ogx_tree_item_icon {
+         background-image: url('../../themes/io-globules-ogx/dark/img/folder_open.svg');
+     }
+     .ogx_tree_item[data-compound="root-closed"] .ogx_tree_item_icon {
+          background-image: url('../../themes/io-globules-ogx/dark/img/folder_closed.svg');
+     }
+     .ogx_tree_item[data-compound="folder-open"] .ogx_tree_item_icon {
+           background-image: url('../../themes/io-globules-ogx/dark/img/folder_open.svg');
+     }
+     .ogx_tree_item[data-compound="folder-closed"] .ogx_tree_item_icon {
+          background-image: url('../../themes/io-globules-ogx/dark/img/folder_closed.svg');
+     }
+}     
 
 ### Tree data format
 
