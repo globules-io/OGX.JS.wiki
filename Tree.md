@@ -77,7 +77,7 @@
      }
 }  
 
-> When an item is selected, a css class `ogx_tree_selected_item` is assigned to the `icon`     
+> When an item is selected, a css class `ogx_tree_selected_item` is assigned to the sub element `.ogx_tree_item > .ogx_tree_item_content` of an item
 
 ### Tree data format
 
