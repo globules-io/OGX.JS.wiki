@@ -22,7 +22,8 @@
 
 #### Bug Fixes
 * [Touch] fix issue with Swipe and Carousel
-* [App] fix crash if App is created without config object
+* [App] fix issue if App is created without config object
+* [Tree] fix issue when creating an empty Tree
 
 ***
 
