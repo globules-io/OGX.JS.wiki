@@ -37,7 +37,7 @@
           icon_path:_STRING_, //The path to your image folder where icons are stored,
           icon_size:_INT_, //Optional, the icon width, defaults to 30
           types:_OBJECT_, //Object of icon types, see types subsection,
-          tree:_OBJECT_ //Optional, The actual tree data/structure
+          data:_OBJECT_ //Optional, The actual tree data/structure
           show_root:_BOOLEAN_ //Optional, defaults to true
      };
 
