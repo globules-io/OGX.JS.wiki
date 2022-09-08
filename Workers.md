@@ -1,4 +1,4 @@
-> Starting at version 1.20, OGX.JS supports live `WebWorkers`. They can be used to run code in the background, declared in the foreground (with limitations). Functions are supported, but object/class methods are not.
+> Starting at version 1.20, OGX.JS supports live `WebWorkers`. They can be used to run code in the background, declared in the foreground (with limitations). **Functions are supported, but object/class methods are not**.
 
 >All paths are relative to root. The function's scope is locked to itself. This feature is experimental.
 
