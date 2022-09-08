@@ -75,7 +75,9 @@
      .ogx_tree_item[data-compound="folder-closed"] .ogx_tree_item_icon {
           background-image: url('../../themes/io-globules-ogx/dark/img/folder_closed.svg');
      }
-}     
+}  
+
+> When an item is selected, a css class `ogx_tree_selected_item` is assigned to the `icon`     
 
 ### Tree data format
 
