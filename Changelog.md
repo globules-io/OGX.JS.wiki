@@ -28,6 +28,9 @@
 * [Tree] fix issue with `Scroller` on new tree
 * [Tree] `icons` now handled via `css`
 
+#### Other changes
+* [Theme] default theme updated to version `1.2.61`
+
 ***
 
 # Version 1.19
