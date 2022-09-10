@@ -4,17 +4,6 @@
 * [Workers] New object to manage and execute `WebWorkers` on the fly
 
 #### New Features
-* [Calendar] `format` of built-in `layouts` can now be overridden in the config of the layout
-* [Calendar] custom layout can now receive a config object
-* [OSE] new keyword `method` to target a `Uxi`'s `method`, format `{{method METHOD_NAME UXI_ID:UXI_TYPE}}`
-* [DynamicList] added `onSelect` and `onUnselect` methods, and `callbacks.select`, `callbacks.unselect` in `config`
-* [Tabs] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select`, `callbacks.add`, `callbacks.remove` in `config`
-* [Tags] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select`, `callbacks.add`, `callbacks.remove` in `config`
-* [Tree] added `onSelect`, `onUnselect`, `onOpen`, `onClose`, `onMove` methods, and `callbacks.select`, `callbacks.unselect`, `callbacks.open`, `callbacks.close`, `callbacks.move` in `config`
-* [Dots] added `onSelect` method, and `callbacks.select` in `config`
-* [Roulette] added `onChange` method, and `callbacks.change` in `config`
-* [Switch] added `onChange` method, and `callbacks.change` in `config`
-
 > Starting at version 1.20, events for most `Uxi`'s now have an equivalent method, if you do not wish to use events. You can set your callbacks in the config when creating a `Uxi`, i.e., for `DynamicList` if you are creating at runtime:
 
      {
@@ -33,6 +22,17 @@
                "select:OSE" : "{{method the_method_of_my_view myView:View}}"
           }
      }
+
+* [Calendar] `format` of built-in `layouts` can now be overridden in the config of the layout
+* [Calendar] custom layout can now receive a config object
+* [OSE] new keyword `method` to target a `Uxi`'s `method`, format `{{method METHOD_NAME UXI_ID:UXI_TYPE}}`
+* [DynamicList] added `onSelect` and `onUnselect` methods, and `callbacks.select`, `callbacks.unselect` in `config`
+* [Tabs] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select`, `callbacks.add`, `callbacks.remove` in `config`
+* [Tags] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select`, `callbacks.add`, `callbacks.remove` in `config`
+* [Tree] added `onSelect`, `onUnselect`, `onOpen`, `onClose`, `onMove` methods, and `callbacks.select`, `callbacks.unselect`, `callbacks.open`, `callbacks.close`, `callbacks.move` in `config`
+* [Dots] added `onSelect` method, and `callbacks.select` in `config`
+* [Roulette] added `onChange` method, and `callbacks.change` in `config`
+* [Switch] added `onChange` method, and `callbacks.change` in `config`
 
 
 #### Breaking Changes
