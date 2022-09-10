@@ -15,7 +15,7 @@
           }
      }
 
-> You can also use the new `OSE` `method` keyword to target a `Uxi`'s method when creating via a route, such as, for a method of the view instance
+> You can also use the new `OSE` `method` keyword to target a `Uxi`'s method when creating from `OML`, such as, for a method of the view instance
 
      {
           ..., 
