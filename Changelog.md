@@ -7,6 +7,7 @@
 * [Calendar] `format` of built-in `layouts` can now be overridden in the config of the layout
 * [Calendar] custom layout can now receive a config object
 * [OSE] new keyword `method` to target a `Uxi`'s `method`, format `{{method METHOD_NAME UXI_ID:UXI_TYPE}}`
+* [DynamicList] added `onSelect` and `onUnselect` methods, and `callbacks.select` , `callbacks.unselect` in `config`
 
 #### Breaking Changes
 > Calendar layout and engine setup format has changed to allow custom parameters to built-in layouts, without the need to create a custom layout. Before 1.20, only the engine could receive data via a config object
