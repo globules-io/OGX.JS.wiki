@@ -33,6 +33,7 @@
       crumb
       echo
       uxi
+      method (_1.20+_)
       for cyclable as [index or object or value] [object or value] 
       mongogx
       scope
