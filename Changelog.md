@@ -24,7 +24,7 @@
      {
           ..., 
           "callbacks" : {
-               "select:OSE" : "{{method select myUxi:View}}"
+               "select:OSE" : "{{method the_method_of_the_view myUxi:View}}"
           }
      }
 
