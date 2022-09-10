@@ -7,9 +7,10 @@
 * [Calendar] `format` of built-in `layouts` can now be overridden in the config of the layout
 * [Calendar] custom layout can now receive a config object
 * [OSE] new keyword `method` to target a `Uxi`'s `method`, format `{{method METHOD_NAME UXI_ID:UXI_TYPE}}`
-* [DynamicList] added `onSelect` and `onUnselect` methods, and `callbacks.select` , `callbacks.unselect` in `config`
-* [Tabs] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select` , `callbacks.add` `callbacks.remove` in `config`
-* [Tags] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select` , `callbacks.add` `callbacks.remove` in `config`
+* [DynamicList] added `onSelect` and `onUnselect` methods, and `callbacks.select`, `callbacks.unselect` in `config`
+* [Tabs] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select`, `callbacks.add`, `callbacks.remove` in `config`
+* [Tags] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select`, `callbacks.add`, `callbacks.remove` in `config`
+* [Tree] added `onSelect`, `onUnselect`, `onOpen`, `onClose`, `onMove` methods, and `callbacks.select`, `callbacks.unselect`, `callbacks.open`, `callbacks.close`, `callbacks.move` in `config`
 * [Dots] added `onSelect` method, and `callbacks.select` in `config`
 * [Roulette] added `onChange` method, and `callbacks.change` in `config`
 * [Switch] added `onChange` method, and `callbacks.change` in `config`
