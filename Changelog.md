@@ -14,8 +14,8 @@
      {
           ..., 
           "callbacks" : {
-               "select" : FUNCTION
-               "unselect" : FUNCTION
+               "select" : YOUR_FUNCTION
+               "unselect" : YOUR_FUNCTION
           }
      }
 
