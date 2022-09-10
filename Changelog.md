@@ -9,6 +9,26 @@
 * [OSE] new keyword `method` to target a `Uxi`'s `method`, format `{{method METHOD_NAME UXI_ID:UXI_TYPE}}`
 * [DynamicList] added `onSelect` and `onUnselect` methods, and `callbacks.select` , `callbacks.unselect` in `config`
 
+> Events for most `Uxi`'s now have an equivalent method, if you do not wish to use events. You can set your callbacks in the config when creating a `Uxi`, such as, in the case of `DynamicList`:
+
+     {
+          ..., 
+          "callbacks" : {
+               "select" : FUNCTION
+               "unselect" : FUNCTION
+          }
+     }
+
+> You can also use the new `OSE` `method` keyword to target a `Uxi`'s method, such as, for a method of the view instance
+
+     {
+          ..., 
+          "callbacks" : {
+               "select:OSE" : "{{method select myUxi:View}}"
+          }
+     }
+
+
 #### Breaking Changes
 > Calendar layout and engine setup format has changed to allow custom parameters to built-in layouts, without the need to create a custom layout. Before 1.20, only the engine could receive data via a config object
 
