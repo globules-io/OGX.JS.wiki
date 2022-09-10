@@ -90,13 +90,13 @@
 ### uxi
 > The `uxi` keyword is used to point to a live object.
 
-      uxi uxiName:uxiType
+      uxi uxiID:uxiType
       uxi mySwitch:Switch
 
 ### method `1.20.0+`
 > The `method` keyword is used to point to a live object's method.
 
-      method methodName uxiName:uxiType
+      method methodName uxiID:uxiType
       uxi toggle mySwitch:Switch
 
 
