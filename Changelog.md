@@ -34,6 +34,7 @@
 * [GridSwiper] added `onUp`, `onDown`, `onLeft`, `onRight` methods, and `callbacks.up`, `callbacks.down`, `callbacks.left`, `callbacks.right` in `config`
 * [NestList] added `onOpen`, `onClose` method, and `callbacks.open`, `callbacks.close` in `config`
 * [Calendar] added `onSelect`,` onUnselect` method, and `callbacks.select`, `callbacks.unselect` in `config`
+* [Carousel] added `onChange` method, and `callbacks.change` in `config`
 * [Dots] added `onSelect` method, and `callbacks.select` in `config`
 * [Roulette] added `onChange` method, and `callbacks.change` in `config`
 * [Switch] added `onChange` method, and `callbacks.change` in `config`
