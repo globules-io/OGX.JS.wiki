@@ -31,6 +31,7 @@
 * [Tags] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select`, `callbacks.add`, `callbacks.remove` in `config`
 * [Iceberg] added `onUp`, `onDown`, `onLeft`, `onRight`, `onRestore` methods, and `callbacks.up`, `callbacks.down`, `callbacks.left`, `callbacks.right`, `callbacks.restore` in `config`
 * [Tree] added `onSelect`, `onUnselect`, `onOpen`, `onClose`, `onMove` methods, and `callbacks.select`, `callbacks.unselect`, `callbacks.open`, `callbacks.close`, `callbacks.move` in `config`
+* [GridSwiper] added `onUp`, `onDown`, `onLeft`, `onRight` methods, and `callbacks.up`, `callbacks.down`, `callbacks.left`, `callbacks.right` in `config`
 * [NestLost] added `onOpen`, `onClose` method, and `callbacks.open`, `callbacks.close` in `config`
 * [Dots] added `onSelect` method, and `callbacks.select` in `config`
 * [Roulette] added `onChange` method, and `callbacks.change` in `config`
