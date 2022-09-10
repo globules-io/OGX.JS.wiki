@@ -33,7 +33,7 @@
       crumb
       echo
       uxi
-      method 1.20+
+      method
       for cyclable as [index or object or value] [object or value] 
       mongogx
       scope
@@ -90,8 +90,15 @@
 ### uxi
 > The `uxi` keyword is used to point to a live object.
 
-      uxi myDynamicList:DynamicList
-      uxi #mySwitch:Switch
+      uxi uxiName:uxiType
+      uxi mySwitch:Switch
+
+### method `1.20.0+`
+> The `method` keyword is used to point to a live object's method.
+
+      method methodName uxiName:uxiType
+      uxi toggle mySwitch:Switch
+
 
 ### loop
 > The `loop` keyword is used to loop or cycle over an array or an object. For an array of images as object
