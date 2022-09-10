@@ -97,7 +97,7 @@
 > The `method` keyword is used to point to a live object's method.
 
       method methodName uxiID:uxiType
-      uxi toggle mySwitch:Switch
+      method toggle mySwitch:Switch
 
 
 ### loop
