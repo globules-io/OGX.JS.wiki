@@ -8,6 +8,7 @@
 * [Calendar] custom layout can now receive a config object
 * [OSE] new keyword `method` to target a `Uxi`'s `method`, format `{{method METHOD_NAME UXI_ID:UXI_TYPE}}`
 * [DynamicList] added `onSelect` and `onUnselect` methods, and `callbacks.select` , `callbacks.unselect` in `config`
+* [Tags] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select` , `callbacks.add` `callbacks.remove` in `config`
 * [Dots] added `onSelect` method, and `callbacks.select` in `config`
 * [Roulette] added `onChange` method, and `callbacks.change` in `config`
 * [Switch] added `onChange` method, and `callbacks.change` in `config`
