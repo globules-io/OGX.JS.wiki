@@ -9,6 +9,7 @@
 * [OSE] new keyword `method` to target a `Uxi`'s `method`, format `{{method METHOD_NAME UXI_ID:UXI_TYPE}}`
 * [DynamicList] added `onSelect` and `onUnselect` methods, and `callbacks.select` , `callbacks.unselect` in `config`
 * [Dots] added `onSelect` method, and `callbacks.select` in `config`
+* [Roulette] added `onChange` method, and `callbacks.change` in `config`
 
 > Events for most `Uxi`'s now have an equivalent method, if you do not wish to use events. You can set your callbacks in the config when creating a `Uxi`, i.e., for `DynamicList` if you are creating at runtime:
 
