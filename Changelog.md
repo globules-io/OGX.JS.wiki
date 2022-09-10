@@ -30,6 +30,7 @@
 * [Tabs] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select`, `callbacks.add`, `callbacks.remove` in `config`
 * [Tags] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select`, `callbacks.add`, `callbacks.remove` in `config`
 * [Tree] added `onSelect`, `onUnselect`, `onOpen`, `onClose`, `onMove` methods, and `callbacks.select`, `callbacks.unselect`, `callbacks.open`, `callbacks.close`, `callbacks.move` in `config`
+* [NestLost] added `onOpen`, `onClose` method, and `callbacks.open`, `callbacks.close` in `config`
 * [Dots] added `onSelect` method, and `callbacks.select` in `config`
 * [Roulette] added `onChange` method, and `callbacks.change` in `config`
 * [Switch] added `onChange` method, and `callbacks.change` in `config`
