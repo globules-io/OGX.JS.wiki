@@ -9,7 +9,7 @@
 * [OSE] new keyword `method` to target a `Uxi`'s `method`, format `{{method METHOD_NAME UXI_ID:UXI_TYPE}}`
 * [DynamicList] added `onSelect` and `onUnselect` methods, and `callbacks.select` , `callbacks.unselect` in `config`
 
-> Events for most `Uxi`'s now have an equivalent method, if you do not wish to use events. You can set your callbacks in the config when creating a `Uxi`, such as, in the case of `DynamicList`:
+> Events for most `Uxi`'s now have an equivalent method, if you do not wish to use events. You can set your callbacks in the config when creating a `Uxi`, i.e., for `DynamicList` if you are creating at runtime:
 
      {
           ..., 
@@ -19,7 +19,7 @@
           }
      }
 
-> You can also use the new `OSE` `method` keyword to target a `Uxi`'s method, such as, for a method of the view instance
+> You can also use the new `OSE` `method` keyword to target a `Uxi`'s method when creating via a route, such as, for a method of the view instance
 
      {
           ..., 
