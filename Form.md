@@ -8,10 +8,10 @@
      {
          template:'<span class="row"><span class="label">{{$prop}}</span>{{$html}}</span>',
          types: {
-             boolean : {html: '<span class="{{$prop}}"></span>', oml:'{"default .{{$prop}}:Switch":{"name" : "{{$prop}}", "val":{{$val}} }}'},
-             string : {html: '<input type="text" name="{{$prop}}" value="{{$val}}">'},
-             number : {html: '<input type="number" name="{{$prop}}" value="{{$val}}">'},
-             array : {html: '<span class="{{$prop}}"></span>', oml:'{"default .{{$prop}}:Tags":{"name" : "{{$prop}}", "current_tags":{{$val}} }}'}
+             boolean : {html: '<span class="{{$name}}"></span>', oml:'{"default .{{$name}}:Switch":{"name" : "{{$prop}}", "val":{{$val}} }}'},
+             string : {html: '<input type="text" name="{{$prop}}" value="{{$val}}" {{$required}} {{$pattern}} {{$readonly}}>'},
+             number : {html: '<input type="number" name="{{$prop}}" value="{{$val}} {{$required}} {{$pattern}} {{$readonly}}">'},
+             array : {html: '<span class="{{$name}}"></span>', oml:'{"default .{{$name}}:Tags":{"name" : "{{$prop}}", "current_tags":{{$val}} }}'}
          }
      }
 
