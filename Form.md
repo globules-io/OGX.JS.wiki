@@ -1,4 +1,4 @@
-> `Form` is an helper object to deal with fields and forms specially on mobile. It can be used as a static class to control an HTML form (static form), or as an OML instance (dynamic form) that will generate the form. `OGX.Form` doesn't need to be instantiated, it is built as a static class. 
+> `Form` is a helper object to deal with fields and forms specially on mobile. It can be used as a static class to control an HTML form (static form), or as an OML instance (dynamic form) that will generate the form. `OGX.Form` doesn't need to be instantiated, it is built as a static class. 
 
 ## Dynamic Forms `1.20.0+`
 > You can enerate forms using predefined types of controls for each type of value. Here's the default configuration per type. Note that the OML tag for this object will be `FormInstance`
