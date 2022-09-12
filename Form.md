@@ -32,12 +32,19 @@
               readonly: false,
               required : true,
               pattern: '[0-9]+',
-              validate: true
-              ...
+              fullpath: false,          
+              ... all other properties from default config
           }          
      });
 
-> For more information about the config object, scroll down to `Config`. Note that `readonly`, `pattern` and `required` are only available when creating a dynamic form.
+> For more information about the config object, scroll down to `Config`. Note that `readonly`, `pattern`, `required`, `fullpath` are only available when creating a dynamic form. 
+
+>`fullpath` when set to `true` will display the entire path to the propery, such as
+
+     {server:{version:'1.0.0'}}
+
+> Will output as label `server.version`
+     
 
 ## Static Forms
 
