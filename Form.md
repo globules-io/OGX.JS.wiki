@@ -1,4 +1,20 @@
-> Forms is an helper object to deal with fields and forms specially on mobile. It doesn't need to be instantiated, it is built as a static class.
+## Static Forms
+
+> Forms is an helper object to deal with fields and forms specially on mobile. It doesn't need to be instantiated, it is built as a static class. For most purposes, creating a HTML form in a `Template` and binding the form to `OGX.Form` is the easiest method.
+
+## Dynamic Forms
+> You can also generate forms using predefined types of controls for each type of value. Here's the default configuration per type
+
+     {
+         template:'<span class="row"><span class="label">{{$prop}}</span>{{$html}}</span>',
+         types: {
+             boolean : {html: '<span class="{{$prop}}"></span>', oml:'{"default .{{$prop}}:Switch":{"name" : "{{$prop}}", "val":{{$val}} }}'},
+             string : {html: '<input type="text" name="{{$prop}}" value="{{$val}}">'},
+             number : {html: '<input type="number" name="{{$prop}}" value="{{$val}}">'},
+             array : {html: '<span class="{{$prop}}"></span>', oml:'{"default .{{$prop}}:Tags":{"name" : "{{$prop}}", "current_tags":{{$val}} }}'}
+         }
+     }
+
 
 ## Fields
 
