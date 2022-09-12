@@ -27,7 +27,14 @@
 
 > You can also pass a config object for the entire form, when creating the instance
 
-     let form_instance = OGX.Form.fromObject(obj, this, '.my_selector', {validate:true, fields:{...});
+     let form_instance = OGX.Form.fromObject(obj, this, '.my_selector', {validate:true, fields:{
+          name:{
+              required : true,
+              pattern: '[0-9]+'
+          }          
+     });
+
+> For more information about the config object, scroll down to `Config`
 
 ## Static Forms
 
