@@ -4,7 +4,7 @@
 
      OGX.Form.bindForm({...});
 
-## Dynamic Forms
+## Dynamic Forms `1.20.0+`
 > You can also generate forms using predefined types of controls for each type of value. Here's the default configuration per type.
 
      {
@@ -19,105 +19,6 @@
 
 > You can overwrite each type as you like. In this config, booleans are handled via a `Switch`, strings and number via `HTML input`, and arrays via `Tags`. 
 
-
-## Fields
-
-> Binding a <b>text</b> field (and variants such as tel, email, password...) is generally used if you want to save the information that was entered by the end user, without requiring to tap/click on a button or any other step to save the data.
-
-     OGX.Form.bindField(_CONFIG_);
-     OGX.Form.unbindField(_SELECTOR_); //if `_SELECTOR_` is not passed, the method acts as a shortcut to `unbindAll('field')`
-     OGX.Form.unbindAll('field');
-
-
-### Config
-
-> The expected _CONFIG_ object is as follow
-
-     {
-          el:false, //Mandatory, the selector
-          allowed:Regex, //Optional, allowed chars, defaults to /[0-9a-zA-Z‘’'"à-úÀ-Ú\\-\\!\\.\\?\\#\\@\\$\\:\\(\\)\\/_,;%' ]/
-          forbidden:false, //Optional, regex, forbidden chars 
-          mask:false, //Optional, see masking
-          mask_char:_STRING_, //Optional, the char to use for the masking, see masking
-          paste:true, //Optional, allow paste
-          autocomplete:true, //Optional, allow autocomplete
-          multiline:false, //Optional, multiline
-          validate:false, //Optional, return a valid flag based on pattern attribute
-          input_cb:false, //Optional, the callback to call upon input change 
-          change_cb:false, //Optional, the callback to call upon field value change 
-          wait:1000, //Optional, the delay before a change is considered a change      
-          diff:true, //Optional, only triggers change if the field value after wait differs  
-          max:2500, //Optional, the max length for the value
-          type:'string|number|int|bool', //Optional, forces a type
-          params:null, //Optional extra parameters
-     }
-
-> Binding a field listens to its changes and broadcasts (or calls a callback) the change after a certain time. It also broadcasts (or calls a callback) if the key enter is pressed.
-
->In the following example, we listen to a field that will call a function once the value of the field is considered final either by waiting 1500ms after the last input or by pressing return
-
-     function onFieldChange(__obj, __extra_param){
-          //passes
-          {
-               obj:{property:value}, 
-               property:value
-               value:value,
-               el:_HTML_ELEMENT_
-          } 
-          //such as, for a field named "first_name"
-          {
-               obj:{first_name:'Jack'}, 
-               property:'first_name',
-               value:'Jack',
-               el:_HTML_ELEMENT_
-          }          
-     }
-
-     OGX.Form.bindField({
-          el:'input[name="first_name"]',           
-          change_cb:onFieldChange, 
-          wait:1500
-     });
-
->If you don't want to use callbacks, you can listen to your field as usual and the "change" event will be replaced by `Form` "change" event and will fire after 1500ms or by pressing the return key.
-
-
-     $('input[name="first_name"]').on('change', function(__e){
-          console.log($(this).val()); //The value of the field
-     });
-
->The input_cb is fired when the user presses a key (same as 'input' event) if you wish to use this shortcut.
-
-### Restricting Fields
-
-> There are two ways to restrict inputs on fields. You either pass the _allowed_ and/or _forbidden_ flags in the config of a bind while binding a field, or you can use the _restrictField_ method. It is recommended to always use the _bindField_ method but if you only want to restrict and not listen to this field, you can use the (smaller) _restrictField_ method.
-
-> You can also restrict the input on any element (input fields and _contenteditable_ elements), if you wish, for instance, to allow only certain characters to be typed.  
-
-     OGX.Form.restrictField(_CONFIG_);
-     OGX.Form.unrestrictField(_SELECTOR_);
-
-> So to restrict to letters only with a max of 100 characters, pass
-
-     let config = {el:'input[name="first_name"]', allowed:/[a-zA-Z]/, max:100}; 
-
-> If you'd rather work with forbidden chars, use the forbidden parameter instead and omit the allowed parameter
-
-     let config = {el:'input[name="first_name"]', forbidden:/[<>]/, max:100}; 
-
-> Note that if _allowed_ if set, forbidden will be ignored.
-
-> You can also use the _pattern_ attribute for input fields, in this case, the regular expression from this attribute super classes the options and the _forbidden_ flag will be ignored.
-
-> Also you can set the parameter _autocomplete_ to true if you want to allow auto complete and _paste_ if you want to allow paste on the field.
-
-### Masking
-
-> You also mask a field by setting a mask such as (in case of a North American phone number)
-
-     {..., mask:'%%%-%%%-%%%%', mask_char:'%', ...}
-
-> Note that the default _mask_char_ is already set to '%' but you can change it to whatever you want.
 
 ## Forms
 
@@ -272,6 +173,107 @@
           valid:true|false,
           error:_OBJECT_ //only if !valid
       }
+
+
+## Fields
+
+> Binding a <b>text</b> field (and variants such as tel, email, password...) is generally used if you want to save the information that was entered by the end user, without requiring to tap/click on a button or any other step to save the data.
+
+     OGX.Form.bindField(_CONFIG_);
+     OGX.Form.unbindField(_SELECTOR_); //if `_SELECTOR_` is not passed, the method acts as a shortcut to `unbindAll('field')`
+     OGX.Form.unbindAll('field');
+
+
+### Config
+
+> The expected _CONFIG_ object is as follow
+
+     {
+          el:false, //Mandatory, the selector
+          allowed:Regex, //Optional, allowed chars, defaults to /[0-9a-zA-Z‘’'"à-úÀ-Ú\\-\\!\\.\\?\\#\\@\\$\\:\\(\\)\\/_,;%' ]/
+          forbidden:false, //Optional, regex, forbidden chars 
+          mask:false, //Optional, see masking
+          mask_char:_STRING_, //Optional, the char to use for the masking, see masking
+          paste:true, //Optional, allow paste
+          autocomplete:true, //Optional, allow autocomplete
+          multiline:false, //Optional, multiline
+          validate:false, //Optional, return a valid flag based on pattern attribute
+          input_cb:false, //Optional, the callback to call upon input change 
+          change_cb:false, //Optional, the callback to call upon field value change 
+          wait:1000, //Optional, the delay before a change is considered a change      
+          diff:true, //Optional, only triggers change if the field value after wait differs  
+          max:2500, //Optional, the max length for the value
+          type:'string|number|int|bool', //Optional, forces a type
+          params:null, //Optional extra parameters
+     }
+
+> Binding a field listens to its changes and broadcasts (or calls a callback) the change after a certain time. It also broadcasts (or calls a callback) if the key enter is pressed.
+
+>In the following example, we listen to a field that will call a function once the value of the field is considered final either by waiting 1500ms after the last input or by pressing return
+
+     function onFieldChange(__obj, __extra_param){
+          //passes
+          {
+               obj:{property:value}, 
+               property:value
+               value:value,
+               el:_HTML_ELEMENT_
+          } 
+          //such as, for a field named "first_name"
+          {
+               obj:{first_name:'Jack'}, 
+               property:'first_name',
+               value:'Jack',
+               el:_HTML_ELEMENT_
+          }          
+     }
+
+     OGX.Form.bindField({
+          el:'input[name="first_name"]',           
+          change_cb:onFieldChange, 
+          wait:1500
+     });
+
+>If you don't want to use callbacks, you can listen to your field as usual and the "change" event will be replaced by `Form` "change" event and will fire after 1500ms or by pressing the return key.
+
+
+     $('input[name="first_name"]').on('change', function(__e){
+          console.log($(this).val()); //The value of the field
+     });
+
+>The input_cb is fired when the user presses a key (same as 'input' event) if you wish to use this shortcut.
+
+### Restricting Fields
+
+> There are two ways to restrict inputs on fields. You either pass the _allowed_ and/or _forbidden_ flags in the config of a bind while binding a field, or you can use the _restrictField_ method. It is recommended to always use the _bindField_ method but if you only want to restrict and not listen to this field, you can use the (smaller) _restrictField_ method.
+
+> You can also restrict the input on any element (input fields and _contenteditable_ elements), if you wish, for instance, to allow only certain characters to be typed.  
+
+     OGX.Form.restrictField(_CONFIG_);
+     OGX.Form.unrestrictField(_SELECTOR_);
+
+> So to restrict to letters only with a max of 100 characters, pass
+
+     let config = {el:'input[name="first_name"]', allowed:/[a-zA-Z]/, max:100}; 
+
+> If you'd rather work with forbidden chars, use the forbidden parameter instead and omit the allowed parameter
+
+     let config = {el:'input[name="first_name"]', forbidden:/[<>]/, max:100}; 
+
+> Note that if _allowed_ if set, forbidden will be ignored.
+
+> You can also use the _pattern_ attribute for input fields, in this case, the regular expression from this attribute super classes the options and the _forbidden_ flag will be ignored.
+
+> Also you can set the parameter _autocomplete_ to true if you want to allow auto complete and _paste_ if you want to allow paste on the field.
+
+### Masking
+
+> You also mask a field by setting a mask such as (in case of a North American phone number)
+
+     {..., mask:'%%%-%%%-%%%%', mask_char:'%', ...}
+
+> Note that the default _mask_char_ is already set to '%' but you can change it to whatever you want.
+
 
 ### Additional Methods
 
