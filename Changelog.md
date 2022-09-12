@@ -4,6 +4,7 @@
 * [Workers] New object to manage and execute `WebWorkers` on the fly
 
 #### New Features
+##### events vs callbacks
 > Starting at version 1.20, events for most `Uxi`'s now have an equivalent method, if you do not wish to use events. It also opens more possibility, like adding some of your business logic in `OML`.
 > You can now set your callbacks in the config when creating a `Uxi`, i.e., for `DynamicList` if you are creating at runtime:
 
