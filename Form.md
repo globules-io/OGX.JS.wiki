@@ -17,6 +17,13 @@
 
      OGX.Form.defaults
 
+> To create a dynamic form (from an Object) from within a `Uxi`
+
+     let obj = {name:'something', weight:55, sizes:['small', 'medium', 'large']};
+     let form_instance = OGX.Form.fromObject(obj, this, '.my_selector');
+     form_instance.onChange = function(obj){ ... };      
+
+
 ## Static Forms
 
 > You can also bind a form to `Form` which will prevent the default _submit_ behavior.
