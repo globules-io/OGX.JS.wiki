@@ -29,6 +29,7 @@
 
      let form_instance = OGX.Form.fromObject(obj, this, '.my_selector', {validate:true, fields:{
           name:{
+              readonly: false,
               required : true,
               pattern: '[0-9]+',
               ...
