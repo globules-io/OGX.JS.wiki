@@ -13,7 +13,9 @@
          }
      }
 
-> You can overwrite each type as you like. In this config, booleans are handled via a `Switch`, strings and number via `HTML input`, and arrays via `Tags`. 
+> You can overwrite each type as you like. In this config, booleans are handled via a `Switch`, strings and number via `HTML input`, and arrays via `Tags`. To overwrite, simply edit the object
+
+     OGX.Form.defaults
 
 ## Static Forms
 
