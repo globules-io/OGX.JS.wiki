@@ -23,8 +23,11 @@
 
      let obj = {name:'something', weight:55, sizes:['small', 'medium', 'large']};
      let form_instance = OGX.Form.fromObject(obj, this, '.my_selector');
-     form_instance.onChange = function(obj){ ... };      
+     form_instance.onChange = function(obj){ ... };     
 
+> You can also pass a config object for the entire form, when creating the instance
+
+     let form_instance = OGX.Form.fromObject(obj, this, '.my_selector', {validate:true, fields:{...});
 
 ## Static Forms
 
