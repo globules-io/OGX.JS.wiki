@@ -30,11 +30,12 @@
      let form_instance = OGX.Form.fromObject(obj, this, '.my_selector', {validate:true, fields:{
           name:{
               required : true,
-              pattern: '[0-9]+'
+              pattern: '[0-9]+',
+              ...
           }          
      });
 
-> For more information about the config object, scroll down to `Config`
+> For more information about the config object, scroll down to `Config`. Note that `readonly`, `pattern` and `required` are only available when creating a dynamic form.
 
 ## Static Forms
 
