@@ -6,7 +6,10 @@
 > You can enerate forms using predefined types of controls for each type of value. Here's the default configuration per type. Note that the OML tag for this object will be `FormInstance`
 
      {
-         template:'<span class="row"><span class="label">{{$prop}}</span>{{$html}}</span>',
+         templates:{
+              row: '<span class="row"><span class="label">{{$prop}}</span>{{$html}}</span>',
+              form: '<form>{{$rows}}</form>'
+         },
          types: {
              boolean : {html: '<span class="{{$name}}"></span>', oml:'{"default .{{$name}}:Switch":{"name" : "{{$prop}}", "val":{{$val}} }}'},
              string : {html: '<input type="text" name="{{$prop}}" value="{{$val}}" {{$required}} {{$pattern}} {{$readonly}}>'},
