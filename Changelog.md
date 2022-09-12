@@ -24,7 +24,7 @@
           }
      }
 
-> Another new feature that was missing, was the ability to create dynamic forms on the fly. So far, forms relied on Templates. See the Form section for mpore info
+> Another new feature that was missing, was the ability to create dynamic forms on the fly. So far, forms relied on Templates. Now you can generate forms using OGX objects to control each type of field. See the Form section for mpore info
 
      let myFormInstance = OGX.Form.fromObject(MY_OBJECT, PARENT_UXI, SELECTOR);
      myFormInstance.onChange = function(obj){...};
