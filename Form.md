@@ -1,11 +1,7 @@
-## Static Forms
-
-> Forms is an helper object to deal with fields and forms specially on mobile. It doesn't need to be instantiated, it is built as a static class. For most purposes, creating a HTML form in a `Template` and binding the form to `OGX.Form` is the easiest method.
-
-     OGX.Form.bindForm({...});
+> `Form` is an helper object to deal with fields and forms specially on mobile. It can be used as a static class to control an HTML form (static form), or as an OML instance (dynamic form) that will generate the form. `OGX.Form` doesn't need to be instantiated, it is built as a static class. 
 
 ## Dynamic Forms `1.20.0+`
-> You can also generate forms using predefined types of controls for each type of value. Here's the default configuration per type.
+> You can enerate forms using predefined types of controls for each type of value. Here's the default configuration per type. Note that the OML tag for this object will be `FormInstance`
 
      {
          template:'<span class="row"><span class="label">{{$prop}}</span>{{$html}}</span>',
@@ -19,8 +15,7 @@
 
 > You can overwrite each type as you like. In this config, booleans are handled via a `Switch`, strings and number via `HTML input`, and arrays via `Tags`. 
 
-
-## Forms
+## Static Forms
 
 > You can also bind a form to `Form` which will prevent the default _submit_ behavior.
 
