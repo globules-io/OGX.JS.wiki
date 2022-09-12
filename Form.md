@@ -32,6 +32,7 @@
               readonly: false,
               required : true,
               pattern: '[0-9]+',
+              validate: true
               ...
           }          
      });
