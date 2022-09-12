@@ -5,7 +5,7 @@
      OGX.Form.bindForm({...});
 
 ## Dynamic Forms
-> You can also generate forms using predefined types of controls for each type of value. Here's the default configuration per type
+> You can also generate forms using predefined types of controls for each type of value. Here's the default configuration per type.
 
      {
          template:'<span class="row"><span class="label">{{$prop}}</span>{{$html}}</span>',
@@ -16,6 +16,8 @@
              array : {html: '<span class="{{$prop}}"></span>', oml:'{"default .{{$prop}}:Tags":{"name" : "{{$prop}}", "current_tags":{{$val}} }}'}
          }
      }
+
+> You can overwrite each type as you like. In this config, booleans are handled via a `Switch`, strings and number via `HTML input`, and arrays via `Tags`. 
 
 
 ## Fields
