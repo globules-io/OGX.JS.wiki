@@ -24,6 +24,12 @@
           }
      }
 
+> Another new feature that was missing, was the ability to create dynamic forms on the fly. So far, forms relied on Templates. See the Form section for mpore info
+
+     let myFormInstance = OGX.Form.fromObject(MY_OBJECT, PARENT_UXI, SELECTOR);
+     myFormInstance.onChange = function(obj){...};
+
+
 * [OSE] new keyword `method` to target a `Uxi`'s `method`, format `{{method METHOD_NAME UXI_ID:UXI_TYPE}}`
 * [DynamicList] added `onSelect` and `onUnselect` methods, and `callbacks.select`, `callbacks.unselect` in `config`
 * [Tabs] added `onSelect`, `onAdd`, `onRemove` methods, and `callbacks.select`, `callbacks.add`, `callbacks.remove` in `config`
@@ -37,6 +43,7 @@
 * [Dots] added `onSelect` method, and `callbacks.select` in `config`
 * [Roulette] added `onChange` method, and `callbacks.change` in `config`
 * [Switch] added `onChange` method, and `callbacks.change` in `config`
+* [Form] new `FormInstance` subclass created from `fromObject` method
 
 #### Other Changes
 * [Calendar] `format` of built-in `layouts` can now be overridden in the config of the layout
