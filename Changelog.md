@@ -3,6 +3,7 @@
 #### Bug Fixes
 * [Roulette] fix missing placeholder `onSelect` method
 
+
 ### 1.20.0
 #### Experimental Features
 * [Workers] New object to manage and execute `WebWorkers` on the fly
