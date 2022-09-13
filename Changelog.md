@@ -50,6 +50,7 @@
 #### Other Changes
 * [Calendar] `format` of built-in `layouts` can now be overridden in the config of the layout
 * [Calendar] custom layout can now receive a config object
+* [OSE] prevent reserved keywords interferring with scripts
 
 
 #### Breaking Changes
