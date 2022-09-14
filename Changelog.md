@@ -2,6 +2,7 @@
 ### 1.20.1
 #### Bug Fixes
 * [Roulette] fix missing placeholder `onSelect` method
+* [Touch] fix missing some default parameters
 
 
 ### 1.20.0
