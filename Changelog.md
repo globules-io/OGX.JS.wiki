@@ -3,9 +3,11 @@
 #### Bug Fixes
 * [Roulette] fix missing placeholder `onSelect` method
 * [Touch] fix missing some default parameters
+* [FormInstance] fix broken default OMLs
 
 #### Other changes
 * [Tree] `types` without `display` fallback onto default display
+* [FormInstance] added support to array of objects as cyclable
 
 
 ### 1.20.0
