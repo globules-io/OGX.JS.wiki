@@ -3,6 +3,8 @@
 #### Bug Fixes
 * [Roulette] fix missing placeholder `onSelect` method
 * [Touch] fix missing some default parameters
+
+#### Other changes
 * [Tree] `types` without `display` fallback onto default display
 
 
