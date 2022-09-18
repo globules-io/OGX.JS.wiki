@@ -1,4 +1,11 @@
 # Version 1.20
+### 1.20.2
+#### Bug Fixes
+* [DynamicList] fix no selection returned if no key was set
+
+#### Other changes
+* [DynamicList] added `key` method to get/set key
+
 ### 1.20.1
 #### Bug Fixes
 * [Roulette] fix missing placeholder `onSelect` method
