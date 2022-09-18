@@ -68,7 +68,9 @@
       list.findDelete('id', 10, 1); //key is not set, expects combo property/val
       list.findDelete(10, 1); //key is set, no need to pass a property here unless not targetting 'id'
  
+> You can also set the key on the fly
 
+     list.key('id');
 
 
 >For the rest of the documentation, please consider the following _super array_ (simple array acceptable too)
@@ -116,6 +118,7 @@
     list.replaceAt(_INDEX_, _OBJ_) //Replace an object given index
     list.refreshAt(_INDEX_) //Renders item at index
     list.getElement(_PROPERTY_, _VALUE_); //Return HTML element of first found property/value combo
+    list.key(*); //Sets the key (use before passing a list)
 
 ## Select
     list.select(_PROPERTY_, _VALUE_); //Adds items to selection array and return it (or object if single mode)
