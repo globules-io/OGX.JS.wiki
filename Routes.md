@@ -25,12 +25,12 @@
 
      "stage1/users/(id:[0-9]+)/profile":{
            ...,
-           "data:OSE":"{{crumb id}}
+           "data:OSE":"{{crumb id}}"
       }
 
 > For instance, to load a json document based on the id based on the crumb
 
-      "data:OSE":"{{json crumb id}}
+      "data:OSE":"{{json crumb id}}"
 
 
 > Important thing to remember here. If you choose the name your property `data` for the captured data, then any templating done over the view will use that data object.
