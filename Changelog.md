@@ -8,7 +8,7 @@
 
 ### 1.20.1
 #### Bug Fixes
-* [Roulette] fix missing placeholder `onSelect` method
+* [Roulette] fix missing callback placeholder `onSelect` method
 * [Touch] fix missing some default parameters
 * [FormInstance] fix broken default OMLs
 
