@@ -132,6 +132,24 @@
 
      ogx prepare
 
+> You can skip some elements
+
+     ogx prepare skip images fonts
+
+> You can save this preference, so every time you use ogx prepare, the same elements are skipped
+
+     ogx prepare skip images fonts --save
+
+> To remove the elements to skip
+
+     ogx prepare skip --reset
+
+> You can also clear your `preload` node from `app.json` by doing 
+
+     ogx prepare clear
+ 
+> Note that `clear` does not `reset` any skip preference
+
 ### Compress
 
 > Back up and compress files contained in the following folders, then links the compressed files in `index.html`
