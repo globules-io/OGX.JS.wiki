@@ -1,5 +1,7 @@
 # Version 1.21
 ### 1.21.0
+#### New Features
+* [Popup] new methods `width` and `height` overriding `config.width` and `config.height`
 
 ***
 
