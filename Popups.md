@@ -93,6 +93,11 @@
 
      width:'300px|600|100%';
 
+> You can also change the size on the fly by doing
+
+     my_popup.width(500);
+     my_popup.height(600);
+
 ## OML
 
 > To create more complex Popups, you can use the `node:OML` property and pass it an `OML` tree. Popups only generate a single placeholder. Configuration for 1 View in the body
