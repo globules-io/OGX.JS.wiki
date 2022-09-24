@@ -98,7 +98,7 @@
      my_popup.width(500);
      my_popup.height(600);
 
-> You can retrieve a dimension by using the `width` or `height` method with parameters. Note that if you used a size expression, it will return the size expression. To get the computer size, use `my_popup.el.width()` or `my_popup.el.height()`.
+> You can retrieve a dimension by using the `width` or `height` method with parameters. Note that if you used a size expression, it will return the size expression. To get the computed size, use `my_popup.el.width()` or `my_popup.el.height()`.
 
 ## OML
 
