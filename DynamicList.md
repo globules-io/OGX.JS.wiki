@@ -350,8 +350,8 @@
 
       ...,
       "stage/myroute": {
-           "default:Views.MyView": {
-                "id": "#list",
+           "default #list:Views.MyView": {
+                "id": "list",
                 "template": "MyTemplate",
                 "node:OML":{
                      "#myselector:DynamicList":{
