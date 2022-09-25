@@ -1,4 +1,6 @@
-> Here is the component skeleton to use to benefit from the framework architecture.
+> `OGX.JS` is easily extendable with your own custom components, that can themselves extend some of the base classes of the framework.
+
+## Skeleton
 
 >`MyComponent` is used to define your custom component but it could be anything, just make sure you do not use one of the keywords already declared within the framework (Carousel, View, etc...).
 
