@@ -30,7 +30,7 @@
      };
 
 ## OML
-> You can then create your component via `OML`, from a route, or at runtime
+> You can then create your component via `OML`, from a route
 
      {
            "default:MyComponent":{
@@ -42,6 +42,18 @@
                 }
            }
      }
+
+> Or at runtime, ie, from a `View`
+
+     let obj = this.create('MyComponent', {
+           el: '#my_element', 
+           id : "whatever"
+     });
+
+       
+
+
+
 
 
  
