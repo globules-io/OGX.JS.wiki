@@ -55,8 +55,8 @@
    * [[Tags|Tags]]
    * [[Tree|Tree]]
    * [[TreedList|TreedList]]   
-   * [[CustomComponent|CustomComponent]]
-   * [[ExtraComponents|https://github.com/globules-io/OGX.Components/wiki]]
+   * [[Custom Component|CustomComponent]]
+   * [[Extra Components|https://github.com/globules-io/OGX.Components/wiki]]
 * Helpers
    * [[Color|Color]]
    * [[Data|Data]]
