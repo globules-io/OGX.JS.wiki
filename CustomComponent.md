@@ -56,6 +56,7 @@
     let obj = this.create('MyComponent', {
            el: '#my_element', 
            id : 'whatever',
+           template : 'myComponentTmeplate',
            'node:OML': {
                 'default .list:DynamicList':{
                      id: 'my_list',
