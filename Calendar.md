@@ -69,6 +69,14 @@
 
       calendar.val('2023-04-05');    
 
+> To set the selected date without re-rendering
+
+      calendar.val('2023-04-05', false);    
+
+> To reset the selected date
+
+      calendar.resetSelection();
+
 > Retrieve displayed date
 
       let date = calendar.display();
