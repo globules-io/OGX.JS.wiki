@@ -2,7 +2,7 @@
 
 ## Skeleton
 
->`MyComponent` is used to define your custom component but it could be anything, just make sure you do not use one of the keywords already declared within the framework (Carousel, View, etc...).
+>`MyComponent` is used to define your custom component but it could be anything, just make sure you do not use one of the keywords already declared within the framework (Carousel, View, etc...). Here we extend the default `Uxi` class, required to add to display, and the `Touch` class.
 
      require('MyComponent', 'Uxi', 'Touch');
      OGX.MyComponent = function(__config){
