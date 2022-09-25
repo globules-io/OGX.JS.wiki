@@ -54,7 +54,7 @@
 
 ## Sub-components
 
-> If you create children within the `OML` of your component, you can retrieve the instance within your component. In this case, we create our component and use a template that has a `.list` element in it.
+> If you create children within the `OML` of your component, you can retrieve the instances within your component. In this case, we create our component and use a template that has a `.list` element in it.
 
     let obj = this.create('MyComponent', {
            el: '#my_element', 
@@ -72,7 +72,7 @@
            }
      });
 
-> Accession children component from your component
+> Accession children components from your component
 
      require('MyComponent', 'Uxi', 'Touch');
      OGX.MyComponent = function(__config){
