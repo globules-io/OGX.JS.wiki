@@ -51,6 +51,38 @@
            ...
      });
 
+> If you create children within the `OML` of your component, you can retrieve the instance within your component. In this case, we create our component and use a template that has a `.list` element in it.
+
+    let obj = this.create('MyComponent', {
+           el: '#my_element', 
+           id : 'whatever',
+           'node:OML': {
+                'default .list:DynamicList':{
+                     id: 'my_list',
+                     key: '_id',
+                     display: {
+                          template: 'my_template',
+                          css: 'my_css'
+                     }
+                }
+           }
+     });
+
+> From the component
+
+     require('MyComponent', 'Uxi', 'Touch');
+     OGX.MyComponent = function(__config){
+          construct(this, 'MyComponent');
+          'use strict';  
+           let list;
+              
+           this.construct = function(){
+                list = this.children('DynamicList')[0];
+                //OR
+                list = app.cfind('DynamicList', 'my_list');
+           };  
+      };
+
        
 
 
