@@ -47,7 +47,8 @@
 
      let obj = this.create('MyComponent', {
            el: '#my_element', 
-           id : "whatever"
+           id : 'whatever',
+           ...
      });
 
        
