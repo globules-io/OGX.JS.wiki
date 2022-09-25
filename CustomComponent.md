@@ -29,5 +29,19 @@
            ...           
      };
 
+## OML
+> You can then create your component via `OML`, from a route, or at runtime
+
+     {
+           "default:MyComponent":{
+                "id" : "whatever",
+                "template" : optional_template
+                "data" : optional_data,
+                "node:OML":{
+                     //optional subtree of objects/components to use within
+                }
+           }
+     }
+
 
  
