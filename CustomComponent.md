@@ -51,6 +51,9 @@
            ...
      });
 
+
+## Sub-components
+
 > If you create children within the `OML` of your component, you can retrieve the instance within your component. In this case, we create our component and use a template that has a `.list` element in it.
 
     let obj = this.create('MyComponent', {
