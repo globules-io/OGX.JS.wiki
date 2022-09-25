@@ -9,10 +9,19 @@
           construct(this, 'MyComponent');
           'use strict';  
 
-           //here you can override all the method from Uxi such as enable, disable, contruct...    
+           //here you can override all the method from Uxi such as enable, disable, contruct...               
            this.construct = function(){};  
+
+           //called when the component appears on screen, and/or parent been enabled
            this.enable = function(){};
+
+           //called when the component disappears off screen, and/or parent been disabled
            this.disable = function(){}; 
+
+           //called when the parent resizes
+           this.resize = function(){};
+
+           //called when the component is destroyed by the framework
            this.destroy = function(){};         
            ...           
      };
