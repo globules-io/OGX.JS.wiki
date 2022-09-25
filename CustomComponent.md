@@ -18,6 +18,9 @@
            //called when the component disappears off screen, and/or parent been disabled
            this.disable = function(){}; 
 
+           //called when the component is enabled or disabled, clone method
+           this.ux = function(boolean){};
+
            //called when the parent resizes
            this.resize = function(){};
 
