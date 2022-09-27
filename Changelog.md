@@ -4,6 +4,7 @@
 * [Popup] new methods `width` and `height` overriding `config.width` and `config.height`
 * [Calendar] new method `resetSelection`
 * [Calendar] new switch for method `val` to skip the rendering
+* [Template] is now a separate class that Views extend by default
 
 ***
 
