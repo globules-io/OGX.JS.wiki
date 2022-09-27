@@ -57,6 +57,36 @@
 
 > The `mode` option defines the selection mode. `'single'` stands for only one item selected at a time, `'multi'` for multiple selection and `'toggle'` to only have one item at a time that you can unselect as well. `hit` triggers the event and returns data but never selects the item in the list.
 
+
+#### display
+> There are multiple display modes. If all the items of the list inherit the same template, or HTML markup, you set it up like this
+
+     "display" : {
+          "template" : "Mytemplate",
+           //template OR html
+          "html" : "<span>{{$name}}</span>"         
+          "css" : "my_css"
+     }
+
+> However, if you wish to render a non uniform list of objects using multiple templates or markups, you need to bind it to a property and set the display per value of the property. The following is taken from the demo app where the `display` is bound to a property `type` of each item.
+
+            "display":{"bind":"type"},     
+            "displays":{
+                "ad":{"template":"Ad", "css":"ab"},
+                "post":{"template":"Post", "css":"user user_post"},
+                "galery":{
+                    "oml":{
+                        "default:Carousel":{
+                            "dots":true
+                        }
+                    },
+                    "placeholder":{
+                        "images":{"default:Html":{"html":"<span class=\"galery_img\" style=\"background-image:url({{$images}});\"></span>"}}
+                    }
+                }
+            }
+
+
 #### key
 
 >You should provide a `key` every time your objects have a unique value (such as an id). If no unique key is not provided, the list auto assigns a unique id that is removed if you retrieve the list. For instance, if your list of objects is a list of users with unique property `id`, you should set your list this way
