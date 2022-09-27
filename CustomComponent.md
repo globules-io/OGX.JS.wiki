@@ -72,7 +72,7 @@
            }
      });
 
-> Accession children components from your component
+> Accessing children components from your component
 
      require('MyComponent', 'Uxi', 'Touch');
      OGX.MyComponent = function(__config){
