@@ -4,7 +4,7 @@
 
 > Views by default extend 
 
-      Uxi, PLaceholder, Overlay, Touch;
+      Uxi, Template, Placeholder, Overlay, Touch;
 
 
 ## Skeleton
