@@ -70,21 +70,21 @@
 
 > However, if you wish to render a non uniform list of objects using multiple templates or markups, you need to bind it to a property and set the display per value of the property. The following is taken from the demo app where the `display` is bound to a property `type` of each item. Each type has a different `display` and some even use `OML`
 
-            "display":{"bind":"type"},     
-            "displays":{
-                "ad":{"template":"Ad", "css":"ab"},
-                "post":{"template":"Post", "css":"user user_post"},
-                "galery":{
-                    "oml":{
-                        "default:Carousel":{
-                            "dots":true
-                        }
-                    },
-                    "placeholder":{
-                        "images":{"default:Html":{"html":"<span class=\"galery_img\" style=\"background-image:url({{$images}});\"></span>"}}
+     "display":{"bind":"type"},     
+     "displays":{
+          "ad":{"template":"Ad", "css":"ab"},
+          "post":{"template":"Post", "css":"user user_post"},
+          "galery":{
+               "oml":{
+                    "default:Carousel":{
+                         "dots":true
                     }
+                },
+                "placeholder":{
+                     "images":{"default:Html":{"html":"<span class=\"galery_img\" style=\"background-image:url({{$images}});\"></span>"}}
                 }
             }
+        }
 
 
 #### key
