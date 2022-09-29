@@ -270,12 +270,19 @@
 >__MODE__ is the comparison mode or the filtering mode. To check out the supported modes, please refer to [[List|List]] under _Filtering modes_.
 
 #### Binding with OML
-> You can also use OML to setup your binds
+> You can also use OML to setup your binds, here an input field filters by `user.first_name`
 
      "user.first_name:Bind": {
           "object": "#my_filters input[name=\"first_name\"]",
           "mode": "in"
       }
+
+> Binding other components with OML, here a `Tag` component `my_tags` filters by `user.tags`
+
+     "user.tags:Bind" : {
+         "object:OSE": "{{uxi my_tags:Tags}}",
+         "mode": "in"
+     }
 
 
 ## Reorder
