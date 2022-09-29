@@ -284,15 +284,15 @@
 
 > Like any other components, you can look them up using the `find` method. To look up at the app level
 
-     app.find(OGX.Popup.NAME, 'my_popup');
+     app.find('Popup', 'my_popup');
 
 > To retrieve directly from the app's cache
 
-     app.cfind(OGX.Popup.NAME, 'my_popup');
+     app.cfind('Popup', 'my_popup');
 
 > To lookup from within where the Popup was instanced
 
-     this.find(OGX.Popup.NAME, 'my_popup');
+     this.find('Popup', 'my_popup');
 
 > You can also use the value of the static
 
@@ -304,12 +304,12 @@
 
 > You can hide or show a popup by finding it and then calling the method. If you created the popup within a `Uxi` then you can directly look it up, otherwise you can use the `app` object to lookup the popup over the entire application.
 
-     this.find(OGX.Popup.NAME, 'my_popup_id').show();
-     app.cfind(OGX.Popup.NAME, 'my_popup_id').show();
+     this.find('Popup', 'my_popup_id').show();
+     app.cfind('Popup', 'my_popup_id').show();
 
 > If you are reusing the popup
 
-     let popup = this.find(OGX.Popup.NAME, 'my_popup_id');
+     let popup = this.find('Popup', 'my_popup_id');
      popup.hide();
 
 > You can also hide and show popups without removing them, in the case you have a workflow with multiple popups and you wish to switch from one to the other.
