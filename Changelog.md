@@ -9,6 +9,7 @@
 
 #### Bug Fixes
 * [Popup] fix transition preventing resize
+* [CalendarEngines] proper label `ddd` for `MONTH_DAYS` layout
 
 ***
 
