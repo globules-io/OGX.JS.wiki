@@ -7,6 +7,9 @@
 * [Template] is now a separate class that Views extend by default
 * [Placeholder] now supports multiple sub nodes per placeholder
 
+#### Bug Fixes
+* [Popup] fix transition preventing resize
+
 ***
 
 # Version 1.20
