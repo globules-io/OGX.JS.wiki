@@ -298,21 +298,21 @@
                               "dots":false,
                               "node:OML":[
                                     {"default:Templates.Subscription":{
-                                         "data:Data":"{{&item}}"
+                                         "data:OSE":"{{&item}}"
                                     }},
                                     {"default:Templates.Settings":{
-                                         "id:Data":"#settings_{{&item._id}}",
-                                         "data:Data":"{{&item}}",
+                                         "id:OSE":"#settings_{{&item._id}}",
+                                         "data:OSE":"{{&item}}",
                                          "node:OML":{
                                               "#settings_{{&item._id}} .list:DynamicList":{
-                                                   "id:Data":"subscription_{{&item._id}}",
+                                                   "id:OSE":"subscription_{{&item._id}}",
                                                    "key":"_id",   
                                                    "as":"renewal",                                               
                                                    "display":{
                                                         "template":"Renewal",
                                                         "css":"renewal"
                                                     },
-                                                   "list:Data":"{{&renewal.subList}}"
+                                                   "list:OSE":"{{&renewal.subList}}"
                                           }                                  
                                     }}
                               ]
