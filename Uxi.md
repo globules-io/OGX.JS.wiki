@@ -234,6 +234,22 @@
          //my content has changed once!
      });
 
+#### ObserveSize 1.21.0
+> A method to observe size change , stops when the element stops changing size.
+
+     instance.observeSize(dimensions, callback, end_only, target);
+
+> `callback` is optional
+
+> `end_only` if set to `true`, the `callback` will only fire at the end of the resizing, optional
+
+> `target`, optional, another element to observe than the default element
+
+> A practical example
+  
+     instance.observeSize(['width'], function(){ ... });
+    
+
     
 
 
