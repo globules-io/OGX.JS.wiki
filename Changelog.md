@@ -6,7 +6,6 @@
 * [Calendar] new switch for method `val` to skip the rendering
 * [Template] is now a separate class that Views extend by default
 * [Placeholder] now supports multiple sub nodes per placeholder
-* [Uxi] new method `observeSize` independent of animations, transitions or any other effect
 
 #### Bug Fixes
 * [Popup] fix transition preventing resize
