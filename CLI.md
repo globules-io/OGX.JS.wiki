@@ -53,7 +53,7 @@
 
 ### Rename
 
-> To rename files and update them up in your OGX.JS project
+> To rename files and update them up in your OGX.JS project (OML files, JSON files, Views, Stages, Controllers and app.json)
 
       ogx rename view MyView MyNewName
       ogx rename template MyTemplate MyNewName
