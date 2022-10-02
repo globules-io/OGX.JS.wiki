@@ -234,7 +234,7 @@
          //my content has changed once!
      });
 
-#### ObserveSize 1.21.0
+#### ObserveSize `1.21.0`
 > A method to observe size change , stops when the element stops changing size.
 
      instance.observeSize(dimensions, callback, end_only, target);
