@@ -11,6 +11,9 @@
 * [Popup] fix transition preventing resize
 * [CalendarEngines] proper label `ddd` for `MONTH_DAYS` layout
 
+### Other changes
+* [install] fix `fonts` and `themes` missing if the project already had `www` upon install
+
 ***
 
 # Version 1.20
