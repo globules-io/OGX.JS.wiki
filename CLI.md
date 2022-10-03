@@ -15,6 +15,9 @@
       //install or update OGX.JS for current project/folder
       ogx update --force
 
+      //OR you can alternatively use the master dev version
+      ogx update --dev
+
       //init default structure
       ogx init
 
