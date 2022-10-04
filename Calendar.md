@@ -39,8 +39,6 @@
           layout:_INT_ //Optonal, the default layout, defaults to 0
      };
 
-     //stand alone
-     let calendar = new OGX.Calendar(config);
 
      //from a Uxi
      let calendar = this.create('Calendar', config);
