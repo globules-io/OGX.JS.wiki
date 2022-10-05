@@ -104,7 +104,7 @@
 
 > To create more complex Popups, you can use the `node:OML` property and pass it an `OML` tree. Popups only generate a single placeholder. Configuration for 1 View in the body
 
-     "[id]:Popup":{
+     {"[id]:Popup":{
           "width":INT|STRING(px, %), 
           "height":INT|STRING(px, %), 
           "drag":BOOL, 
