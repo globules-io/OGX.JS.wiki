@@ -45,7 +45,7 @@
 
 > You can build simple popups without using `OML`, by using the `html` or `template` properties, such as
 
-      "[id]:Popup":{
+      {"[id]:Popup":{
           "width":INT|STRING(px, %), 
           "height":INT|STRING(px, %), 
           "drag":BOOL, 
