@@ -28,6 +28,8 @@
         }         
      }  
 
+> You can of course as have other sub nodes in each template, or even other OGX Objects instead.
+
 
 ### Sub-files
 > Subfiles can be merged into any OML node, by settings the value of the `node:OML` as simple string, or as OSE expression. Both lines produce the same result
