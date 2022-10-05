@@ -17,7 +17,7 @@
 
 > Example
 
-      "#selector:Carousel":{ 
+      {"#selector:Carousel":{ 
            "id":"someid"     
            "index":0,        
            "node:OML":[
