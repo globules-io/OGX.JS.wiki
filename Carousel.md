@@ -24,12 +24,17 @@
                 {"default:Views.Dummy":{
                      "id":"viewA", 
                       "template":"Dummy", 
-                      "data":{"word":"Hello"}
+                      "data":{"word":"Panel 1"}
                 }},
                 {"default:Views.Dummy":{
                       "id":"viewB",
                       "template":"Dummy", 
-                      "data":{"word":"Goodbye"}
+                      "data":{"word":"Panel 2"}
+                }},
+                {"default:Views.Dummy":{
+                      "id":"viewC",
+                      "template":"Dummy", 
+                      "data":{"word":"Panel 3"}
                 }}                        
             ]            
       }  
