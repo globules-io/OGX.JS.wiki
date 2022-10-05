@@ -53,7 +53,7 @@
           "swipe":BOOL, 
           "show":BOOL,
           "html":"<span>Hello!</span>"
-      }
+      }}
 
 > Example - Create a simple popup of 400px x 300px with custom HTML in it, on the current stage.
 
