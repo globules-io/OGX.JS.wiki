@@ -175,7 +175,7 @@
 
 > Binding  a simple input element to a DynamicList
 
-     "#mylist:DynamicList":{
+     {"#mylist:DynamicList":{
           ...,
           "name:Bind":{
                "object":"input[name=\"name\"]",
@@ -183,22 +183,22 @@
                "mode":"in",
                "min_length":2
           }
-     }
+     }}
 
 > Binding a Uxi to the list as control
 
-     "#mylist:DynamicList":{
+     {"#mylist:DynamicList":{
           ...,
           "active:Bind":{
                "object:OSE":"{{uxi test_switch:Switch}}",
                "action":"filter",
                "mode":"eq"
           }
-     }
+     }}
 
 > Binding multiple controls, in this case, filter a `date` by using a range (`start_date` and `end_date`)
 
-     "#mylist:DynamicList":{
+     {"#mylist:DynamicList":{
           ...,
           "date:Bind":[
                {
@@ -212,9 +212,7 @@
                     "mode":"lte"
                }
           ]
-     }
-
-
+     }}
 
 
 ### Scope & Fork
