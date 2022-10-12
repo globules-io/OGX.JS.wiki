@@ -3,7 +3,7 @@
 >`OGX.Form` doesn't need to be instantiated, it is built as a static class. 
 
 ## Dynamic Forms `1.20.0+`
-> You can enerate forms using predefined types of controls for each type of value. Here's the default configuration per type. Note that the OML tag for this object will be `FormInstance`
+> You can generate forms using predefined types of controls for each type of value. Here's the default configuration per type. Note that the OML tag for this object will be `FormInstance`
 
      {
          templates:{
