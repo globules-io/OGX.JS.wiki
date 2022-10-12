@@ -1,4 +1,8 @@
 # Version 1.21
+### 1.21.1
+#### New Features
+* [Form] field config `type` can be set to `json` and used with other components like `Tags`
+
 ### 1.21.0
 #### New Features
 * [Popup] new methods `width` and `height` overriding `config.width` and `config.height`
