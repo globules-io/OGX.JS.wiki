@@ -78,6 +78,8 @@
 
      tags.val();
 
+> Note that if you are using `Tags` within a `HTML Form`, then you should set the field `type` to `json` in the config of the field.
+
 ## Methods
 
      tags.tags(_ARRAY_); //Get/Set auto complete tags
