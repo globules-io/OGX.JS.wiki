@@ -245,7 +245,7 @@
 
 > To retrieve an object (such as a View) from a Popup, do
 
-     app.cfind('Popup', 'my_popup').find(OGX.View.NAME, 'MyView');
+     app.cfind('Popup', 'my_popup').find('View', 'MyView');
 
 > Or you can also look that view up from a parent `Uxi`
 
