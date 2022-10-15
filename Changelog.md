@@ -1,7 +1,7 @@
 # Version 1.22
 ### 1.22.0
 
-#### Breaking Changes
+#### Other Changes
 * [Chat] is now removed from the core framework and moved to extra components
 
 ***
