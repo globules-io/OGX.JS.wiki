@@ -2,7 +2,7 @@
 ### 1.22.0
 
 #### Breaking Changes
-* [Chat] is now removed from the framework and moved to extra components
+* [Chat] is now removed from the core framework and moved to extra components
 
 ***
 
