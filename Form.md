@@ -308,7 +308,7 @@
 
 > Convert form data to object by using the `name` property of fields
 
-     let obj = OGX.Form.formToObj('#myForm');
+     let obj = OGX.Form.toObj('#myForm');
 
 > Unbind everything
 
