@@ -37,7 +37,6 @@
 * Components
    * [[Calendar|Calendar]]
    * [[Carousel|Carousel]]
-   * [[Chat|Chat]]   
    * [[Container|Container]]      
    * [[Dots|Dots]] 
    * [[DynamicList|DynamicList]]    
