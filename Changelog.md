@@ -1,6 +1,7 @@
 # Version 1.22
 ### 1.22.0
 #### New Features
+* [List] unique added support to deep path, ie: list.unique('something.stuff')
 
 #### Bug Fixes
 
