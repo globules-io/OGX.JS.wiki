@@ -3,8 +3,6 @@
 #### New Features
 * [List] `unique` added support to deep path
 
-#### Bug Fixes
-
 #### Other Changes
 * [Chat] is now removed from the core framework and moved to extra components
 
