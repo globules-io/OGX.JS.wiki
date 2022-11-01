@@ -3,6 +3,9 @@
 #### New Features
 * [List] `unique` added support to deep path
 
+### Bug Fixes
+* [Calendar] `MONTH_DAYS` layout extra line of day
+
 #### Other Changes
 * [Chat] is now removed from the core framework and moved to extra components
 
