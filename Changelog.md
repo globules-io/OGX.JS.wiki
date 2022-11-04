@@ -5,6 +5,7 @@
 
 ### Bug Fixes
 * [Calendar] `MONTH_DAYS` layout extra line of day
+* [DynamicList] fix missing `unselect` optional callback
 
 #### Other Changes
 * [Chat] is now removed from the core framework and moved to extra components
