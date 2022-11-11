@@ -2,6 +2,7 @@
 ### 1.22.0
 #### New Features
 * [List] `unique` added support to deep path
+* [Popup] now accepts percent for `x` and `y` in `config`
 
 ### Bug Fixes
 * [Calendar] `MONTH_DAYS` layout extra line of day
@@ -9,6 +10,7 @@
 
 #### Other Changes
 * [Chat] is now removed from the core framework and moved to extra components
+* [Popup] user dragged Popup will not re-center on screen resize if center was set to `true`
 
 ***
 
