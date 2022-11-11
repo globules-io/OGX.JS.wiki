@@ -4,7 +4,7 @@
 * [List] `unique` added support to deep path
 * [Popup] now accepts percent for `x` and `y` in `config`
 
-### Bug Fixes
+#### Bug Fixes
 * [Calendar] `MONTH_DAYS` layout extra line of day
 * [DynamicList] fix missing `unselect` optional callback
 
