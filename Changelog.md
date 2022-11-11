@@ -10,7 +10,7 @@
 
 #### Other Changes
 * [Chat] is now removed from the core framework and moved to extra components
-* [Popup] user dragged Popup will not re-center on screen resize if center was set to `true`
+* [Popup] user dragged Popup will not re-center on screen resize if `center` was set to `true`
 * [Popup] if `x` and `y` are set and `center` set to `true`, `center` is automatically set to `false`
 
 ***
