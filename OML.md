@@ -33,7 +33,7 @@
      {"#myDiv:Templates.MyTemplate":{
           "node:OML":{
               "#top:Templates.OtherTemplate":{
-                    "onde:OML":{
+                    "node:OML":{
                          "#some_id:Carousel":{
                               "id" : "my_carousel", 
                               "node:OML":[
