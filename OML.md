@@ -38,10 +38,10 @@
                               "id" : "my_carousel", 
                               "node:OML":[
                                    {"default:Templates.WhateverTemplate":{
-                                        "node:OML":{  ...  }                                         
+                                        "node:OML":{  ... ∞}                                         
                                    }},
                                    {"default:Templates.WhateverTemplate":{
-                                        "node:OML":{  ...  }    
+                                        "node:OML":{  ... ∞}    
                                    }}
                               ]
                          }
