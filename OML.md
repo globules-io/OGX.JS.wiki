@@ -297,7 +297,7 @@
 
 > To retrieve the result passed to each callback (success or error), you can then use down the OML tree, the `OSE` tag
 
-      "data:OSE": "{{result myFnc}}"
+      "data:OSE": "{{result MyFunction}}"
 
 > Note that once the result is retrieved once, it is removed from memory and not accessible anymore
 
