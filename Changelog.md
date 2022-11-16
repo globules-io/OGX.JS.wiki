@@ -7,7 +7,7 @@
 #### Bug Fixes
 * [Calendar] `MONTH_DAYS` layout extra line of day
 * [DynamicList] fix missing `unselect` optional callback
-* [Tabs] fix issues with `hold`+`drag`
+* [Tabs] fix issues with `hold`+`drag` when reordering
 * [Popup] fix issue with ungrouping popup when its `Carousel` panel contains `OML`
 * [Popup] fix grouping a simple `Popup` with a `Container Popup`
 
