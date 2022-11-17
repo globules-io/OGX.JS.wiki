@@ -17,6 +17,7 @@
 * [Popup] user dragged Popup will not re-center on screen resize if `center` was set to `true`
 * [Popup] if `x` and `y` are set and `center` set to `true`, `center` is automatically set to `false`
 * [Popup] will not `center` once it's been user dragged, will not `resize` on screen resize if it's been user resized
+* [Popup] ungrouped Popup will now acquire `dragable` & `resizeable` properties from parent `Popup`
 * [Misc] performance improvements
 
 ***
