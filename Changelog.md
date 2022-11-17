@@ -3,7 +3,7 @@
 #### New Features
 * [List] `unique` added support to deep path
 * [Popup] now accepts percent for `x` and `y` in `config`
-* [Popup] ungrouped Popup will now acquire `dragable` & `resizeable` properties from parent `Popup`
+* [Popup] ungrouped `Popup` will now acquire `dragable` and `resizeable` properties from parent `Popup`
 
 #### Bug Fixes
 * [Calendar] `MONTH_DAYS` layout extra line of day
