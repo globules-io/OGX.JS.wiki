@@ -5,6 +5,7 @@
 * [Popup] now accepts percent for `x` and `y` in `config`
 * [Popup] ungrouped `Popup` will now acquire `dragable` and `resizeable` properties from parent `Popup`
 * [Popup] ungrouped `Popup` will be created at removed `Tab` position on screen
+* [Carousel] `addNode` supports additional callback parameter called instead of firing event after panel is rendered
 
 #### Bug Fixes
 * [Calendar] `MONTH_DAYS` layout extra line of day
