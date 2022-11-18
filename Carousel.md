@@ -145,6 +145,7 @@ __node, __data, __show, __anim, __cb
      OGX.Carousel.READY    //Fires when the component is ready
      OGX.Carousel.CHANGE   //Fires when the user has swiped
      OGX.Carousel.ADDED    //Fires when a panel has been added via addNode and no callback has been passed
+     OGX.Carousel.REMOVED  //Fires when a panel has been removed
 
 ## Destroy
 
