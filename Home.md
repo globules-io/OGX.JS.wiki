@@ -3,7 +3,7 @@
 ![alt](https://repository-images.githubusercontent.com/76366703/c8e52600-39fa-11eb-8403-16e6472d7c57)
 
 ## Concept
-> _OGX.JS_ (or **OrganixJS**) is a JavaScript framework to rapidly create web and mobile (via webview) applications, built by [[globules.io|https://globules.io]]. Made for web applications or mobile webview applications using [[Apache Cordova|https://github.com/apache/cordova]] and/or [[Electron|https://github.com/electron/electron]] or any other platform using a webview.
+> _OGX.JS_ (or **OrganixJS**) is a JavaScript framework to rapidly create web and mobile (via webview) applications, built by [[globules.io|https://globules.io]]. Made for web applications or mobile webview applications using [[Apache Cordova|https://github.com/apache/cordova]] and/or [[Electron|https://github.com/electron/electron]], [[neutralino|https://github.com/neutralinojs/neutralinojs]] or any other platform using a webview.
   
 > _OGX.JS_ is stage based. An app can have more than one stage (virtual app). Each stage holds _views_, _windows_ and _popups_, which also holds _views_ (virtually unlimited). A stage, in other words, is a virtual app inside your app. Every app has at least one stage (one virtual app).
 
