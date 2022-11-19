@@ -3,6 +3,7 @@
 #### Bug Fixes
 * [Iceberg] fix touch not updated to latest version
 * [Touch] fix broken Swipe 
+* [Window] fix `drag`+`hide` not disabling `drag`
 
 ### 1.22.0
 #### New Features
