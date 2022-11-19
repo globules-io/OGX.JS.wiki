@@ -1,7 +1,7 @@
 # Version 1.22
 ### 1.22.1
 #### Bug Fixes
-* [Iceberg] fix touch not updated to latest version
+* [Iceberg] fix `touch` not updated to latest version
 * [Touch] fix broken `Swipe` 
 * [Window] fix `drag`+`hide` not disabling `drag`
 * [Carousel] fix resizing behavior
