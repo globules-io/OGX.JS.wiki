@@ -1,4 +1,9 @@
 # Version 1.22
+### 1.22.1
+#### Bug Fixes
+* [Iceberg] fix touch not updated to latest version
+* [Touch] fix broken Swipe 
+
 ### 1.22.0
 #### New Features
 * [List] `unique` added support to deep path
