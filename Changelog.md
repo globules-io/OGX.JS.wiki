@@ -6,6 +6,9 @@
 * [Window] fix `drag`+`hide` not disabling `drag`
 * [Carousel] fix resizing behavior
 
+#### Other Changes
+* [Misc] performance improvements
+
 ### 1.22.0
 #### New Features
 * [List] `unique` added support to deep path
