@@ -1,4 +1,8 @@
 # Version 1.22
+### 1.22.2
+#### Bug Fixes
+* [Net] fix `unpack`
+
 ### 1.22.1
 #### Bug Fixes
 * [Iceberg] fix `touch` not updated to latest version
