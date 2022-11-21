@@ -1,8 +1,8 @@
 # Version 1.22
 ### 1.22.3
 #### Other Changes
-* [Switch] behavior change, allow setting a value even if `disabled`
-* [Roulette] behavior change, allow setting a value even if `disabled`
+* [Switch] behavior change, allow setting a value even if component is `disabled`
+* [Roulette] behavior change, allow setting a value even if component is `disabled`
 
 ### 1.22.2
 #### Bug Fixes
