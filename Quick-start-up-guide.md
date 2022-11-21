@@ -43,13 +43,13 @@
 
 > OGX.JS can also be used with [NeutralinoJS](https://github.com/neutralinojs/neutralinojs) to create desktop applications. Here's how to setup your project
 
->Install OGX.JS CLI
+>Install OGX.JS CLI globally
 
      npm install @globules-io/ogx.cli -g
 
-> Install Neutralino
+> Install Neutralino globally
 
-     npm install -g @neutralinojs/neu
+     npm install @neutralinojs/neu -g
 
 > Create Neutralino app
      
