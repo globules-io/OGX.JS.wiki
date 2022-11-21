@@ -1,4 +1,8 @@
 # Version 1.22
+### 1.22.3
+#### Other Changes
+* [Switch] behavior change, allow settings value if disabled
+
 ### 1.22.2
 #### Bug Fixes
 * [Net] fix `unpack`
