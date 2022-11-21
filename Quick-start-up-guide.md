@@ -63,7 +63,7 @@
 
      mklink /D www resources
 
-> Move neutralino.js inside www/lib/neutralino and relink it in your index.html
+> Move neutralino.js inside `www/js/lib/neutralino` and relink it in your index.html
 
      <script type="application/javascript" src="js/lib/neutralino/neutralino.js"></script>
 
