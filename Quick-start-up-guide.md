@@ -38,3 +38,41 @@
 > OGX.JS relies on Cordova and Electron to generate binaries for Mobile and Desktop. For the web, you can simply prepare your build by doing, via the [CLI](https://github.com/globules-io/OGX.JS/wiki/CLI) 
 
       ogx compress
+
+## Neutralino
+
+> OGX.JS can also be used with [NeutralinoJS](https://github.com/neutralinojs/neutralinojs) to create desktop applications. Here's how to setup your project
+
+>Install OGX.JS CLI
+
+     npm install @globules-io/ogx.cli -g
+
+> Install Neutralino
+
+     npm install -g @neutralinojs/neu
+
+> Create Neutralino app
+     
+     neu create myapp
+
+> Move into root of app
+
+     cd myapp
+
+> Create symlink between `www` and `resources`, using Windows 10+
+
+     mklink /D www resources
+
+> Move neutralino.js inside www/lib/neutralino
+
+> Init package
+
+     npm init
+
+> Install OGX
+
+     ogx update --force
+
+> Create default folders
+ 
+     ogx init
