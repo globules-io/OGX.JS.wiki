@@ -1,7 +1,7 @@
 # Version 1.22
 ### 1.22.3
 #### Other Changes
-* [Switch] behavior change, allow settings value if disabled
+* [Switch] behavior change, allow setting a value even if `disabled`
 
 ### 1.22.2
 #### Bug Fixes
