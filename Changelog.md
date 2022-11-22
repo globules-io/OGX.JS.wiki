@@ -1,4 +1,8 @@
 # Version 1.22
+### 1.22.4
+#### Other Changes
+* [Uxi] `find` accepts `false` as `type`
+
 ### 1.22.3
 #### Other Changes
 * [Switch] behavior change, allow setting a value even if component is `disabled`
