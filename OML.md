@@ -108,7 +108,7 @@
 > Note that if you are transforming a template with OSE but your script variables are all global, you can pass an empty string to force evaluation, such as
 
       ...,
-      "tempate":"MyTemplate",
+      "template":"MyTemplate",
       "data:OSE":""
     
 
