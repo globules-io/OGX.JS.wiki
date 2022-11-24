@@ -75,6 +75,16 @@
      "node:OML":"myOMLFile"
      "node:OML":"{{oml myOMLFile}}"
 
+> Reusing the previous 
+
+     {"#myDiv:Templates.MyTemplate":{
+          "node:OML":{
+              "#top:OML": "subfileA",
+              "#bottom:OML": "subFileB"
+           } 
+        }         
+     }  
+
 ### Selectors 
 
 > Most of the time, a selector is a standard selector such as `#myDiv` or `.myClass` but there are also reserved selectors. Some objects do not require a selector, such as Popups and Windows because they are added by default to the object creating them.
