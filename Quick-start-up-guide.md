@@ -36,6 +36,34 @@
 ## Understading OGX.JS
 > It claims to be as abstract at its core as possible. The goal of this framework is the ability to render a tree of information mapped with a tree of objects, that displays and controls any node of said tree.
 
+## Cordova
+
+> > OGX.JS can also be used with Cordova to create mobile applications. Here's how to setup your project
+
+>Install OGX.JS CLI globally
+
+     npm install @globules-io/ogx.cli -g
+
+> Install Cordova globally
+
+     npm install cordova -g
+
+> Create Cordova app
+
+     cordova create MyApp
+
+> Move into root of app
+
+     cd myapp
+
+> Install OGX
+
+     ogx update --force
+
+> Create default folders
+ 
+     ogx init
+
 
 ## Neutralino
 
