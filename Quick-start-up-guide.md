@@ -52,11 +52,11 @@
 
      cordova create MyApp
 
-> Remove `www/index.html`
-
 > Move into root of app
 
      cd myapp
+
+> Remove `www/index.html`
 
 > Install OGX
 
