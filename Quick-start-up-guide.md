@@ -38,8 +38,6 @@
 
 > It is highly recommended to read about [OML](https://github.com/globules-io/OGX.JS/wiki/OML) and [OSE](https://github.com/globules-io/OGX.JS/wiki/OSE) to grasp what this framework can do, which as an essential read to understand how to write a tree of objects and mapping data to it.
 
-> Now, in practical terms, it means that you write a JSON document that handles the navigation, the views and their respective elements, so you can make apps.
-
 ## Cordova
 
 > > OGX.JS can also be used with Cordova to create mobile applications. Here's how to setup your project
