@@ -33,11 +33,6 @@
 
 > The routing node of the `app.json` file is the routing for the entire application. It can also be modified at runtime.
 
-## Building
-
-> OGX.JS relies on Cordova and Electron to generate binaries for Mobile and Desktop. For the web, you can simply prepare your build by doing, via the [CLI](https://github.com/globules-io/OGX.JS/wiki/CLI) 
-
-      ogx compress
 
 ## Neutralino
 
