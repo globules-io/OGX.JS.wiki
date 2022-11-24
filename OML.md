@@ -59,6 +59,13 @@
         }         
      }  
 
+> Using
+
+     <div id="myDiv">
+          <div class="top"><div id="some_id"></div></div>
+          <div class="bottom"></div>
+     </div>
+
 
 ### Sub-files
 > Subfiles can be merged into any OML node, by settings the value of the `node:OML` as simple string, or as OSE expression. Both lines produce the same result
