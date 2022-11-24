@@ -66,6 +66,8 @@
           <div class="bottom"></div>
      </div>
 
+> as `MyTemplate`
+
 
 ### Sub-files
 > Subfiles can be merged into any OML node, by settings the value of the `node:OML` as simple string, or as OSE expression. Both lines produce the same result
