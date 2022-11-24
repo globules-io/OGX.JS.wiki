@@ -31,7 +31,7 @@
 > Considering that the `MyTemplate` HTML preloaded file, is as follow
 
      <div id="myDiv">
-          <div class="top"></div>
+          <div class="top"><div id="some_id"></div></div>
           <div class="bottom"></div>
      </div>
 
