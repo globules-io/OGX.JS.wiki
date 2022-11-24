@@ -31,11 +31,11 @@
 > Considering that the `MyTemplate` HTML preloaded file, is as follow
 
      <div id="myDiv">
-          <div class="top"><div id="some_id"></div></div>
+          <div class="top"></div>
           <div class="bottom"></div>
      </div>
 
-> You can of course as have other sub nodes in each template, or even other OGX Objects instead.
+> You can of course as have other sub nodes in each template, or even other OGX Objects instead, with a more complex HTML template.
 
      {"#myDiv:Templates.MyTemplate":{
           "node:OML":{
