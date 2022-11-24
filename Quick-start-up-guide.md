@@ -34,7 +34,7 @@
 > The routing node of the `app.json` file is the routing for the entire application. It can also be modified at runtime.
 
 ## Understading OGX.JS
-> It claims to be as abstract at its core as possible. The goal of this framework is the ability to render a tree of information mapped with a tree of objects, that displays and controls any node of said tree.
+> It claims to be as abstract, at its core, as possible. The goal of this framework is the ability to render a tree of information mapped with a tree of objects, that displays and controls any node of said tree.
 
 ## Cordova
 
