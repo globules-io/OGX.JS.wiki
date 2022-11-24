@@ -109,7 +109,7 @@
 
       ...,
       "template":"MyTemplate",
-      "data:OSE":"{{json some_json_file}}"
+      "data:OSE":""
     
 
 > Get data from db (mongogx)
