@@ -1,4 +1,13 @@
+# Version 1.23
+### 1.23.0
+#### Deprecations
+* [Tags] `tags` has been marked as deprecated and replaced by `library`
+* [Tags] `current_tags` has been marked as deprecated and replaced by `list`
+
+***
+
 # Version 1.22
+
 ### 1.22.4
 #### Other Changes
 * [Uxi] `find` accepts `false` as `type`
