@@ -2,7 +2,7 @@
 ### 1.23.0
 #### Deprecations
 * [Tags] `tags` has been marked as deprecated and replaced by `library`
-* [Tags] `current_tags` has been marked as deprecated and replaced by `list`
+* [Tags] `current_tags` has been marked as deprecated and replaced by `val`
 
 
 ***
