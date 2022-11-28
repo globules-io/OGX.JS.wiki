@@ -4,11 +4,6 @@
 * [Router] routes can now be set a `reload` flag, which, if set to `true`, force the app to reload and load that page
 * [Router] some link options can  be set with `data-reload` `data-history`
 
-#### Deprecations
-* [Tags] `tags` has been marked as deprecated and replaced by `library`
-* [Tags] `current_tags` has been marked as deprecated and replaced by `val`
-
-
 ***
 
 # Version 1.22
