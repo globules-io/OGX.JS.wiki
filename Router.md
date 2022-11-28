@@ -59,6 +59,13 @@
 
 > Note that all internal links must be written as `/stage/route`. In case `jail` is `false`, the URL will be rewritten and a new instance of the app will open in a new tab/window. Also, the router will trigger `OGX.Router.GOTO` upon navigation to the target of the link while passing back the url.
 
+
+### inline link options `1.23.0+`
+
+> You can also set certain options from the element
+
+    <a href="/mystage/myroute" title="view my route" data-reload="true" data-history="false">My Route</a>
+
 ### Cache `1.17.0+`
 
 > When navigating from one route to the other, the default behavior is to destroy the top most Uxi in the stage's `placeholder` element. If you wish to re-use the render of a route (url), you can cache it and set an expiration length in seconds (in how long the cache will expire). In the example bellow, 2 routes (or urls) are cached. First the one for 100s and the second one for 300s.
