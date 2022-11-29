@@ -1,7 +1,7 @@
 # Version 1.23
 ### 1.23.0
 #### New Features
-* [Router] routes can now be set a `reload` flag, which, if set to `true`, force the app to reload and load that page
+* [Router] routes can now be set a `reload` flag, which, if set to `true`, force the stage to re-render the view
 * [Router] some link options can  be set with `data-reload` `data-history`
 
 ***
