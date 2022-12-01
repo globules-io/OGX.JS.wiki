@@ -3,6 +3,7 @@
 #### New Features
 * [Router] routes can now be set a `reload` flag, which, if set to `true`, force the stage to re-render the view
 * [Router] some link options can  be set with `data-reload` `data-history`
+* [DynamicList] in JWT app mode, setting `true` for `scope` in `DynamicList` config forces JWT scope, if set to anything else than `false`, it will use that as scope
 
 ***
 
