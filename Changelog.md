@@ -6,7 +6,7 @@
 * [DynamicList] in JWT app mode, setting `true` for `scope` in `DynamicList` config forces JWT scope, if set to anything else than `false`, it will use that as scope
 
 #### Other Changes
-* [template] now extends `Uxi` and `Placeholder` when it has children
+* [Template] now extends `Uxi` and `Placeholder` when it has children
 
 ***
 
