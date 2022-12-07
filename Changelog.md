@@ -9,7 +9,7 @@
 * [Template] now extends `Uxi` and `Placeholder` when it has children
 
 #### Bug Fixes
-* [Popup] fix Popup not restored at proper position after `maximize`
+* [Popup] fix not restored at proper position after `maximize`
 
 ***
 
