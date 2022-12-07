@@ -8,6 +8,9 @@
 #### Other Changes
 * [Template] now extends `Uxi` and `Placeholder` when it has children
 
+#### Bug Fixes
+* [Popup] fix Popup not restored at proper position after `maximize`
+
 ***
 
 # Version 1.22
