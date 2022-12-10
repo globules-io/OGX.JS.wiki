@@ -12,7 +12,7 @@
 
 ## OML
 
-     "selector:RouletteTree":{CONFIG}
+     {"selector:RouletteTree":{CONFIG}}
 
 ## Config
 
