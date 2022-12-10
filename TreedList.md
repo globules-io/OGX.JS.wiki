@@ -13,8 +13,9 @@
 > *depending on renderer
 
 ## OML
+> Format
 
-     "[selector:TreedList]":OBJECT
+     {"selector:TreedList":{CONFIG}}
 
 ## Create
 
