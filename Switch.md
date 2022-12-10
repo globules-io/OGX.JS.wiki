@@ -6,6 +6,10 @@
 
      Uxi, Touch
 
+## OML
+
+     {"selector:Switch":{CONFIG}}
+
 ## Create
 
      let config = {
