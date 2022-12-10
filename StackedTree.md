@@ -12,7 +12,7 @@
 
 ## OML 
 
-     "selector:StackedTree":{CONFIG}
+     {"selector:StackedTree":{CONFIG}}
 
 ## Create
 
