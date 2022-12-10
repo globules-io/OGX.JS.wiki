@@ -11,7 +11,7 @@
 
 ## OML
 
-     "selector:Iceberg":{CONFIG}
+     {"selector:Iceberg":{CONFIG}}
 
 ## Create
      let config = {
