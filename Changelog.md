@@ -1,7 +1,7 @@
 # Version 1.23
 ### 1.23.0
 #### New Features
-* [Router] routes can now be set a `reload` flag, which, if set to `true`, force the stage to re-render the route/view
+* [Router] routes can now be set a `reload` flag, which, if set to `true`, forces the stage to re-render the route/view
 * [Router] some link options can  be set with `data-reload` `data-history`
 * [DynamicList] in `JWT` app mode, setting `true` for `scope` in `DynamicList` config forces JWT scope, if set to anything else than `false` or `true`, it will use that as scope instead
 * [Carousel] now can generate automatically each `OML` sub node with a `List` and a `Display`
