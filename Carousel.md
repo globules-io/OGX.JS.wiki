@@ -15,7 +15,7 @@
 
      "selector:Carousel":{CONFIG}
 
-> Example
+> Example, create panels from OML sub nodes
 
       {"#selector:Carousel":{ 
            "id":"someid"     
@@ -37,7 +37,21 @@
                       "data":{"word":"Panel 3"}
                 }}                        
             ]            
-      }  
+      }}  
+
+> Example, create panels from a list and a display
+
+
+      {"#selector:Carousel":{ 
+           "id":"someid"     
+           "index":0,        
+           "list":[{url:'http://...'},{url:'http://...'}, {url:'http://...'}],
+           "display":{
+                "template":"MyTemplate"
+           }         
+      }}  
+
+
 
 ## Instantiate
 
