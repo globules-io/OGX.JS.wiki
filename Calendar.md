@@ -18,11 +18,11 @@
 
 > Format
 
-     "selector:Calendar":{CONFIG}
+     {"selector:Calendar":{CONFIG}}
 
 > Example
 
-      "#selector:Calendar":{}  
+      {"#selector:Calendar":{}}
 
 
 ## Instantiate
