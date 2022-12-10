@@ -15,7 +15,7 @@
 
 ## OML
 
-     "[selector:Roulette]":OBJECT  
+     {"selector:Roulette":{CONFIG}}  
 
 ## Create
    
