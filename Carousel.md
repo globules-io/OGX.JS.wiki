@@ -13,7 +13,7 @@
 
 > Format
 
-     "selector:Carousel":{CONFIG}
+     {"selector:Carousel":{CONFIG}}
 
 > Example, create panels from OML sub nodes
 
