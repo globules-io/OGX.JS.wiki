@@ -14,7 +14,7 @@
 
 > Format
 
-     "selector:Tree":{CONFIG}
+     {"selector:Tree":{CONFIG}}
 
 ## Instantiate
          
