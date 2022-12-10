@@ -16,7 +16,7 @@
 
 ## OML 
 
-     "selector:GroupedList":{CONFIFG}
+     {"selector:GroupedList":{CONFIFG}}
 
 
 ## Config
