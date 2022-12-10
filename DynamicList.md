@@ -15,7 +15,7 @@
 
 ## OML
 
-     "[selector]:DynamicList":OBJECT
+     {"selector:DynamicList":{CONFIG}}
 
 
 
