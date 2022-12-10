@@ -48,7 +48,10 @@
           drag_left:_bOOL_, //Optional, if the user can swipe left between panels, default to true 
           drag_right:_bOOL_, //Optional, if the user can swipe right between panels, default to true 
           blur:_BOOL_, //Optional, defaults to true, if the component should blur views out of display,
-          index:_INT_ //Optional, index to show at start
+          index:_INT_ //Optional, index to show at start,
+          list:_ARRAY_, //Optional, a list to convert to OML nodes
+          display:_DISPLAY_, //Optional, a display to convert list to OML nodes,
+          displays:_DISPLAY_, //Optional, dynamic displays to convert list to OML nodes
      };
     
     //from a Uxi
