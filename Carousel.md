@@ -45,11 +45,15 @@
       {"#selector:Carousel":{ 
            "id":"someid"     
            "index":0,        
-           "list":[{url:'http://...'},{url:'http://...'}, {url:'http://...'}],
+           "list":[{"url":"http://..."}, {"url":"http://..."}, {url:"http://..."}],
            "display":{
                 "template":"MyTemplate"
            }         
       }}  
+
+> With, as `MyTemplate`
+
+      <div class="image" style="background-image:url({{$url}})"></div>
 
 
 
