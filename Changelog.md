@@ -8,9 +8,11 @@
 
 #### Other Changes
 * [Template] now extends `Uxi` and `Placeholder` when it has children
+* [Touch] better compatibility
 
 #### Bug Fixes
 * [Popup] fix not restored at proper position after `maximize`
+
 
 ***
 
