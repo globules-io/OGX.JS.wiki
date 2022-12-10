@@ -39,7 +39,7 @@
             ]            
       }}  
 
-> Example, create panels from a list and a display
+> Example, create panels from a list and a display `1.23.0+`
 
 
       {"#selector:Carousel":{ 
