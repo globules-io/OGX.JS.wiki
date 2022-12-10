@@ -12,6 +12,7 @@
 
 #### Bug Fixes
 * [Popup] fix not restored at proper position after `maximize`
+* [Object] fix issue with scrollers sometimes rendered twice
 
 
 ***
