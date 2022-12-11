@@ -1,4 +1,10 @@
 # Version 1.23
+
+### 1.23.1
+#### Bug Fixes
+* [Roulette] fix issue with multiple `Roulette` and `Touch`
+
+
 ### 1.23.0
 #### New Features
 * [Router] routes can now be set a `reload` flag, which, if set to `true`, forces the stage to re-render the route/view
