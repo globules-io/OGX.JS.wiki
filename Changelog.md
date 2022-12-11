@@ -1,13 +1,15 @@
 # Version 1.23
 
-### 1.23.2
+### 1.23.3
+#### Bug Fixes
+* [OML] fix issue with `Point` and `Html`
+
 #### Other Changes
-* [Misc] removed leftover `console.log`
+* [CSS] minor changes
 
 ### 1.23.1
 #### Bug Fixes
 * [Roulette] fix issue with multiple `Roulette` and `Touch`
-
 
 ### 1.23.0
 #### New Features
