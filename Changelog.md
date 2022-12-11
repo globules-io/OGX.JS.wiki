@@ -1,5 +1,9 @@
 # Version 1.23
 
+### 1.23.2
+#### Other Changes
+* [Misc] removed leftover console
+
 ### 1.23.1
 #### Bug Fixes
 * [Roulette] fix issue with multiple `Roulette` and `Touch`
