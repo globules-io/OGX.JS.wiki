@@ -2,7 +2,7 @@
 
 ### 1.23.2
 #### Other Changes
-* [Misc] removed leftover console
+* [Misc] removed leftover `console.log`
 
 ### 1.23.1
 #### Bug Fixes
