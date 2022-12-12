@@ -45,6 +45,10 @@
 
       template MyPreloadedTemplate
 
+> You can also pass an object to templatize
+
+      template MyPreloadedTemplate SomeObject
+
 ### json
 > The `json` keyword is used to load and return as a preloaded JSON object
 
