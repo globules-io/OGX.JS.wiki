@@ -1,3 +1,10 @@
+# Version 1.24
+
+### Other Changes
+* [MISC] template files that were here to be used as stand-alone are removed in favor of the CLI
+
+***
+
 # Version 1.23
 
 ### 1.23.3
