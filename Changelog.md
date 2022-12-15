@@ -2,7 +2,7 @@
 
 ### 1.24.0
 
-### Other Changes
+#### Other Changes
 * [MISC] template files that were here to be used as stand-alone are removed in favor of the CLI
 
 ***
