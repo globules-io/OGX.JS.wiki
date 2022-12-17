@@ -3,7 +3,7 @@
 ### 1.24.0
 
 #### Other Changes
-* [MISC] template files that were here to be used as stand-alone are removed in favor of the CLI
+* [MISC] template files that were in the `/ogx` folder to be used as stand-alone are removed in favor of the CLI
 
 ***
 
