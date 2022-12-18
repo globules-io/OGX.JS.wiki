@@ -1,6 +1,8 @@
 # Version 1.24
 
 ### 1.24.0
+#### New Features
+* [DynamicList] `select` can now select given the path and value to a children of an item, such as `select('user._id', '123456');`
 
 #### Other Changes
 * [MISC] template files that were in the `/ogx` folder to be used as stand-alone are removed in favor of the CLI
