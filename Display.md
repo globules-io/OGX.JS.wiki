@@ -40,15 +40,21 @@
 
 ## OSE
 
-> Note that all css expressions support OSE expressions, to evaluate or calculate a value based on the properties of the object.
+> Note that all css expressions support `OSE` expressions, to evaluate or calculate a value based on the properties of the object.
 
-      var config = {
+      let config = {
           template:{
                bind:'{{!$group ? $type : $group}}'
           },
           css:{
                add:'{{$price > 1000 ? "expensive" : "cheat"}}'
           }
+     }
+
+> You can also set up a dynamic template without using bind, if you wish to use more complex `OSE` expression
+
+     let config = {
+          template:'{{return 'Something' + $someprop + '_' + $otherprop}}',          
      }
 
 
