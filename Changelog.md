@@ -7,7 +7,7 @@
 * [Display] `css` can now be set as `OSE expression` and is resolved per item
 
 #### Other Changes
-* [MISC] template files that were in the `/ogx` folder to be used as stand-alone are removed in favor of the CLI
+* [MISC] template files that were in the `/ogx` folder to be used "by hand" are removed in favor of the CLI
 
 ***
 
