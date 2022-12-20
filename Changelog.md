@@ -3,6 +3,7 @@
 ### 1.24.0
 #### New Features
 * [DynamicList] `select` now supports deep path such as `select('user._id', 'whatever');`
+* [Display] `template` can now be set as `OSE expression` and is resolved per item
 
 #### Other Changes
 * [MISC] template files that were in the `/ogx` folder to be used as stand-alone are removed in favor of the CLI
