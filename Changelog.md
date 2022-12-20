@@ -2,7 +2,7 @@
 
 ### 1.24.0
 #### New Features
-* [DynamicList] `select` now supports deep path such as `select('user._id', 'whatever');`
+* [DynamicList] `select` now supports paths such as `select('user._id', 'whatever');`
 * [Display] `template` can now be set as `OSE expression` and is resolved per item (alternative to `bind`)
 * [Display] `css` can now be set as `OSE expression` and is resolved per item (alternative to `bind`)
 
