@@ -6,7 +6,6 @@
      project_root/www/css/bin
      project_root/www/css/ilb
      project_root/www/html
-     project_root/www/html/templates
      project_root/www/js
      project_root/www/js/bin
      project_root/www/js/lib
