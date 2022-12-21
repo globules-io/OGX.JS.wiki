@@ -12,6 +12,7 @@
 
 #### Bug Fixes
 * [Tabs] fixes previous tab not always selected by default after removing a tab
+* [OSE] fixes some reserved keywords used as property not converted back
 
 ***
 
