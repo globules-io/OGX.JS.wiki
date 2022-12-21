@@ -11,7 +11,7 @@
 * [MISC] template files that were in the `/ogx` folder to be used "by hand" are removed in favor of the CLI
 
 #### Deprecations
-* [Tabs] `editable` is now deprecated in favor of `add` and `remove`
+* [Tabs] `editable` is now deprecated in favor of `add` and `remove`, removed from production builds
 
 #### Bug Fixes
 * [Tabs] fixes previous tab not always selected by default after removing a tab
