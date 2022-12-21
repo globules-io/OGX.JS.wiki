@@ -9,6 +9,7 @@
 
 #### Other Changes
 * [MISC] template files that were in the `/ogx` folder to be used "by hand" are removed in favor of the CLI
+* [Theme] theme update
 
 #### Deprecations
 * [Tabs] `editable` is now deprecated in favor of `add` and `remove`, removed from production builds
