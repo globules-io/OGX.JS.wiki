@@ -10,6 +10,9 @@
 #### Other Changes
 * [MISC] template files that were in the `/ogx` folder to be used "by hand" are removed in favor of the CLI
 
+#### Bug Fixes
+* [Tabs] fixes previous tab not selected by default after removing a tab
+
 ***
 
 # Version 1.23
