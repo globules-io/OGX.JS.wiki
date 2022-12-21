@@ -53,6 +53,7 @@
      tabs.disable();
      tabs.add(_OBJECT_);
      tabs.addAt(_OBJECT_, _INDEX_);
+     tabs.remove(_PROP_, _VALUE_);
      tabs.removeAt(_INDEX_);
      tabs.removeCurrent();
      tabs.enableTab(_INDEX_);
