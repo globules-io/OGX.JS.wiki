@@ -3,7 +3,7 @@
 ### 1.24.0
 #### New Features
 * [DynamicList] `select` now supports paths such as `select('user._id', 'whatever');`
-* [Tabs] added `remove` method, expects id of instance and optional type
+* [Tabs] added `remove` method, expect property, value
 * [Display] `template` can now be set as `OSE expression` and is resolved per item (alternative to `bind`)
 * [Display] `css` can now be set as `OSE expression` and is resolved per item (alternative to `bind`)
 
