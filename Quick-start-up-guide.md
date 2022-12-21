@@ -40,7 +40,7 @@
 
 ## Cordova
 
-> > OGX.JS can also be used with Cordova to create mobile applications. Here's how to setup your project
+> OGX.JS can also be used with Cordova to create mobile applications. Here's how to setup your project
 
 >Install OGX.JS CLI globally
 
