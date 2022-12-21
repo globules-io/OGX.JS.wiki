@@ -18,7 +18,8 @@
           el:_SELECTOR_,
           list:_ARRAY_,
           enabled:_BOOLEAN_, //Defaults to true
-          editable:_BOOLEAN_,  //Defaults to true
+          add: _BOOLEAN_, //If user can add tabs with + button
+          remove: _BOOLEAN_, //If user can remove with drag up or close icon         
           icons:_BOOLEAN_, //Display icons in tabs, defaults to false
           icon_path:_STRING_, //Path to icon folder,
           icon_default:_STRING_, //File name of default icon
