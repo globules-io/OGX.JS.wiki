@@ -1,6 +1,5 @@
 > OGX.JS comes with its own project structure and needs it to function properly.
 
-     project_root/ogx
      project_root/www
      project_root/www/app.json
      project_root/www/css
