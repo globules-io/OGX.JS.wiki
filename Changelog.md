@@ -10,6 +10,9 @@
 #### Other Changes
 * [MISC] template files that were in the `/ogx` folder to be used "by hand" are removed in favor of the CLI
 
+#### Deprecations
+* [Tabs] `editable` is now deprecated in favor of `add` and `remove`
+
 #### Bug Fixes
 * [Tabs] fixes previous tab not always selected by default after removing a tab
 * [OSE] fixes some `reserved keywords` used as property not converted back
