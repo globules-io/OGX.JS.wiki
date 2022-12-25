@@ -6,6 +6,7 @@
 * [Tabs] added `remove` method, expects property/value pair
 * [Display] `template` can now be set as `OSE expression` and is resolved per item (alternative to `bind`)
 * [Display] `css` can now be set as `OSE expression` and is resolved per item (alternative to `bind`)
+* [Window] can now be passed `true` as `anim` in `show` method, uses default anim
 
 #### Other Changes
 * [MISC] template files that were in the `/ogx` folder to be used "by hand" are removed in favor of the CLI
