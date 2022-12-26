@@ -251,6 +251,8 @@
 
     list_1.bind({property:'sex', object:list_2, remote_property:'gender', mode:'eq'});
 
+> By default, OGX.JS will try to convert the value of an element to its proper type. For instance, if the value of a field is a string "50", then it will be automatically converted to a number instead. You can turn this off by setting `convert: false` in the bind options.
+
 #### Binding complex objects
 
 > If you bind a component that returns an object with multiple properties, such as a [[RouletteTree|RouletteTree]], you have two options.
