@@ -9,6 +9,7 @@
 * [Window] can now be passed `true` as `anim` in `show` method, uses `default anim`
 * [Bind] added flag `convert` in config, `true` by default, auto converts element value to proper type
 * [OML] `Bind` can now be passed multiple properties such as `{'category,type:Bind':{}}`
+* [Templater] added `amake` method as a shortcut to `make` but using array of objects instead of single object
 
 #### Other Changes
 * [MISC] template files that were in the `/ogx` folder to be used "by hand" are removed in favor of the CLI
