@@ -8,7 +8,7 @@
 * [Display] `css` can now be set as `OSE expression` and is resolved per item (alternative to `bind`)
 * [Window] can now be passed `true` as `anim` in `show` method, uses `default anim`
 * [Bind] added flag `convert` in config, `true` by default, auto converts element value to proper type
-* [OML] bind can now be passed multiple properties such as `{'category,type:Bind:'{}}`
+* [OML] `Bind` can now be passed multiple properties such as `{'category,type:Bind:'{}}`
 
 #### Other Changes
 * [MISC] template files that were in the `/ogx` folder to be used "by hand" are removed in favor of the CLI
