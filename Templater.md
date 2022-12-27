@@ -134,7 +134,13 @@
 
 > Starting at version `1.8.2` it is also possible to replace variables and objects inside a JSON object. The only supported operator is `$`
 
-      OGX.Templater.jmake(JSON_OBJECT, OBJECT);
+      const html = OGX.Templater.jmake(JSON_OBJECT, OBJECT);
+
+## Templating multiple objects at once
+
+> Starting at version `1.24.0`, you can templatize multiple objects are once. This is an alternative to using the `OSE loop` or using a `DynamicList` for static content.
+
+      const html = OGX.Templater.amake(JSON_OBJECT, ARRAY_OF_OBJECTS);
 
 
 ## Debugging
