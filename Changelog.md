@@ -2,7 +2,7 @@
 ### 1.24.1
 #### Bug Fixes
 * [DynamicList] fix `refresh` with `limit` of 1
-* [Carousel] fix `drag` becomes enabled after `resize` in animated placeholder, even if was set to `false`
+* [Carousel] fix `drag` becomes enabled after `resize` called from animated parent, even if was set to `false`
 * [List] fix issue using `groupm` via `get`
 
 ### 1.24.0
