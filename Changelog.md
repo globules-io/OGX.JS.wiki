@@ -23,7 +23,7 @@
 * [Tabs] fix tab not always selected when hold + drag
 * [OSE] fix some `reserved keywords` used as property not converted back
 * [Form] fix field `restrict` not applied via `bindField` introduced with `Dynamic Forms`
-* [Popup] fix wrong position on hide/scale after a drag
+* [Popup] fix wrong position on `hide/scale` after a `drag`
 
 ***
 
