@@ -1,5 +1,8 @@
 # Version 1.24
 ### 1.24.1
+#### New Features
+* [List] simple `group` (1 property) via `get` can now be passed as string
+
 #### Bug Fixes
 * [DynamicList] fix `refresh` with `limit` of 1
 * [Carousel] fix `drag` becomes enabled after `resize` called from animated parent, even if was set to `false`
