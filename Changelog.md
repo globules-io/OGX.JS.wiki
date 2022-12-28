@@ -3,6 +3,7 @@
 #### Bug Fixes
 * [DynamicList] fix `refresh` with `limit` of 1
 * [Carousel] fix `drag` becomes enabled after `resize` even if was set to `false`
+* [List] fix issue using `groupm` via `get`
 
 ### 1.24.0
 #### New Features
