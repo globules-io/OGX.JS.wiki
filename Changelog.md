@@ -19,10 +19,11 @@
 * [Tabs] `editable` is now deprecated in favor of `add` and `remove`, removed from production builds
 
 #### Bug Fixes
-* [Tabs] fixes previous tab not always selected by default after removing a tab
-* [Tabs] fixes tab not always selected when hold + drag
-* [OSE] fixes some `reserved keywords` used as property not converted back
-* [Form] fixes field `restrict` not applied via `bindField` introduced with `Dynamic Forms`
+* [Tabs] fix previous tab not always selected by default after removing a tab
+* [Tabs] fix tab not always selected when hold + drag
+* [OSE] fix some `reserved keywords` used as property not converted back
+* [Form] fix field `restrict` not applied via `bindField` introduced with `Dynamic Forms`
+* [Popup] fix wrong position on hide/scale after a drag
 
 ***
 
