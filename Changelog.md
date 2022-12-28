@@ -1,3 +1,9 @@
+# Version 1.25
+#### Bug Fixes
+* [DynamicList] fix `refresh` with limit of 1
+
+***
+
 # Version 1.24
 
 ### 1.24.0
