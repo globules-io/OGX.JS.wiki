@@ -2,7 +2,7 @@
 ### 1.24.1
 #### Bug Fixes
 * [DynamicList] fix `refresh` with `limit` of 1
-* [Carousel] fix `drag` becomes enabled after `resize` even if set to `false`
+* [Carousel] fix `drag` becomes enabled after `resize` even if was set to `false`
 
 ### 1.24.0
 #### New Features
