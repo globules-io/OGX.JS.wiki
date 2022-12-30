@@ -1,4 +1,8 @@
 # Version 1.24
+### 1.24.2
+#### Bug Fixes
+* [OML] obsolete `route_data` argument not removed
+
 ### 1.24.1
 #### New Features
 * [List] simple `group` (1 property) via `get` can now be passed as string
