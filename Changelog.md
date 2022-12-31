@@ -1,4 +1,9 @@
 # Version 1.24
+### 1.24.3
+#### Bug Fixes
+* [Carousel] fix `drag` enabling on `resize`
+* [Touch] fix `state` not applied
+
 ### 1.24.2
 #### Bug Fixes
 * [OML] obsolete `route_data` argument not removed
