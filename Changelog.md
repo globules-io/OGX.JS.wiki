@@ -4,6 +4,9 @@
 * [Carousel] fix `drag` enabling on `resize`
 * [Touch] fix `state` not applied
 
+#### Other Changes
+* [Popup] force `resizeNodes` on `transitionend` after `maximize` or `minimize`
+
 ### 1.24.2
 #### Bug Fixes
 * [OML] obsolete `route_data` argument not removed
