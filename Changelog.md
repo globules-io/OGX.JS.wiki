@@ -3,7 +3,7 @@
 #### Bug Fixes
 * [Carousel] fix `drag` enabling on `resize`
 * [Touch] fix `state` not applied
-* [Tabs] fix issue with `ungrouping` popups and `grouping` back `tab` missing
+* [Tabs] fix issue with ungrouping popups and grouping back `tab` missing
 
 #### Other Changes
 * [Popup] force `resizeNodes` on `transitionend` after `maximize` or `minimize`
