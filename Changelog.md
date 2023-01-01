@@ -5,6 +5,9 @@
 * [Touch] fix `state` not applied
 * [Tabs] fix issue with ungrouping `popups` and grouping back `tab` missing
 
+#### New Features
+* [Bind] now triggers `OGX.Bind.FILTER` event from the bound component when a filtering happens, passing the property/value used
+
 #### Other Changes
 * [Popup] force `resizeNodes` on `transitionend` after `maximize` or `minimize`
 
