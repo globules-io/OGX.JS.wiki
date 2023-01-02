@@ -7,7 +7,7 @@
 
 > Extends
 
-     Uxi, Touch
+     Uxi, Touch, Bind
 
 ## OML
 
@@ -54,8 +54,6 @@
 > With, as `MyTemplate`
 
       <div class="image" style="background-image:url({{$url}})"></div>
-
-
 
 ## Instantiate
 
@@ -159,6 +157,24 @@ __node, __data, __show, __anim, __cb
 > To render new children `1.11.0+`
 
     carousel.render(OML, DATA); 
+
+## Binding
+> You can also bind the `list` of the `carousel` to a `display` that can contain `oml`, to dynamically set the content of the carousel. 
+
+     {"#selector:Carousel":{ 
+           "id" : "someid"     
+           "index" : 0,        
+           "list" : [{...}, {...}, {...}],
+           "as" : "item",
+           "display" : {
+                "oml" : {
+                     "default:SomeView":{
+                          "template:OSE":"{{&item.type}}"
+                     }
+                 }
+           }         
+      }}  
+
 
 
 ## Events
