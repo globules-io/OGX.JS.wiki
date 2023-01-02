@@ -1,4 +1,8 @@
 # Version 1.24
+### 1.24.4
+#### Bug Fixes
+* [Carousel] fix issue using `oml` as `display` with `as`
+
 ### 1.24.3
 #### Bug Fixes
 * [Carousel] fix `drag` enabling on `resize`
