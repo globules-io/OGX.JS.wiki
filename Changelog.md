@@ -1,4 +1,8 @@
 # Version 1.24
+### 1.24.5
+#### Bug Fixes
+* [Tree] fix issue adding items to `root` when no `key` is set
+
 ### 1.24.4
 #### Bug Fixes
 * [Carousel] fix issue using `oml` as `display` with `as`
