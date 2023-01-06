@@ -128,15 +128,16 @@
 ## Methods
 
      tree.addItem(_OBJECT_, _ID_); //Add item as child to selected node
-     tree.selectItemByPropVal(_STRING_, *); //Select item given a property and value to match with the data object
-     tree.selectItemByPath(_STRING_); //Select the first item matching a path (path contains target label)
-     tree.updateSelectedItemDataProperty(_STRING_, *); //Update a property of the data object of the selected node
-     tree.updateSelectedItemData(_OBJECT_); //Update the whole data object of the selected node
-     tree.updateSelectedItemLabel(_STRING_); //Update the label of the selected node
-     tree.deleteItemByPath(_STRING_); //Delete the first matching node given a path (path contains target label)
-     tree.deleteSelectedItem(); //Delete the selected node
-     tree.getTree(); //Get the data tree
-     tree.getSelectedItem(); //Get the selected item
+     tree.getItem(_ID_); //Retrieve item by id
+     tree.getSelectedItem(); //Retrieve selected item
+     tree.selectItem(_ID_); //Select item by id
+     tree.selectItemByPropVal(_STRING, *); //Select item by property/value pair
+     tree.selectItemByPath(_STRING); //Select item given its path
+     tree.updateItem(_ID_, _OBJECT_); //Update item given its id
+     tree.replaceItem(_ITEM_); //Replace item of same id
+     tree.deleteItem(_ID_); //Delete item by id
+     tree.deleteSelectedItem(); //Delete selected item   
+     tree.getTree(); //Get the data tree    
      tree.setTypes(_OBJECT_); //Set the types config
      tree.setTree(_OBJECT_); //Set the data tree 
      tree.setData(_OBJECT_); //Set both data tree and types with the same object
