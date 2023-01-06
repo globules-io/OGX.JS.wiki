@@ -9,6 +9,7 @@
 ### 1.24.5
 #### New Feaures
 * [Tree] `updateItem` added optional `boolean` parameter to re-render or not the item's children
+* [Tree] now returns `item` upon calling `selectItem`
 
 #### Bug Fixes
 * [Tree] fix issue adding items to `root` when no `key` is set
