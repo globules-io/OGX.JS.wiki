@@ -1,7 +1,7 @@
 # Version 1.25
 ### 1.25.0
 #### New Feaures
-* [Uxi] implementation of `toJSON` and `toOML` export methods of `OML tree`
+* [Uxi] inital implementation of `toJSON` and `toOML` export methods of `OML tree`
 
 ***
 
