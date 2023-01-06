@@ -133,7 +133,7 @@
      tree.selectItem(_ID_); //Select item by id
      tree.selectItemByPropVal(_STRING, *); //Select item by property/value pair
      tree.selectItemByPath(_STRING); //Select item given its path
-     tree.updateItem(_ID_, _OBJECT_, _RENDER_BOOL_); //Update item given its id, optional re-render of children, defaults to false
+     tree.updateItem(_ID_, _OBJECT_, _RENDER_BOOL_); //Update item given its id, optional re-render of children, defaults to true
      tree.replaceItem(_ITEM_); //Replace item of same id
      tree.deleteItem(_ID_); //Delete item by id
      tree.deleteSelectedItem(); //Delete selected item   
