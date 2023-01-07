@@ -89,7 +89,7 @@
 
      cd myapp
 
-> Rename the `resources` folder to `www` then edit `neutralino.config.json` and replace every occurance of `resources` by `www`
+> Rename the `resources` folder to `www` then edit `neutralino.config.json` and replace every occurrence of `resources` by `www`
 
 > Move neutralino.js inside `www/js/lib/neutralino` and relink it in your index.html
 
