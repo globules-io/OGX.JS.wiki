@@ -89,9 +89,7 @@
 
      cd myapp
 
-> Create symlink between `www` and `resources`, using Windows 10+
-
-     mklink /D www resources
+> Rename the `resources` folder to `www` then edit `neutralino.config.json` and replace every occurance of `resources` by `www`
 
 > Move neutralino.js inside `www/js/lib/neutralino` and relink it in your index.html
 
