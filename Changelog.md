@@ -3,6 +3,9 @@
 #### New Feaures
 * [Uxi] inital implementation of `toJSON` and `toOML` export methods of `OML tree`
 
+#### Bug Fixes
+* [Tree] item arrow not closed after children is deleted and parent has no more children
+
 ***
 
 # Version 1.24
