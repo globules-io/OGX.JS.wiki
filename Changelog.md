@@ -3,7 +3,7 @@
 #### New Feaures
 * [Uxi] inital implementation of `toJSON` and `toOML` export methods of `OML tree`
 
-### Other Changes
+#### Other Changes
 * [Form] updated `autocomplete` behavior on `Android` webview
 
 #### Bug Fixes
