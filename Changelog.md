@@ -1,7 +1,8 @@
 # Version 1.25
 ### 1.25.0
 #### New Feaures
-* [Uxi] inital implementation of `toJSON` and `toOML` export methods of `OML tree`
+* [Uxi] initial implementation of `toJSON` and `toOML` export methods of `OML tree`
+* [Uxi] initial implementation of `data` attribute to have a top filter over all `Uxi`'s and output data via `toOML`
 
 #### Other Changes
 * [Form] updated `autocomplete` behavior on `Android` webview
