@@ -1,6 +1,6 @@
 > OGX.JS comes with a helper object `Geo` to use when it comes to dealing with Google Maps Javascript API + Places API. It provides a bunch of methods as shortcuts to acquire or transform locations information. To use this component you have to enable Google Maps and Places APIs and add the necessary links to Google resources in your index page.
 
-     <script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?key=_YOUR_KEY_&libraries=places"></script>
+     <script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?key=_YOUR_KEY_&libraries=places&callback=YOUR_GLOBAL_FUNCTION"></script>
 
 ## Create
 
