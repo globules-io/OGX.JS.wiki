@@ -4,6 +4,7 @@
 * [Uxi] initial implementation of `toJSON` and `toOML` export methods of `OML tree`
 * [Uxi] initial implementation of `data` attribute to have a top filter over all `Uxi`'s, and output data via `toOML` and `toJON`
 * [Uxi] initial implementation of `filter` method
+* [DynamicList] `select` now supports `Array` as value
 
 #### Other Changes
 * [Form] updated `autocomplete` behavior on `Android` webview
