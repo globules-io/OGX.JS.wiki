@@ -11,6 +11,7 @@
 #### Bug Fixes
 * [Tree] item arrow not closed after children is deleted and parent has no more children
 * [DynamicList] fix issue with enabling/disabling list if was instantiated disabled via `config.enabled`
+* [Container] fix issue with enabling/disabling list if was instantiated disabled via `config.enabled`
 
 ***
 
