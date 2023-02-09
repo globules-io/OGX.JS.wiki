@@ -7,11 +7,10 @@
 
 #### Other Changes
 * [Form] updated `autocomplete` behavior on `Android` webview
+* [Uxi] added property `enableable` to separate the `enabled` state and intent
 
 #### Bug Fixes
 * [Tree] item arrow not closed after children is deleted and parent has no more children
-* [DynamicList] fix issue with enabling/disabling if was instantiated disabled via `config.enabled`
-* [Container] fix issue with enabling/disabling if was instantiated disabled via `config.enabled`
 
 ***
 
