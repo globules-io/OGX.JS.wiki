@@ -7,7 +7,7 @@
 
 #### Other Changes
 * [Form] updated `autocomplete` behavior on `Android` webview
-* [Uxi] added property `enableable` to separate the `enabled` state and intent
+* [Uxi] added property `enableable` to separate the `enabled` state and intent set via `config.enabled`
 
 #### Bug Fixes
 * [Tree] item arrow not closed after children is deleted and parent has no more children
