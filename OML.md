@@ -361,6 +361,7 @@
                                                         "css":"renewal"
                                                     },
                                                    "list:OSE":"{{&renewal.subList}}"
+                                               }
                                           }                                  
                                     }}
                               ]
