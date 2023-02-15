@@ -5,6 +5,7 @@
 * [Uxi] initial implementation of `data` attribute to have a top filter over all `Uxi`'s, and output data via `toOML` and `toJON`
 * [Uxi] initial implementation of `filter` method
 * [OML] can now render a tree and disable all children down the tree if a parent is disabled upstream
+* [App] new parameter `exportable` to pass at instantiation, allows or prevents `toOML` export
 
 #### Other Changes
 * [Form] updated `autocomplete` behavior on `Android` webview
