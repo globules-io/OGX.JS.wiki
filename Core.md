@@ -28,6 +28,7 @@
  
      {
           encrypted:bool,
+          exportable: false,
           max_render_time:int,
           disable_context:bool
      }
@@ -36,11 +37,17 @@
 
 > If you have encrypted `app.json` via the CLI, you need to set a `ogx_key` cookie with your encryption key as value. The cookie will be detected and deleted and `app.json` will be decrypted. Note that this is only relevant in a web environment.
 
-     let app = new OGX.App({encrypted:true});  
+     let app = new OGX.App({encrypted:true, ...});  
 
 > To create an app without encryption
 
      let app = new OGX.App();
+
+### Exportable `1.25.0+`
+If set to `true`,  the `OML` tree can be exported starting from any node, if set to `false`, to export possible.
+
+     let app = new OGX.App({exportable: false, ...});
+
 
 ### Rendertime
 
