@@ -40,6 +40,8 @@
 	 };	
     };	
 
+> Note that you can remove any of the overrides if you are not actually overriding them with your own code.
+
 ## OML
 
 > The OML node of a View 
