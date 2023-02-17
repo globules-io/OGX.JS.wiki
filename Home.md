@@ -15,7 +15,7 @@
 
 > `OGX.JS` comes with, out of the box, a **multitude of components**, commonly used in apps, that save you a lot of time and lines of code, without having to add another library. A lot of components use one-another to function properly, which makes them very efficient while keeping the framework size low. Most of them extend the [Uxi](https://github.com/globules-io/OGX.JS/wiki/Uxi) class, which represent a node of the tree. Elements of the tree have a parent/children relationship.
 
-> `OGX.JS` has a [router](https://github.com/globules-io/OGX.JS/wiki/Router) that allows you to navigate from one [route](https://github.com/globules-io/OGX.JS/wiki/Routes) to another, that mimics URL rewriting commonly found in a web server such as Apache Httpd or Microsoft IIS (...). 
+> `OGX.JS` has a [router](https://github.com/globules-io/OGX.JS/wiki/Router) that allows you to navigate from one [route](https://github.com/globules-io/OGX.JS/wiki/Routes) to another, or from one OML tree to the other, that mimics URL rewriting commonly found in a web server such as Apache Httpd or Microsoft IIS (...). 
   
 > `OGX.JS` **is scope based**, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them (ie. user, admin, support...). The scope can also be embedded into a `JWT` token.
   
