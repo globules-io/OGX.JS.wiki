@@ -7,7 +7,7 @@
   
 > `OGX.JS` is [stage](https://github.com/globules-io/OGX.JS/wiki/Stage) based. An [app](https://github.com/globules-io/OGX.JS/wiki/Core) can have more than one stage (virtual app). Each stage holds [views](https://github.com/globules-io/OGX.JS/wiki/View), [windows](https://github.com/globules-io/OGX.JS/wiki/Windows) and [popups](https://github.com/globules-io/OGX.JS/wiki/Popups), which also holds _views_ (virtually unlimited). A stage, in other words, is a virtual app inside your app. Every app has at least one stage (one virtual app).
 
-> Stages and views in `OGX.JS` are objects that have their own behavior and are each linked to an HTML element via a [display](https://github.com/globules-io/OGX.JS/wiki/Display). Each stage and view is its own controller, though you can use optional controllers if you wish to have a proxy to control multiple views.
+> Stages and views in `OGX.JS` are objects that have their own behavior and are each linked to an HTML element via a [display](https://github.com/globules-io/OGX.JS/wiki/Display). Each stage and view is its own controller, though you can use optional [controllers](https://github.com/globules-io/OGX.JS/wiki/Controllers) if you wish to have a proxy to control multiple views.
 
 > `OGX.JS` comes with, out of the box, a **multitude of components**, commonly used in apps, that save you a lot of time and lines of code, without having to add another library. A lot of components use one-another to function properly, which makes them very efficient while keeping the framework size low.
 
