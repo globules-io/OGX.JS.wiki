@@ -3,21 +3,21 @@
 ![alt](https://repository-images.githubusercontent.com/76366703/c8e52600-39fa-11eb-8403-16e6472d7c57)
 
 ## Concept
-> _OGX.JS_ (or **OrganixJS**) is a JavaScript framework to rapidly create web and mobile (via webview) applications, built by [[globules.io|https://globules.io]]. Made for web applications or mobile webview applications using [[Apache Cordova|https://github.com/apache/cordova]] and/or [[Electron|https://github.com/electron/electron]], [[Neutralino|https://github.com/neutralinojs/neutralinojs]] or any other platform using a webview.
+> `OGX.JS` (or **OrganixJS**) is a JavaScript framework to rapidly create web and mobile (via webview) applications, built by [[globules.io|https://globules.io]]. Made for web applications or mobile webview applications using [[Apache Cordova|https://github.com/apache/cordova]] and/or [[Electron|https://github.com/electron/electron]], [[Neutralino|https://github.com/neutralinojs/neutralinojs]] or any other platform using a webview.
   
-> _OGX.JS_ is stage based. An app can have more than one stage (virtual app). Each stage holds _views_, _windows_ and _popups_, which also holds _views_ (virtually unlimited). A stage, in other words, is a virtual app inside your app. Every app has at least one stage (one virtual app).
+> `OGX.JS` is stage based. An app can have more than one stage (virtual app). Each stage holds _views_, _windows_ and _popups_, which also holds _views_ (virtually unlimited). A stage, in other words, is a virtual app inside your app. Every app has at least one stage (one virtual app).
 
 > A view in _OGX.JS_ is an object that has its own behavior and is linked to an HTML element as display. Each view is its own controller, though you can use optional _controllers_ if you wish to have a proxy to control multiple views.
 
-> OGX.JS comes with, out of the box, a **multitude of components**, commonly used in apps, that save you a lot of time and lines of code, without having to add another library. A lot of components use one-another to function properly, which makes them very efficient while keeping the framework size low.
+> `OGX.JS` comes with, out of the box, a **multitude of components**, commonly used in apps, that save you a lot of time and lines of code, without having to add another library. A lot of components use one-another to function properly, which makes them very efficient while keeping the framework size low.
   
-> _OGX.JS_ **is scope based**, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them (ie. user, admin, support...).
+> `OGX.JS` **is scope based**, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them (ie. user, admin, support...).
 
-> All of the architecture of an app using multiple components can also be written into a JSON tree [(OML)](https://github.com/globules-io/OGX.JS/wiki/OML) for the framework to render, while parts of the tree can be automatically generated based on data passed to one or more components of the tree.
+> All of the architecture of an app using multiple components can also be written into a JSON tree [OML](https://github.com/globules-io/OGX.JS/wiki/OML) for the framework to render, while parts of the tree can be automatically generated based on data passed to one or more components of the tree.
   
-> _OGX.JS_ **is oriented ease of use** and maximum compatibility and **is fast and light weight**! It's around 200KB minified while including all the components! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app! It is also thoroughly tested on both **Android (inluding ChromeOS) and iOS webviews**. And of course, it work just as fine in any browser!
+> `OGX.JS` **is oriented ease of use** and maximum compatibility and **is fast and light weight**! It's around 200KB minified while including all the components! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app! It is also thoroughly tested on both **Android (inluding ChromeOS) and iOS webviews**. And of course, it work just as fine in any browser!
 
-> _OGX.JS_ **is all about data**! It's built to display and manipulate objects in a light and efficient way through out many of its built in components! It also requires [[moment.js|https://github.com/moment/moment]] as mainy components require it to manipulate objects with dates and times.
+> `OGX.JS` **is all about data**! It's built to display and manipulate objects in a light and efficient way through out many of its built in components! It also requires [[moment.js|https://github.com/moment/moment]] as mainy components require it to manipulate objects with dates and times.
 
 ## Getting started
 > The easiest way to get started with _OGX.JS_ is to check out the [[demo app|https://github.com/globules-io/OGX.Demo]] and also check out the [[quick start-up guide|https://github.com/globules-io/OGX.JS/wiki/Quick-start-up-guide]]
