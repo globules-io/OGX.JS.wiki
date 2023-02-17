@@ -13,7 +13,7 @@
 
 > `OGX.JS` also comes with a scripting engine that we call [OSE](https://github.com/globules-io/OGX.JS/wiki/OSE) (short for Organix Scripting Engine), that can be used within templates and OML for dynamic operations.
 
-> `OGX.JS` comes with, out of the box, a **multitude of components**, commonly used in apps, that save you a lot of time and lines of code, without having to add another library. A lot of components use one-another to function properly, which makes them very efficient while keeping the framework size low. Most of them extend the [Uxi](https://github.com/globules-io/OGX.JS/wiki/Uxi) class, which represent a node of the tree. Elements of the tree have a parent/children relationship.
+> `OGX.JS` comes with, out of the box, a **multitude of components**, commonly used in apps, that save you a lot of time and lines of code, without having to add another library. A lot of components use one-another to function properly, which makes them very efficient while keeping the framework size low. Most of them extend the [Uxi](https://github.com/globules-io/OGX.JS/wiki/Uxi) class, which represent a node of the tree. Elements of the tree have a parent/children relationship, and stored into a cache, accessible from any node.
 
 > `OGX.JS` has a [router](https://github.com/globules-io/OGX.JS/wiki/Router) that allows you to navigate from one [route](https://github.com/globules-io/OGX.JS/wiki/Routes) to another, or from one OML tree to the other, that mimics URL rewriting commonly found in a web server such as **_Apache Httpd_** or **_Microsoft IIS_** (...). 
   
