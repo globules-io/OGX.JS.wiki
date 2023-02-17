@@ -81,12 +81,9 @@
 
      npm install @neutralinojs/neu -g
 
-> Create Neutralino app
-     
-     neu create myapp
+> Create "myapp" folder (or whatever you want) then Move into root of app
 
-> Move into root of app
-
+     mkdir myapp
      cd myapp
 
 > Init package
@@ -100,3 +97,8 @@
 > Create default folders
  
      ogx init
+
+> Update Neutralino
+
+     neu update
+
