@@ -9,7 +9,7 @@
 
 > Stages and views in `OGX.JS` are objects that have their own behavior and are each linked to a HTML element or a [template](https://github.com/globules-io/OGX.JS/wiki/Templater), via a [display](https://github.com/globules-io/OGX.JS/wiki/Display). Each stage and view is its own controller, though you can use optional [controllers](https://github.com/globules-io/OGX.JS/wiki/Controllers) if you wish to have a proxy to control multiple views and components. Views and Stages can be created using the [CLI](https://github.com/globules-io/OGX.JS/wiki/CLI).
 
-> All of the components can be written into a **JSON tree**, which is like a `DOM` for objects, that we call [OML](https://github.com/globules-io/OGX.JS/wiki/OML), for the framework to render, while parts of the tree can be automatically generated based on data passed to one or more components of the tree upstream.
+> All of the components can be written into a **JSON tree**, which is like a `DOM` for objects, that we call [OML](https://github.com/globules-io/OGX.JS/wiki/OML) (short for Object Markup Language), for the framework to render, while parts of the tree can be automatically generated based on data passed to one or more components of the tree upstream.
 
 > `OGX.JS` also comes with a scripting engine that we call [OSE](https://github.com/globules-io/OGX.JS/wiki/OSE) (short for Organix Scripting Engine), that can be used within templates and OML, for dynamic operations, such as data transformation, loops, dynamic templating and more.
 
