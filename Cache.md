@@ -1,4 +1,4 @@
-> `Cache` is a static class that acts as a central database of preloaded items, expect sounds. Sounds have their own cache in `Sound`.
+> `Cache` is a static class that acts as a central database of preloaded items, expect sounds. Sounds have their own cache in [Audio](https://github.com/globules-io/OGX.JS/wiki/Audio).
 
 ## Methods
 > `Cache` can only store html, json, ose, oml and sound files.  Preloaded images are not stored once loaded as it relies then on the browser's cache (preloaded images are rendered in the background then removed).
