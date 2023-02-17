@@ -27,10 +27,10 @@
 > Here are the available options when creating an app
  
      {
-          encrypted:bool,
-          exportable: false,
-          max_render_time:int,
-          disable_context:bool
+          encrypted: bool,
+          exportable: bool,
+          max_render_time: int,
+          disable_context: bool
      }
 
 ### Encryption
