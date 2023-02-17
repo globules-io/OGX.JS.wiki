@@ -5,7 +5,7 @@
 ## Concept
 > `OGX.JS` (or **OrganixJS**) is a JavaScript framework to rapidly create web and mobile (via webview) applications, built by [[globules.io|https://globules.io]]. Made for web applications or mobile webview applications using [[Apache Cordova|https://github.com/apache/cordova]] and/or [[Electron|https://github.com/electron/electron]], [[Neutralino|https://github.com/neutralinojs/neutralinojs]] or any other platform using a webview.
   
-> `OGX.JS` is [stage](https://github.com/globules-io/OGX.JS/wiki/Stage) based. An [app](https://github.com/globules-io/OGX.JS/wiki/Core) can have more than one stage (virtual app). Each stage holds _views_, _windows_ and _popups_, which also holds _views_ (virtually unlimited). A stage, in other words, is a virtual app inside your app. Every app has at least one stage (one virtual app).
+> `OGX.JS` is [stage](https://github.com/globules-io/OGX.JS/wiki/Stage) based. An [app](https://github.com/globules-io/OGX.JS/wiki/Core) can have more than one stage (virtual app). Each stage holds _views_, [_windows_](https://github.com/globules-io/OGX.JS/wiki/Windows) and _popups_, which also holds _views_ (virtually unlimited). A stage, in other words, is a virtual app inside your app. Every app has at least one stage (one virtual app).
 
 > A [view](https://github.com/globules-io/OGX.JS/wiki/View) in `OGX.JS` is an object that has its own behavior and is linked to an HTML element as display. Each view is its own controller, though you can use optional _controllers_ if you wish to have a proxy to control multiple views.
 
