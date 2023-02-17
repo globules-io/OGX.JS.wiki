@@ -3,7 +3,7 @@
 ![alt](https://repository-images.githubusercontent.com/76366703/c8e52600-39fa-11eb-8403-16e6472d7c57)
 
 ## Concept
-> `OGX.JS` (or **OrganixJS**) is a JavaScript framework to rapidly create web, desktop and mobile (via webview) applications, built by [[globules.io|https://globules.io]]. It uses some popular builder such as [[Apache Cordova|https://github.com/apache/cordova]] and/or [[Electron|https://github.com/electron/electron]], [[Neutralino|https://github.com/neutralinojs/neutralinojs]] or any other platform using a webview.
+> `OGX.JS` (or **OrganixJS**) is a JavaScript framework to rapidly create web, desktop and mobile (via webview) applications, built by [[globules.io|https://globules.io]]. It uses some popular builders such as [[Apache Cordova|https://github.com/apache/cordova]] and/or [[Electron|https://github.com/electron/electron]], [[Neutralino|https://github.com/neutralinojs/neutralinojs]] or any other platform using a webview.
   
 > `OGX.JS` is [stage](https://github.com/globules-io/OGX.JS/wiki/Stage) based. An [app](https://github.com/globules-io/OGX.JS/wiki/Core) can have more than one stage (virtual app). Each stage holds [views](https://github.com/globules-io/OGX.JS/wiki/View), [windows](https://github.com/globules-io/OGX.JS/wiki/Windows) and [popups](https://github.com/globules-io/OGX.JS/wiki/Popups), which also holds _views_ or any other type of component (virtually unlimited). A stage, in other words, is a virtual app inside your app. Every app has at least one stage (one virtual app).
 
