@@ -17,7 +17,7 @@
 
 > `OGX.JS` has a [router](https://github.com/globules-io/OGX.JS/wiki/Router) that allows you to navigate from one [route](https://github.com/globules-io/OGX.JS/wiki/Routes) to another, or from one OML tree to the other, that mimics URL rewriting commonly found in a web server such as **_Apache Httpd_** or **_Microsoft IIS_** (...). All the routes and trees by route are set into a [configuration](https://github.com/globules-io/OGX.JS/wiki/Configuration) file, `app.json` that can also be encrypted.
   
-> `OGX.JS` **is scope based**, scope as in **Oauth** scope, meaning that routes, views and (most) components are scope sensitive and can display different information based on the scope (or permissions) passed to them (ie. user, admin, support...). The scope can also be embedded into a `JWT` token.
+> `OGX.JS` **is scope based**, scope as in **Oauth** scope, meaning that routes, views and (most) components are scope sensitive and can display different information based on the scope (or permissions) passed to them (ie. user, admin, support...). The scope can also be encrypted and embedded into a `JWT` token.
   
 > `OGX.JS` **is oriented ease of use** and maximum compatibility and **is fast and light weight**! It's around 200KB minified while including all the components! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app! It is also thoroughly tested on both **Android (inluding ChromeOS) and iOS webviews**. And of course, it work just as good in any browser!
 
