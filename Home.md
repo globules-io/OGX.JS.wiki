@@ -7,13 +7,13 @@
   
 > `OGX.JS` is stage based. An app can have more than one stage (virtual app). Each stage holds _views_, _windows_ and _popups_, which also holds _views_ (virtually unlimited). A stage, in other words, is a virtual app inside your app. Every app has at least one stage (one virtual app).
 
-> A view in _OGX.JS_ is an object that has its own behavior and is linked to an HTML element as display. Each view is its own controller, though you can use optional _controllers_ if you wish to have a proxy to control multiple views.
+> A view in `OGX.JS` is an object that has its own behavior and is linked to an HTML element as display. Each view is its own controller, though you can use optional _controllers_ if you wish to have a proxy to control multiple views.
 
 > `OGX.JS` comes with, out of the box, a **multitude of components**, commonly used in apps, that save you a lot of time and lines of code, without having to add another library. A lot of components use one-another to function properly, which makes them very efficient while keeping the framework size low.
+
+> All of the components can be written into a JSON tree, which is like a `DOM` for objects, that we call [OML](https://github.com/globules-io/OGX.JS/wiki/OML) for the framework to render, while parts of the tree can be automatically generated based on data passed to one or more components of the tree.
   
 > `OGX.JS` **is scope based**, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them (ie. user, admin, support...).
-
-> All of the architecture of an app using multiple components can also be written into a JSON tree [OML](https://github.com/globules-io/OGX.JS/wiki/OML) for the framework to render, while parts of the tree can be automatically generated based on data passed to one or more components of the tree.
   
 > `OGX.JS` **is oriented ease of use** and maximum compatibility and **is fast and light weight**! It's around 200KB minified while including all the components! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app! It is also thoroughly tested on both **Android (inluding ChromeOS) and iOS webviews**. And of course, it work just as fine in any browser!
 
