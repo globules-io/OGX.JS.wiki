@@ -31,8 +31,8 @@
 
 > For instance, if we have a list of object, and each object has a _type_ property, and that we base the name of the template to use over this property (provided each template is already stored in the templater), our configuration would look like this
 
-     var list = [{name:'Hammer', type:'tool'}, {name:'Banana', type:'fruit'}];
-     var config = {
+     let list = [{name:'Hammer', type:'tool'}, {name:'Banana', type:'fruit'}];
+     let config = {
           template:{
                bind:'type'
           }
