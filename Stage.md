@@ -8,7 +8,7 @@
 
 > Extends
 
-      Uxi, Overlay, Touch, Placeholder;
+      Uxi, Overlay, Touch, Placeholder
 
 ## OML
 
