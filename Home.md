@@ -11,6 +11,8 @@
 
 > All of the components can be written into a **JSON tree**, which is like a `DOM` for objects, that we call [OML](https://github.com/globules-io/OGX.JS/wiki/OML), for the framework to render, while parts of the tree can be automatically generated based on data passed to one or more components of the tree upstream.
 
+> `OGX.JS` also comes with a scripting engine that we call OSE, that can be used within templates and OML for dynamic operations.
+
 > `OGX.JS` comes with, out of the box, a **multitude of components**, commonly used in apps, that save you a lot of time and lines of code, without having to add another library. A lot of components use one-another to function properly, which makes them very efficient while keeping the framework size low. Most of them extend the [Uxi](https://github.com/globules-io/OGX.JS/wiki/Uxi) class, which represent a node of the tree. Elements of the tree have a parent/children relationship.
 
 > `OGX.JS` has a [router](https://github.com/globules-io/OGX.JS/wiki/Router) that allows you to navigate from one [route](https://github.com/globules-io/OGX.JS/wiki/Routes) to another, that mimics URL rewriting commonly found in a web server such as Apache Httpd or Microsoft IIS (...). 
