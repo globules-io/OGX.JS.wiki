@@ -9,4 +9,3 @@
       OGX.Cache.add(_OBJECT_OR_ARRAY_); 
       OGX.Cache.remove(_TYPE_OR_EXT_, _ID_); 
 
-> Note that to retrieve a sound, `_TYPE_OR_EXT_` must be set to `'snd'` (ids must be unique - extension ignored).
