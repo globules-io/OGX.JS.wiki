@@ -6,7 +6,7 @@
 * [Uxi] initial implementation of `filter` method
 * [OML] can now render a tree and disable all children down the tree if a parent is disabled upstream
 * [App] new parameter `exportable` to pass at instantiation, allows or prevents `toOML` export
-* [MISC] `NeutralinoJS` default config file and link in the `index.html` file
+* [MISC] `NeutralinoJS` default config file and JS files and the link in the `index.html` file
 
 #### Other Changes
 * [Form] updated `autocomplete` behavior on `Android` webview
