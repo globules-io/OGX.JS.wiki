@@ -24,11 +24,13 @@
 
          //@Override
          this.enable = function(){
+              this.enabled = true;
               //called when the view focuses
          };   
 
          //@Override
          this.disable = function(){
+              this.enabled = false;
               //called when the view blurs
          };
         
