@@ -21,7 +21,7 @@
   
 > `OGX.JS` **is oriented ease of use** and maximum compatibility and **is fast and light weight**! It's around 200KB minified while including all the components! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app! It is also thoroughly tested on both **Android (inluding ChromeOS) and iOS webviews**. And of course, it work just as good in any browser!
 
-> `OGX.JS` **is all about data**! It's built to display and manipulate objects in a light and efficient way through out many of its built in components! It also requires [[moment.js|https://github.com/moment/moment]] as mainy components require it to manipulate objects with dates and times.
+> `OGX.JS` **is all about data**! It's built to display and manipulate objects in a light and efficient way through out many of its built in components! It also requires [[moment.js|https://github.com/moment/moment]] as many components require it to manipulate objects with dates and times.
 
 ## Getting started
 > The easiest way to get started with _OGX.JS_ is to check out the [[demo app|https://github.com/globules-io/OGX.Demo]], the [Neutralino demo app](https://github.com/globules-io/OGX.NeutralinoDemo) and also check out the [[quick start-up guide|https://github.com/globules-io/OGX.JS/wiki/Quick-start-up-guide]]
