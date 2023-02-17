@@ -9,7 +9,7 @@
 
 > Stages and views in `OGX.JS` are objects that have their own behavior and are each linked to an HTML element via a [display](https://github.com/globules-io/OGX.JS/wiki/Display). Each stage and view is its own controller, though you can use optional [controllers](https://github.com/globules-io/OGX.JS/wiki/Controllers) if you wish to have a proxy to control multiple views and components.
 
-> All of the components can be written into a **JSON tree**, which is like a `DOM` for objects, that we call [OML](https://github.com/globules-io/OGX.JS/wiki/OML), for the framework to render, while parts of the tree can be automatically generated based on data passed to one or more components of the tree.
+> All of the components can be written into a **JSON tree**, which is like a `DOM` for objects, that we call [OML](https://github.com/globules-io/OGX.JS/wiki/OML), for the framework to render, while parts of the tree can be automatically generated based on data passed to one or more components of the tree upstream.
 
 > `OGX.JS` comes with, out of the box, a **multitude of components**, commonly used in apps, that save you a lot of time and lines of code, without having to add another library. A lot of components use one-another to function properly, which makes them very efficient while keeping the framework size low. Most of them extends the [Uxi](https://github.com/globules-io/OGX.JS/wiki/Uxi) class, which represent a node of the tree.
   
