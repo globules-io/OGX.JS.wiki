@@ -12,6 +12,8 @@
 > OGX.JS comes with, out of the box, a **multitude of components**, commonly used in apps, that save you a lot of time and lines of code, without having to add another library. A lot of components use one-another to function properly, which makes them very efficient while keeping the framework size low.
   
 > _OGX.JS_ **is scope based**, scope as in Oauth scope, meaning (most) its components are scope sensitive and can display different information based on the scope (or permissions) passed to them (ie. user, admin, support...).
+
+> All of the architecture of an app using multiple components can also be written into a JSON tree (OML) for the framework to render, while parts of the tree can be automatically generated based on data passed to one or more components of the tree.
   
 > _OGX.JS_ **is oriented ease of use** and maximum compatibility and **is fast and light weight**! It's around 200KB minified while including all the components! In comparison, it's about the same size as _the framework with sharp angles_ but OGX.JS has every component and mechanic embedded so you really don't have to code as much to produce a quality app! It is also thoroughly tested on both **Android (inluding ChromeOS) and iOS webviews**. And of course, it work just as fine in any browser!
 
