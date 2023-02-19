@@ -114,6 +114,20 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
 > The `home` attribute defines the default route upon start of the application. It MUST have a default route. `placeholder` defines the HTML selector of the template that will be used by the stage to display content.
 
+> You can also use a `stage` without a `template`, in this case, the `placeholder` must be set to default
+
+      {
+         ...
+         "vapps":{
+              "stage:Stages.Stage":{                  
+                   "use": true, 
+                   "home": "login", 
+                   "placeholder": "default"
+              }
+         },
+         ...
+     }
+
 ## Templates
 
 > To load and store your HTML templates into the core, add them to the configuration file, such as
