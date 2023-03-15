@@ -18,13 +18,13 @@
                "bookmark": true,
                "jail": true,
                "cache" : false,
-               "eval":"someFunction" 
+               "eval": some_global_function,
+               "idle": false
            },
            "errors":{
                 "404":"/errorstage/404",
                 "403":"/errorstage/403"
-           },
-           "cache" : []
+           }
            ...
       }
            
