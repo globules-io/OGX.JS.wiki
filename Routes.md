@@ -6,7 +6,12 @@
 
 > The format for a route is the following
 
-     {"stage/url":{"oml":[OML Node]}}
+     {"mystage/myroute":{
+        "cache": false, 
+        "idle": false,
+        "origin": null,
+        "oml":[OML Node]
+     }}
 
 ### Static Route
 
