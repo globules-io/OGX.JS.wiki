@@ -124,4 +124,4 @@
           return true;
      }
 
-> The difference with `eval` is that `eval` is not passed any parameter
+> The difference with `eval` is that `eval` is not passed any parameter and is not perament. Once the gate has been passed, it is removed.
