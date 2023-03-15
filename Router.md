@@ -115,6 +115,10 @@
 
 > Gate is a mechanism to prevent exiting the current route, based on the returned value of a function. If gate is set to true in the router's options, then at anytime you can call from your app
 
+     "options":{
+          "gate" : true
+     }
+
      app.router.gate(myFunction);
 
 > Upon exiting the current route, the function `myFunction` will be called and if it returns `true`, the navigation will proceed as expected, otherwise it will be prevented.
