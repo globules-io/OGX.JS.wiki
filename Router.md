@@ -123,3 +123,5 @@
           //do something and return true or false
           return true;
      }
+
+> The difference with `eval` is that `eval` is not passed any parameter
