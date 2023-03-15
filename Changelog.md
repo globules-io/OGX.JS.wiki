@@ -10,8 +10,17 @@
 * [Router] added `idle` process
 * [MISC] `NeutralinoJS` default config file and JS files and the link in the `index.html` file
 
-### Breaking Changes
+#### Breaking Changes
 * [Router] oml in routes must now be specified as "oml"
+
+> Previously
+
+     "mystage/myroute:OML" : "myOMLFile"
+
+> Now must be passed as
+
+     "mystage/myroute" : {"oml":"myOMLFile"}
+ 
 
 #### Other Changes
 * [Form] updated `autocomplete` behavior on `Android` webview
