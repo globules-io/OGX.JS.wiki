@@ -6,27 +6,29 @@
 
 > The format for a route is the following
 
-     {"stage/url":[OML Node]}
+     {"stage/url":{"oml":[OML Node]}}
 
 ### Static Route
 
 > Let's write a very simple route without worrying about the OML part for now
 
-     {"stage1/home":[OML Node]}
+     {"stage1/home":{"oml":[OML Node]}}
 
 > This route will redirect the end user to the _home_ node of the application. You can of course have depth in your url, such as
 
-     {"stage1/home/promo":[OML Node]}
+     {"stage1/home/promo":{"oml":[OML Node]}}
 
 ### Dynamic Route  
 
 > You can also generate data from a route, using a dynamic route and and OML node. If the following example, the possible elements of node receive "id":[capture id]
 
 
-     "stage1/users/(id:[0-9]+)/profile":{
-           ...,
-           "data:OSE":"{{crumb id}}"
-      }
+     {"stage1/users/(id:[0-9]+)/profile":{
+           "oml": {
+                ...,
+                "data:OSE":"{{crumb id}}"
+            }
+      }}
 
 > For instance, to load a json document based on the id based on the crumb
 
@@ -36,25 +38,31 @@
 > Important thing to remember here. If you choose the name your property `data` for the captured data, then any templating done over the view will use that data object.
 
      {"stage1/users/id:([0-9]+)/profile":{
-          "#somediv:Views.MyView":{
-                "data:OSE":"{{json $id}}"
-           }
+          "oml":{
+               "#somediv:Views.MyView":{
+                     "data:OSE":"{{json $id}}"
+                }
+          }
      }
 
 > You can also link to a global variable, in our case `users`
 
      {"stage1/users/id:([0-9]+)/profile":{
-          "#somediv:Views.MyView":{
-                "data:OSE":"{{#users[$id]}}"
-           }
+          "oml": {
+               "#somediv:Views.MyView":{
+                     "data:OSE":"{{#users[$id]}}"
+               }
+          }
      }
 
 > And to pass as data the entire captured object, in our case `{id:123}`, set your value to `""`:
 
 
      {"stage1/users/id:([0-9]+)/profile":{
-          "#somediv:Views.MyView":{
-                "data:OSE":""
+          "oml": {
+               "#somediv:Views.MyView":{
+                     "data:OSE":""
+                }
            }
      }
 
