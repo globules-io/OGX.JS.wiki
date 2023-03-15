@@ -77,7 +77,7 @@
 
      {"stage1/users":{
           ...,
-          "origin:Route": "self,stage1/intro",
+          "origin": "self,stage1/intro",
      }}
 
 > `self` refers to the same route. You can allow multiple origins by separating them with a coma.
