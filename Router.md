@@ -66,11 +66,24 @@
 
     <a href="/mystage/myroute" title="view my route" data-reload="true" data-history="false">My Route</a>
 
-### Cache `1.17.0+`
+### Cache `1.25.0+`
 
-> When navigating from one route to the other, the default behavior is to destroy the top most Uxi in the stage's `placeholder` element. If you wish to re-use the render of a route (url), you can cache it and set an expiration length in seconds (in how long the cache will expire). In the example bellow, 2 routes (or urls) are cached. First the one for 100s and the second one for 300s.
-  
-     "cache": [{"url": "stage/home", "expiration": 100}, {"url": "stage/about", "expiration": 300}]     
+> When navigating from one route to the other, the default behavior is to destroy the top most Uxi in the stage's `placeholder` element. If you wish to re-use the render of a route (url), you can cache it and set an expiration length in seconds (in how long the cache will expire). The cache must be turned on in the router's option
+
+     "options":{"cache":true, ...}
+
+
+> In the example bellow, 2 routes (or urls) are cached. First the one for 100s and the second one for 300s. 
+
+     "mystage/myrouteA" : {
+          "cache" : 100,
+          "oml" : { ... }
+     },
+     "mystage/myrouteB" : {
+          "cache" : 300,
+          "oml" : { ... }
+     }
+ 
 
 > Note that if you set the expiration to `0`, the cache never expires. To clear the cache for a given URL, do 
 
