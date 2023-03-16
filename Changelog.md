@@ -11,6 +11,7 @@
 * [MISC] `NeutralinoJS` default config file and JS files and the link in the `index.html` file
 
 #### Breaking Changes
+* [Uxi] `enable` and `disable` within the Uxi have been replaced by `onFocus` and `onBlur`
 * [Router] oml in routes must now be specified as "oml"
 
 > Previously
