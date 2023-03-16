@@ -34,6 +34,7 @@
 
 #### Deprecations
 * [Scope] `match` has now been removed from `prod` builds
+* [Scope] `check` has now been removed from `prod` builds
 
 ***
 
