@@ -24,7 +24,6 @@
 
 #### Other Changes
 * [Form] updated `autocomplete` behavior on `Android` webview
-* [Uxi] added property `enableable` to separate the `enabled` state and intent set via `config.enabled`
 * [Popup] `width` and `height` methods are now chainable 
 
 #### Bug Fixes
