@@ -33,9 +33,9 @@
 * [Install] fix obsolete dir not removed from install procedure, breaking install from CLI
 
 #### Deprecations
-* [Scope] `match` was previously deprecated and has now been removed from `prod` builds
-* [Scope] `check` was previously deprecated and has now been removed from `prod` builds
-* [Calendar] `swipeable` was previously deprecated and has now been removed from `prod` builds
+* [Scope] `match` was previously deprecated and has now been removed
+* [Scope] `check` was previously deprecated and has now been removed
+* [Calendar] `swipeable` was previously deprecated and has now been removed
 
 ***
 
