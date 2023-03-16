@@ -31,7 +31,9 @@
           id:_*_, //Unique ID
           el:_SELECTOR_ , //Required, The selector for the target HTML element   
           date:_DATE_ ,  //Optional, the current date, either a parse-able date or JS Date object,
-          selectable:_BOOL_ //Optional, defaults to true,
+          selectable: _BOOL_ //Optional, defaults to true,
+          no_selection: _ARRAY_, //Optional, an array of dates that cannot be selected, must match layout format
+          off_dates: _ARRAY_, //Optional, an array of dates to be dislayed as "off"
           swipe:_BOOL_ //Optional, defaults to true,
           browse:_BOOL_ //Optional, defaults to true,
           mode:_STRING_, //Optional, either 'select' or 'toggle' defaults to 'select', 
@@ -90,6 +92,14 @@
 > To re-render/refresh the Calendar
 
       calendar.refresh();
+
+> To set the off dates
+
+      calendar.offDates(['2023-01-04']);
+
+> To prevent the selection of certain dates
+
+      calendar.noSelection(['2023-01-04']);      
 
 
 ### Multiple layouts
