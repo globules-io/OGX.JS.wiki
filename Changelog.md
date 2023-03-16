@@ -32,6 +32,9 @@
 * [Tree] item arrow not closed after children is deleted and parent has no more children
 * [Install] fix obsolete dir not removed from install procedure, breaking install from CLI
 
+### Deprecations
+* [Scope] `match` has now been removed from `prod` builds
+
 ***
 
 # Version 1.24
