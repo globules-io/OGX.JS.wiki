@@ -8,6 +8,8 @@
 * [App] new parameter `exportable` to pass at instantiation, allows or prevents `toOML` export
 * [Router] added `gate` method
 * [Router] added `idle` process
+* [Calendar] added `offDates` method and `off_dates` config flag
+* [Calendar] added `noSelection` method and `no_selection` config flag
 * [MISC] `NeutralinoJS` default config file and JS files and the link in the `index.html` file
 
 #### Breaking Changes
