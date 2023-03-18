@@ -33,6 +33,7 @@
 * [Popup] fix `show:false` at creation shows popup anyway
 * [Tree] item arrow not closed after children is deleted and parent has no more children
 * [Install] fix obsolete dir not removed from install procedure, breaking install from CLI
+* [Calendar] fix rare issue when calendar becomes unselectable after stressing it with swipes and clicks
 
 #### Deprecations
 * [Scope] `match` was previously deprecated and has now been removed
