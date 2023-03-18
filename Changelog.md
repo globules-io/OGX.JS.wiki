@@ -28,6 +28,7 @@
 #### Other Changes
 * [Form] updated `autocomplete` behavior on `Android` webview
 * [Popup] `width` and `height` methods are now chainable 
+* [Neutralino] default config file removed in favor of the `builder` command of the CLI
 
 #### Bug Fixes
 * [Popup] fix `show:false` at creation shows popup anyway
