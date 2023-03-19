@@ -6,6 +6,7 @@
 * [Uxi] initial implementation of `filter` method
 * [OML] can now render a tree and disable all children down the tree if a parent is disabled upstream
 * [App] new parameter `exportable` to pass at instantiation, allows or prevents `toOML` export
+* [App] new parameter `unique` to prevent another instance running on another tab
 * [Router] added `gate` method
 * [Router] added `idle` process
 * [Calendar] added `offDates` method and `off_dates` config flag
