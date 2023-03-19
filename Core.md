@@ -68,6 +68,15 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      let app = new OGX.App({unique: true, ...});  
 
+> You can also pass a callback if you want to check the result of the uniqueness
+
+     let app = new OGX.App({unique: (__bool) => {
+          //true => is unique
+          //false => another instance is already running
+     } );  
+
+     
+
 ## Routing
 
 > The routing for the entire application must be defined in this file. To learn more about the routing system, out the [[page dedicated|Routes]] to this.
