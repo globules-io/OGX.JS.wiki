@@ -58,7 +58,7 @@
 
       OGX.Workers.run(myFunction, 'whatever', null, 1000);
 
-> Note that you don't need to use `add` if you use `run`.
+> Note that you don't need to use `add` if you use `run`. Also note that, even if the tab is blurred, the worker will still run in the background and the front-end callback will be executed.
 
     
 ### Destroy/Remove a Worker
