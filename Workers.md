@@ -50,6 +50,16 @@
 > Note that `optional_data` is only useful when using non anonymous functions
 
 > `optional_data` is the optional parameter `_OPTIONAL_PARAMS_` when calling the worker
+
+
+### Run a worker contineously `1.25.0+`
+
+> You can also declare a Worker and run it every x ms. Here we run a function in the background every second
+
+      OGX.Workers.run(myFunction, 'whatever', null, 1000);
+
+> Note that you don't need to use `add` if you use `run`.
+
     
 ### Destroy/Remove a Worker
 
