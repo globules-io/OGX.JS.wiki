@@ -30,7 +30,8 @@
           encrypted: bool,
           exportable: bool,
           max_render_time: int,
-          disable_context: bool
+          disable_context: bool,
+          unique: bool
      }
 
 ### Encryption
@@ -53,14 +54,19 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
 > The rendering of an OML tree is automatically halted if it exceeds `max_render_time` and defaults to 300ms. You can override this value by passing a new value when creating the app, which can be useful for debugging purposes
 
-     let app = new OGX.App({max_render_time:400, ...});  
+     let app = new OGX.App({max_render_time: 400, ...});  
 
 ### Disable Context
 
 > Context menu upon right click can be disabled by setting `disable_context`
 
-     let app = new OGX.App({disable_context:true, ...});  
+     let app = new OGX.App({disable_context: true, ...});  
 
+### Unique `1.25.0+`
+
+> To prevent the app from running in another tab
+
+     let app = new OGX.App({unique: true, ...});  
 
 ## Routing
 
