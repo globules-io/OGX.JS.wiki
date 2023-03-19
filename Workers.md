@@ -8,6 +8,8 @@
      OGX.Workers.remove(_ID_);
      OGX.Workers.call(_ID_, _FNC_PARAMS_, _OPTIONAL_CALLBACK_, _OPTIONAL_PARAMS_);
      OGX.Workers.run(_FUNCTION_, _ID_, _OPTIONAL_SCRIPTS_, _INTERVAL_, INTERVAL_PARAMS_, _OPTIONAL_CALLBACK_, _OPTIONAL_PARAMS_);
+     OGX.Workers.start(_ID_);
+     OGX.Workers.stop(_ID_);
 
 ### Create a worker
 
@@ -59,6 +61,11 @@
       OGX.Workers.run(myFunction, 'whatever', null, 1000);
 
 > Note that you don't need to use `add` if you use `run`. Also note that, even if the tab is blurred, the worker will still run in the background and the front-end callback will be executed.
+
+> Then you can start or stop the interval as you need. Note that it is automatically started upon using `run`.
+
+     OGX.Workers.stop('whatever');
+     OGX.Workers.start('whatever');
 
     
 ### Destroy/Remove a Worker
