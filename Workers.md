@@ -38,7 +38,17 @@
 
     OGX.Workers.add('my_script.js', 'my_id');
 
-> Note that in that case, your worker file should handle the parameters and sources on its own
+> Note that in that case, your worker file should handle the parameters and sources on its own. 
+
+> A complete practical example of using OGX.List and Moment in a worker
+
+        OGX.Workers.add(function(__list){
+            const d = moment();
+            const list = new OGX.List(__list);
+            return d.format('YYYY-MM-DD')+' '+list.length;
+        }, 'test', ['js/lib/moment/moment.min.js', 'js/lib/globules/ogx.list.min.js']);
+
+        OGX.Workers.call('test', [{a:0}, {a:1}], function(res){console.log(res)});
     
 
 ### Call/Execute a worker
