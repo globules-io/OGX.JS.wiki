@@ -31,6 +31,7 @@
 * [Popup] `width` and `height` methods are now chainable 
 * [Neutralino] default config file removed in favor of the `builder` command of the CLI
 * [Scroller] Better handling at creating a Scroller over an element with existing content
+* [Geo] Better handling of Google loaded with `defer`
 
 #### Bug Fixes
 * [Popup] fix `show:false` at creation shows popup anyway
