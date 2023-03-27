@@ -49,6 +49,12 @@
      scroller.mute();
      scroller.vocal();
 
+## Overflow `1.25.0+`
+
+> You can also control the overflow of the scroller. Turning off the overflow disable the Scroller and display the entire content.
+
+     scroller.overflow(false);
+
 ## Events
 
    
