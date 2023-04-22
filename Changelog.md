@@ -46,6 +46,7 @@
 * [Scope] `check` was previously deprecated and has now been removed
 * [Scope] passing scope as array is now deprecated in favor to scope expressions
 * [Calendar] `swipeable` was previously deprecated and has now been removed
+* [Ghost] is obsolete and has now been removed
 
 ***
 
