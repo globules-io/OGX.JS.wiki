@@ -40,7 +40,6 @@
    * [[Container|Container]]      
    * [[Dots|Dots]] 
    * [[DynamicList|DynamicList]]    
-   * [[Ghost|Ghost]]
    * [[GridSwiper|GridSwiper]]
    * [[GroupedList|GroupedList]]
    * [[Iceberg|Iceberg]]  
