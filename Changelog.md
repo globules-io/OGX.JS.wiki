@@ -7,6 +7,7 @@
 * [OML] can now render a tree and disable all children down the tree if a parent is disabled upstream
 * [App] new parameter `exportable` to pass at instantiation, allows or prevents `toOML` export
 * [App] new parameter `unique` to prevent another instance running on another tab
+* [App] hot reload CSS and HTML files without reloading the app (dev builds only) via `app.refresh()`
 * [Workers] added `run`, `start`, `stop` methods control a worker that runs in an interval
 * [Router] added `gate` method and `idle` process
 * [Router] can now cache the route only once with `once` as value for cache expiration
