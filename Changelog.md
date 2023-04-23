@@ -8,8 +8,8 @@
 * [App] new parameter `exportable` to pass at instantiation, allows or prevents `toOML` export
 * [App] new parameter `unique` to prevent another instance running on another tab
 * [Workers] added `run`, `start`, `stop` methods control a worker that runs in an interval
-* [Router] added `gate` method
-* [Router] added `idle` process
+* [Router] added `gate` method and `idle` process
+* [Router] can now cache the route only once with `once` as value for cache expiration
 * [Calendar] added `offDates` method and `off_dates` config flag
 * [Calendar] added `noSelection` method and `no_selection` config flag
 * [Scroller] added `overflow` method
