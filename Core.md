@@ -415,6 +415,11 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      app.moveNode(_UXI_, _NEW_PARENT_UXI_, _SELECTOR_);
 
+### Hot Reload `1.25.0+`
+> You can live reload `HTML` and `CSS` documents (`/bin` `/views` `/stages` only) when using the `dev` version of `OGX.JS`
+
+     app.refresh();
+
 ## Reserved Keywords
 
 > OGX.JS has some reserved keywords out of the OGX namespace, that one should not attempt to overwrite.
