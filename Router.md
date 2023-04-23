@@ -89,6 +89,13 @@
 
      app.router.expire(URL);
 
+> You can also set to cache the route only once
+
+     "mystage/myrouteA" : {
+          "cache" : "once",
+          "oml" : { ... }
+     },
+
 
 ### Events
 
