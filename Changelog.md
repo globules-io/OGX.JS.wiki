@@ -9,6 +9,8 @@
 
 # Version 1.25
 ### 1.25.0
+> This version requires OGX.CLI >= 1.13.0
+
 #### New Features
 * [OML] can now render a tree and disable all children down the tree if a parent is disabled upstream
 * [App] new parameter `exportable` to pass at instantiation, allows or prevents `toOML` export
