@@ -1,5 +1,6 @@
 # Version 1.26
 ### 1.26.0
+> This version is compatible with OGX.CLI >= 1.13.0
 #### New Features
 * [Uxi] initial implementation of `toJSON` and `toOML` export methods of `OML tree`
 * [Uxi] initial implementation of `data` attribute to have a top filter over all `Uxi`'s, and output data via `toOML` and `toJON`
