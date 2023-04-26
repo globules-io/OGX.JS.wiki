@@ -1,9 +1,15 @@
-# Version 1.25
-### 1.25.0
+# Version 1.26
+### 1.26.0
 #### New Features
 * [Uxi] initial implementation of `toJSON` and `toOML` export methods of `OML tree`
 * [Uxi] initial implementation of `data` attribute to have a top filter over all `Uxi`'s, and output data via `toOML` and `toJON`
 * [Uxi] initial implementation of `filter` method
+
+***
+
+# Version 1.25
+### 1.25.0
+#### New Features
 * [OML] can now render a tree and disable all children down the tree if a parent is disabled upstream
 * [App] new parameter `exportable` to pass at instantiation, allows or prevents `toOML` export
 * [App] new parameter `unique` to prevent another instance running on another tab
