@@ -9,6 +9,13 @@
 ***
 
 # Version 1.25
+### 1.25.1
+#### Bug Fixes
+* [Uxi] fix focus upon create from another Uxi
+
+#### Deprecations
+* [Ghost] has been restored for legagy support
+
 ### 1.25.0
 > This version is compatible with OGX.CLI >= 1.13.0
 
