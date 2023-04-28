@@ -8,6 +8,10 @@
 
 ***
 
+### 1.25.2
+#### Other Changes
+* [Uxi] added support for non focusable components
+
 # Version 1.25
 ### 1.25.1
 #### Bug Fixes
