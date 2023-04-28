@@ -7,12 +7,12 @@
 * [Uxi] initial implementation of `filter` method
 
 ***
+# Version 1.25
 
 ### 1.25.2
 #### Other Changes
 * [Uxi] added support for non focusable components
 
-# Version 1.25
 ### 1.25.1
 #### Bug Fixes
 * [Uxi] fix focus upon create from another Uxi
