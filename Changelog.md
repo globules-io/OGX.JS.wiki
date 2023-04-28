@@ -8,7 +8,7 @@
 
 ***
 # Version 1.25
-
+> This version is compatible with OGX.CLI >= 1.13.0
 ### 1.25.2
 #### Other Changes
 * [Uxi] added support for non focusable components
