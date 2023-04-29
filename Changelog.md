@@ -8,6 +8,10 @@
 
 ***
 # Version 1.25
+### 1.25.3
+#### Bug Fixes
+* [Router] fix `url` method returning `undefined`
+
 ### 1.25.2
 #### Other Changes
 * [Uxi] added support for non focusable components
