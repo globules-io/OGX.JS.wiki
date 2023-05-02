@@ -5,6 +5,7 @@
 * [Uxi] initial implementation of `toJSON` and `toOML` export methods of `OML tree`
 * [Uxi] initial implementation of `data` attribute to have a top filter over all `Uxi`'s, and output data via `toOML` and `toJON`
 * [Uxi] initial implementation of `filter` method
+* [Form] added `change` method to trigger a change event on a bound form.
 
 ***
 # Version 1.25
