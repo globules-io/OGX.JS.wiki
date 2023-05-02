@@ -203,6 +203,12 @@
           error:_OBJECT_ //only if !valid
       }
 
+### Change `1.26.0+`
+
+> You can force a bound form to trigger the `cb_change` callback by doing
+
+     OGX.Form.change('#my_form');
+
 
 ## Fields
 
