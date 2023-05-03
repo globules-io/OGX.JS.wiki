@@ -477,7 +477,9 @@
       {
           "routing": {
                "routes": {
-                      "mystage/myroute:OML":"myview"
+                      "mystage/myroute":{
+                           "oml":"myview"
+                       }
                 }
            }
       }
