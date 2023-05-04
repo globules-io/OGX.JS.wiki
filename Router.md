@@ -7,6 +7,11 @@
 > To retrieve the request associated with the original GET, and the route found for this request, do
 
      const req = app.router.request();
+     console.log(req);
+
+     {route: {…}, url: 'public/home', origin: null, window: 'private/bundles'}
+
+> Note that `window` is always set to `false` when the request is the result of a `goto` within your app, and that `origin` is always set to `null` upon first load of the application.
 
 ### Options
 
