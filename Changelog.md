@@ -7,6 +7,9 @@
 * [Uxi] initial implementation of `filter` method
 * [Form] added `change` method to trigger a change event on a bound form.
 
+#### Bug Fixes
+* [Router] fix `stage.url` not updated on back button from a url with rewrite/capture
+
 #### Deprecations
 * [Router] `addTohist` is deprecated in favor of `add`
 
