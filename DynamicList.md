@@ -36,7 +36,8 @@
         scope:_BOOLEAN_, //optional, if the list is sensitive to scope, defaults to true
         list:_ARRAY_, //optional, the data as array as objects,
         selection:_ARRAY //optional, an array of object represented by `key:value` to select at start
-        no_selection:_OBECT_ //optional, an object to define what items cannot be selected
+        no_selection:_OBECT_ //optional, an object to define what items cannot be selected,
+        callbacks: _OBECT_  //optional, see callbacks
     };
 
 > As an OML node
@@ -360,7 +361,22 @@
      OGX.DynamicList.READY              //Triggered once when the component is ready
      OGX.DynamicList.SELECT_FILTERED    //Triggered when the selection has changed due to filtering/binding
      OGX.DynamicList.SELECT_UNFILTERED  //Triggered when the selection has resetted due to filtering/binding
-       
+
+## Callbacks
+
+> If you'd rather have a callback instead of dealing with events (for some events), you can set callbacks in your config, or on the fly. Supported callbacks are `select`, `unselect` and `render`
+
+> Setting callbacks at config
+
+      {..., callbacks:{select: mySelectFunction, unselect: myUnselectFunction, render: myRenderFunction}}
+
+> Note that you can also setup callbacks with OML and OSE using the `method` Node
+
+> Setting callbacks at runtime
+
+      list.onSelect = mySelectFunction;
+      list.onUnselect = myUnselectFunction;
+      list.onRender = myRenderFunction;           
 
 ## Reset
 
