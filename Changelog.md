@@ -7,6 +7,7 @@
 * [Uxi] initial implementation of `filter` method
 * [Form] added `change` method to trigger a change event on a bound form.
 * [Router] request has a new `window` property, set to the initial url on first load.
+* [DynamicList] added `render` config callback and `onRender` method
 
 #### Bug Fixes
 * [Router] fix `stage.url` not updated on back button from a url with rewrite/capture
