@@ -93,6 +93,11 @@
 
      app.goto("stage1/users/123456/profile", {history:true}, {stuff:'some additional data'});
 
+> You can also push a url, which pushes to history without navigating to the given url, in case you manipulate the url from another object
+
+    app.router.add('stage1/users/123456');
+
+
 #### Options
 
 > Available options are `history` and `reload`. If you don't pass any options, it defaults to
