@@ -7,6 +7,9 @@
 * [Uxi] initial implementation of `filter` method
 * [Form] added `change` method to trigger a change event on a bound form.
 
+#### Deprecations
+* [Router] `addTohist` is deprecated in favor of `add`
+
 ***
 # Version 1.25
 ### 1.25.3
