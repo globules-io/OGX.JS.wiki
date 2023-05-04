@@ -11,7 +11,7 @@
 
 > Note that `window` is always set to `false` when the request is the result of a `goto` within your app, and that `origin` is always set to `null` upon first load of the application.
 
-> First load of the app, window is the URL request upon a hard GET
+> First load of the app, window is the URL request upon a hard GET, for instance, if you app was bookmarked at a certain route/url, and the user loaded with app with `/app#some_stage/some_route`
 
      {route: {…}, url: 'default_stage/default_route', origin: null, window: 'some_stage/some_route'}
 
