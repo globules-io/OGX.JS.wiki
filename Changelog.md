@@ -6,7 +6,7 @@
 * [Uxi] initial implementation of `data` attribute to have a top filter over all `Uxi`'s, and output data via `toOML` and `toJON`
 * [Uxi] initial implementation of `filter` method
 * [Form] added `change` method to trigger a change event on a bound form.
-* [Router] `request.window` new property, is set to the initial url.
+* [Router] request has a new `window` property, set to the initial url on first load.
 
 #### Bug Fixes
 * [Router] fix `stage.url` not updated on back button from a url with rewrite/capture
