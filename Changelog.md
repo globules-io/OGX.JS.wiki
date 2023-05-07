@@ -12,7 +12,7 @@
 * [OSE] added support to `uxi.property` to target a `uxi` with a different property than `id`
 * [OML] extended support to creating nodes from string
 * [OML] floats (Window, Popup..) can now be created without an id by using `node:Window` instead of `some_id:Window`
-* [Point] added support for filters instead of ids, for objects to re-use
+* [Point] added support for pseudo filters instead of ids, for objects to re-use
 
 #### Bug Fixes
 * [Router] fix `stage.url` not updated on back button from a url with rewrite/capture
