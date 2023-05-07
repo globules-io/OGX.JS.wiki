@@ -10,6 +10,7 @@
 * [DynamicList] added `render` config callback and `onRender` method
 * [OSE] added support to `Templater.jmake` via `{{template name object}}`
 * [OML] extended support to creating nodes from string
+* [Point] added support for filters instead of ids, for objects to re-use
 
 #### Bug Fixes
 * [Router] fix `stage.url` not updated on back button from a url with rewrite/capture
