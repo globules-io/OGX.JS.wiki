@@ -9,6 +9,7 @@
 * [Router] request has a new `window` property, set to the initial url on first load.
 * [DynamicList] added `render` config callback and `onRender` method
 * [OSE] added support to `Templater.jmake` via `{{template name object}}`
+* [OSE] added support to `uxi.property` to target a `uxi` with a different property than `id`
 * [OML] extended support to creating nodes from string
 * [OML] floats (Window, Popup..) can now be created without an id by using `node:Window` instead of `some_id:Window`
 * [Point] added support for filters instead of ids, for objects to re-use
