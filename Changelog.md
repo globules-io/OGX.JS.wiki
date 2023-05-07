@@ -10,6 +10,7 @@
 * [DynamicList] added `render` config callback and `onRender` method
 * [OSE] added support to `Templater.jmake` via `{{template name object}}`
 * [OML] extended support to creating nodes from string
+* [OML] floats (Window, Popup..) can now be created without an id by using `node:Window` instead of `some_id:Window`
 * [Point] added support for filters instead of ids, for objects to re-use
 
 #### Bug Fixes
