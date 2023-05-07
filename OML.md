@@ -107,6 +107,11 @@
 
       someObjectid:someObject
 
+> Create a Float object without an id `1.26.0+`
+
+      node:someObject   
+
+
 > Responsive Break Point
 
       selector:Point
