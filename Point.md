@@ -65,6 +65,24 @@
               }
         }
 
+> Starting at version `1.26.0`, you can also set your references to live objects using filters, in case you do not declare an `id`
+
+
+         "#myDiv:Point":{
+             "live":[{"name":"myView"}],
+             "0-768":{
+                  "default:Views.MyView":{
+                         "name":"myView",
+                          ....
+                  }
+              },
+              "769-1024":{
+                  "#someDiv:Views.MyView":{
+                         "name":"myView",
+                          ....
+                  }
+              }
+        }
 
 
 ## Events
