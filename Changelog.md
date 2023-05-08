@@ -13,6 +13,7 @@
 * [OML] extended support to creating nodes from string
 * [OML] floats (Window, Popup..) can now be created without an id by using `node:Window` instead of `some_id:Window`
 * [Point] added support for pseudo filters instead of ids, for objects to re-use
+* [Popup] added `maximize_dbc` flag, if set, double click/tap on `Popup` head will maximize/restore if `maximize` is set to `true`
 
 #### Bug Fixes
 * [Router] fix `stage.url` not updated on back button from a url with rewrite/capture
