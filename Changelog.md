@@ -19,6 +19,9 @@
 * [Router] fix `stage.url` not updated on back button from a url with rewrite/capture
 * [Popup] fix `matrix` overriding `translate3d` when applying multiple transformations
 
+#### Other Changes
+* Performance improvements
+
 #### Deprecations
 * [Router] `addTohist` is deprecated in favor of `add`
 
