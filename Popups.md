@@ -31,6 +31,8 @@
           drag:_BOOL_, //Optional, if the popup is drag-able, 
           resize:_BOOL_, //Optional, if the popup is resize-able, 
           center:_BOOL_, //Optional, if the popup is always centered,
+          maximize:_BOOL_, //Optional, if the popup can be maximized
+          maximize_dbc : _BOOL_, //Optional, if the popup can be maximized on double click of the head
           group:_STRING_, //Optional, if group name for merging popups 
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
           template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
