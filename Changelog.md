@@ -5,6 +5,7 @@
 * [Uxi] initial implementation of `toJSON` and `toOML` export methods of `OML tree`
 * [Uxi] initial implementation of `data` attribute to have a top filter over all `Uxi`'s, and output data via `toOML` and `toJON`
 * [Uxi] initial implementation of `filter` method
+* [Code] added debugging protection on production builds
 * [Form] added `change` method to trigger a change event on a bound form.
 * [Router] request has a new `window` property, set to the initial url on first load.
 * [DynamicList] added `render` config callback and `onRender` method
