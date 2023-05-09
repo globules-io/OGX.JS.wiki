@@ -200,7 +200,7 @@
 
 ### Prod
 
-> To link in index file and use OGX.JS production version
+> To link in index file and use OGX.JS production version. Note that production builds stops working if inspected in the console. They are not meant to be used in a development environment.
 
      ogx prod
 
