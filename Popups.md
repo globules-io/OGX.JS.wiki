@@ -40,7 +40,8 @@
           anim_param:_OBJECT_, //Optional, defaults to {scale:0.7}       
           zindex:_INT_ //Optional, the z-index of the popup,
           css:_STRING_ //Optional, an css class to be added to the body of the popup,
-          view:_OBJECT_, //Optional, a view configuration object
+          view:_OBJECT_, //Optional, a view configuration object,
+          delay_oml:_BOOL_, //Optional, if set, the OML content will be rendered in the next thread
      };
 
 ## Simple Popup
