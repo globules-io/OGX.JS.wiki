@@ -22,6 +22,7 @@
 
 #### Other Changes
 * [MISC] Performance improvements
+* [Popup] better handling of z
 
 #### Deprecations
 * [Router] `addTohist` is deprecated in favor of `add`
