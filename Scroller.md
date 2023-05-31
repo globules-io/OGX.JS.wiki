@@ -55,6 +55,11 @@
 
      scroller.overflow(false);
 
+## Percent `1.26.0+`
+> To retrieve the current scroll position in percent
+
+     scroller.percent();
+
 ## Events
 
    
