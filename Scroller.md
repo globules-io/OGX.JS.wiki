@@ -1,6 +1,6 @@
 > OGX.Scroller is basically a vertical scroll pane with a slider/button that works both on iOS and Android webviews.
 
-## Instantiate
+### Instantiate
      
      let config = {
           el:_SELECTOR_,
@@ -24,7 +24,7 @@
 
 > Important note, the height of the target container **must be set** in pixels or percent.
 
-## Get/Set
+### Get/Set
 
 >Retrieve the HTML elements representing the content (inner) and the scroller object (outer).
 
@@ -34,7 +34,7 @@
 >The inner HTML element is the one to use to add content to your scroller. The outer is the HTML element the component was instantiated in, which is also the mask (visible zone). You must set an height to you div to create an "overflow" for the scroller to work.
 
 
-## Updating/Redrawing
+### Updating/Redrawing
 
 >In order to update/force the redraw of the _scroller_ (for instance, once its content has been updated) you can use the following:
 
@@ -42,25 +42,25 @@
 
 >By default, via the _observe_ config parameter, the _scroller_ will watch for added or removed elements in its inner container and will redraw the scroll bar accordingly. There is no need to use the update method if _observe_ is set to true.
 
-## Muting
+### Muting
 
 > If _trigger_ is set to _true_ in the _config_, you can temporarily mute the component (no triggering of events) without changing _config.trigger_ to false, by calling the _mute_ method. Then restore it by using the _vocal_ method
 
      scroller.mute();
      scroller.vocal();
 
-## Overflow `1.25.0+`
+### Overflow `1.25.0+`
 
 > You can also control the overflow of the scroller. Turning off the overflow disable the Scroller and display the entire content.
 
      scroller.overflow(false);
 
-## Percent `1.26.0+`
+### Percent `1.26.0+`
 > To retrieve the current scroll position in percent
 
      scroller.percent();
 
-## Events
+### Events
 
    
      OGX.Scroller.READY |
