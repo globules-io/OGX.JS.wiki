@@ -2,6 +2,7 @@
 ### 1.26.1
 #### New Features
 * [Scroller] added `dir` property as direction, in the data object of event `SCROLL`
+* [Tabs] can now be created disabled by setting `enabled: false`
 
 ### 1.26.0
 > This version is compatible with OGX.CLI >= 1.13.0
