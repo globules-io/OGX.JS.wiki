@@ -6,6 +6,7 @@
 
 #### Bug Fixes
 * [DynamicList] fix `no_selection`
+* [DynamicList] fix `scope` as `string` after `jwt`
 
 ### 1.26.0
 > This version is compatible with OGX.CLI >= 1.13.0
