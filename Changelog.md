@@ -5,8 +5,9 @@
 * [Tabs] can now be created disabled by setting `enabled: false`
 
 #### Bug Fixes
-* [DynamicList] fix `no_selection`
+* [DynamicList] fix issue with `no_selection`
 * [DynamicList] fix `scope` as `string` after `jwt`
+* [DynamicList] fix selection with `HIT` mode and `scope` as `string`
 
 ### 1.26.0
 > This version is compatible with OGX.CLI >= 1.13.0
