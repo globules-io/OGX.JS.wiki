@@ -147,3 +147,9 @@
      }
 
 > The difference with `eval` is that `eval` is not passed any parameter and is not permanent. Once the gate has been passed, it is removed.
+
+### Reload `1.26.1+`
+> Reload is a short to getting the request and then navigating to the same url again. 
+
+     app.router.reload();
+
