@@ -31,11 +31,11 @@
         reorder:_BOOLEAN_, //Optional, if the user can tap-hold-drag an item to change its position, defaults to false
         swipe:_BOOLEAN_, //Optional, if list items are swipe-able, see swipe subsection, defaults to false
         trigger:true|false,  //optional, triggers on rendering, defaults to false
-        key:'_UNIQUE_OBJ_KEY_'  //optional but recommended,
+        key:'_UNIQUE_OBJ_KEY_'  //optional but recommended, a property available across the entire data list, such as "id"
         as:_STRING_, //optional, a keyword for scope targeting in oml rendering, defaults to 'item',
         scope:_BOOLEAN_, //optional, if the list is sensitive to scope, defaults to true
         list:_ARRAY_, //optional, the data as array as objects,
-        selection:_ARRAY //optional, an array of object represented by `key:value` to select at start
+        selection:_ARRAY //optional, an array of values from the key, of each element to select. Requires setting key.
         no_selection:_OBECT_ //optional, an object to define what items cannot be selected,
         callbacks: _OBECT_  //optional, see callbacks
     };
@@ -180,7 +180,14 @@
 
 >Select also support selecting multi items at once `1.14.0+`
 
-     list.select('_id', ['100', '101']);
+    list.select('_id', ['100', '101']);
+
+> You can also select at start of the list by setting the selection array, such as
+
+    {..., "selection" : ['20', '22', '35']}
+
+> Note that a `key` must be set and that the values of the selection array are the values of each `item.key`
+    
 
 ## No Select
 
