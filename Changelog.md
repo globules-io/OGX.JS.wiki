@@ -4,6 +4,7 @@
 * [Scroller] added `dir` property as direction, in the data object of event `SCROLL`
 * [Tabs] can now be created disabled by setting `enabled: false`
 * [Router] new method `reload` as shortcut to getting the `request` and navigating to `request.url` again
+* [Point] can now be passed a `target` to watch within its element, instead of its own element, and `min max` can be expressed in percent
 
 #### Bug Fixes
 * [DynamicList] fix issue with `no_selection`
