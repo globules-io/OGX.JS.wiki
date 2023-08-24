@@ -112,6 +112,12 @@
         }
     }
 
+## Methods
+
+### getPoint
+>Returns an object expressed as `{min: VALUE, max: VALUE}` as set in the `OML`
+
+     myPoint.getPoint();
 
 ## Events
 > `Point` triggers a change event `OGX.Point.CHANGE` when a new break point has been reached. The information is dispatched as the range, such as
