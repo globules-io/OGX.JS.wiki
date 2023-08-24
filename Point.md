@@ -85,23 +85,31 @@
         }
 
 ## Target
-> You can also specify a target element to watch instead of the point's element. In this case, you can also express the size in percent
+> You can also specify a target element to watch instead of the point's element. In this case, you can also express the size in percent. The size comparison will be made over the point's width and the target element's width.
 
      "#myDiv:Point":{
-          "target" : "#myDiv .something",
+          "target" : ".col",
           "0%-49%" : { ... },
           "50%-100%" : { ... }
      }
 
-> This way you can easily link a container media query over the target element
+> This way you can easily link a css  media query `@container` over the target element
 
     #myDiv{
          container-type: inline-size;
          container-name: mydiv;
     }
 
+    @container mydiv (max-width: 49%){
+        .col{
+             width: 100%;
+        }
+    }
+
     @container mydiv (min-width: 50%){
-        ...
+        .col{
+             width: 50%;
+        }
     }
 
 
