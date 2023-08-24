@@ -84,6 +84,26 @@
               }
         }
 
+## Target
+> You can also specify a target element to watch instead of the point's element. In this case, you can also express the size in percent
+
+     "#myDiv:Point":{
+          "target" : "#myDiv .something",
+          "0%-49%" : { ... },
+          "50%-100%" : { ... }
+     }
+
+> This way you can easily link a container media query over the target element
+
+    #myDiv{
+         container-type: inline-size;
+         container-name: mydiv;
+    }
+
+    @container mydiv (min-width: 50%){
+        ...
+    }
+
 
 ## Events
 > `Point` triggers a change event `OGX.Point.CHANGE` when a new break point has been reached. The information is dispatched as the range, such as
