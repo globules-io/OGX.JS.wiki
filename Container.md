@@ -38,7 +38,7 @@
 
 ## Methods
 
-      showIndex(_INDEX_) //show tab & object given index
+      index(_INDEX_) //show tab & object given index
       show(_TYPE_, _ID_) //show tab & object given object type and id
 
 ## Exposed Objects
