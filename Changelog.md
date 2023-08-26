@@ -3,7 +3,7 @@
 > This version is compatible with OGX.CLI >= 1.13.0
 #### New Features
 * [Uxi] add/remove `ogx_uxi_disabled`, `ogx_uxi_blurred` to the element based on state
-
+***
 # Version 1.26
 ### 1.26.1
 #### New Features
