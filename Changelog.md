@@ -1,9 +1,13 @@
 # Version 1.27
 ### 1.27.0
 > This version is compatible with OGX.CLI >= 1.13.0
+
 #### New Features
 * [Uxi] add/remove `ogx_uxi_disabled`, `ogx_uxi_blurred` to the element based on state
 * [OML] `Uxi` tag now uses to `wake` or `attach` automatically depending on the state of the Uxi
+
+#### Bug Fixes
+* [Uxi] `sleep` fix scrollbar not detached if `uxi` is `scroll`
 
 
 ***
