@@ -119,6 +119,10 @@ If you want to use a Roulette within a form, and have the form validate the Roul
      roulette.prev(_BOOLEAN_); //Defaults to false, set to true if you want to trigger a OGX.Roulette.CHANGE event
      roulette.next(_BOOLEAN_); //Defaults to false, set to true if you want to trigger a OGX.Roulette.CHANGE event
 
+> Get the whole object instead of the values
+
+     roulette.item();
+
 ## Events
 
     OGX.Roulette.CHANGE          
