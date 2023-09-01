@@ -111,6 +111,9 @@
 
       node:someObject   
 
+> Attach an existing Uxi to the default element
+
+      default:Uxi
 
 > Responsive Break Point
 
