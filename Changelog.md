@@ -5,6 +5,7 @@
 #### New Features
 * [Uxi] add/remove css classes `ogx_uxi_disabled`, `ogx_uxi_blurred` to the element based on state
 * [OML] `Uxi` tag now uses `wake` or `attach` automatically depending on the state of the Uxi
+* [Calendar] added mechanism to pick year when hitting the top date
 
 #### Bug Fixes
 * [Uxi] `sleep` fix scrollbar not detached if `uxi` is `scroll`
