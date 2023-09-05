@@ -38,7 +38,8 @@
           browse:_BOOL_ //Optional, defaults to true,
           mode:_STRING_, //Optional, either 'select' or 'toggle' defaults to 'select', 
           layouts:_ARRAY_ //Optional, an array of layout,
-          layout:_INT_ //Optonal, the default layout, defaults to 0
+          layout:_INT_ //Optonal, the default layout, defaults to 0,
+          pick_year:_BOOL_ //Optional, if hitting the top date shows year list selection
      };
 
 
@@ -101,6 +102,10 @@
 
       calendar.noSelection(['2023-01-04']);      
 
+### Year selector `1.27.0+`
+> To enable year selector, from a click on the top date, set
+
+      config = {year_pick: true, ...}
 
 ### Multiple layouts
 
