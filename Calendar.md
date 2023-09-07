@@ -39,7 +39,8 @@
           mode:_STRING_, //Optional, either 'select' or 'toggle' defaults to 'select', 
           layouts:_ARRAY_ //Optional, an array of layout,
           layout:_INT_ //Optonal, the default layout, defaults to 0,
-          pick_year:_BOOL_ //Optional, if hitting the top date shows year list selection
+          pick_year:_BOOL_ //Optional, if hitting the top date shows year list selection,
+          callbacks: _OBJ_ //optional, see callbacks
      };
 
 
