@@ -63,7 +63,7 @@
 
      simple : true 
 
-> This flag must be kept to `false` if you are using your own layout configuration
+> This flag must be kept to `false` if you are using your own layouts configuration
 
 #### Options
 > The `swipeable` option sets the ability to swipe. The `browseable` option displays or hide the navigation buttons.
