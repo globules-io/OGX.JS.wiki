@@ -58,7 +58,7 @@
 
 > By default, OGX.Calendar uses a 3 layouts grid, _DECADE_YEARS_, _YEARS_MONTHS_ and _MONTH_DAYS_. 
 
-#### Simple
+#### Simple `1.27.0+`
 > If you are using the default configuration but wish to only have 1 layout, like a standard calendar and also the old behavior of the Calendar object, set the flag
 
      simple : true 
