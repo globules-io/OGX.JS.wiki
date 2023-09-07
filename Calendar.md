@@ -248,6 +248,11 @@
          return el;   
      };
 
+## Callbacks
+
+      select
+      unselect
+
 ## Events
 
       OGX.Calendar.SELECT 
