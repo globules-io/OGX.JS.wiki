@@ -9,6 +9,7 @@
 * [Calendar] Added up and down arrows on multiple `layouts`
 
 #### Other Changes
+* [css] update to support Calendar up & down arrows
 * [Theme] update to support Calendar up & down arrows
 
 #### Bug Fixes
