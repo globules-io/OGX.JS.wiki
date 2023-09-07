@@ -208,6 +208,9 @@
 > Available engines out of the box are
 
      DAY_NUMBER
+     WEEK_NUMBER
+     MONTH_NUMBER
+     YEAR_NUMBER
      CELL_VALUE
 
 > Note that _CELL_VALUE_ requires a format passed in the config object. _DAY_NUMBER_ is an actual shortcut to using _CELL_VALUE_ with config object as
