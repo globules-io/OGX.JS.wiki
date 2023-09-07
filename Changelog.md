@@ -8,6 +8,9 @@
 * [Calendar] Default config is now 3 `layouts`, can be simplified with `simple: true` which reverts to old behavior
 * [Calendar] Added up and down arrows on multiple `layouts`
 
+#### Other Changes
+* [Theme] update to support Calendar up & down arrows
+
 #### Bug Fixes
 * [Uxi] `sleep` fix scrollbar not detached if `uxi` is `scroll`
 
