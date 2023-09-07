@@ -63,7 +63,7 @@
 
      simple : true 
 
-> This flag must be kept to `false` if you are using your own layouts configuration
+> This flag must be set to `false` if you are using your own layouts configuration, as it basically only keeps the _MONTH_DAYS_ layout if set to `true`.
 
 #### Options
 > The `swipeable` option sets the ability to swipe. The `browseable` option displays or hide the navigation buttons.
