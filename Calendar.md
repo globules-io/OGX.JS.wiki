@@ -39,7 +39,7 @@
           mode:_STRING_, //Optional, either 'select' or 'toggle' defaults to 'select', 
           layouts:_ARRAY_ //Optional, an array of layout,
           layout:_INT_ //Optonal, the default layout, defaults to 0,
-          pick_year:_BOOL_ //Optional, if hitting the top date shows year list selection,
+          simple:_BOOL_ //Optional, see simple section
           callbacks: _OBJ_ //optional, see callbacks
      };
 
@@ -55,9 +55,15 @@
 
      //retrieve
      let calendar = app.cfind('Calendar', 'mycalendar');
-     
 
-> By default, OGX.Calendar uses a single layout, _MONTH_DAYS_, paired with the _DAY_NUMBER_ engine, which results in a standard calendar displaying days per month. Swiping left or right decrements/increments the month.
+> By default, OGX.Calendar uses a 3 layouts grid, _DECADE_YEARS_, _YEARS_MONTHS_ and _MONTH_DAYS_. 
+
+#### Simple
+> If you are using the default configuration but wish to only have 1 layout, like a standard calendar and also the old behavior of the Calendar object, set the flag
+
+     simple : true 
+
+> This flag must be kept to `false` if you are using your own layout configuration
 
 #### Options
 > The `swipeable` option sets the ability to swipe. The `browseable` option displays or hide the navigation buttons.
@@ -198,7 +204,6 @@
      minutes
      seconds
      milliseconds
-
 
 
 ## Engines
