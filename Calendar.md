@@ -115,8 +115,8 @@
      let config = {
           el:_SELECTOR_,
           layouts:[
-               {layout:'MONTH_DAYS', engine:'DAY_NUMBER', config:false},
-               {layout:'WEEK_DAYS', engine:'DAY_NUMBER', config:false}
+               {layout:{name:'MONTH_DAYS'}, engine:{name:'DAY_NUMBER'}} ,
+               {layout:{name:'WEEK_DAYS'}, engine:{name:'DAY_NUMBER'}}                 
           ]
      };
 
