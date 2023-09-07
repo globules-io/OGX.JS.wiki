@@ -250,8 +250,18 @@
 
 ## Callbacks
 
-      select
-      unselect
+> If you'd rather have a callback instead of dealing with events (for some events), you can set callbacks in your config, or on the fly. Supported callbacks are `select` and `unselect`
+
+> Setting callbacks at config
+
+      {..., callbacks:{select: mySelectFunction, unselect: myUnselectFunction}}
+
+> Note that you can also setup callbacks with OML and OSE using the `method` Node
+
+> Setting callbacks at runtime
+
+      calendar.onSelect = mySelectFunction;
+      calendar.onUnselect = myUnselectFunction;
 
 ## Events
 
