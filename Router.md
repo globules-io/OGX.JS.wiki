@@ -158,3 +158,7 @@
 
      const urls = app.router.gather();
 
+> You can also filter on top, by passing either a `String` or a `RegExp`.
+
+     const urls = app.router.gather(/^public/);
+
