@@ -7,6 +7,7 @@
 * [OML] `Uxi` tag now uses `wake` or `attach` automatically depending on the state of the Uxi
 * [Calendar] Default config is now 3 `layouts`, can be simplified with `simple: true` which reverts to old behavior
 * [Calendar] Added up and down arrows on multiple `layouts`
+* [Router] Added `gather` method, returns array of allowed routes given the current scope
 
 #### Other Changes
 * [css] update to support Calendar up & down arrows
