@@ -153,3 +153,8 @@
 
      app.router.reload();
 
+### Gather `1.27.0+`
+> Gather returns an array of allowed urls given the current scope.
+
+     const urls = app.router.gather();
+
