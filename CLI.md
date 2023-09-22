@@ -234,6 +234,8 @@
 
      ogx pack all
 
+> Note that if you are hosting on IIS, you should add `.pak` to `MIME types` as `text/plain`. You should also add `.oml` as `application/json`
+
 ### Unpack
 
 > Unpacks a pak file into multiple files.
