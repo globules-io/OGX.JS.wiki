@@ -8,6 +8,13 @@
 * [Calendar] Default config is now 3 `layouts`, can be simplified with `simple: true` which reverts to old behavior
 * [Calendar] Added up and down arrows on multiple `layouts`
 * [Router] Added `gather` method, returns array of allowed routes given the current scope
+* [Scroller] Added `placeholder` support
+* [Placeholder] Performance improvments
+* [Resize] Added cursors on rollover resizeable borders and corners
+
+#### Bug Fixes
+* [Overlay] Fix `removeOverlay` called twice in some cases
+* [Window] Fix `close_on_click_out` not working when a DynamicList, present inside the Window, has been scrolled 
 
 #### Other Changes
 * [css] update to support Calendar up & down arrows
