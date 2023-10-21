@@ -9,6 +9,7 @@
 * [Calendar] Added up and down arrows on multiple `layouts`
 * [Router] Added `gather` method, returns array of allowed routes given the current scope
 * [Scroller] Added `placeholder` support
+* [Stage] Enhanced `placeholder` support
 * [Placeholder] Performance improvments
 * [Resize] Added cursors on rollover resizeable borders and corners
 
