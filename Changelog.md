@@ -18,7 +18,7 @@
 * [Window] Fix `close_on_click_out` not working when a DynamicList, present inside the Window, has been scrolled 
 
 #### Other Changes
-* [css] update to support Calendar up & down arrows
+* [CSS] update to support Calendar up & down arrows
 * [Theme] update to support Calendar up & down arrows
 
 #### Bug Fixes
