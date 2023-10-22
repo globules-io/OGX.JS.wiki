@@ -15,7 +15,7 @@
 
 #### Bug Fixes
 * [Overlay] Fix `removeOverlay` called twice in some cases
-* [Window] Fix `close_on_click_out` not working when a DynamicList, present inside the Window, has been scrolled 
+* [Window] Fix `close_on_click_out` not working when a `DynamicList`, present inside the `Window`, has been scrolled 
 * [Uxi] `sleep` fix scrollbar not detached if `uxi` is `scroll`
 
 #### Other Changes
