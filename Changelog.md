@@ -20,6 +20,7 @@
 #### Other Changes
 * [CSS] update to support Calendar up & down arrows
 * [Theme] update to support Calendar up & down arrows
+* [Point] no `width` at start for a `Point` non blocking anymore
 
 #### Bug Fixes
 * [Uxi] `sleep` fix scrollbar not detached if `uxi` is `scroll`
