@@ -1,4 +1,8 @@
 # Version 1.27
+### 1.27.1
+#### Bug Fixes
+* [Point] fix behavior
+
 ### 1.27.0
 > This version is compatible with OGX.CLI >= 1.13.0
 
