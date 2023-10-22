@@ -21,7 +21,7 @@
 #### Other Changes
 * [CSS] update to support Calendar up & down arrows
 * [Theme] update to support Calendar up & down arrows
-* [Point] fallback onto first point if Point's container has no width at start
+* [Point] fallback onto first point if `Point`'s container has no `width` at start
 
 ***
 # Version 1.26
