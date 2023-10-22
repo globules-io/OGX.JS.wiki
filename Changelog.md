@@ -10,7 +10,7 @@
 * [Router] Added `gather` method, returns array of allowed routes given the current scope
 * [Scroller] Added `placeholder` support
 * [Stage] Enhanced `placeholder` support
-* [Placeholder] Performance improvments
+* [Placeholder] Performance improvements
 * [Resize] Added cursors on rollover resizeable borders and corners
 
 #### Bug Fixes
