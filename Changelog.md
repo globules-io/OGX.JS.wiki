@@ -16,15 +16,12 @@
 #### Bug Fixes
 * [Overlay] Fix `removeOverlay` called twice in some cases
 * [Window] Fix `close_on_click_out` not working when a DynamicList, present inside the Window, has been scrolled 
+* [Uxi] `sleep` fix scrollbar not detached if `uxi` is `scroll`
 
 #### Other Changes
 * [CSS] update to support Calendar up & down arrows
 * [Theme] update to support Calendar up & down arrows
 * [Point] no `width` at start for a `Point` non blocking anymore
-
-#### Bug Fixes
-* [Uxi] `sleep` fix scrollbar not detached if `uxi` is `scroll`
-
 
 ***
 # Version 1.26
