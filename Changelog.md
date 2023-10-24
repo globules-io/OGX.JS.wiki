@@ -1,3 +1,10 @@
+# Version 1.28
+### 1.28.0
+#### New Features
+* [App] added `dropNode` method to hard delete a `Stage` or a `View`
+
+***
+
 # Version 1.27
 ### 1.27.1
 #### Bug Fixes
