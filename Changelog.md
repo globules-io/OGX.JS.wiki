@@ -5,6 +5,7 @@
 
 #### Other Changes
 * [App] methods that did not return anything are now chainable
+* [Popup] icon of icons will pass the `Popup` as parameter in the `callback` if no parameter was set
 
 ***
 
