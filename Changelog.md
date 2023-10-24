@@ -3,6 +3,9 @@
 #### New Features
 * [App] added `dropNode` method to hard delete a `Stage` or a `View`
 
+#### Other Changes
+* [App] methods that did not return anything are now chainable
+
 ***
 
 # Version 1.27
