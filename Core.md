@@ -415,6 +415,14 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      app.moveNode(_UXI_, _NEW_PARENT_UXI_, _SELECTOR_);
 
+> Hard delete a node from the framework `1.28.0+`
+
+     app.dropNode(_UXI_);
+     app.dropNode(_TYPE_, _NAME_);
+
+> Note that only `Stages` and `Views` are supported
+
+
 ### Hot Reload `1.25.0+`
 > You can live reload `HTML` and `CSS` documents (`/bin` `/views` `/stages` only) when using the `dev` version of `OGX.JS`
 
