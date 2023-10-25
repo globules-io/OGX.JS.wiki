@@ -4,6 +4,9 @@
 * [App] added `dropNode` method to hard delete a `Stage` or a `View`
 * [Popup] added support to `maximize` and `maximize_dbc` upon grouping popups
 
+#### Bug Fixes
+* [OSE] fix `mongogx` keyword not properly interpreted
+
 #### Other Changes
 * [App] methods that did not return anything are now chainable
 * [Popup] icon of icons will pass the `Popup` as parameter in the `callback` if no parameter was set
