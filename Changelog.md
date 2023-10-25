@@ -2,6 +2,7 @@
 ### 1.28.0
 #### New Features
 * [App] added `dropNode` method to hard delete a `Stage` or a `View`
+* [Popup] added support to `maximize` and `maximize_dbc` upon grouping popups
 
 #### Other Changes
 * [App] methods that did not return anything are now chainable
