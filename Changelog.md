@@ -3,6 +3,7 @@
 #### New Features
 * [App] added `dropNode` method to hard delete a `Stage` or a `View`
 * [Popup] added support to `maximize` and `maximize_dbc` upon grouping popups
+* [Form] added `submit` config option for a `field`, triggers `submit` of the form on press `return` or `enter`
 
 #### Bug Fixes
 * [OSE] fix `mongogx` keyword not properly interpreted
