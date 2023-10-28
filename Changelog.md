@@ -7,6 +7,7 @@
 
 #### Bug Fixes
 * [OSE] fix `mongogx` keyword not properly interpreted
+* [OSE] fix whitespace causing some issues in some rare cases
 
 #### Other Changes
 * [App] methods that did not return anything are now chainable
