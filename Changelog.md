@@ -8,6 +8,7 @@
 #### Bug Fixes
 * [OSE] fix `mongogx` keyword not properly interpreted
 * [OSE] fix whitespace causing some issues in some rare cases
+* [Popup] non resizable and centered `Popup` in `Popup` not always centering upon parent `Popup` user resizing
 
 #### Other Changes
 * [App] methods that did not return anything are now chainable
