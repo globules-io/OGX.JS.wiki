@@ -14,6 +14,7 @@
 * [App] methods that did not return anything are now chainable
 * [Popup] icon of icons will pass the `Popup` as parameter in the `callback` if no parameter was set
 * [Uxi] generated id format change to `u00000000000`
+* [Tabs] removed deprecated `editable` flag
 
 ***
 
