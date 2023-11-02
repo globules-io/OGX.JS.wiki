@@ -12,6 +12,7 @@
 #### Bug Fixes
 * [OSE] fix `mongogx` keyword not properly interpreted
 * [OSE] fix whitespace causing some issues in some rare cases
+* [List] fix `group` by `date`
 * [Popup] non resizable and centered `Popup` in `Popup` not always centering upon parent `Popup` user resizing
 * [GroupedList] fix issue related to `group_order`
 
