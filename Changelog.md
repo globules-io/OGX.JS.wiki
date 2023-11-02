@@ -5,7 +5,7 @@
 * [Popup] added support to `maximize` and `maximize_dbc` upon grouping popups
 * [Form] added `submit` config option for a `field`, triggers `submit` of the form on press `return` or `enter`
 * [Bind] now supports `Array` as value when filtering
-* [GroupedList] added `addItems` shortcut method to batch insert items 
+* [GroupedList] added `addItems` shortcut method to batch insert items, via `addItem`
 
 #### Bug Fixes
 * [OSE] fix `mongogx` keyword not properly interpreted
