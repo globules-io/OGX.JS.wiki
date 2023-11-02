@@ -83,6 +83,10 @@
     group_mode:'substr',
     group_param:[0, 5]
 
+> You can also update the grouping on the fly `1.28.0+`
+
+    list.grouping('date', 'date', 'month');
+
 
 ## Get/Set
 
