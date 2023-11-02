@@ -26,7 +26,7 @@
           display:_OBJECT_, //display object, required
           list:_ARRAY_|_LIST_, //the data
           group_by:_STRING_, //The common property to group with
-          group_option:_STRING_,  //Optional, The optional operation (substr, numrange, date)
+          group_mode:_STRING_,  //Optional, The optional operation (substr, numrange, date)
           group_param:*,  //Optional, The optional value to match to the result of the operation 
           group_order:_ARRAY_ //Optional, see ordering in OGX.NestList
      };
@@ -56,7 +56,7 @@
 >To group a list of objects by price range, in groups of increment of $500
 
     group_by:'price',
-    group_option:'numrange',
+    group_mode:'numrange',
     group_param:500
 
 >`numrange` also supports symbols (for currencies), if you wish to use symbols and display the currency, do
@@ -66,7 +66,7 @@
 >To group a list of objects by date range, in groups of increment of 30 days, with a group dates format of `YYYY-MM`
 
     group_by:'date',
-    group_option:'date',
+    group_mode:'date',
     group_param:[30, 'YYYY-MM']
 
 >`group_param` for _date_ accepts different types of grouping such as
@@ -80,7 +80,7 @@
 >To group a list of objects by the 5 first letters of their respective name
 
     group_by:'name',
-    group_option:'substr',
+    group_mode:'substr',
     group_param:[0, 5]
 
 
@@ -97,7 +97,7 @@
 
 ## Group
 
-     list.group(_GROUP_BY_, _GROUP_OPTION_, _GROUP_PARAM_);
+     list.group(_GROUP_BY_, _GROUP_MODE_, _GROUP_PARAM_);
 
 ## Filtering
 > _GroupedList_ can be filtered using the same filters as [[List|List]]. it provides shortcut methods to the internal list.
@@ -193,7 +193,7 @@
           el:'#mailbox', 
           group_by:'date', 
           sort:{unix:-1},
-          group_option:'daterange',
+          group_mode:'daterange',
           group_param:'month', 
           key:'_id', 
           display:{template:'mail', css:'mail'},
