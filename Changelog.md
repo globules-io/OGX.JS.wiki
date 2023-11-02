@@ -6,6 +6,7 @@
 * [Form] added `submit` config option for a `field`, triggers `submit` of the form on press `return` or `enter`
 * [Bind] now supports `Array` as value when filtering
 * [GroupedList] added `addItems` shortcut method to batch insert items, via `addItem`
+* [GroupedList] added `grouping` method to change the grouping parameters
 * [GroupedList] now supports inserting filtered items without rendering
 
 #### Bug Fixes
