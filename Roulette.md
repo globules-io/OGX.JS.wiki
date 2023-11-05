@@ -104,11 +104,11 @@ If you want to use a Roulette within a form, and have the form validate the Roul
 
 >Set the current value
 
-     roulette.val(_VALUE_, _ANIMATE_); //Animate is a boolean, defaults to true
+     roulette.val(_VALUE_, _TRIGGER_); //Triggers a boolean, defaults to false
 
 >Make the component loop x times before displaying (and setting) the new value (like a slot machine)
 
-     roulette.loopval(_LOOPS_, _VAL_);
+     roulette.loopval(_LOOPS_, _VAL_, _TRIGGER_);  //Triggers a boolean, defaults to false
 
 >Set and render 
 
