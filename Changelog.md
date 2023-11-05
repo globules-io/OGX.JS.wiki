@@ -8,6 +8,7 @@
 * [GroupedList] added `addItems` shortcut method to batch insert items, via `addItem`
 * [GroupedList] added `grouping` method to change the grouping parameters
 * [GroupedList] now supports inserting filtered items without rendering
+* [Roulette] added optional `trigger` flag on `val` method
 
 #### Bug Fixes
 * [OSE] fix `mongogx` keyword not properly interpreted
