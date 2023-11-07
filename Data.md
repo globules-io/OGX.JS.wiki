@@ -116,6 +116,11 @@
      let size = OGX.Data.getBestSize(1100, '100px|300|500|70%|100%-');
      //100
 
+> You can also set a hard min & max by adding `[min_value, max_value]` to your expression `1.29.0+`
+
+    let size = OGX.Data.getBestSize(1100, '100px|300|500|70%|100%-[0,50]');
+    //50
+
 > Note that `size expressions` are supported by `Window` and `Popup`
 
 ### same
