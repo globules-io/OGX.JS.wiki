@@ -1,3 +1,10 @@
+# Version 1.29
+### 1.29.0
+#### New Features
+* [Data] Size expressions now support min & max via [min_value, max_value]
+
+***
+
 # Version 1.28
 ### 1.28.0
 #### New Features
