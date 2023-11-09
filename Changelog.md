@@ -2,6 +2,7 @@
 ### 1.29.0
 #### New Features
 * [Data] Size expressions now support min & max via `[min_value, max_value]`
+* [Data] added `isSizeExp` method to test for a size expression
 * [Popup] Added `keep_ratio` flag
 * [Resize] Added `keep_ratio` flag
 
