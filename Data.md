@@ -60,19 +60,25 @@
 
 > Check if an object is of OML type, returns `true` or `false`.
 
-     let bool = OGX.Data.isOML(someObject);
+     const bool = OGX.Data.isOML(someObject);
 
 ### isFloat
 
 > Test if a variable is a float
 
-     let bool =  OGX.Data.isFloat(myvar);
+     const bool =  OGX.Data.isFloat(myvar);
 
 ### isInt
 
 > Test if a variable is an integer
 
-     let bool =  OGX.Data.isInt(myvar);
+     const bool =  OGX.Data.isInt(myvar);
+
+### isSizeExp `1.29.0+`
+
+> Test if a variable is a size expression
+   
+    const bool = OGX.Data.isSizeExp(myvar);
 
 ### addDec
 
