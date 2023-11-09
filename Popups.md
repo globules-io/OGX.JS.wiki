@@ -30,6 +30,7 @@
           scroll:_BOOL_, //Optional, if the popup body is scroll-able,
           drag:_BOOL_, //Optional, if the popup is drag-able, 
           resize:_BOOL_, //Optional, if the popup is resize-able, 
+          keep_ratio:_BOOL_, //Optional, if the popup will keep its aspect ratio when resizing,
           center:_BOOL_, //Optional, if the popup is always centered,
           maximize:_BOOL_, //Optional, if the popup can be maximized
           maximize_dbc : _BOOL_, //Optional, if the popup can be maximized on double click of the head
