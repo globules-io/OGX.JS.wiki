@@ -20,6 +20,10 @@
           id:_STRING_, //Required, must be unique
           width:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
           height:_NUMBER_|_STRING_, //Required, either a number (for pixels) or a percentage 
+          min_width:_NUMBER_ //Optional, if resizable, the min width in pixels
+          min_height:_NUMBER_ //Optional, if resizable, the min height in pixels
+          max_width:_NUMBER_ //Optional, if resizable, the max width in pixels
+          max_height:_NUMBER_ //Optional, if resizable, the max height in pixels
           x:_NUMBER_, //Optional, the x position at start
           y:_NUMBER_, //Optional, the x position at start
           title:_STRING_, //Optional, the title of the popup,
