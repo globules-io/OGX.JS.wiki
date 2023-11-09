@@ -18,5 +18,7 @@
 
 > You can also set hard limits, such as `[=100,=400]`, in which case, the returned value would not be `150px` or `50%` but instead `100px` or `400px` depending on if the calculated size (`150px` or `50%`) exceeded the hard limits. This is mostly used in percentile calculations.
 
+> Finally, if only one limit is set, such as `[100]`, it is considered the min limit.
+
 
 
