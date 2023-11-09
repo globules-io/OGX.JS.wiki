@@ -16,7 +16,7 @@
 
 > You can also set limits, such as `[100,400]`, meaning bigger than `100px` and smaller than `400px`. In this case, `getBestSize` would return a size in the expression that does not violate the limits. For instance, the expression `150,50%+[100,600]` would return either `150px` or `50%` considering the limits `> 100px` and `< 600px`.
 
-> You can also set hard limits, such as `[=100,=400]`, in which case, the returned value would not be `150px` or `50%` but instead `100px` or `400px` depending on if the calculated size (`150px` or `50%`) exceeded the hard limits. This is mostly used in percentile calculations.
+> You can also set hard limits, such as `[=100,=400]`, in which case, the returned value would not be `150px` or `50%` but instead `100px` or `400px` depending on if the calculated size (`150px` or `50%`) exceeded the hard limits. This is mostly used in percentage calculations.
 
 > Finally, if only one limit is set, such as `[100]`, it is considered the min limit.
 
