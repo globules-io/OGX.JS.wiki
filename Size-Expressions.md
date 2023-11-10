@@ -1,4 +1,4 @@
-> OGX.JS provides a way to work with sizes using a size expression, in a responsive environment. All calculations happens through the static method [OGX.Data.getBestSize](https://github.com/globules-io/OGX.JS/wiki/Data#getbestsize)
+> OGX.JS provides a way to work with sizes using a size expression, in a responsive environment. All calculations happen through the static method [OGX.Data.getBestSize](https://github.com/globules-io/OGX.JS/wiki/Data#getbestsize)
 
 > Here are a bunch of size expressions
 
