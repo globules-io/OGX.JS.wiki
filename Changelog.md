@@ -3,6 +3,7 @@
 #### New Features
 * [Data] Size expressions now support min & max via `[min_value, max_value]`
 * [Data] added `isSizeExp` method to test for a size expression
+* [Data] added `toSizeExp` method to convert a dimension and a min max to size expression
 * [Popup] Added `keep_ratio` flag
 * [Popup] Added support to `min_width`, `min_height`, `max_width`, `max_height` via size expressions through `Resize`
 * [Window] Added support to `min_width`, `min_height`, `max_width`, `max_height` via size expressions through `Resize`
