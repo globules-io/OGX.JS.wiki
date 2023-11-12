@@ -11,6 +11,7 @@
      OGX.Data.isFloat(__val);
      OGX.Data.isInt(__val);
      OGX.Data.isSizeExp(__string);
+     OGX.Data.toSizeExp(__string_or_number);
      OGX.Data.addDec(__n);
      OGX.Data.pad(__n, __length, __direction, __string);
      OGX.Data.stringToVal(__string);
@@ -79,6 +80,12 @@
 > Test if a variable is a size expression
    
     const bool = OGX.Data.isSizeExp(myvar);
+
+### toSizeExp `1.29.0+`
+
+> Converts a dimension to a size expression, `min` and `max` are optional
+   
+    const exp = OGX.Data.toSizeExp(myvar, min, max);
 
 ### addDec
 
