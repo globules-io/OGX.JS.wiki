@@ -471,6 +471,20 @@
 
     let obj = OGX.OML.getNodeById(myNode, 'my_roulette');
 
+### Getting a node class `1.29.0+`
+
+    let node = {'default:Views.MyViews':{...}};
+
+    const cls = OGX.OML.getNodeClass(node); //Views.MyViews
+
+### Getting a node id `1.29.0+`
+
+    let node = {'default:Views.MyViews':{
+         id: 'MyId'
+    }};
+
+    const id = OGX.OML.getNodeId(node); //MyId
+
 
 ### Using OML sub files
 
