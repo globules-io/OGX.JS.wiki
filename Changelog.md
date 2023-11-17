@@ -9,6 +9,7 @@
 * [Window] Added support to `min_width`, `min_height`, `max_width`, `max_height` via size expressions through `Resize`
 * [Resize] Added `keep_ratio` flag
 * [Resize] Added support to size expressions
+* [OML] Added `getNodeClass` and `getNodeId` methods
 
 ***
 
