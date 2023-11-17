@@ -22,8 +22,8 @@
 
      {"#myDiv:Templates.MyTemplate":{
           "node:OML":{
-              "#top:Templates.OtherTemplate":{},
-              "#bottom:Templates.OtherTemplate":{} 
+              ".top:Templates.OtherTemplate":{},
+              ".bottom:Templates.OtherTemplate":{} 
            } 
         }         
      }  
