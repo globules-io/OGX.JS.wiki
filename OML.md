@@ -39,7 +39,7 @@
 
      {"#myDiv:Templates.MyTemplate":{
           "node:OML":{
-              "#top:Templates.OtherTemplate":{
+              ".top:Templates.OtherTemplate":{
                     "node:OML":{
                          "#some_id:Carousel":{
                               "id" : "my_carousel", 
@@ -54,7 +54,7 @@
                          }
                     }
                },
-              "#bottom:Templates.OtherTemplate":{} 
+              ".bottom:Templates.OtherTemplate":{} 
            } 
         }         
      }  
@@ -79,8 +79,8 @@
 
      {"#myDiv:Templates.MyTemplate":{
           "node:OML":{
-              "#top:OML": "subfileA",
-              "#bottom:OML": "subFileB"
+              ".top:OML": "subfileA",
+              ".bottom:OML": "subFileB"
            } 
         }         
      }  
