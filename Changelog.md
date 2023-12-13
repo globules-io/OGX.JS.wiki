@@ -3,6 +3,9 @@
 #### New Features
 * [Popup] grouping and ungrouping popups, added support for `icon` & `icons`
 
+#### Other changes
+* [OML] debug only, prevents crash when trying to create an instance of an unknown class
+
 ### 1.29.0
 #### New Features
 * [Data] Size expressions now support min & max via `[min_value, max_value]`
