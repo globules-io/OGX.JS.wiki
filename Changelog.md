@@ -1,4 +1,8 @@
 # Version 1.29
+### 1.29.1
+#### New Features
+*[Popup] grouping and ungrouping popups, better support of icons
+
 ### 1.29.0
 #### New Features
 * [Data] Size expressions now support min & max via `[min_value, max_value]`
