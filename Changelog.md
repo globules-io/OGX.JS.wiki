@@ -1,7 +1,7 @@
 # Version 1.29
 ### 1.29.1
 #### New Features
-* [Popup] grouping and ungrouping popups, added support for icon & icons
+* [Popup] grouping and ungrouping popups, added support for `icon` & `icons`
 
 ### 1.29.0
 #### New Features
