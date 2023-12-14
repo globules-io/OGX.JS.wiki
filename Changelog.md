@@ -3,6 +3,9 @@
 #### New Features
 * [Popup] grouping and ungrouping popups, added support for `icon` & `icons`
 
+#### Bug Fixes
+* [Tags] fix input not hidden when disabled at start
+
 #### Other changes
 * [OML] debug only, prevents crash when trying to create an instance of an unknown class
 
