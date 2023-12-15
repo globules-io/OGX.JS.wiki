@@ -1,5 +1,4 @@
 * [[Welcome|Home]]
-* [[News|News]]
 * [[Changelog|Changelog]]
 * [[Structure|Structure]]
 * [[Configuration|Configuration]]
