@@ -2,7 +2,7 @@
 ### 1.29.1
 #### New Features
 * [Popup] grouping and ungrouping popups, added support for `icon` & `icons`
-* [OML] can now replace a selector using `:OML` tag and load an OML object using `default` as selector
+* [OML] added support to `inline OML` with `Placeholder` support
 
 #### Bug Fixes
 * [Tags] fix input not hidden when disabled at start
