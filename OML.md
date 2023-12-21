@@ -158,6 +158,10 @@
 
       node:OML
 
+> OML file
+
+      selector:OML
+
 > data for dynamic selectors
 
       data:OML
@@ -213,6 +217,19 @@
 > Instead of writing the selector as `"#"+some_generated_id+"default .class_in_template"`, we use `default .class_in_template` to refer to an element of class `class_in_template`
 
 > With OML you can create a virtually unlimited tree of Objects.
+
+### Inline OMLs `1.29.1+`
+> You can also convert inline OML. Consider the following as the content of `myoml.oml`
+
+     {"default:MyClass":{...}}
+
+> You can load this content from another OML file, by referring to its file name
+
+     {".mySelector:OML" = "myoml"};
+
+> Then the `default` selector in the OML will be replaced to reflect the desired selector
+
+     {".mySelector:MyClass" = {...}};
 
 ### Break Points
 > On top of CSS media queries, you can change the allure of your application depending on the resolution. For that purpose, you need to use OML break points. Just like media queries, OML break points are defined by a low and a high value over the width of a parent. To render different OML nodes at different resolutions, set your OML break points this way:
