@@ -1,4 +1,8 @@
 # Version 1.29
+### 1.29.2
+#### Bug Fixes
+* [Carousel] fix `focus` upon rapid change
+
 ### 1.29.1
 #### New Features
 * [Popup] grouping and ungrouping popups, added support for `icon` & `icons`
