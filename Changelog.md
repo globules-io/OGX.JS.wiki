@@ -1,3 +1,9 @@
+# Version 1.30
+#### New Features
+* [Window] `title` method to get/set the title
+
+***
+
 # Version 1.29
 ### 1.29.2
 #### Bug Fixes
