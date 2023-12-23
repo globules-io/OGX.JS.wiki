@@ -234,6 +234,12 @@
 
 >Removes the overlay
 
+## Title `1.30.0+`
+> You can set the title on the fly
+   
+    let win = app.getWindow('MyWindow');
+    win.title('My Title'); 
+
 ## Icons
 
 > Windows can have a multiple icons. The top left corner icon of the popup is set with the property `icon` of the _config_ (path to icon file). It is optional. You can also add interactive icons in the top right corner of the popup, by passing an array of _icons_ such as:
