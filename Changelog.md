@@ -4,7 +4,7 @@
 * [Window] `title` method to get/set the title
 
 #### Bug Fixes
-* [Carousel] fix `focus` upon rapid change
+* [Carousel] fix `focus` upon rapid change using `next` or `prev`
 
 ***
 
