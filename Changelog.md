@@ -2,6 +2,7 @@
 ### 1.30.0
 #### New Features
 * [Window] `title` method to get/set the title
+* [Core] exposed options `max_render_time` via getter/setter `maxRenderTime` and `max_depth` via getter/setter `maxDepth`
 
 #### Bug Fixes
 * [Carousel] fix `focus` upon rapid change using `next` or `prev`
