@@ -527,12 +527,12 @@
 > `options` are passed to OML when creating an instance of `Core` via `new App()` and are exposed as getters/setters.
 
 #### max_render_time
-> Get or Set this value using 
+> The maximum time it should take the engine to render an OML script. Get or Set this value using 
 
      OGX.OML.maxRenderTime(_value_or_nothing);
 
 #### max_depth
-> Get or Set this value using 
+> The maximum (recursive) depth the engine should look to resolve OSE scripts. Get or Set this value using 
 
      OGX.OML.maxDepth(_value_or_nothing);
 
