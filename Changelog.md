@@ -2,6 +2,7 @@
 ### 1.30.0
 #### New Features
 * [Window] `title` method to get/set the title
+* [DynamicList] `no_selection` can now be expressed as an `Array` of values, considering the `key`
 * [OML] exposed `Core` options `max_render_time` via getter/setter `maxRenderTime` and `max_depth` via getter/setter `maxDepth`
 
 #### Bug Fixes
