@@ -3,7 +3,7 @@
 #### New Features
 * [Window] added `title` method to get/set the title
 * [DynamicList] `no_selection` can now be expressed as an `Array` of values, considering the `key`
-* [DynamicList]  has a new select mode `push` whichs makes the list acts like push buttons and prevents unselection
+* [DynamicList]  has a new select mode `push`, makes the list items push buttons and prevents unselection
 * [OML] exposed `Core` options `max_render_time` via getter/setter `maxRenderTime` and `max_depth` via getter/setter `maxDepth`
 
 #### Bug Fixes
