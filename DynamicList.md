@@ -26,7 +26,7 @@
     let config = {
         el:_SELECTOR_,  //mandatory
         display:_OBJECT_,  //mandatory, the display object to use, see Display Object
-        mode:'single|multi|toggle|hit|static',  //optional, defaults to 'single',
+        mode:'single|multi|toggle|hit|static|set',  //optional, defaults to 'single',
         reselect:_BOOLEAN_, //Optional, only applicable to 'mode:single', triggers select again even if item is already selected
         reorder:_BOOLEAN_, //Optional, if the user can tap-hold-drag an item to change its position, defaults to false
         swipe:_BOOLEAN_, //Optional, if list items are swipe-able, see swipe subsection, defaults to false
@@ -56,7 +56,7 @@
 
 #### mode
 
-> The `mode` option defines the selection mode. `'single'` stands for only one item selected at a time, `'multi'` for multiple selection and `'toggle'` to only have one item at a time that you can unselect as well. `hit` triggers the event and returns data but never selects the item in the list.
+> The `mode` option defines the selection mode. `'single'` stands for only one item selected at a time, `'multi'` for multiple selection and `'toggle'` to only have one item at a time that you can unselect as well. `hit` triggers the event and returns data but never selects the item in the list. `set` acts like a push button where selected items cannot be unselected.
 
 
 #### display
