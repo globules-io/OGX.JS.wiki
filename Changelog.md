@@ -9,6 +9,9 @@
 #### Bug Fixes
 * [Carousel] fix `focus` upon rapid change using `next` or `prev`
 
+#### Other Changes
+* [Router] added `resolve` method in **debug builds only**
+
 ***
 
 ### 1.29.1
