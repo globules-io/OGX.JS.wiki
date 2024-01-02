@@ -5,9 +5,11 @@
 * [DynamicList] `no_selection` can now be expressed as an `Array` of values, considering the `key`
 * [DynamicList]  has a new select mode `set`, makes the list items push buttons and prevents unselection
 * [OML] exposed `Core` options `max_render_time` via getter/setter `maxRenderTime` and `max_depth` via getter/setter `maxDepth`
+* [Tabs] exposed `config.icons` via getter/setter `icons`
 
 #### Bug Fixes
 * [Carousel] fix `focus` upon rapid change using `next` or `prev`
+* [Uxi] fix `parents` without arguments not returning all parents
 
 #### Other Changes
 * [Router] added `resolve` method in **debug builds only**
