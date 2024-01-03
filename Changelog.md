@@ -13,6 +13,7 @@
 
 #### Other Changes
 * [Router] added `resolve` method in **debug builds only**
+* [Tabs] now triggers a 2nd object containing tab info
 * [Tabs] performance enhancements
 
 ***
