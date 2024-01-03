@@ -71,6 +71,8 @@
      OGX.Tabs.REMOVE
      OGX.Tabs.REORDER  
 
+> Note that since version `1.30.0`, `SELECT` is trigged with an additional object containing the `index`
+
 ## Destoy
      
      tabs.destroy();
