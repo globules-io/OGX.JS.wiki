@@ -7,6 +7,7 @@
 * [OML] exposed `Core` options `max_render_time` via getter/setter `maxRenderTime` and `max_depth` via getter/setter `maxDepth`
 * [Tabs] exposed `config.icons` via getter/setter `icons`
 * [Popup] new parameter `config.group_icon` as default icon for a `group`
+* [Popup] added data attribute containing the `group` if set, for styling purposes
 * [App] grouping popups now adds icons into tabs if popup had `icon`
 * [App] ungrouping popups now restores the icon from the tab
 
