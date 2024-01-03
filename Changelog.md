@@ -12,7 +12,7 @@
 * [App] ungrouping popups now restores the `icon` from the `Tab`
 
 #### Bug Fixes
-* [Carousel] fix `focus` upon rapid change using `next` or `prev`
+* [Carousel] fix children `focus` upon rapid change using `next` or `prev`
 * [Uxi] fix `parents` without arguments not returning all parents
 * [App] Grouping then ungrouping a `Popup`, title missing in the ungrouped `Popup`
 
