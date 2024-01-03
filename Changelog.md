@@ -14,7 +14,7 @@
 #### Bug Fixes
 * [Carousel] fix children `focus` upon rapid change using `next` or `prev`
 * [Uxi] fix `parents` without arguments not returning all parents
-* [App] Grouping then ungrouping a `Popup`, title missing in the ungrouped `Popup`
+* [App] fix Grouping then ungrouping a `Popup`, `title` missing in the ungrouped `Popup`
 
 #### Breaking Changes
 * [Tabs] `SELECT` is now triggered with a 2nd object containing tab info proper to Tabs such as `index`, `index` used to be merged to the tab object. This change only affects your code if you were catching the new `index` by listening to this event.
