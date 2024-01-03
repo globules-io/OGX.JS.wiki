@@ -18,6 +18,7 @@
 #### Other Changes
 * [Router] added `resolve` method in **debug builds only**
 * [Tabs] performance enhancements
+* [Container] performance enhancements
 
 ***
 
