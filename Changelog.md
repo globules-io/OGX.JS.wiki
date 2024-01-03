@@ -13,7 +13,7 @@
 
 #### Other Changes
 * [Router] added `resolve` method in **debug builds only**
-* [Tabs] now triggers a 2nd object containing tab info
+* [Tabs] `SELECT` is now triggered with a 2nd object containing tab info proper to Tabs such as `index`
 * [Tabs] performance enhancements
 
 ***
