@@ -39,8 +39,9 @@
           maximize:_BOOL_, //Optional, if the popup can be maximized
           maximize_dbc : _BOOL_, //Optional, if the popup can be maximized on double click of the head
           group:_STRING_, //Optional, if group name for merging popups 
+          group_icon: _STRING_, //Optional, if a group has a default icon
           html:_STRING_, //Optional, some HTML content to add to the body of the popup
-          template:_STRINT_, //Optional, HTML content coming from a template stored in Templater
+          template:_STRING_, //Optional, HTML content coming from a template stored in Templater
           anim:_STRING_, //Optional, defaults to OGX.Popup.FADE,
           anim_param:_OBJECT_, //Optional, defaults to {scale:0.7}       
           zindex:_INT_ //Optional, the z-index of the popup,
