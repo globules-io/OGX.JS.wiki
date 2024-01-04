@@ -117,12 +117,17 @@ __node, __data, __show, __anim, __cb
 
 > `_TYPE_` is an optional type of node, `_ID_` is the id of the node
 
+> To replace a node `1.31.0+`
+
+     carousel.replaceNode(_IDX_, _OML_, _DATA_);
+
 > To remove a panel and its node (if any)
 
      carousel.removePanel(_INDEX_, _BOOL_);
 
 > `_BOOL_` is an optional boolean to indicate if the node should be destroyed (true) or detached (false).
 
+   
 > To swap 2 panels given their index
 
      carousel.swapPanels(_INDEXA_, _INDEXB_);
