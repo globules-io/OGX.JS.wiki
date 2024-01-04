@@ -1,3 +1,10 @@
+# Version 1.31
+### 1.31.0
+#### New Features
+* [Carousel] added `replaceNode` method
+
+***
+
 # Version 1.30
 ### 1.30.0
 #### New Features
