@@ -119,14 +119,13 @@ __node, __data, __show, __anim, __cb
 
 > To replace a node `1.31.0+`
 
-     carousel.replaceNode(_IDX_, _OML_, _DATA_);
+     carousel.replaceNode(_INDEX_, _OML_, _DATA_, _CALLBACK_);
 
 > To remove a panel and its node (if any)
 
      carousel.removePanel(_INDEX_, _BOOL_);
 
 > `_BOOL_` is an optional boolean to indicate if the node should be destroyed (true) or detached (false).
-
    
 > To swap 2 panels given their index
 
