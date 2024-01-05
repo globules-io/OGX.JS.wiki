@@ -4,7 +4,7 @@
 * [Carousel] added `replaceNode` method
 * [Uxi] added `onResize` override, called recursively down the tree when a node extending `Uxi` gets resized
 * [Point] added attribute `data-ogx-point` to its element reflecting current point, for styling purposes
-* [Point] added reference to itself via property `uxi` when triggering `CHANGE` event
+* [Point] added reference to itself via property `id` when triggering `CHANGE` event
 
 ***
 
