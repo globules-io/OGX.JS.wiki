@@ -2,6 +2,7 @@
 ### 1.31.0
 #### New Features
 * [Carousel] added `replaceNode` method
+* [Uxi] added `onResize` override, called recursively down the tree when a parnet object extending `Uxi` gets resized
 
 ***
 
