@@ -31,8 +31,25 @@
           exportable: bool,
           max_render_time: int,
           disable_context: bool,
-          unique: bool
+          unique: bool,
+          splash: ... see splash
      }
+
+### Splash `1.31.0+`
+
+> If you desire to display a loading screen or splash screen, enable the splash and setup the parameters
+
+     { 
+          ...,
+          splash: {
+               enabled : true,
+               color: _STRING_,
+               image: _STRING_,
+               auto_hide: _BOOL_,
+               hide_timeout: _INT_
+          }
+     }
+
 
 ### Encryption
 
