@@ -7,7 +7,7 @@
 * [Point] added reference to itself via property `id` when triggering `CHANGE` event
 
 #### Bug Fixes
-* [Carousel] fix not showing appropriate panel when revealing a nested children
+* [Container] fix not showing appropriate panel when revealing a nested children
 
 ***
 
