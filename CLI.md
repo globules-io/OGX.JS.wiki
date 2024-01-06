@@ -78,6 +78,14 @@
 
       ogx open invoices
 
+> The targeted files are `www/js/views/view.Invoices.js`, `www/css/views/view.Invoices.css`, `www/js/html/template.Invoices.html` and `www/oml/invoices.html`
+
+> You can also specify the type of file and lookup and open that specific file, considering the name of `View`
+
+      ogx open js invoices 
+
+> In this case, the file `www/js/views/view.Invoices.js` will open
+
 ### Images
 
 > To list all image files present in your `www/img` folder and all the images in each theme, and link them in the `preload` tag of `app.json`
