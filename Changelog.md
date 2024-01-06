@@ -6,6 +6,9 @@
 * [Point] added attribute `data-ogx-point` to its element reflecting current point, for styling purposes
 * [Point] added reference to itself via property `id` when triggering `CHANGE` event
 
+#### Bug Fixes
+* [Carousel] fix not showing appropriate panel when revealing a nested children
+
 ***
 
 # Version 1.30
