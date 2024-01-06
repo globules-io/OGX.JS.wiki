@@ -26,6 +26,9 @@
                  "/ose":[],
                  "/json":[],
             },
+            "splash": {
+               "enabled" : false
+            },
             "scope":["public"] 
      }
 
