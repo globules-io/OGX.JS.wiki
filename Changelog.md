@@ -1,6 +1,7 @@
 # Version 1.31
 ### 1.31.0
 #### New Features
+* [Splash] OGX now has a `Splash` screen with loading progress, set in `app.json`
 * [Carousel] added `replaceNode` method
 * [Uxi] added `onResize` override, called recursively down the tree when a node extending `Uxi` gets resized
 * [Point] added attribute `data-ogx-point` to its element reflecting current point, for styling purposes
