@@ -7,7 +7,7 @@
 * [Point] added reference to itself via property `id` when triggering `CHANGE` event
 
 #### Bug Fixes
-* [Uxi] fix reveal not showing appropriate `Container`'s `Carousel` panel when revealing a nested children
+* [Uxi] fix `reveal` not showing appropriate `Container`'s `Carousel` panel when revealing a nested children
 
 ***
 
