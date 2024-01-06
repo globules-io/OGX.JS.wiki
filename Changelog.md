@@ -9,6 +9,9 @@
 #### Bug Fixes
 * [Uxi] fix `reveal` not showing appropriate `Container`'s `Carousel` panel when revealing a nested children
 
+#### Other Changes
+* [Uxi] `reveal` performance 
+
 ***
 
 # Version 1.30
