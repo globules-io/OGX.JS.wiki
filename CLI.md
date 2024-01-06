@@ -72,6 +72,12 @@
       ogx delete stage MyStage
       ogx delete controller MyController
 
+### Open `1.13.3+`
+
+> The open command will lookup a `View` (js and css) and a `Template`, given a name, and will attempt to open the files in the current instance of VSCODE.
+
+      ogx open invoices
+
 ### Images
 
 > To list all image files present in your `www/img` folder and all the images in each theme, and link them in the `preload` tag of `app.json`
