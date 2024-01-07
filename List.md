@@ -218,6 +218,10 @@
 
       array.update({age:{gte:50, lte:78}, name:{in:'Chad'}}, {name:'Chael'});
 
+> Since version `1.3.19` of `OGX.List` (version `1.31.0` of `OGX.JS`), you can pass an update function, where you manually update the item, such as
+  
+      array.update({}, (__item) => { ... your own update function });
+
 ## Querying and deleting
 
 > To delete from the list given a query, use the `unset` method, which returns a new OGX.List containing the deleted objects, or a single object if the limit is set to 1
