@@ -9,6 +9,7 @@
 * [Point] added attribute `data-ogx-point` to its element reflecting current point, for styling purposes
 * [Point] added reference to itself via property `id` when triggering `CHANGE` event
 * [App] now resizes nodes when entering and exiting the browser fullscreen mode
+* [FlexCells] added get/setter `cellSize` and event `OGX.FlexCells.RESIZE` on user resize
 
 #### Bug Fixes
 * [Uxi] fix `reveal` not showing appropriate `Carousel` panel when revealing a nested children and using a `Container` as parent
