@@ -445,6 +445,11 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      app.refresh();
 
+### Manifest Version `1.31.0+`
+> Fetch the manifest version
+
+     app.version((__version) => { console.log(__version); });
+
 ## Reserved Keywords
 
 > OGX.JS has some reserved keywords out of the OGX namespace, that one should not attempt to overwrite.
