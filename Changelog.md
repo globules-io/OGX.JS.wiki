@@ -12,7 +12,7 @@
 * [App] can now return the `version` from the `manifest.json` doing `app.version((__version) => {...}));`
 
 #### Bug Fixes
-* [Uxi] fix `reveal` not showing appropriate `Carousel` panel when revealing a nested children and using a `Container` as parent
+* [Uxi] fix `reveal` not showing appropriate `Carousel` panel when revealing a nested child and using a `Container` as parent
 
 #### Other Changes
 * [Uxi] `reveal` performance 
