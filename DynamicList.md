@@ -352,6 +352,11 @@
 
      list.restore(__prop, __val);
 
+### scroll `1.32.0+`
+> If your list is `scroll`, then you can use the `scroll` method to scroll to an item of the list
+
+     list.scroll('id', 'a12345678bgf153');
+
 
 ## Events 
 
