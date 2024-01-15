@@ -1,4 +1,8 @@
 # Version 1.31
+### 1.31.1
+#### Bug Fixes
+* [Carousel] fix `replaceNode` not removing previous html
+
 ### 1.31.0
 #### New Features
 * [Splash] OGX now has a `Splash` screen with loading progress, set in `app.json`
