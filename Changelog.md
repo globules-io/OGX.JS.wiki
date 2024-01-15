@@ -1,3 +1,11 @@
+# Version 1.32
+### 1.32.0
+#### New Features
+* [DynamicList] added `scroll` method to scroll to an item of the list
+
+
+***
+
 # Version 1.31
 ### 1.31.2
 #### Bug Fixes
