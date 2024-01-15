@@ -1,7 +1,7 @@
 # Version 1.31
 ### 1.31.1
 #### Bug Fixes
-* [Carousel] fix `replaceNode` not removing previous html
+* [Carousel] fix `replaceNode` node not properly removed
 
 ### 1.31.0
 #### New Features
