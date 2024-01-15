@@ -1,4 +1,8 @@
 # Version 1.31
+### 1.31.2
+#### Bug Fixes
+* [Carousel] fix `replaceNode` node not always rendered
+
 ### 1.31.1
 #### Bug Fixes
 * [Carousel] fix `replaceNode` node not properly removed
