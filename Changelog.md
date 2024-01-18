@@ -5,6 +5,7 @@
 
 #### Other Changes
 * [DynamicList] passes itself as parameter when calling `callbacks.render`
+* [DynamicList] triggers `RENDER` and calls `callbacks.render` once the HTML has been rendered from observing
 
 
 ***
