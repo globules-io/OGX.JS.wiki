@@ -11,7 +11,7 @@
 * [Theme] Updated default theme
 
 #### Components
-* [Chat] `1.2.1` added attach icon to select and send media
+* [Chat] `1.3.0` added attach icon to select and send media
 
 
 ***
