@@ -17,7 +17,7 @@
 ### Upload `1.32.0+`
 >To trigger the file upload/select process
 
-     OGX.Net.upload(_EXT_, _MULTIPLE_, _CALLBACK_);
+     OGX.Net.upload(_EXT_, _MULTIPLE_FILES_, _CALLBACK_);
 
 > Example
 
