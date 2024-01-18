@@ -6,8 +6,13 @@
 ## Methods
 
 ### Load
+>Load files and store them into the cache
 
      OGX.Net.load(_FILEPATH_, _CALLBACK_, _PARAMS_);
+
+> Example
+
+     OGX.Net.load('/img/my.png', () => {...});
 
 ### Upload `1.32.0+`
 >To trigger the file upload/select process
