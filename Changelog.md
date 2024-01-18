@@ -8,6 +8,9 @@
 * [DynamicList] passes itself as parameter when calling `callbacks.render`
 * [DynamicList] triggers `RENDER` and calls `callbacks.render` once the HTML has been rendered from observing
 
+#### Components
+* [Chat] `1.2.1` added attach icon to select and send media
+
 
 ***
 
