@@ -3,7 +3,7 @@
 #### New Features
 * [DynamicList] added `scroll` method to scroll to an item of the list
 * [Net] added `upload` method that triggers file select process and returns the selected files
-* [Media] added `crop` method to crop a `base64` encoded image
+* [Media] added `crop` method to resize or crop a `base64` encoded image
 
 #### Other Changes
 * [DynamicList] passes itself as parameter when calling `callbacks.render`
