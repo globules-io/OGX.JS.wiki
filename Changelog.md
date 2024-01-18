@@ -2,7 +2,7 @@
 ### 1.32.0
 #### New Features
 * [DynamicList] added `scroll` method to scroll to an item of the list
-* [Net] added `upload` method that triggers file select process. 
+* [Net] added `upload` method that triggers file select process and returns the selected files
 
 #### Other Changes
 * [DynamicList] passes itself as parameter when calling `callbacks.render`
