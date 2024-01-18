@@ -22,3 +22,4 @@
 > Example
 
      OGX.Net.upload(['.png', '.jpg'], true, (__files) => {...});
+     
