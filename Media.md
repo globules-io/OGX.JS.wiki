@@ -45,6 +45,20 @@
 
 >Why _BIND_NAME_ vs _SELECTOR_ ? The reason is very simple. While building apps with a lot of graphic elements, we realized that it was just be easier to sets binds with a name and forget about the selector due to the amount of them in some extreme cases.
 
+## Crop `1.32.0+`
+> The crop method allows you to resize and/or crop a base64 encoded image
+
+   OGX.Media.crop(_BASE64_, _CALLBACK_, _WIDTH_, _HEIGHT_, _X_, _Y_);
+
+> To resize an image
+
+   OGX.Media.crop('ar23ez4a5r...', (__base64) => {...}, 600, 600);
+
+> To crop an image to get a square of 100px from position `x` 50px and `y` 50px
+
+   OGX.Media.crop('ar23ez4a5r...', (__base64) => {...}, 100, 100, 50, 50);
+   
+
 
      
 
