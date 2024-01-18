@@ -5,4 +5,15 @@
 
 ## Methods
 
+### Load
+
      OGX.Net.load(_FILEPATH_, _CALLBACK_, _PARAMS_);
+
+### Upload
+>To trigger the file upload/select process
+
+     OGX.Net.upload(_EXT_, _MULTIPLE_, _CALLBACK_);
+
+> Example
+
+     OGX.Net.upload(['.png', '.jpg'], true, (__files) => {...});
