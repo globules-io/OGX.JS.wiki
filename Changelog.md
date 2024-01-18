@@ -3,6 +3,9 @@
 #### New Features
 * [DynamicList] added `scroll` method to scroll to an item of the list
 
+#### Other Changes
+* [DynmicList] passes itself as parameter when calling `callbacks.render`
+
 
 ***
 
