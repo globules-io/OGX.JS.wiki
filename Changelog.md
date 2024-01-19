@@ -5,6 +5,9 @@
 * [Net] added `upload` method that triggers file select process and returns the selected files
 * [Media] added `crop` method to resize or crop a `base64` encoded image
 
+#### Bug Fixes
+* [Placeholder] fix offset in `placeholder` when a `node` does not contain any `default` selector
+
 #### Other Changes
 * [DynamicList] passes itself as parameter when calling `callbacks.render`
 * [Theme] Updated default theme
