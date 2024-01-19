@@ -11,7 +11,7 @@
 
 #### Components
 * [Chat] `1.3.0` added attach icon to select and send media
-
+* [FlexCells] `1.2.0` before support of existing HTML when creating a `FlexCells` without a `template`
 
 ***
 
