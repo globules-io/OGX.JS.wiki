@@ -1,3 +1,10 @@
+# Version 1.33
+### 1.33.0
+#### New Features
+* [DynamicList] added `findMove` method to move an item at the desired `index`
+
+***
+
 # Version 1.32
 ### 1.32.0
 #### New Features
