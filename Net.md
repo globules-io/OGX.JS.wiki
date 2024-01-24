@@ -22,4 +22,13 @@
 > Example
 
      OGX.Net.upload(['.png', '.jpg'], true, (__files) => {...});
+
+### Download `1.33.0+`
+> Automatically create a download link and click it
+  
+     OGX.Net.download(_STRING_);
+
+> Example
+
+    OGX.Net.download('https://myserver.com/myfile.png');
      
