@@ -2,6 +2,7 @@
 ### 1.33.0
 #### New Features
 * [DynamicList] added `findMove` method to move an item at the desired `index`
+* [Net] added `download` method to create and auto click a download link
 
 ***
 
