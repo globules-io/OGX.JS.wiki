@@ -105,7 +105,9 @@
       method methodName uxiID:uxiType  //Link to method
       method methodName() uxiID:uxiType //Execute method, parameters will be auto
 
-      method toggle mySwitch:Switch
+> To `toggle` a `Switch` using OSE
+
+      method toggle() mySwitch:Switch
 
 ### function `1.33.0+`
 > Use the function keyword to declare and execute an inline function or call a globally available function
