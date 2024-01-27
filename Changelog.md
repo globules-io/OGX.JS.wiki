@@ -5,6 +5,7 @@
 * [Net] added `download` method to create and auto click a download link
 * [Uxi] added optional parameter `levels` to `reveal` method, only reveal `n` levels away from `Uxi`
 * [Display] refactoring, added support to `OSE scripts` in `template` and `css` binds
+* [Touch] added `dblick` constant for double click
 * [OSE] added `function` keyword for inline function declaration, or link to a global function
 
       {{ function myGlobalFunction }} //link to function
