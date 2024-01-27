@@ -7,7 +7,7 @@
 * [Display] refactoring, added support to `OSE scripts` in `template` and `css` binds
 * [OSE] added `function` keyword for inline function declaration and use
 
-#### Other Changes
+#### Breaking Changes
 * [OSE] function and method keywords now return link to function/method without executing it if parenthesis aren't present
 
       {{ method myMethod myUxi:MyView }} //returns link to method
