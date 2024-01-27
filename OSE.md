@@ -34,6 +34,7 @@
       echo
       uxi
       method
+      function
       for cyclable as [index or object or value] [object or value] 
       mongogx
       scope
@@ -103,6 +104,11 @@
       method methodName uxiID:uxiType
       method toggle mySwitch:Switch
 
+### function `1.33.0+`
+> Use the function keyword to declare and execute an inline function or call a globally available function
+
+      function MyGlobalFunction
+      function if($color === 'red'){return '#EE3333';} return '#33EE33'; 
 
 ### loop
 > The `loop` keyword is used to loop or cycle over an array or an object. For an array of images as object
