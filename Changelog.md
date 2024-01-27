@@ -7,8 +7,9 @@
 * [Display] refactoring, added support to `OSE scripts` in `template` and `css` binds
 * [OSE] added `function` keyword for inline function declaration, or link to a global function
 
-      {{ function myGlobalFunction }}
-      {{ function if( $color === 'red' ){ return '#CC2222'; } return '#22CC22'; } }}
+      {{ function myGlobalFunction }} //link to function
+      {{ function myGlobalFunction() }} //execute function
+      {{ function if( $color === 'red' ){ return '#CC2222'; } return '#22CC22'; } }} //declare and execute
 
 #### Breaking Changes
 * [OSE] function and method keywords now return link to function/method without executing it if parenthesis aren't present. 
