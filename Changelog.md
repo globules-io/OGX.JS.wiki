@@ -11,6 +11,9 @@
       {{ function myGlobalFunction() }} //execute function
       {{ function if( $color === 'red' ){ return '#CC2222'; } return '#22CC22'; } }} //declare and execute
 
+#### Bug Fixes
+* [Tree] fix `selection` not reset when selecting using one of the select methods
+
 #### Breaking Changes
 * [OSE] function and method keywords now return link to function/method without executing it if parenthesis aren't present. 
 
