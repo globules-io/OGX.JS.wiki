@@ -10,10 +10,10 @@
 #### Breaking Changes
 * [OSE] function and method keywords now return link to function/method without executing it if parenthesis aren't present
 
-     {{ method myMethod myUxi:MyView }} //returns link to method
-     {{ method myMethod() myUxi:MyView }} //executes method and passes available parameters
-     {{ function MyGlobalFunction }} //returns link to method
-     {{ function MyGlobalFunction() }} //executes function and passes available parameters
+      {{ method myMethod myUxi:MyView }} //returns link to method
+      {{ method myMethod() myUxi:MyView }} //executes method and passes available parameters
+      {{ function MyGlobalFunction }} //returns link to method
+      {{ function MyGlobalFunction() }} //executes function and passes available parameters
 
 ***
 
