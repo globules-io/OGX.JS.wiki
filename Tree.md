@@ -131,6 +131,8 @@
      tree.getItem(_ID_); //Retrieve item by id
      tree.getSelectedItem(); //Retrieve selected item
      tree.selectItem(_ID_); //Select item by id
+     tree.openItem(_ID_); //Open item by id
+     tree.closeItem(_ID_); //Close item by id
      tree.selectItemByPropVal(_STRING, *); //Select item by property/value pair
      tree.selectItemByPath(_STRING); //Select item given its path
      tree.updateItem(_ID_, _OBJECT_, _RENDER_BOOL_); //Update item given its id, optional re-render of children, defaults to true
