@@ -19,6 +19,18 @@
           template:'MyTemplate'
       }
 
+> The value can also be defined as an OSE script (`function`, `method`, `uxi`, ...), here we get the template name by passing the item to a global function
+
+      {
+          template:'{{function myGlobalFunction }}'
+      }
+
+> You can also use inline functions
+
+      {
+          template:'{{function if($color === 'red'){return 'RedTemplate';} return 'BlueTemplate'; }}'
+      }
+
 > Then the _Display_ will fetch the template named 'MyTemplate' in [[Templater|Templater]]. Now, if the template is set to be bound to a property of an object, in this case, _template_ expects the following format
 
       {
