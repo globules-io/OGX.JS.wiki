@@ -50,25 +50,11 @@
           }
      }
 
-## OSE
+> You can also use an OSE expresion/script for the bind. In this case, if the `name` of the object is `invoice`, the bound property of the object will be `type` else it will be `category`
 
-> Note that all css expressions support `OSE` expressions, to evaluate or calculate a value based on the properties of the object.
-
-      let config = {
-          template:{
-               bind:'{{!$group ? $type : $group}}'
-          },
-          css:{
-               add:'{{$price > 1000 ? "expensive" : "cheat"}}'
-          }
-     }
-
-> You can also set up a dynamic template without using bind, if you wish to use more complex `OSE` expression
-
-     let config = {
-          template:'{{function return 'Something' + $someprop + '_' + $otherprop}}',          
-     }
-
+    template:{
+        bind:'{{ function if($name === 'invoice'){ return 'type';}  return 'category';} }}'
+    }
 
 ## HTML
 
