@@ -5,15 +5,20 @@
 * [Net] added `download` method to create and auto click a download link
 * [Uxi] added optional parameter `levels` to `reveal` method, only reveal `n` levels away from `Uxi`
 * [Display] refactoring, added support to `OSE scripts` in `template` and `css` binds
-* [OSE] added `function` keyword for inline function declaration and use
+* [OSE] added `function` keyword for inline function declaration, or link to a global function
+
+      {{ function myGlobalFunction }}
+      {{ function if( $color === 'red' ){ return '#CC2222'; } return '#22CC22'; } }}
 
 #### Breaking Changes
-* [OSE] function and method keywords now return link to function/method without executing it if parenthesis aren't present
+* [OSE] function and method keywords now return link to function/method without executing it if parenthesis aren't present. 
 
       {{ method myMethod myUxi:MyView }} //returns link to method
       {{ method myMethod() myUxi:MyView }} //executes method and passes available parameters
       {{ function MyGlobalFunction }} //returns link to function
       {{ function MyGlobalFunction() }} //executes function and passes available parameters
+
+> Note that the breaking nature of this change only applies to the `method` keyword
 
 ***
 
