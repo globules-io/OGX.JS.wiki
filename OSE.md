@@ -96,19 +96,23 @@
 > The `uxi` keyword is used to point to a live object.
 
       uxi uxiID:uxiType
+
       uxi mySwitch:Switch
 
 ### method `1.20.0+`
 > The `method` keyword is used to point to a live object's method.
 
-      method methodName uxiID:uxiType
+      method methodName uxiID:uxiType  //Link to method
+      method methodName() uxiID:uxiType //Execute method, parameters will be auto
+
       method toggle mySwitch:Switch
 
 ### function `1.33.0+`
 > Use the function keyword to declare and execute an inline function or call a globally available function
 
-      function MyGlobalFunction
-      function if($color === 'red'){return '#EE3333';} return '#33EE33'; 
+      function MyGlobalFunction //Link to function
+      function MyGlobalFunction() //Execute function, parameters will be auto
+      function if($color === 'red'){return '#EE3333';} return '#33EE33'; //Inline, declare and execute
 
 ### loop
 > The `loop` keyword is used to loop or cycle over an array or an object. For an array of images as object
