@@ -4,6 +4,8 @@
 * [DynamicList] added `findMove` method to move an item at the desired `index`
 * [Net] added `download` method to create and auto click a download link
 * [Uxi] added optional parameter `levels` to `reveal` method, only reveal `n` levels away from `Uxi`
+* [Display] refactoring, added support to `OSE scripts` in `template` and `css` binds
+* [OSE] added `function` keyword for inline function declaration and use
 
 ***
 
