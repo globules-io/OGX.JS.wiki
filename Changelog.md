@@ -18,7 +18,7 @@
       {{ function MyGlobalFunction }} //returns link to function
       {{ function MyGlobalFunction() }} //executes function and passes available parameters
 
-> Note that the breaking nature of this change only applies to the `method` keyword
+> Note that the breaking nature of this change only applies to the `method` keyword since `function` is new
 
 ***
 
