@@ -15,6 +15,7 @@
 
 #### Bug Fixes
 * [Tree] fix `selection` not reset when selecting using one of the select methods
+* [Tree] fix item content not showing on first expend after `updateItem`
 
 #### Breaking Changes
 * [OSE] `function` and `method` keywords now return link to function/method without executing it if parenthesis aren't present. 
