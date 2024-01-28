@@ -129,6 +129,7 @@
 
      tree.addItem(_OBJECT_, _ID_); //Add item as child to selected node
      tree.getItem(_ID_); //Retrieve item by id
+     tree.getItemByPath(_STRING_); //Retrieve item by path
      tree.getSelectedItem(); //Retrieve selected item
      tree.selectItem(_ID_); //Select item by id
      tree.openItem(_ID_); //Open item by id
