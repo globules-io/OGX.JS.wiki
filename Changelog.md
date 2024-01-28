@@ -6,7 +6,7 @@
 * [Uxi] added optional parameter `levels` to `reveal` method, only reveal `n` levels away from `Uxi`
 * [Display] refactoring, added support to `OSE scripts` in `template` and `css` binds
 * [Touch] added `dblick` constant for double click
-* [Tree] added `openItem` and `closeItem` methods
+* [Tree] added `openItem`, `closeItem` and `getItemById` methods
 * [OSE] added `function` keyword for inline function declaration, or link to a global function
 
       {{ function myGlobalFunction }} //link to function
