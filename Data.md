@@ -19,6 +19,7 @@
      OGX.Data.getBestSize(__dimension, __value);
      OGX.Data.same(__objectA, __objectB, __deep);
      OGX.Data.eval(__obj, __prop, __val);
+     OGX.Data.clipboard(__string);
 
 
 ### Merge
@@ -144,6 +145,13 @@
 
      OGX.Data.eval({id:'123', geo:{zip:'A1A 1A1'}}, 'geo.zip'); //returns 'A1A 1A1'
      OGX.Data.eval({id:'123', geo:{zip:'A1A 1A1'}}, 'geo.zip', 'Z9Z 9Z9'); //sets geo.zip to 'Z9Z 9Z9'
+
+### clipboard
+
+> Copy to clipboard given string
+
+    OGX.Data.clipboard('my copied text');
+    
 
 
 
