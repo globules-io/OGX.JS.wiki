@@ -30,6 +30,7 @@
           encrypted: bool,
           exportable: bool,
           max_render_time: int,
+          max_depth: int,
           disable_context: bool,
           unique: bool,
           splash: ... see splash
