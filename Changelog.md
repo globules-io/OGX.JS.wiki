@@ -1,4 +1,8 @@
 # Version 1.33
+### 1.33.1
+#### Bug Fixes
+* [Data] fix `clipboard` not triggering `focus`
+
 ### 1.33.0
 #### New Features
 * [DynamicList] added `findMove` method to move an item at the desired `index`
