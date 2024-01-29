@@ -3,6 +3,9 @@
 #### Bug Fixes
 * [Data] fix `clipboard` not triggering `focus`
 
+#### Other Changes
+* [OML] `result` method now flushes result cache if `null` is passed as parameter
+
 ### 1.33.0
 #### New Features
 * [DynamicList] added `findMove` method to move an item at the desired `index`
