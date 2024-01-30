@@ -3,6 +3,9 @@
 #### Bug Fixes
 * [Placeholder] fix offset in placeholder
 
+#### Components
+* [FlexCells] `1.3.0` value of `cellSize` can now be expressed as an array
+
 ### 1.33.2
 #### Bug Fixes
 * [Display] fix bind issue introduced with `1.33.1`
