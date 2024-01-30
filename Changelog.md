@@ -1,4 +1,8 @@
 # Version 1.33
+### 1.33.3
+#### Bug Fixes
+* [Placeholder] fix offset in placeholder
+
 ### 1.33.2
 #### Bug Fixes
 * [Display] fix bind issue introduced with `1.33.1`
