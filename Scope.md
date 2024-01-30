@@ -16,18 +16,18 @@
 
 > You can test if the scope matches admin
 
-        const has_required_scope = OGX.Scope.eval('admin', entity.scope);
-        //true
+      const has_required_scope = OGX.Scope.eval('admin', entity.scope);
+      //true
 
 > Test if at least one scope matches, `admin` **or** `manager`
 
-        const has_required_scope = OGX.Scope.eval('admin|manager', entity.scope);
-        //true
+      const has_required_scope = OGX.Scope.eval('admin|manager', entity.scope);
+      //true
 
 > Test if at least the scope matches, `support` **and** `csuite`
 
-        const has_required_scope = OGX.Scope.eval('support+csuite', entity.scope);
-        //false
+      const has_required_scope = OGX.Scope.eval('support+csuite', entity.scope);
+      //false
  
 
 > You can also use regular expressions, such as
