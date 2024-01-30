@@ -1,12 +1,13 @@
-# Version 1.34
+# Version 1.33
+### 1.33.2
+### Bug Fixes
+* [Display] fix bind issue introduced with `1.33.1`
 
 #### Components
 * [FlexCells] `1.2.2` value of `min` can now be expressed as an array of mixed values i.e. `[100, '40%', '250']`
 
 
-***
 
-# Version 1.33
 ### 1.33.1
 #### Bug Fixes
 * [Data] fix `clipboard` not triggering `focus`
