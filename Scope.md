@@ -19,3 +19,6 @@
       const has_required_scope = OGX.Scope.eval('admin|(support+csuite)', entity.scope);
       //true
 
+      const has_required_scope = OGX.Scope.eval('manager|(support+csuite)', entity.scope);
+      //false
+
