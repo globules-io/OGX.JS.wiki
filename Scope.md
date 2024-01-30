@@ -10,6 +10,12 @@
 
       OGX.Scope.eval('manager', entity.scope);
 
+> Consider the entity
+
+      let entity = {scope:'admin'};
+
 > It can also be composed with logical operator, in this case we test if the entity.scope has either `admin` or `support` **and** `csuite` scopes
 
-      OGX.Scope.eval('admin|(support+csuite)', entity.scope);
+      const has_required_scope = OGX.Scope.eval('admin|(support+csuite)', entity.scope);
+      //true
+
