@@ -6,7 +6,7 @@
      OGX.Scope.eval(_SCOPE_EXPRESSION_, _SCOPE_);
 
 ### Scope Expression
-> A Scope Expression contains the testing part. For instance, if you wish to test an entity scope and check if it has the required scope:
+> A Scope Expression is a string that contains the testing part. For instance, if you wish to test an entity scope and check if it has the required scope:
 
       OGX.Scope.eval('manager', entity.scope);
 
@@ -14,11 +14,24 @@
 
       let entity = {scope:'admin'};
 
-> It can also be composed with logical operator, in this case we test if the entity.scope has either `admin` or `support` **and** `csuite` scopes
+> You can test if the scope matches admin
 
-      const has_required_scope = OGX.Scope.eval('admin|(support+csuite)', entity.scope);
-      //true
+        const has_required_scope = OGX.Scope.eval('admin', entity.scope);
+        //true
 
-      const has_required_scope = OGX.Scope.eval('manager|(support+csuite)', entity.scope);
+> Test if at least one scope matches, `admin` **or** `manager`
+
+        const has_required_scope = OGX.Scope.eval('admin|manager', entity.scope);
+        //true
+
+> Test if at least the scope matches, `support` **and** `csuite`
+
+        const has_required_scope = OGX.Scope.eval('support+csuite', entity.scope);
+        //false
+ 
+
+> You can also use regular expressions, such as
+
+      const has_required_scope = OGX.Scope.eval('/(cluster|company)_(admin|manager|support)/', entity.scope);
       //false
 
