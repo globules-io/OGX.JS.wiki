@@ -8,4 +8,8 @@
 ### Scope Expression
 > A Scope Expression contains the testing part. For instance, if you wish to test an entity scope and check if it has the required scope:
 
-      OGX.Scope.eval('admin|manager', entity.scope);
+      OGX.Scope.eval('manager', entity.scope);
+
+> It can also be composed with logical operator, in this case we test if the entity.scope has either `admin` or `support` **and** `csuite` scopes
+
+      OGX.Scope.eval('admin|(support+csuite)', entity.scope);
