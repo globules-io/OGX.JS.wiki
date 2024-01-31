@@ -1,3 +1,12 @@
+# Version 1.34
+#### New Features
+* [Placeholder] `placeholders` can now be expressed as a 2D Array
+
+#### Components
+* [FlexCells] `1.3.1` fix `placeholder` in complex `OML`
+
+***
+
 # Version 1.33
 ### 1.33.3
 #### Bug Fixes
