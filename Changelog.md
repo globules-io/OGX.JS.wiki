@@ -3,7 +3,7 @@
 * [Placeholder] `placeholders` can now be expressed as a 2D Array
 
 #### Components
-* [FlexCells] `1.3.2` fix `placeholder` in complex `OML`
+* [FlexCells] `1.3.3` fix `placeholder` in complex `OML`
 
 ***
 
