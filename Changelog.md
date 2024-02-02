@@ -7,7 +7,7 @@
 * [Tree] fix parent item `state` not updated after removing a child using `deleteItem`
 
 #### Components
-* [Flip] `1.0.0` new flip component to render and flip between 2 `OML` trees.
+* [Flip] `1.0.0` new `Flip` component to render and flip between 2 `OML` trees.
 * [FlexCells] `1.3.3` fix `placeholder` in complex `OML`
 * [Table] `1.2.0` added `mode` in `config` and `mode` method to set selection mode to `row` or `item` (prop/val combo)
 
