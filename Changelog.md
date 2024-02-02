@@ -8,7 +8,7 @@
 
 #### Components
 * [FlexCells] `1.3.3` fix `placeholder` in complex `OML`
-* [Table] `1.2.0` added `mode` in `config` and `mode` method to set selection to `row` or `item` (prop/val combo)
+* [Table] `1.2.0` added `mode` in `config` and `mode` method to set selection mode to `row` or `item` (prop/val combo)
 
 ***
 
