@@ -2,6 +2,9 @@
 #### New Features
 * [Placeholder] `placeholders` can now be expressed as a 2D Array
 
+#### Bug Fixes
+* [Tree] fix parent item `state` after removing a child using `deleteItem`
+
 #### Components
 * [FlexCells] `1.3.3` fix `placeholder` in complex `OML`
 
