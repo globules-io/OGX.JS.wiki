@@ -1,6 +1,7 @@
 # Version 1.34
 #### New Features
 * [Placeholder] `placeholders` can now be expressed as a 2D Array
+* [Tree] `addItem` can now be passed an array of items
 
 #### Bug Fixes
 * [Tree] fix parent item `state` not updated after removing a child using `deleteItem`
