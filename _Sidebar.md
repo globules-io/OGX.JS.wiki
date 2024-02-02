@@ -58,6 +58,7 @@
    * [[Chat|https://github.com/globules-io/OGX.Components/wiki/Chat]]
    * [[ContextMenu|https://github.com/globules-io/OGX.Components/wiki/ContextMenu]]
    * [[Docker|https://github.com/globules-io/OGX.Components/wiki/Docker]]
+   * [[Flip|https://github.com/globules-io/OGX.Components/wiki/Flip]]
    * [[FlexCells|https://github.com/globules-io/OGX.Components/wiki/FlexCells]]
    * [[Notifier|https://github.com/globules-io/OGX.Components/wiki/Notifier]]
    * [[Swapper|https://github.com/globules-io/OGX.Components/wiki/Swapper]]
