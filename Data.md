@@ -6,8 +6,7 @@
      OGX.Data.weld(__master, __slave, __overwrite, __copy);
      OGX.Data.diff(__master, __slave, __strict);
      OGX.Data.props(__obj, __array);
-     OGX.Data.clone(__obj);
-     OGX.Data.isOML(__obj);
+     OGX.Data.clone(__obj);    
      OGX.Data.isFloat(__val);
      OGX.Data.isInt(__val);
      OGX.Data.isSizeExp(__string);
@@ -57,12 +56,6 @@
 > A deep cloning method, shortcut to stringify/parse via JSON.
 
       let new_object = OGX.Data.clone(objectA);
-
-### isOML
-
-> Check if an object is of OML type, returns `true` or `false`.
-
-     const bool = OGX.Data.isOML(someObject);
 
 ### isFloat
 
