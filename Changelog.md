@@ -6,6 +6,9 @@
 #### Bug Fixes
 * [Tree] fix parent item `state` not updated after removing a child using `deleteItem`
 
+#### Deprecations
+* [Data] `isOML` has been deprecated in favor to `OGX.OML.isOML `
+
 #### Components
 * [Flip] `1.0.0` new `Flip` component to render and flip between 2 `OML` trees.
 * [FlexCells] `1.3.3` fix `placeholder` in complex `OML`
