@@ -494,6 +494,11 @@
 
     const cls = OGX.OML.getNodeClass(node); //Views.MyViews
 
+### Testing if a value is OML `1.34.0+`
+
+    let is_oml = OGX.OML.isOML('hello');   //false
+    let is_oml = OGX.OML.isOML('{".selector:Html:{"html":"hello"}}');   //true    
+
 
 ### Using OML sub files
 
