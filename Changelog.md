@@ -5,6 +5,7 @@
 
 #### Bug Fixes
 * [Tree] fix parent item `state` not updated after removing a child using `deleteItem`
+* [Display] fix dynamic `OML` via `as`
 
 #### Deprecations
 * [Data] `OGX.Data.isOML` has been deprecated in favor to `OGX.OML.isOML`
