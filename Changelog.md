@@ -3,6 +3,9 @@
 #### Bug Fixes
 * [OML] fix `isOML` trying to parse non-json strings
 
+#### Components
+* [Flip] `1.1.0` added `val` method to get n side
+
 ### 1.34.0
 #### New Features
 * [Placeholder] `placeholders` can now be expressed as a 2D Array
