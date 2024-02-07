@@ -4,7 +4,7 @@
 * [OML] fix `isOML` trying to parse non-json strings
 
 #### Components
-* [Flip] `1.1.0` added `val` method to get n side
+* [Flip] `1.1.0` added `val` method to get the current side
 
 ### 1.34.0
 #### New Features
