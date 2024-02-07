@@ -3,6 +3,7 @@
 #### Bug Fixes
 * [OML] fix `isOML` trying to parse non-json strings
 
+### 1.34.0
 #### New Features
 * [Placeholder] `placeholders` can now be expressed as a 2D Array
 * [Tree] `addItem` can now be passed an array of items
