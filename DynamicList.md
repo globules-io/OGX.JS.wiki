@@ -152,9 +152,9 @@
     list.key(*); //Sets the key (use before passing a list)
 
 ## Select
-    list.select(_PROPERTY_, _VALUE_); //Adds items to selection array and return it (or object if single mode)
+    list.select(_PROPERTY_, _VALUE_, _OPTIONAL_TRIGGER_); //Adds items to selection array and return it (or object if single mode)
     list.unselect(_PROPERTY_, _VALUE_); //Remove from select
-    list.selectIndex(_INDEX_); //In the displayed list only
+    list.selectIndex(_INDEX_, _OPTIONAL_TRIGGER_); //In the displayed list only
     list.unselectIndex(_INDEX_); //In the displayed list only  
     list.getSelection(_BOOLEAN_);  //Get selected objects. If set to true, get selected elements instead. Default false.
     list.resetSelection();   
