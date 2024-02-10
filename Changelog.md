@@ -1,3 +1,11 @@
+# Version 1.35
+### 1.35.0
+
+#### New Features
+* [DynamicList] `select` and `selectIndex` methods can now be passed an additional `trigger` parameter to trigger selection `event` & `callback`
+
+***
+
 # Version 1.34
 ### 1.34.1
 #### Bug Fixes
