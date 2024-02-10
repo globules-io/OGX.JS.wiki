@@ -3,7 +3,7 @@
 
 #### New Features
 * [DynamicList] `select` and `selectIndex` methods can now be passed an additional `trigger` parameter to trigger selection `event` & `callback`
-* [Uxi] focus tree via `focus(2)` now skips `floating` objects that are not `visible`, previously only available via focus nodes `focus(1)`
+* [Uxi] focus tree downstream via `focus(2)` now skips `floating` objects that are not `visible`, previously only available via recursive focus nodes `focus(1)`
 
 ***
 
