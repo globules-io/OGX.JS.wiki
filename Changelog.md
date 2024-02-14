@@ -7,7 +7,7 @@
 * [List] with non uniform objects, skip attributes that have a different `type` when expecting `string` to `string` comparison
 
 #### Bug Fixes
-* [Bind] fix crash when binding a `Uxi` to a `Uxi` and the filtering Uxi does not have a value yet
+* [Bind] fix crash when binding a `Uxi` to a `Uxi` and the filtering `Uxi` does not have a value yet
 
 #### Components
 * [FlexCells] `1.3.4` `auto_hide` now defaults to `true`
