@@ -5,6 +5,9 @@
 * [DynamicList] `select` and `selectIndex` methods can now be passed an additional `trigger` parameter to trigger selection `event` & `callback`
 * [Uxi] focus tree downstream via `focus(2)` now skips `floating` objects that are not `visible`, previously only available with recursive focus nodes downstream via `focus(1)`
 
+### Components
+* [FlexCells] `1.3.4` `auto_hide` now defaults to `true`
+
 ***
 
 # Version 1.34
