@@ -10,6 +10,7 @@
 #### Other Changes
 * [OSE] `loop` optimization 
 * [App] startup speed improvements 
+* [App] now trigger `OGX.App.READY` once the default route of the focused Stage at start has been navigated to.
 
 #### Bug Fixes
 * [Bind] fix crash when binding a `Uxi` to a `Uxi` and the filtering `Uxi` does not have a value yet
