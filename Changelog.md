@@ -7,6 +7,9 @@
 * [Uxi] focus tree downstream via `focus(2)` now skips `floating` objects that are not `visible`, previously only available with recursive focus nodes downstream via `focus(1)`
 * [List] with non uniform objects, skip attributes that have a different `type` when expecting `string` to `string` comparison
 
+#### Other Changes
+* [OSE] `loop` optimization 
+
 #### Bug Fixes
 * [Bind] fix crash when binding a `Uxi` to a `Uxi` and the filtering `Uxi` does not have a value yet
 
