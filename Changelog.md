@@ -9,6 +9,7 @@
 
 #### Other Changes
 * [OSE] `loop` optimization 
+* [App] startup speed improvements 
 
 #### Bug Fixes
 * [Bind] fix crash when binding a `Uxi` to a `Uxi` and the filtering `Uxi` does not have a value yet
