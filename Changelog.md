@@ -2,6 +2,7 @@
 ### 1.35.0
 
 #### New Features
+* [App] added `exit` option, set to `true` by default. Set to false and prevent reload/exit.
 * [DynamicList] `select` and `selectIndex` methods can now be passed an additional `trigger` parameter to trigger selection `event` & `callback`
 * [Uxi] focus tree downstream via `focus(2)` now skips `floating` objects that are not `visible`, previously only available with recursive focus nodes downstream via `focus(1)`
 * [List] with non uniform objects, skip attributes that have a different `type` when expecting `string` to `string` comparison
