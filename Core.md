@@ -33,6 +33,7 @@
           max_depth: int,
           disable_context: bool,
           unique: bool,
+          exit: bool,
           splash: ... see splash
      }
 
@@ -51,6 +52,12 @@
           }
      }
 
+### Exit 
+
+> You can prevent the app from exiting or reloading by setting `false` to exit
+
+     ...,
+     exit: false
 
 ### Encryption
 
