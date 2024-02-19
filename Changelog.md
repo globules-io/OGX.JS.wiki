@@ -4,6 +4,9 @@
 #### Bug Fixes
 * [App] fix crash when using multiple `Stage` objects and start-up stage has no template.
 
+#### Other Changes
+* [CSS] Splashscreen tweaks
+
 ### 1.35.0
 
 #### New Features
