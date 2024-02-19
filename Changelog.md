@@ -1,4 +1,9 @@
 # Version 1.35
+### 1.35.1
+
+#### Bug Fixes
+* [App] fix crash when using multiple `Stage` objects and start-up stage has no template.
+
 ### 1.35.0
 
 #### New Features
