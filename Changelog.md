@@ -3,6 +3,9 @@
 #### Bug Fixes
 * [App] fix `Splash` not hiding when using option `bookmark: true` and reloading page
 
+Components
+[FlexCells] 1.4.0 added `flatten` method
+
 ### 1.35.2
 #### Bug Fixes
 * [Router] fix navigation hang when rendering `Stage` object without `OML`
