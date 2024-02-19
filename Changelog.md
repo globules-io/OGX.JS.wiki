@@ -1,4 +1,9 @@
 # Version 1.35
+### 1.35.2
+
+#### Bug Fixes
+* [Router] fix navigation hang when rendering `Stage` object without `OML`
+
 ### 1.35.1
 
 #### Bug Fixes
