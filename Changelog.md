@@ -1,11 +1,13 @@
 # Version 1.35
-### 1.35.2
+### 1.35.3
+#### Bug Fixes
+* [App] fix `Splash` not hiding when using option `bookmark: true` and reloading page
 
+### 1.35.2
 #### Bug Fixes
 * [Router] fix navigation hang when rendering `Stage` object without `OML`
 
 ### 1.35.1
-
 #### Bug Fixes
 * [App] fix crash when using multiple `Stage` objects and start-up stage has no template.
 
@@ -13,7 +15,6 @@
 * [CSS] Splashscreen tweaks
 
 ### 1.35.0
-
 #### New Features
 * [App] added `exit` option, set to `true` by default. Set to false and prevent reload/exit.
 * [DynamicList] `select` and `selectIndex` methods can now be passed an additional `trigger` parameter to trigger selection `event` & `callback`
