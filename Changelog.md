@@ -1,4 +1,8 @@
 # Version 1.35
+### 1.35.4
+#### Other Changes
+* [Router] remove obsolete parameters
+
 ### 1.35.3
 #### Bug Fixes
 * [App] fix `Splash` not hiding when using option `bookmark: true` and reloading page
