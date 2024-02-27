@@ -1,7 +1,7 @@
 # Version 1.35
 ### 1.35.4
 #### Other Changes
-* [Router] remove obsolete parameters
+* [Router] remove obsolete internal parameters
 
 ### 1.35.3
 #### Bug Fixes
