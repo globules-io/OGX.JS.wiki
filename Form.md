@@ -344,6 +344,10 @@
 
      let obj = OGX.Form.toObj('#myForm');
 
+> To skip the disabled/readonly elements
+
+     let obj = OGX.Form.toObj('#myForm', true);
+
 > Unbind everything
 
      OGX.Form.unbindAll(_TYPE_); //String
