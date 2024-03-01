@@ -1,5 +1,8 @@
 # Version 1.36
 ### 1.36.0
+#### New Features
+* [Form] exposed `enabledForm` & `disableForm` internal methods, and now enables/disables binded form or desirated form by passing selector
+
 #### Other Changes
 * [OML] remove obsolete internal parameters
 
