@@ -327,15 +327,15 @@
 
 > To disable all listeners
 
-     OGX.Form.enable();
+     OGX.Form.disable();
 
 > To disable the **fields** of a form
 
-    OGX.Form.enableForm('#myform');
+    OGX.Form.disableForm('#myform');
 
 > To disable all **fields** of all bound forms
 
-    OGX.Form.enableForm();
+    OGX.Form.disableForm();
 
 
 ### Additional Methods
