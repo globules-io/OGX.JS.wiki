@@ -3,7 +3,7 @@
 #### New Features
 * [Form] exposed `enabledForm` & `disableForm` internal methods, and now enables/disables binded form or desirated form by passing selector
 * [Form] `toObj` now skips the `readonly` or `disabled` elements if passed `true` as 2nd param
-* [Form] `cb_change` of bound form is now passed an object without disabled/readonly values
+* [Form] `cb_change` of bound form is now passed an object without `disabled` `readonly` values
 
 #### Other Changes
 * [OML] remove obsolete internal parameters
