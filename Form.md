@@ -311,8 +311,31 @@
 > Note that the default _mask_char_ is already set to '%' but you can change it to whatever you want.
 
 ### Enable
+> To enable all listeners
+
+     OGX.Form.enable();
+
+> To enable all **fields** of a form
+
+    OGX.Form.enableForm('#myform');
+
+> To enable all **fields** of all bound forms
+
+    OGX.Form.enableForm();
 
 ### Disable
+
+> To disable all listeners
+
+     OGX.Form.enable();
+
+> To disable the **fields** of a form
+
+    OGX.Form.enableForm('#myform');
+
+> To disable all **fields** of all bound forms
+
+    OGX.Form.enableForm();
 
 
 ### Additional Methods
