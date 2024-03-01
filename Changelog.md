@@ -1,8 +1,11 @@
-# Version 1.35
-### 1.35.4
+# Version 1.36
+### 1.36.0
 #### Other Changes
 * [OML] remove obsolete internal parameters
 
+***
+
+# Version 1.35
 ### 1.35.3
 #### Bug Fixes
 * [App] fix `Splash` not hiding when using option `bookmark: true` and reloading page
