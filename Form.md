@@ -310,6 +310,10 @@
 
 > Note that the default _mask_char_ is already set to '%' but you can change it to whatever you want.
 
+### Enable
+
+### Disable
+
 
 ### Additional Methods
 
