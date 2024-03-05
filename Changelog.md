@@ -5,7 +5,7 @@
 * [Form] `toObj` now skips the `readonly` or `disabled` elements if passed `true` as 2nd param
 * [Form] `cb_change` of bound form is now passed an object without `disabled` `readonly` values
 
-### Bug Fixes
+#### Bug Fixes
 * [Form] not validating a field on `paste`
 
 #### Other Changes
