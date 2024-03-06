@@ -24,6 +24,7 @@
           remove:true|false, //Allow user to remove previously added tags
           name:_STRING_, //optional, if set, generates an hidden field with updated value
           required:_BOOLEAN_, //Optional, if name is set, the required property of the hidden field
+          lowercase:_BOOLEAN_, //Optional, force the input tag to be saved as lowercase
           max:_INT_, //If set, the maximum number of tags that the user can add
           display_max:_INT_, //If set, the maximum number of suggestions to display
           display_more:_BOOL_, //If set, adds a `+[int] other` at the end of the tag list,
