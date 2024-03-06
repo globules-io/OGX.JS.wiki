@@ -4,7 +4,7 @@
 
 ## Create
 
-     var geo = OGX.Geo();
+     const geo = OGX.Geo();
 
 > to do : document map obj methods
 
