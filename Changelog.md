@@ -4,6 +4,7 @@
 * [Form] exposed `enabledForm` & `disableForm` internal methods, and now enables/disables binded form or desirated form by passing selector
 * [Form] `toObj` now skips the `readonly` or `disabled` elements if passed `true` as 2nd param
 * [Form] `cb_change` of bound form is now passed an object without `disabled` `readonly` values
+* [Tags] added `lowercase` flag in config to force saving input tag as lowercase
 
 #### Bug Fixes
 * [Form] not validating a field on `paste`
