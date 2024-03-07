@@ -5,7 +5,7 @@
 * [Form] `toObj` now skips the `disabled` elements if passed `true` as 2nd param
 * [Form] `cb_change` of bound form is now passed an object without `disabled` `readonly` values
 * [Tags] added `lowercase` flag in config to force saving input tag as lowercase
-* [Popup] `maximize` method can now be used to temporary turn if on/off by passing a `boolean`
+* [Popup] `maximize` method can now be used to temporary turn if on/off `maximize` and `maximize_dbc` actions, by passing a `boolean`
 
 #### Bug Fixes
 * [Form] not validating a field on `paste`
