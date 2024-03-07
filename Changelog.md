@@ -6,6 +6,7 @@
 * [Form] `cb_change` of bound form is now passed an object without `disabled` `readonly` values
 * [Tags] added `lowercase` flag in config to force saving input tag as lowercase
 * [Popup] `maximize` method can now be used to temporary turn if on/off `maximize` and `maximize_dbc` actions, by passing a `boolean`
+* [OML] added `getNodeByProp`, returns a node given a property/value pair
 
 #### Bug Fixes
 * [Form] not validating a field on `paste`
