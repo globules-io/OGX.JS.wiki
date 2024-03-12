@@ -8,7 +8,7 @@
 * [Popup] `maximize` method can now be used to temporary turn if on/off `maximize` and `maximize_dbc` actions, by passing a `boolean`
 * [OML] added `getNodeByProp`, returns a node given a `property/value` pair
 * [OML] added `getNodeByName`, returns a node given a `name`
-* [List] now supports direct property/value combo in `get` `unset` `update` methods, transformed to `{eq:value}` filter
+* [List] now supports direct property/value combo in `get` `unset` `update` methods, auto transformed to `{eq:value}` filter
 
 #### Bug Fixes
 * [Form] not validating a field on `paste`
