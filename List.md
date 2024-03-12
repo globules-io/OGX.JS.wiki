@@ -208,6 +208,10 @@
 
       let res = array.get({"travel.start":{eq:"2018-10-10"}});   
 
+> Note that since version `1.36.0`, you can omit the `eq` and use a property/value pair instead
+
+      let res = array.get({"travel.start":"2018-10-10"}); 
+
 ## Updating
 
 > You can update one of more records matching a property/value pair
