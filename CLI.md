@@ -281,9 +281,9 @@
 
 > To switch back to dev/debug
      
+     ogx decrypt [key] /* decrypt app.json */
      ogx restore  /* restore uncompressed files */
      ogx unpack all /* unpack all supported files into multiple files */
-     ogx dev  /* tell the CLI to use dev build of OGX */
-     ogx decrypt [key] /* decrypt app.json */
+     ogx dev  /* tell the CLI to use dev build of OGX */    
      ogx prepare /* rebuild index file */  
 
