@@ -31,6 +31,10 @@
 
      instance.enable();
 
+#### onFocus
+
+#### onBlur
+
 #### ux
 > This method is like the enable/disable duo except it is passed true or false. It is also linked to the focus/blur methods. When the object is blurred, this method receives false, when it is focused, it receives true
 
