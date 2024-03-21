@@ -45,18 +45,18 @@
 #### show 
 > Override this method to create your own show behavior. The default behavior is `display:[previously set]`
 
-     instance.show();
+     this.show = function(){...};
 
 > Side note for the show method. The internal _reveal_ method will call the show method, so if you do override it, understand this first: If you are creating a custom object extending some core classes, and that your object is going to generate [[OML placeholders|OML]], your object then by default will get passed 2 parameters when calling its show method:
 
-     instance.show(__type, __id);
+     this.show = function(__type, __id){...};
 
 > This tells your object that it is shown due to a reveal action, and that we do not only want to show itself but also a possible target down its nodes, and that it has to display the appropriate placeholder before the reveal cycle can be complete. This is only valid for objects creating OML placeholders.
 
 #### hide
 > Override this method to create your own hide behavior. The default behavior is `display:none`
 
-     instance.hide();
+     this.hide = function(){...};
 
 #### destroy
 > You can also overwrite the destructor, from within the Uxi
