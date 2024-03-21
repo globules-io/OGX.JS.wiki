@@ -66,6 +66,17 @@
 
 ### Final
 
+#### enable
+> Enable a Uxi
+
+     instance.enable();
+
+
+#### disable
+> Disable a Uxi
+
+     instance.disable();
+
 #### create
 > This method creates an Object and adds it to its tree
 
