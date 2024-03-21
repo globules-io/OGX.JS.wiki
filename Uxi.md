@@ -20,16 +20,10 @@
 
 ### Override-able
 
-#### enable
-> Overwrite this method to enable whatever you need that you have created in your Object that is **NOT** another Uxi object. 
+#### construct
+> Called at start, overwrite this method from within
 
-     instance.enable();
-
-
-#### disable
-> Overwrite this method to disable whatever you need that you have created in your Object that is **NOT** another Uxi object and that you want your own control over
-
-     instance.enable();
+     this.construct = function(){ ... }
 
 #### onFocus
 > Called when the Uxi receives Focus. Overwrite fron within the Uxi
@@ -41,11 +35,12 @@
 > Called when the Uxi looses Focus
 
     this.onBlur = function(){ ... };
-    
+
+   
 #### ux
 > This method is like the onFocus/onBlur duo except it is passed true or false. It is also linked to the focus/blur methods. When the object is blurred, this method receives false, when it is focused, it receives true
 
-     instance.ux(boolean);
+     this.ux = function(__bool){ ... };
 
 #### show 
 > Override this method to create your own show behavior. The default behavior is `display:[previously set]`
@@ -62,6 +57,11 @@
 > Override this method to create your own hide behavior. The default behavior is `display:none`
 
      instance.hide();
+
+#### destroy
+> You can also overwrite the destructor, from within the Uxi
+
+    this.destroy = function(){ ... };   
 
 
 ### Final
