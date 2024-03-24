@@ -26,7 +26,7 @@
      this.construct = function(){ ... }
 
 #### onFocus
-> Called when the Uxi receives Focus. Overwrite fron within the Uxi
+> Called when the Uxi receives Focus. Overwrite from within the Uxi
 
      this.onFocus = function(){ ... };
      
