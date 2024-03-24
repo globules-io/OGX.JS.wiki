@@ -1,4 +1,8 @@
 # Version 1.36
+### 1.36.2
+#### Bug Fixes
+* [Display] fix dynamic bound `OML` display 
+
 ### 1.36.1
 #### Bug Fixes
 * [OML] fix promise result not stored if fetch `id` already used, now overwrites result with same `id`
