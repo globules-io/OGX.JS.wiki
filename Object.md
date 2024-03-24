@@ -2,7 +2,7 @@
 
 ## Extending
 
-> Here at the step to create a _super_ object with `OGX.Object`. When creating a custom class, you must declare its extensions this way
+> Here are the steps to create a _super_ object with `OGX.Object`. When creating a custom class, you must declare its extensions this way
 
      require('The class you are creating', 'extendA', 'extendB', ... 'extendZ');
 
