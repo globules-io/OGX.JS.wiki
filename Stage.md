@@ -4,7 +4,7 @@
 
 > Stages that are put in the background are offloaded off the screen and most of their components (windows, overlays, popups) are snoozed (in a sleep state) but you can still interact with views.
 
-> You can create a view using the [CLI](https://github.com/globules-io/OGX.JS/wiki/CLI), by doing
+> You can create a stage using the [CLI](https://github.com/globules-io/OGX.JS/wiki/CLI), by doing
 
      ogx create stage MyStage
 
