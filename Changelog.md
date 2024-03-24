@@ -2,6 +2,7 @@
 ### 1.36.1
 #### Bug Fixes
 * [OML] fix promise result not stored if fetch `id` already used, now overwrites result with same `id`
+* [View] fix using `html` in config re-interpreted after `Display`
 
 ### 1.36.0
 #### New Features
