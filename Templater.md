@@ -2,6 +2,7 @@
 
 > Templates can be stored and then pre-loaded and accessible throughout the app, by settings them in `app.json`. Check out [this page](https://github.com/globules-io/OGX.JS/wiki/Core) for more info about preloading.
 
+
      "preload": {
           "/html": [
            ... your files here
