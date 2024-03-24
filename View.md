@@ -1,6 +1,6 @@
 > A view in _OGX.JS_ is an interactive object linked to an HTML element (usually - but not limited to - a DIV). It is a controller in the way that it handles users interactions and its own display.
 
-> You can create a view using the CLI, by doing
+> You can create a view using the [CLI](https://github.com/globules-io/OGX.JS/wiki/CLI), by doing
 
      ogx create view MyView
 
