@@ -87,7 +87,7 @@
 
      let array = instance.find(
           class:string|regex|false, //Optional, the class of the object, will be faster if provided
-          id:string //Requires, the id of the object
+          id:string //Required, the id of the object
      ); 
 
 #### cfind
