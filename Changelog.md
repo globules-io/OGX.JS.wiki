@@ -1,4 +1,8 @@
 # Version 1.36
+### 1.36.3
+#### Bug Fixes
+* [Display] fix dynamic bound `OML` display not returned as clone
+
 ### 1.36.2
 #### Bug Fixes
 * [Display] fix dynamic bound `OML` display 
