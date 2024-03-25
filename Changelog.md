@@ -2,6 +2,7 @@
 ### 1.36.3
 #### Bug Fixes
 * [Display] fix dynamic bound `OML` display not returned as clone
+* [Tree] fix `addItem` to item with existing children, duplicated children
 
 ### 1.36.2
 #### Bug Fixes
