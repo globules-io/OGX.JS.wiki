@@ -4,6 +4,8 @@
 ### 1.37.0
 #### New Features
 * [Popup] added `shake` method
+* [Net] if the config is encrypted, then Net will decrypt `.pak` files if the build is packed.
+* [Data] exposed `encrypt` and `decrypt` methods
 
 #### Other Changes
 * [Router] now caches the route only when the route has fully rendered
