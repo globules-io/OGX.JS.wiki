@@ -1,4 +1,6 @@
 # Version 1.37
+> This version is compatible with OGX.CLI version `1.14.0+`
+
 ### 1.37.0
 #### New Features
 * [Popup] added `shake` method
