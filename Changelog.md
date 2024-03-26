@@ -3,6 +3,9 @@
 #### New Features
 * [Popup] added `shake` method
 
+#### Other Changes
+* [Router] now caches the route only when the route has fully rendered
+
 ***
 
 # Version 1.36
