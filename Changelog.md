@@ -2,7 +2,9 @@
 > This version requires OGX.CLI version `1.14.0+`. 
 
 ### 1.37.0
+
 #### New Features
+* [CLI] `1.14.0` now encrypts, decrypts pak files and config
 * [Popup] added `shake` method
 * [Net] if the config is encrypted, then Net will decrypt `.pak` files if the build is packed.
 * [Data] exposed `encrypt` and `decrypt` methods
