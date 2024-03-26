@@ -1,3 +1,10 @@
+# Version 1.37
+### 1.37.0
+#### New Features
+* [Popup] added `shake` method
+
+***
+
 # Version 1.36
 ### 1.36.3
 #### Bug Fixes
