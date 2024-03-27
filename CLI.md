@@ -287,3 +287,5 @@
      ogx dev  /* tell the CLI to use dev build of OGX */    
      ogx prepare /* rebuild index file */  
 
+> Note that if you pack and encrypt, pak files will be encrypted too, starting at version `1.14.0`
+
