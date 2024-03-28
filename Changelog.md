@@ -11,6 +11,9 @@
 * [Data] exposed `encrypt` and `decrypt` methods
 * [OSE] added support to target result property in `crumb` such as `{{crumb fetch_id $some_property}}`
 
+#### Bug Fixes
+* [Uxi] fix floats not receiving `focus` when added to stage using `stage.create`
+
 #### Components
 * [Docker] updated to `1.3.0`, added `anim_show` flag, defaults to `fade slide`
 
