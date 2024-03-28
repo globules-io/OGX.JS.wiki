@@ -6,12 +6,17 @@
 #### New Features
 * [CLI] `1.14.0` now encrypts, decrypts pak files and config
 * [Popup] added `shake` method
+* [Popup] added support to `css` animations, supported are `fade`, `slide`, `scale`, can be combined
 * [Net] if the config is encrypted, then Net will encrypt/decrypt `.pak` files if the build is packed.
 * [Data] exposed `encrypt` and `decrypt` methods
 * [OSE] added support to target result property in `crumb` such as `{{crumb fetch_id $some_property}}`
 
+#### Components
+* [Docker] updated to `1.3.0`, added `anim_show` flag, defaults to 'fade slide'
+
 #### Other Changes
 * [Router] now caches the route only when the route has fully rendered
+* [Theme] updated to `1.2.1`
 
 ***
 
