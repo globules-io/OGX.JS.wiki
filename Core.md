@@ -296,6 +296,8 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      app.showStage(_STAGE_NAME_, _ANIMATION_);
 
+> Supported animations are `swap`, `flip`, `slide`, `shuffle`
+
 > Add a view to the stage in use 
 
      app.addToStage(_CONFIG_);
