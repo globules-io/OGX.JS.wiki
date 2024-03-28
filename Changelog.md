@@ -20,7 +20,7 @@
 
 #### Other Changes
 * [Router] now caches the route only when the route has fully rendered
-* [Theme] updated to `1.2.1`
+* [Theme] updated to `1.2.2`
 
 ***
 
