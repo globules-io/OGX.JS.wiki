@@ -9,7 +9,8 @@
 * [Net] if the config is encrypted, then Net will encrypt/decrypt `.pak` files if the build is packed.
 * [OSE] added support to target result property in `crumb` such as `{{crumb fetch_id $some_property}}`
 * [Popup] added `shake` method
-* [Popup] added support to `css` animations, supported are `fade`, `slide`, `scale`, can be combined
+* [Popup] added support to `css` animations, supported are `fade`, `slide`, `scale`, some can be combined
+* [App] added support to `css` animations when changing stages, supported are `swap`, `flip`, `slide`, 'shuffe', some can be combined
 
 #### Bug Fixes
 * [Uxi] fix floats not receiving `focus` when added to stage using `stage.create`
