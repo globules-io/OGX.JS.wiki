@@ -12,7 +12,7 @@
 * [OSE] added support to target result property in `crumb` such as `{{crumb fetch_id $some_property}}`
 
 #### Components
-* [Docker] updated to `1.3.0`, added `anim_show` flag, defaults to 'fade slide'
+* [Docker] updated to `1.3.0`, added `anim_show` flag, defaults to `fade slide`
 
 #### Other Changes
 * [Router] now caches the route only when the route has fully rendered
