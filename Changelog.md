@@ -8,6 +8,7 @@
 * [Popup] added `shake` method
 * [Net] if the config is encrypted, then Net will encrypt/decrypt `.pak` files if the build is packed.
 * [Data] exposed `encrypt` and `decrypt` methods
+* [OSE] added support to target result property in `crumb` such as `{{crumb fetch_id $some_property}}`
 
 #### Other Changes
 * [Router] now caches the route only when the route has fully rendered
