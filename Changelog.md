@@ -19,6 +19,7 @@
 * [Docker] updated to `1.3.0`, added `anim_show` flag, defaults to `fade slide`
 
 #### Other Changes
+* [Ghost] now extends `Placeholder`
 * [Router] now caches the route only when the route has fully rendered
 * [Theme] updated to `1.2.2`
 
