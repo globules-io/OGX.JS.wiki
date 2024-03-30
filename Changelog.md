@@ -19,7 +19,9 @@
 * [OML] not attaching floating objects when detaching then using `{'default:Uxi':instance}`
 
 #### Components
-* [Docker] updated to `1.3.0`, added `anim_show` flag, defaults to `fade slide`
+* [Docker] `1.3.0`, added `anim_show` flag, defaults to `fade slide`
+* [FlexCells] `1.5.0`, added `addCell` and `removeCell` methods
+* [ContextMenu] `1.1.1`, removed obsolete code
 
 #### Other Changes
 * [Ghost] now extends `Placeholder`
