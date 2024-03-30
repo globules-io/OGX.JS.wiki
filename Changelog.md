@@ -20,7 +20,7 @@
 
 #### Components
 * [Docker] `1.3.0`, added `anim_show` flag, defaults to `fade slide`
-* [FlexCells] `1.5.1`, added `addCell` and `removeCell` methods
+* [FlexCells] `1.5.1`, added `addCell`, `removeCell` and `getCellIndex` methods
 * [ContextMenu] `1.1.1`, removed obsolete code
 
 #### Other Changes
