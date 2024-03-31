@@ -12,6 +12,7 @@
 * [Popup] added `keep_centered` flag
 * [Popup] added support to `css` animations, supported are `fade`, `slide`, `scale`, some can be combined
 * [Popup] added `MOVE` and `MOVED` events
+* [Touch] improved `auto state`
 * [App] added support to `css` animations when changing stages, supported are `swap`, `flip`, `slide`, `shuffle`, some can be combined
 * [App] can now be extended by passing a custom class when creating app = `new OGX.App({core: 'YourClass', ... });`
 
