@@ -463,15 +463,15 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 ### Extending App `1.37.0+`
 > OGX.JS Core class can be extended to fit your needs. Consider a custom Core class
 
-require('CustomClass', 'Core');
-OGX.CustomClass= function(__config){
-    construct(this, 'CustomClass');
-    'use strict'; 
-};
+     require('CustomClass', 'Core');
+     OGX.CustomClass = function(__config){
+          construct(this, 'CustomClass');
+          'use strict'
+     };
 
 > Then when creating the app, use
 
-let app =  new OGX.App({core: 'CustomClass', ..});
+     let app =  new OGX.App({core: 'CustomClass', ..});
 
 
 ## Reserved Keywords
