@@ -4,7 +4,7 @@
 ### 1.37.0
 
 #### New Features
-* [CLI] `1.14.0+` now encrypts, decrypts pak files and config
+* [CLI] `1.14.1+` now encrypts, decrypts pak files and config
 * [Data] exposed `encrypt` and `decrypt` methods
 * [Net] if the config is encrypted, then Net will encrypt/decrypt `.pak` files if the build is packed.
 * [OSE] added support to target result property in `crumb` such as `{{crumb fetch_id $some_property}}`
@@ -29,6 +29,7 @@
 * [Ghost] now extends `Placeholder`
 * [Router] now caches the route only when the route has fully rendered
 * [Theme] updated to `1.2.2`
+* [CLI] `1.14.3` better handling of `link` and `unlinks`
 
 ***
 
