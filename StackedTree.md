@@ -23,7 +23,7 @@
           scope:_ARRAY_, //Optional, array of scope
           enabled:true|false, //Optional, defaults to true
           speed:_INT_ //Optional, Transition speed, defaults to 200,
-          data:_ARRAY_ //See below
+          list:_ARRAY_ //See below
      };
 
 > From an object extending [[Uxi|Uxi]]
@@ -49,7 +49,7 @@
 
      {
           el:'#mydiv',...
-          data:[
+          list:[
                {label:'Meat', icon:'meat', items:[
                      {label:'Beef', icon:'beef'},
                      {label:'Chicken', icon:'chicken'},
@@ -70,7 +70,7 @@
      {
           el:'#myDiv',
           scope:['public'],
-          data:[
+          list:[
               {label:'Meat', icon:'meat', scope:['public', 'user']}, 
               {label:'Fish', icon:'meat', scope:['user']}
           ]
