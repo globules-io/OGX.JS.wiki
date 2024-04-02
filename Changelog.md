@@ -1,6 +1,11 @@
 # Version 1.37
 > This version requires OGX.CLI version `1.14.1+`. 
 
+### 1.37.1
+#### Bug Fixes
+* [App] not triggering ready when rendering a `stage` with a single `Popup` as OML
+
+
 ### 1.37.0
 
 #### New Features
