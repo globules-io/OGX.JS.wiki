@@ -3,7 +3,7 @@
 
 ### 1.37.1
 #### Bug Fixes
-* [App] not triggering ready when rendering a `stage` with a single `Popup` as OML
+* [App] not triggering `READY` when rendering a `stage` with a single `Popup` as `OML`
 
 
 ### 1.37.0
