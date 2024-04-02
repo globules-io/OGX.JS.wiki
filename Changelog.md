@@ -3,6 +3,7 @@
 ### 1.37.2
 #### Bug Fixes
 * [App] fix app not hiding `Splash` due to app not `READY` when a stage has no `OML`, faster init
+* [CLI] `1.14.3` better `index` management with `link unlink compress restore` 
 
 ### 1.37.1
 #### Bug Fixes
