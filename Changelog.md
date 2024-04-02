@@ -1,5 +1,8 @@
 # Version 1.37
 > This version requires OGX.CLI version `1.14.1+`. 
+### 1.37.2
+#### Bug Fixes
+* [App] fix app not hiding `Splash` due to app not `READY` when a stage has no `OML`, faster init
 
 ### 1.37.1
 #### Bug Fixes
