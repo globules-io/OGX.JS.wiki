@@ -1,3 +1,9 @@
+# Version 1.38
+#### New Features
+* [App] now has a `construct` constructor to optional use when extending App
+
+***
+
 # Version 1.37
 > This version requires OGX.CLI version `1.14.1+`. 
 ### 1.37.2
