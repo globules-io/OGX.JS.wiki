@@ -2,6 +2,11 @@
 #### New Features
 * [App] now has a `construct` constructor to optionally use when extending App
 
+#### Other Changes
+* [App] reduced memory footprint, updated internal naming
+* [Components] All components bumped minor version due to updated internal naming and aren't backward compatible with `> 1.38`
+
+
 ***
 
 # Version 1.37
