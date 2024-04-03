@@ -1,6 +1,6 @@
 # Version 1.38
 #### New Features
-* [App] now has a `construct` constructor to optional use when extending App
+* [App] now has a `construct` constructor to optionally use when extending App
 
 ***
 
