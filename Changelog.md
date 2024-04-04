@@ -1,5 +1,5 @@
 # Version 1.38
-> Due to internal naming change, that does not affect your code, all components have to be updated.
+> Due to internal naming change, that does not affect your code, all components have to be updated and are not backward compatible.
 
 #### New Features
 * [App] now has a `construct` constructor to optionally use when extending App
