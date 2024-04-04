@@ -39,7 +39,7 @@
 
 #### Bug Fixes
 * [Uxi] fix floats not receiving `focus` when added to stage using `stage.create`
-* [OML] not attaching floating objects when detaching then using `{'default:Uxi':instance}`
+* [OML] not attaching floating objects when detaching then using `OSE` script `{'default:Uxi':instance}` to attach
 
 #### Components
 * [Docker] `1.3.0`, added `anim_show` flag, defaults to `fade slide`
