@@ -1,4 +1,6 @@
 # Version 1.38
+> Due to internal naming change, that does not affect your code, all components have to be updated.
+
 #### New Features
 * [App] now has a `construct` constructor to optionally use when extending App
 * [App] app instance also exists as constant `OGX.Core`
