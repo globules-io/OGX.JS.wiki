@@ -7,7 +7,6 @@
 
 #### Other Changes
 * [App] reduced memory footprint, updated internal naming
-* [Components] All components bumped minor version due to updated internal naming and aren't backward compatible with previous OGX versions
 
 
 ***
