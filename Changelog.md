@@ -6,7 +6,7 @@
 * [App] app instance also exists as constant `OGX.Core`
 
 #### Bug Fixes
-* [Display] fix `bind` with `OSE` script
+* [Display] fix `bind` with `OSE` script not returning `template`
 
 #### Other Changes
 * [App] reduced memory footprint, updated internal naming
