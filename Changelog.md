@@ -8,6 +8,7 @@
 
 #### Bug Fixes
 * [Display] fix `bind` with `OSE` script not returning `template`
+* [Display] fix dynamic display via `displays` bound to property
 
 #### Other Changes
 * [App] reduced memory footprint, updated internal naming
