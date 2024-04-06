@@ -5,6 +5,8 @@
 * [App] now has a `construct` constructor to optionally use when extending App
 * [App] app instance also exists as constant `OGX.Core`
 * [Form] `bindField` now support a submit callback `submit_cb` outside of `form`
+* [StackedTree] added `prev` and `reset` methods
+* [StackedTree] now passes itself as additional parameter when triggering an event
 
 #### Bug Fixes
 * [Display] fix `bind` with `OSE` script not returning `template`
