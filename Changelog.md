@@ -4,6 +4,7 @@
 #### New Features
 * [App] now has a `construct` constructor to optionally use when extending App
 * [App] app instance also exists as constant `OGX.Core`
+* [Form] bindField now support a submit callback `submit_cb` outside of `form`
 
 #### Bug Fixes
 * [Display] fix `bind` with `OSE` script not returning `template`
