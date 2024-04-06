@@ -93,7 +93,8 @@
      tree.enable();
      tree.disable();
      tree.setScope(_ARRAY_);
-     tree.setPath(_ARRAY_);
+     tree.prev();
+     tree.reset();
      tree.destroy();
 
 ## Events
