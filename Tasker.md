@@ -23,6 +23,8 @@
 
     OGX.Tasker.add('test', (msg) => {console.log(msg);}, 'I ran', 2 * 60 * 1000, true);
 
+> The task will run every 2 minutes until the tab is blured, then every 5 minutes.
+
 #### Remove a task
 
     OGX.Tasker.remove('test');
