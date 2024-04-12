@@ -19,11 +19,12 @@
 
     OGX.Tasker.add('test', (msg) => {console.log(msg);}, 'I ran', 2 * 60 * 1000);
 
+> The task will run every 2 minutes until the tab is blured, then every 5 minutes.
+
 #### Run a recurring background task with parameters every 2 minutes when the tab is blured
 
     OGX.Tasker.add('test', (msg) => {console.log(msg);}, 'I ran', 2 * 60 * 1000, true);
 
-> The task will run every 2 minutes until the tab is blured, then every 5 minutes.
 
 #### Remove a task
 
