@@ -2,7 +2,7 @@
 
 ### Methods
 
-     OGX.Tasker.add(_ID_, _FUNCTION_, _PARAMS_, _RECURRING_);
+     OGX.Tasker.add(_ID_, _FUNCTION_, _PARAMS_, _RECURRING_, _BLUR_ONLY_);
      OGX.Tasker.remove(_ID_); 
 
 #### Run a background task once
@@ -16,6 +16,10 @@
 #### Run a recurring background task with parameters every 2 minutes
 
     OGX.Tasker.add('test', (msg) => {console.log(msg);}, 'I ran', 2 * 60 * 1000);
+
+#### Run a recurring background task with parameters every 2 minutes when the tab is blured
+
+    OGX.Tasker.add('test', (msg) => {console.log(msg);}, 'I ran', 2 * 60 * 1000, true);
 
 #### Remove a task
 
