@@ -5,14 +5,14 @@
      OGX.Tasker.add(_ID_, _FUNCTION_, _PARAMS_, _RECURRING_);
      OGX.Workers.remove(_ID_); 
 
-### Run a background task once
+#### Run a background task once
 
     OGX.Tasker.add('test', () => {console.log('I ran!');});
 
-### Run a background task once with parameters
+#### Run a background task once with parameters
 
     OGX.Tasker.add('test', (msg) => {console.log(msg);}, 'I ran');
 
-### Run a recurring background task with parameters every 2 minutes
+#### Run a recurring background task with parameters every 2 minutes
 
     OGX.Tasker.add('test', (msg) => {console.log(msg);}, 'I ran', 2 * 60 * 1000);
