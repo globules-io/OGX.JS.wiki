@@ -7,6 +7,7 @@
 * [Form] `bindField` now support a submit callback `submit_cb` outside of `form`
 * [StackedTree] added `prev` and `reset` methods
 * [StackedTree] now passes itself as additional parameter when triggering an event
+* [Tasker] new object to manage background tasks at idle via `requestIdleCallback`
 
 #### Bug Fixes
 * [Display] fix `bind` with `OSE` script not returning `template`
