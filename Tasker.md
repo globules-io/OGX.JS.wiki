@@ -1,5 +1,7 @@
 > Starting at version 1.38, OGX.JS supports background tasks. OGX.Tasker is built as a static class.
 
+> Keep in mind that, no matter, what, the browser will change the interval at which the background tasks can run to 5 minutes after the tab has been blured. The background task will run at best at last every 5 minutes from this point on.
+
 ### Methods
 
      OGX.Tasker.add(_ID_, _FUNCTION_, _PARAMS_, _RECURRING_, _BLUR_ONLY_);
