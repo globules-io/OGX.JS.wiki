@@ -16,3 +16,7 @@
 #### Run a recurring background task with parameters every 2 minutes
 
     OGX.Tasker.add('test', (msg) => {console.log(msg);}, 'I ran', 2 * 60 * 1000);
+
+#### Remove a task
+
+    OGX.Tasker.remove('test');
