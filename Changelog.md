@@ -11,6 +11,7 @@
 #### Bug Fixes
 * [Display] fix `bind` with `OSE` script not returning `template`
 * [Display] fix dynamic display via `displays` bound to property
+* [Workers] fix worker running in interval not stopping when calling `OGX.Workers.stop(worker_id);`
 
 #### Other Changes
 * [App] reduced memory footprint, updated internal naming
