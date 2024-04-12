@@ -3,7 +3,7 @@
 ### Methods
 
      OGX.Tasker.add(_ID_, _FUNCTION_, _PARAMS_, _RECURRING_);
-     OGX.Workers.remove(_ID_); 
+     OGX.Tasker.remove(_ID_); 
 
 #### Run a background task once
 
