@@ -1,5 +1,7 @@
 > Starting at version 1.38, OGX.JS supports background tasks. OGX.Tasker is built as a static class.
 
+> This is based on the request `requestIdlecallback` feature of the browser. The task list will run when the idle callback is fired. There is an option to only run the tasks if the tab is blured.
+
 > Keep in mind that, no matter what, the browser will change the interval at which the background tasks can run to 5 minutes after the tab has been blured. The background task will run at best at least every 5 minutes from this point on.
 
 ### Methods
