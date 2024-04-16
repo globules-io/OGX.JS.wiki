@@ -1,4 +1,4 @@
-> Starting at version 1.38, OGX.JS supports background tasks. OGX.Tasker is built as a static class.
+> Starting at version 1.38, OGX.JS supports background tasks. OGX.Tasker is built as a static class. Note that you can also use (Workers)[Workers] to achieve the same result.
 
 > This is based on the request `requestIdlecallback` feature of the browser. The task list will run when the idle callback is fired. There is an option to only run the tasks if the tab is blured.
 
