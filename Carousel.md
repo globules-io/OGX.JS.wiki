@@ -104,6 +104,10 @@
 
      carousel.showPanel(_INDEX_);
 
+> Show panel given index and trigger change
+
+     carousel.val(_INDEX_, true);
+
 > To add a panel and render an OML node in it
 __node, __data, __show, __anim, __cb
 
