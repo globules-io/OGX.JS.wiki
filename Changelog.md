@@ -1,6 +1,14 @@
 # Version 1.38
 > Due to internal naming change, that does not affect your code, all components have to be updated and are not backward compatible.
 
+### 1.38.1
+#### New Features
+* [Carousel] setting index can now also trigger a CHANGE event `carousel.val(__n, __trigger_bool)`
+
+#### Bug Fixes
+* [Container] fix bad injection at build time
+
+### 1.38.0
 #### New Features
 * [App] now has a `construct` constructor to optionally use when extending App
 * [App] app instance also exists as constant `OGX.Core`
