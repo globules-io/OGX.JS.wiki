@@ -61,7 +61,7 @@
 
 ### Encryption
 
-> If you have encrypted `app.json` via the CLI, you need to set a `ogx_key` cookie with your encryption key as value. The cookie will be detected and deleted and `app.json` will be decrypted. Note that this is only relevant in a web environment.
+> If you have encrypted `app.json` via the CLI, you need to set a `ogx_key` cookie with your encryption key as value. The cookie will be detected and `app.json` will be decrypted. Note that this is only relevant in a web environment.
 
      let app = new OGX.App({encrypted:true, ...});  
 
