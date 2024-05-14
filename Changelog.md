@@ -1,6 +1,10 @@
 # Version 1.38
 > Due to internal naming change, that does not affect your code, all components have to be updated and are not backward compatible.
 
+### 1.38.2
+#### New Features
+* [Data] added `intersect` method
+
 ### 1.38.1
 #### New Features
 * [Carousel] setting index can now also trigger a CHANGE event `carousel.val(__n, __trigger_bool)`
