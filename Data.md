@@ -5,6 +5,7 @@
      OGX.Data.merge(__master, __slave, __overwrite, __copy, __strict);
      OGX.Data.weld(__master, __slave, __overwrite, __copy);
      OGX.Data.diff(__master, __slave, __strict);
+     OGX.Data.same(__objectA, __objectB, __deep);
      OGX.Data.intersect(__arrA, __arrB);
      OGX.Data.props(__obj, __array);
      OGX.Data.clone(__obj);    
@@ -16,8 +17,7 @@
      OGX.Data.pad(__n, __length, __direction, __string);
      OGX.Data.stringToVal(__string);
      OGX.Data.dateToLocale(__date|__string, __options);
-     OGX.Data.getBestSize(__dimension, __value);
-     OGX.Data.same(__objectA, __objectB, __deep);
+     OGX.Data.getBestSize(__dimension, __value);     
      OGX.Data.eval(__obj, __prop, __val);
      OGX.Data.clipboard(__string);
 
