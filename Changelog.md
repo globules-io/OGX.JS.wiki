@@ -4,6 +4,7 @@
 ### 1.38.2
 #### New Features
 * [Data] added `intersect` method
+* [Data] added `adiff` method
 
 ### 1.38.1
 #### New Features
