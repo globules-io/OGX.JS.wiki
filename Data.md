@@ -5,7 +5,7 @@
      OGX.Data.merge(__master, __slave, __overwrite, __copy, __strict);
      OGX.Data.weld(__master, __slave, __overwrite, __copy);
      OGX.Data.diff(__master, __slave, __strict);
-     OGX.Dat.intersect(__arrA, __arrB);
+     OGX.Data.intersect(__arrA, __arrB);
      OGX.Data.props(__obj, __array);
      OGX.Data.clone(__obj);    
      OGX.Data.isFloat(__val);
