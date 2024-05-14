@@ -5,6 +5,7 @@
      OGX.Data.merge(__master, __slave, __overwrite, __copy, __strict);
      OGX.Data.weld(__master, __slave, __overwrite, __copy);
      OGX.Data.diff(__master, __slave, __strict);
+     OGX.Dat.intersect(__arrA, __arrB);
      OGX.Data.props(__obj, __array);
      OGX.Data.clone(__obj);    
      OGX.Data.isFloat(__val);
@@ -44,6 +45,12 @@
 > Retrieve an object composed of the values that are different between a master and a slave object
 
     let diff = OGX.Data.diff(objectA, objectB, true);
+
+### Intersect `1.38.2+`
+
+> Retrieves intersection from 2 array. Note that this only supports simple arrays, not arrays of objects
+
+    let inter = OGX.Data.intersect([1,2,3], [1,4,5]);
 
 ### Props
 
