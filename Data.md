@@ -5,6 +5,7 @@
      OGX.Data.merge(__master, __slave, __overwrite, __copy, __strict);
      OGX.Data.weld(__master, __slave, __overwrite, __copy);
      OGX.Data.diff(__master, __slave, __strict);
+     OGX.Data.adiff(__arrayA, __arrayB);
      OGX.Data.same(__objectA, __objectB, __deep);
      OGX.Data.intersect(__arrA, __arrB);
      OGX.Data.props(__obj, __array);
