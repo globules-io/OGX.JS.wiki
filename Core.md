@@ -371,7 +371,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
 > Check if a Window exists
 
-     app.windowExists(__id);
+     app.windowExists(__id_or_regex);
 
 ### Popups
 
@@ -393,7 +393,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
 > Check if a Popup exists
 
-     app.popupExists(__id);
+     app.popupExists(__id_or_regex);
 
 > Find the Popup given an Object/Class in it
 
