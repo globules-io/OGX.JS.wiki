@@ -6,6 +6,9 @@
 * [Data] added `intersect` method
 * [Data] added `adiff` method
 
+#### Bug Fixes
+* [Carousel] fix `dragLeft` and `dragRight` changing panels after prevented drag
+
 ### 1.38.1
 #### New Features
 * [Carousel] setting index can now also trigger a CHANGE event `carousel.val(__n, __trigger_bool)`
