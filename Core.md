@@ -306,6 +306,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      app.removeFromStage(_SELECTOR_);
 
+
 ### Windows
 
 > Find a Window
@@ -367,6 +368,10 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 > Find the Window given an Object/Class in it
 
      app.findWindow(__obj);
+
+> Check if a Window exists
+
+     app.windowExists(__id);
 
 ### Popups
 
