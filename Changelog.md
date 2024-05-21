@@ -9,6 +9,9 @@
 #### Bug Fixes
 * [Carousel] fix `dragLeft` and `dragRight` changing panels after prevented drag
 
+#### Other Changes
+* [Window] touch `Drag` focus/blur set to `auto`
+
 ### 1.38.1
 #### New Features
 * [Carousel] setting index can now also trigger a CHANGE event `carousel.val(__n, __trigger_bool)`
