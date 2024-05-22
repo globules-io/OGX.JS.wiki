@@ -7,6 +7,7 @@
 * [Data] added `adiff` method
 
 #### Bug Fixes
+* [Core] fix `decrypt` pak files
 * [Carousel] fix `dragLeft` and `dragRight` changing panels after prevented drag
 
 #### Other Changes
