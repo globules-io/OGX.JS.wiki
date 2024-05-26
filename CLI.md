@@ -274,8 +274,8 @@
 > The proper simplified workflow to release a production build
 
      ogx prod  /* tell the CLI to use production build of OGX */
-     ogx pack all /* pack all supported files into a single file */
      ogx prepare /* prepare index */
+     ogx pack all /* pack all supported files into a single file */    
      ogx compress /* compress files and update index */
      ogx encrypt [key] /* encrypts app.json */
 
