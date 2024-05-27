@@ -279,7 +279,15 @@
 
 ## Workflow
 
-> The proper simplified workflow to release a production build. You can also use `ogx build release MYPASSWORD` as a shortcut instead of doing all the following steps
+> To build a non encrypted release build
+
+     ogx build release
+
+> To build an encrypted release build
+
+     ogx build release MYPASSWORD
+
+> Alternatively, you can do all these steps, if you'd rather verify the build status after each step.
 
      ogx prod  /* tell the CLI to use production build of OGX */
      ogx prepare /* prepare index */
@@ -287,8 +295,16 @@
      ogx compress /* compress files and update index */
      ogx encrypt [key] /* encrypts app.json */
 
+> To restore a non encrypted release build into workable files
 
-> To switch back to dev/debug. You can also use `ogx build restore MYPASSWORD` as a shortcut instead of doing all the following steps
+     ogx build restore
+
+> To restore an encrypted release build into workable files
+
+     ogx build restore MYPASSWORD
+
+
+> Alternatively, you can do all these steps, if you'd rather verify the build status after each step.
      
      ogx decrypt [key] /* decrypt app.json */
      ogx restore  /* restore uncompressed files */
