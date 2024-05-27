@@ -232,13 +232,21 @@
 
 ### Build
 
+> To build a release build
+
+     ogx build release
+
+> To build an encrypted release build
+
+     ogx build release MYPASSWORD
+
 > To build via external tool
 
      ogx build android debug
 
 ### Pack
 
-> Packs multiple files into one. Once packed, all files are still available within the framework as if they were unpacked.
+> Packs multiple files into one. Once packed, all files are still available within the framework as if they were unpacked. Note that, this is automated with `ogx build release`
 
      ogx pack templates
      ogx pack jsons
@@ -252,7 +260,7 @@
 
 ### Unpack
 
-> Unpacks a pak file into multiple files.
+> Unpacks a pak file into multiple files. Note that, this is automated with `ogx build restore`
 
      ogx unpack templates
      ogx unpack jsons
@@ -271,7 +279,7 @@
 
 ## Workflow
 
-> The proper simplified workflow to release a production build
+> The proper simplified workflow to release a production build. You can also use `ogx build release MYPASSWORD` as a shortcut instead of doing all the following steps
 
      ogx prod  /* tell the CLI to use production build of OGX */
      ogx prepare /* prepare index */
@@ -279,7 +287,8 @@
      ogx compress /* compress files and update index */
      ogx encrypt [key] /* encrypts app.json */
 
-> To switch back to dev/debug
+
+> To switch back to dev/debug. You can also use `ogx build restore MYPASSWORD` as a shortcut instead of doing all the following steps
      
      ogx decrypt [key] /* decrypt app.json */
      ogx restore  /* restore uncompressed files */
