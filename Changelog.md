@@ -8,6 +8,7 @@
 
 #### Other Changes
 * [App] better handling of multiple stages as start-up
+* [OML] minor refactoring of `Point` instantiation
 * [Placeholder] exposed via `pholders`
 * [Popup] automatic setup for `center` and `keep_centered`, centering and auto centered by default unless specified
 * [Popup] better handling of `focus`
