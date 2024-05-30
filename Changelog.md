@@ -1,7 +1,25 @@
 # Version 1.39
 ### 1.39.0
 #### Breaking Changes
-* [OML] Revised `Uxi` keyword, can how target a specific placeholder upon move
+* [OML] revised `Uxi` keyword, can how target a specific placeholder upon move
+* [Point] removed `live` property. Point does not create content anymore, only used to moved an existing instance
+
+> Prior to changes, you could render a OML tree based on a Point
+
+     {"myPoint:Point":{
+          "0-768":{ ... OML},
+          "769-5000":{ ... OML}
+     }}
+
+> Now Point only relocates an existing Uxi, such as
+
+     {"myPoint:Point":{
+          "0-768":{ "myUxi:Uxi" : {} },
+          "769-5000":{ "myUxi:Uxi" : {} }
+     }}
+
+> The moving `Uxi` now has to be created wherever upstream in the OML tree. 
+
 
 #### New Features
 * [App] exposed `config.exit` via `exit` method
