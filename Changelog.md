@@ -3,6 +3,9 @@
 #### Breaking Changes
 * [OML] Revised `Uxi` keyword, can how target a specific placeholder upon move
 
+#### New Features
+* [App] exposed `config.exit` via `exit` method
+
 #### Other Changes
 * [Placeholder] exposed via `pholders`
 * [Popup] automatic setup for `center` and `keep_centered`, centering and auto centered by default unless specified
