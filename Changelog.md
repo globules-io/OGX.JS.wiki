@@ -4,11 +4,11 @@
 * [OML] revised `Uxi` keyword, can how target a specific placeholder upon move
 > OML now handles more `Uxi` cases. It can attach a detached `Uxi` at runtime, at the given location in the tree, using `Uxi` keyword
 
-     {"default:Uxi" : detached_uxi_instance}
+    {"default:Uxi" : detached_uxi_instance}
 
 > Now it can also move an attached `Uxi` by targeting an optional `parent` and optional element. 
 
-     {"myId:Uxi" : { "parent" : {"id": "someUxi"}, "el": ".someElement"} }
+    {"myId:Uxi" : { "parent" : {"id": "someUxi"}, "el": ".someElement"} }
 
 If paremeters are omitted, it will attach at the current node in the OML tree, at the parent's placeholer.
 
