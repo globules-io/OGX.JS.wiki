@@ -5,6 +5,7 @@
 
 #### Other Changes
 * [Placeholder] exposed via `pholders`
+* [Popup] automatic setup for `center` and `keep_centered`, centering and auto centered by default
 
 ***
 
