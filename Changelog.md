@@ -4,7 +4,7 @@
 * [OML] revised `Uxi` keyword, can how target a specific placeholder upon move
 * [Point] removed `live` property.
 
-> Prior to changes, you could only render a OML tree based on a Point
+> Prior to changes, you could only render a OML tree based on a Point, and duplicate the OML in all point size settings
 
      {"myPoint:Point":{
           "0-768":{ ... OML},
@@ -25,7 +25,7 @@
 
     "0-768":{ "myUxi:Uxi" : {"parent" : {"id": "someUxi"}, "el": ".someElement"}
 
-> Note that `parent` in this case is a query to target a parent. You can also use `{"name": "myName"}` etc.
+> Note that `parent` in this case is a `query` to target a parent. You can also use `{"name": "myName"}` etc.
 
 #### New Features
 * [App] exposed `config.exit` via `exit` method
