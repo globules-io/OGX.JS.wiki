@@ -7,6 +7,7 @@
 > Prior to changes, you could only render a OML tree based on a Point, and duplicate the OML in all point size settings
 
      {"myPoint:Point":{
+          "live" : ["some_uxi_id_generated_inside_point"],
           "0-768":{ ... OML},
           "769-5000":{ ... OML}
      }}
