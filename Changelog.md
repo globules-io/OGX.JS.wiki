@@ -7,6 +7,7 @@
 * [App] exposed `config.exit` via `exit` method
 
 #### Other Changes
+* [App] better handling of multiple stages as start-up.
 * [Placeholder] exposed via `pholders`
 * [Popup] automatic setup for `center` and `keep_centered`, centering and auto centered by default unless specified
 * [Popup] better handling of `focus`
