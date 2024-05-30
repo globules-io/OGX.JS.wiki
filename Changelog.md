@@ -10,7 +10,7 @@
 
     {"myId:Uxi" : { "parent" : {"id": "someUxi"}, "el": ".someElement"} }
 
-If paremeters are omitted, it will attach at the current node in the OML tree, at the parent's placeholer.
+If parameters are omitted, it will attach at the current node in the OML tree, at the parent's placeholder.
 
     {"myId:Uxi" : {} }    
 
