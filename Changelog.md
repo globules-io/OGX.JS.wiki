@@ -12,7 +12,9 @@
 
 If paremeters are omitted, it will attach at the current node in the OML tree, at the parent's placeholer.
 
-    {"myId:Uxi" : {} }     
+    {"myId:Uxi" : {} }    
+
+ 
 
 
 * [Point] removed `live` property.
