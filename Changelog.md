@@ -12,7 +12,7 @@
           "769-5000":{ ... OML}
      }}
 
-> Now Point can relocate an existing Uxi, without using `live`, such as
+> Now Point can relocate an existing Uxi that has not been instantiated inside `Point`, without using `live`, such as
 
      {"myPoint:Point":{
           "0-768":{"myWindow:Window":{
