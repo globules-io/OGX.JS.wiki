@@ -2,21 +2,27 @@
 ### 1.39.0
 #### Breaking Changes
 * [OML] revised `Uxi` keyword, can how target a specific placeholder upon move
-* [Point] removed `live` property. Point does not create content anymore, only used to moved an existing instance
+* [Point] removed `live` property.
 
-> Prior to changes, you could render a OML tree based on a Point
+> Prior to changes, you could only render a OML tree based on a Point
 
      {"myPoint:Point":{
           "0-768":{ ... OML},
           "769-5000":{ ... OML}
      }}
 
-> Now Point only relocates an existing Uxi, such as
+> Now Point can relocate an existing Uxi, without using `live`, such as
 
      {"myPoint:Point":{
-          "0-768":{ "myUxi:Uxi" : {} },
-          "769-5000":{ "myUxi:Uxi" : {} }
+          "0-768":{"myWindow:Window":{
+               "node:OML":[{"myUxi:Uxi" : {}]
+          }},
+          "769-5000":{ "myUxi:Uxi" : {"parent" : {"id": "someUxi"} } }
      }}
+
+> Some parameters can be passed to target a parent and an optional element, such as
+
+    "0-768":{ "myUxi:Uxi" : {} },
 
 > The moving `Uxi` now has to be created wherever upstream in the OML tree. 
 
