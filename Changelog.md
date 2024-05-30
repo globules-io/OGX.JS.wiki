@@ -17,15 +17,15 @@
           "0-768":{"myWindow:Window":{
                "node:OML":[{"myUxi:Uxi" : {}]
           }},
-          "769-5000":{ "myUxi:Uxi" : {"parent" : {"id": "someUxi"} } }
+          "769-5000":{ "myUxi:Uxi" : {} }
      }}
 
-> Some parameters can be passed to target a parent and an optional element, such as
+> If parameters are omitted, the moving Uxi will be attached at the parent's default placeholder.
+> Some parameters can be passed to target a specific parent and an optional element, such as
 
-    "0-768":{ "myUxi:Uxi" : {} },
+    "0-768":{ "myUxi:Uxi" : {"parent" : {"id": "someUxi"}, "el": ".someElement"}
 
-> The moving `Uxi` now has to be created wherever upstream in the OML tree. 
-
+> Note that `parent` in this case is a query to target a parent. You can also use `{"name": "myName"}` etc.
 
 #### New Features
 * [App] exposed `config.exit` via `exit` method
