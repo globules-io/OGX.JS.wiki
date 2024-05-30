@@ -2,7 +2,7 @@
 ### 1.39.0
 #### Breaking Changes
 * [OML] revised `Uxi` keyword, can how target a specific placeholder upon move
-> OML now handles more `Uxi` cases. It can attach a detached `Uxi` at the given location in the tree, using `Uxi` keyword
+> OML now handles more `Uxi` cases. It can attach a detached `Uxi` at runtime, at the given location in the tree, using `Uxi` keyword
 
      {"default:Uxi" : detached_uxi_instance}
 
