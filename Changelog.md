@@ -1,6 +1,8 @@
 # Version 1.39
 ### 1.39.0
 #### Breaking Changes
+> The breaking changes only apply to using `Uxi` in OML, and break points via `Point`
+
 * [OML] revised `Uxi` keyword, can how target a specific placeholder upon move
 > OML now handles more `Uxi` cases. It can attach a detached `Uxi` at runtime, at the given location in the tree, using `Uxi` keyword
 
