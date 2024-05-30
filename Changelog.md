@@ -3,6 +3,9 @@
 #### Breaking Changes
 * [OML] Revised `Uxi` keyboard to handle more attach/detach/move cases
 
+#### Other Changes
+* [Placeholder] exposed via `pholders`
+
 ***
 
 # Version 1.38
