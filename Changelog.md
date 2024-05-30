@@ -1,7 +1,7 @@
 # Version 1.39
 ### 1.39.0
 #### Breaking Changes
-* [OML] Revised `Uxi` keyboard to handle more attach/detach/move cases
+* [OML] Revised `Uxi` keyword, can how target a specific placeholder upon move
 
 #### Other Changes
 * [Placeholder] exposed via `pholders`
