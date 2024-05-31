@@ -256,6 +256,16 @@
          //my content has changed once!
      });
 
+
+#### lookup `1.39.0+`
+> Look for a node upstream given a query
+
+     instance.lookup({"name" : "something"});
+
+#### lookdown `1.39.0+`
+> Look for a node downstream given a query
+
+     instance.lookup({"name" : "something"});
     
 
     
