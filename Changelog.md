@@ -5,7 +5,7 @@
 #### Point
 
 * [Point] removed `live` property.
-* [Point] does not extend `Uxi` anymore, is not added to `document`
+* [Point] does not extend `Uxi` anymore, is not added to `document` anymore
 
 > Prior to changes, you could only render a OML tree based on a Point, and duplicate the OML in all point size settings, and the point would be represented by its own `HTMLelement`
 
