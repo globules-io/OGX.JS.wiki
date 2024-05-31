@@ -58,7 +58,7 @@
 
     {"*:Uxi" : {
          "target" : { "query" : {"name" : "MyName"} , "lookup" : {"name" : "OtherName" } },
-         "parent" : { "query" : {"name" : "MyParent"} }
+         "parent" : { "query" : {"name" : "MyParent"}, "lookup" : {"name" : "SomeName" } }
     }}
 
 * [OML] `OGX.OML.render` now returns an array of created instances
