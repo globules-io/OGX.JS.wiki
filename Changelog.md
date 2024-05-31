@@ -61,7 +61,7 @@
          "parent" : { "lookup" : {"name" : "SomeName" }, "lookdown" : {"name" : "MyParent"} }
     }}
 
-> You can of course use lookdown only, if the target and/or the parent are downstream
+> You can of course use lookdown only, if the target and/or the parent are downstream, and you do not need to start the downstream search from a higher starting point in the tree
 
     {"*:Uxi" : {
          "target" : { "lookdown" : {"name" : "MyName"} },
