@@ -14,9 +14,24 @@
 
     {"myId:Uxi" : { "parent" : {"id": "someUxi"}, "el": ".someElement"} }
 
-If parameters are omitted, it will attach at the current node in the OML tree, at the parent's placeholder.
+> If parameters are omitted, it will attach at the current node in the OML tree, at the parent's placeholder.
 
     {"myId:Uxi" : {} }    
+
+> You can now also look for a node, given a search query, mostly used if you are not targeting a node by id. For instance, if you declared Uxi's with a name instead of id, you can search for this node from an upstream starting point. 
+
+> In this example, we lookup (upstream) for a node that has for name `"OtherName"`, then from this node, we lookdown (downstream) for a target node of name `"MyName"`. The target node will be moved to either a given parent, or the current parent in the OML tree.
+
+    {"*:Uxi" : {
+         "target" : { "query" : {"name" : "MyName"} , "lookup" : {"name" : "OtherName" } }
+    }}
+
+> You can also look for the new parent to move the target to using the same logic.
+
+    {"*:Uxi" : {
+         "target" : { "query" : {"name" : "MyName"} , "lookup" : {"name" : "OtherName" } },
+         "parent" : { "query" : {"name" : "MyParent"} }
+    }}
 
  
 #### Point
