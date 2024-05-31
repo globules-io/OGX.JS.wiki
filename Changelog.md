@@ -50,6 +50,7 @@ If parameters are omitted, it will attach at the current node in the OML tree, a
 #### New Features
 * [App] exposed `config.exit` via `exit` method
 * [OML] `OGX.OML.render` now returns an array of created instances
+* [Uxi] added `lookup` and `lookdown` methods to find a node up or down stream based on a query
 
 #### Other Changes
 * [App] better handling of multiple stages as start-up
