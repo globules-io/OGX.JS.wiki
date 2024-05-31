@@ -1,6 +1,6 @@
 # Version 1.39
 ### 1.39.0
-#### Breaking Changes
+### Breaking Changes
 
 #### Point
 
