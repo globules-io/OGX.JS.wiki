@@ -1,7 +1,6 @@
 # Version 1.39
 ### 1.39.0
 #### Breaking Changes
-> The breaking changes only apply to using `Uxi` in OML, and break points via `Point`
 
 #### Point
 
