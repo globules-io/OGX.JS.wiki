@@ -51,14 +51,14 @@
 > In this example, we lookup (upstream) for a node that has for name `"OtherName"`, then from this node, we lookdown (downstream) for a target node of name `"MyName"`. The target node will be moved to either a given parent, or the current parent in the OML tree.
 
     {"*:Uxi" : {
-         "target" : { "query" : {"name" : "MyName"} , "lookup" : {"name" : "OtherName" } }
+         "target" : { "lookup" : {"name" : "OtherName" }, "query" : {"name" : "MyName"} }
     }}
 
-> You can also look for the new parent to move the target to using the same logic.
+> You can also look for the new parent to move the target to, using the same logic.
 
     {"*:Uxi" : {
-         "target" : { "query" : {"name" : "MyName"} , "lookup" : {"name" : "OtherName" } },
-         "parent" : { "query" : {"name" : "MyParent"}, "lookup" : {"name" : "SomeName" } }
+         "target" : { "lookup" : {"name" : "OtherName" } , "query" : {"name" : "MyName"} },
+         "parent" : { "lookup" : {"name" : "SomeName" }, "query" : {"name" : "MyParent"} }
     }}
 
 * [OML] `OGX.OML.render` now returns an array of created instances
