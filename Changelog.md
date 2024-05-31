@@ -3,7 +3,36 @@
 #### Breaking Changes
 > The breaking changes only apply to using `Uxi` in OML, and break points via `Point`
 
+#### Point
 
+* [Point] removed `live` property.
+
+> Prior to changes, you could only render a OML tree based on a Point, and duplicate the OML in all point size settings
+
+     {"myPoint:Point":{
+          "live" : ["some_uxi_id_generated_inside_point"],
+          "0-768":{ ... OML},
+          "769-5000":{ ... OML}
+     }}
+
+> Now Point can relocate an existing Uxi that has not been instantiated inside `Point`, without using `live`, such as
+
+     {"myPoint:Point":{
+          "0-768":{"myWindow:Window":{
+               "node:OML":[{"myUxi:Uxi" : {}]
+          }},
+          "769-5000":{ "myUxi:Uxi" : {} }
+     }}
+
+> If parameters are omitted, the moving Uxi will be attached at the parent's default placeholder.
+> Some parameters can be passed to target a specific parent and an optional element, such as
+
+    "0-768":{ "myUxi:Uxi" : {"parent" : {"id": "someUxi"}, "el": ".someElement"}
+
+> Note that `parent` in this case is a `query` to target a parent. You can also use `{"name": "myName"}` etc.
+
+
+#### New Features
 #### OML
 * [OML] revised `Uxi` keyword, can how target a specific placeholder upon move
 > OML now handles more `Uxi` cases. It can attach a detached `Uxi` at runtime, at the given location in the tree, using `Uxi` keyword
@@ -33,38 +62,8 @@
          "parent" : { "query" : {"name" : "MyParent"} }
     }}
 
- 
-#### Point
-
-* [Point] removed `live` property.
-
-> Prior to changes, you could only render a OML tree based on a Point, and duplicate the OML in all point size settings
-
-     {"myPoint:Point":{
-          "live" : ["some_uxi_id_generated_inside_point"],
-          "0-768":{ ... OML},
-          "769-5000":{ ... OML}
-     }}
-
-> Now Point can relocate an existing Uxi that has not been instantiated inside `Point`, without using `live`, such as
-
-     {"myPoint:Point":{
-          "0-768":{"myWindow:Window":{
-               "node:OML":[{"myUxi:Uxi" : {}]
-          }},
-          "769-5000":{ "myUxi:Uxi" : {} }
-     }}
-
-> If parameters are omitted, the moving Uxi will be attached at the parent's default placeholder.
-> Some parameters can be passed to target a specific parent and an optional element, such as
-
-    "0-768":{ "myUxi:Uxi" : {"parent" : {"id": "someUxi"}, "el": ".someElement"}
-
-> Note that `parent` in this case is a `query` to target a parent. You can also use `{"name": "myName"}` etc.
-
-#### New Features
-* [App] exposed `config.exit` via `exit` method
 * [OML] `OGX.OML.render` now returns an array of created instances
+* [App] exposed `config.exit` via `exit` method
 * [Uxi] added `lookup` and `lookdown` methods to find a node up or down stream based on a query
 
 #### Other Changes
