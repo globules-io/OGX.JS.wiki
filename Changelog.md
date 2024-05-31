@@ -46,7 +46,9 @@
 
     {"myId:Uxi" : {} }    
 
-> You can now also look for a node, given a search query, mostly used if you are not targeting a node by id. For instance, if you declared Uxi's with a name instead of id, you can search for this node from an upstream starting point. 
+> You can now also look for a node, given a search query, mostly used if you are not targeting a node by id. For instance, if you declared Uxi's with a name instead of id, you can search for this node.
+
+> If `lookup` and `lookdown` are specified, OML will search up first, then down from the found node. If `lookup` is only specified, it will look upstream for the target, and if only `lookdown` is specified, it will only look downstream.
 
 > In this example, we lookup (upstream) for a node that has for name `"OtherName"`, then from this node, we lookdown (downstream) for a target node of name `"MyName"`. The target node will be moved to either a given parent, or the current parent in the OML tree.
 
