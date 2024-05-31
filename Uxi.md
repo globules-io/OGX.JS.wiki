@@ -2,7 +2,7 @@
 
 > Every time an object is created from an object extending the Uxi class, that created object is then placed in the nodes of the creating object. All the nodes of an object respond to the same behaviors as their parent object. For instance, if an object is blurred, all of its nodes will be blurred, and their nodes too, and so om and so forth.
 
-> _Uxi_ nodes are represented by a [[List|List]], although _Uxi_ has some shortcut methods to query the nodes. Note that the `id` property of a `Uxi` is automatically generated unless you specify it. You can also set a `name` to a Uxi, in this case, you can look it up by using the `gatherByName` method.
+> _Uxi_ nodes are represented by a [[List|List]], although _Uxi_ has some shortcut methods to query the nodes. Note that the `id` property of a `Uxi` is automatically generated unless you specify it. You can also set a `name` to a Uxi, in this case, you can look it up by using the `gatherByName` method, or the `lookup` and `lookdown` methods.
 
 ## Stack
 
