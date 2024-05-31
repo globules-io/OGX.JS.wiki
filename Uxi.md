@@ -265,7 +265,7 @@
 #### lookdown `1.39.0+`
 > Look for a node downstream given a query
 
-     instance.lookup({"name" : "something"});
+     instance.lookdown({"name" : "something"});
     
 
     
