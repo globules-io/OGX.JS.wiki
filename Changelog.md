@@ -61,7 +61,7 @@
          "parent" : { "lookup" : {"name" : "SomeName" }, "lookdown" : {"name" : "MyParent"} }
     }}
 
-> You can of course only use lookdown if the parent is downstream
+> You can of course use lookdown only, if the target and/or the parent are downstream
 
     {"*:Uxi" : {
          "target" : { "lookdown" : {"name" : "MyName"} },
