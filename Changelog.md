@@ -5,8 +5,9 @@
 #### Point
 
 * [Point] removed `live` property.
+* [Point] does not extend `Uxi` anymore, is not added to `document`
 
-> Prior to changes, you could only render a OML tree based on a Point, and duplicate the OML in all point size settings
+> Prior to changes, you could only render a OML tree based on a Point, and duplicate the OML in all point size settings, and the point would be represented by its own `HTMLelement`
 
      {"myPoint:Point":{
           "live" : ["some_uxi_id_generated_inside_point"],
@@ -14,13 +15,15 @@
           "769-5000":{ ... OML}
      }}
 
-> Now Point can relocate an existing Uxi that has not been instantiated inside `Point`, without using `live`, such as
+> Now Point is available from any `Uxi` through the `point` attribute, and can relocate an existing Uxi that has not been instantiated inside `Point`, without using `live`, such as
 
-     {"myPoint:Point":{
-          "0-768":{"myWindow:Window":{
-               "node:OML":[{"myUxi:Uxi" : {}]
-          }},
-          "769-5000":{ "myUxi:Uxi" : {} }
+     {"#some_id:Views.MyView":{
+          "point" : {
+               "0-768":{"myWindow:Window":{
+                    "node:OML":[{"myUxi:Uxi" : {}]
+               }},
+               "769-5000":{ "myUxi:Uxi" : {} }
+          }
      }}
 
 > If parameters are omitted, the moving Uxi will be attached at the parent's default placeholder.
