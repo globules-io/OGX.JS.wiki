@@ -105,17 +105,7 @@
      "mystage/myrouteA" : {
           "cache" : "once",
           "oml" : { ... }
-     },
-
-
-### Events
-
-> If no 404 or 403 error redirections are set in the router options, the router will fallback on triggering events
-
-     OGX.Router.FORBIDDEN //404
-     OGX.Router.NOT_FOUND //403
-     OGX.Router.GOTO //when an internal link is encountered
-     OGX.Router.BACK //when user hits the back button
+     }
 
 ### Eval `1.14.0+`
 
@@ -162,4 +152,18 @@
 > You can also filter on top, by passing either a `String` or a `RegExp`.
 
      const urls = app.router.gather(/^public/);
+
+### isCached `1.39.0+`
+> Find if the current route has been cached
+
+    const bool = app.router.isCached();
+
+### Events
+
+> If no 404 or 403 error redirections are set in the router options, the router will fallback on triggering events
+
+     OGX.Router.FORBIDDEN //404
+     OGX.Router.NOT_FOUND //403
+     OGX.Router.GOTO //when an internal link is encountered
+     OGX.Router.BACK //when user hits the back button
 
