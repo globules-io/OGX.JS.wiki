@@ -7,82 +7,60 @@
       Uxi, Placeholder
 
 ## OML
-> `Point` acts like a fork that returns the appropriate `OML` subtree based on the **screen width**. You can have as many break points that you desire, as long as set are set in a range. In this example, Point is standalone.
+> `Point` acts like a fork that returns the appropriate `OML` subtree based on the **screen width**. You can have as many break points that you desire, as long as set are set in a range. Point is available from any `Uxi` through the `point` attribute, and can relocate an existing Uxi that has not been instantiated inside `Point`, without using `live`, such as
 
-     "myStage/MyRoute":{
-           "#myDiv:Point":{
-                 "0-768":{
-                    "default:Templates.MyTemplateA":{ ... }
-                 },
-                 "768-1024":{
-                    "default:Templates.MyTemplateB":{ ... }
-                 },
-                 "1024-1920":{
-                    "default:Templates.MyTemplateC":{ ... }
-                 }
-            }
-      }
+     {"#some_id:Views.MyView":{
+          "point" : {
+               "0-768":{"myWindow:Window":{
+                    "node:OML":[{"myUxi:Uxi" : {}]
+               }},
+               "769-5000":{ "myUxi:Uxi" : {} }
+          }
+     }}
 
-> Note that the `min` value is inclusive while the `max` value is non inclusive
+> If parameters are omitted, the moving Uxi will be attached at the parent's default placeholder.
+> Some parameters can be passed to target a specific parent and an optional element, such as
 
-> You can also attach a `Point` to another `Uxi`. In this case, `Point` is not standalone but instantiated as a child of the `Uxi` and won't create any markup. Also note that Point here has been instanced with a name `myPoint` instead of a selector `#myDiv` in the previous example.
+    "0-768":{ "myUxi:Uxi" : {"parent" : {"id": "someUxi"}, "el": ".someElement"}
 
-     "myStage/MyRoute":{
-           "#myDiv:Views.MyView":{
-                 "id":"myview",
-                 "node:OML":{
-                     "myPoint:Point":{
-                          "0-768":{
-                              "default:Templates.MyTemplateA":{ ... }
-                          },
-                          "769-1024":{
-                              "default:Templates.MyTemplateB":{ ... }
-                          },
-                          "1025-1920":{
-                              "default:Templates.MyTemplateC":{ ... }
-                          }
-                      }
-                 }
-            }
-      }
-
-## Live
-> `Point` allows you to set live components which will be reused and moved instead of being re-created when a new break point is reached. In the following example, a view is being relocated without being re-created
-
-       "#myDiv:Point":{
-             "live":["myView"],
-             "0-768":{
-                  "default:Views.MyView":{
-                         "id":"myView",
-                          ....
-                  }
-              },
-              "769-1024":{
-                  "#someDiv:Views.MyView":{
-                         "id":"myView",
-                          ....
-                  }
-              }
-        }
-
-> Starting at version `1.26.0`, you can also set your references to live objects using filters, in case you do not declare an `id`
+> Note that `parent` in this case is a `query` to target a parent. You can also use `{"name": "myName"}` etc.
 
 
-         "#myDiv:Point":{
-             "live":[{"name":"myView"}],
-             "0-768":{
-                  "default:Views.MyView":{
-                         "name":"myView",
-                          ....
-                  }
-              },
-              "769-1024":{
-                  "#someDiv:Views.MyView":{
-                         "name":"myView",
-                          ....
-                  }
-              }
-        }
+> OML now handles more `Uxi` cases. It can attach a detached `Uxi` at runtime, at the given location in the tree, using `Uxi` keyword
+
+    {"default:Uxi" : detached_uxi_instance}
+
+> Now it can also move an attached `Uxi` by targeting an optional `parent` and optional element. 
+
+    {"myId:Uxi" : { "parent" : {"id": "someUxi"}, "el": ".someElement"} }
+
+> If parameters are omitted, it will attach at the current node in the OML tree, at the parent's placeholder.
+
+    {"myId:Uxi" : {} }    
+
+> You can now also look for a node, given a search query, mostly used if you are not targeting a node by id. For instance, if you declared Uxi's with a name instead of id, you can search for this node.
+
+> If `lookup` and `lookdown` are specified, OML will search up first, then down from the found node. If `lookup` is only specified, it will look upstream for the target, and if only `lookdown` is specified, it will only look downstream.
+
+> In this example, we lookup (upstream) for a node that has for name `"OtherName"`, then from this node, we lookdown (downstream) for a target node of name `"MyName"`. The target node will be moved to either a given parent, or the current parent in the OML tree.
+
+    {"*:Uxi" : {
+         "target" : { "lookup" : {"name" : "OtherName" }, "lookdown" : {"name" : "MyName"} }
+    }}
+
+> You can also look for the new parent to move the target to, using the same logic.
+
+    {"*:Uxi" : {
+         "target" : { "lookup" : {"name" : "OtherName" } , "lookdown" : {"name" : "MyName"} },
+         "parent" : { "lookup" : {"name" : "SomeName" }, "lookdown" : {"name" : "MyParent"} }
+    }}
+
+> You can of course use `lookdown` only, if the target and/or the parent are downstream, and you do not need to start the downstream search from a higher starting point in the tree, or `lookup` only
+
+    {"*:Uxi" : {
+         "target" : { "lookdown" : {"name" : "MyName"} },
+         "parent" : { "lookup" : {"name" : "MyParent"} }
+    }}
 
 ## Target
 > You can also specify a target element to watch instead of the point's element. In this case, you can also express the size in percent. The size comparison will be made over the point's width and the target element's width.
