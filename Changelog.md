@@ -84,6 +84,7 @@
 * [Placeholder] exposed via `pholders`
 * [Popup] automatic setup for `center` and `keep_centered`, centering and auto centered by default unless specified
 * [Popup] better handling of `focus`
+* [Router] added `isCached` method to check if the current route has been loaded from the cache
 
 ***
 
