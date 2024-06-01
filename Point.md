@@ -7,7 +7,7 @@
       Uxi, Placeholder
 
 ## OML
-> `Point` acts like a fork that returns the appropriate `OML` subtree based on the **parent Uxi width**. You can have as many break points that you desire, as long as set are set in a range. Point is available from any `Uxi` through the `point` attribute, and can relocate an existing Uxi that has not been instantiated inside `Point`, without using `live`, such as
+> `Point` acts like a fork that returns the appropriate `OML` subtree based on the **parent Uxi width**. You can have as many break points that you desire, as long as set are set in a range. Point is available from any `Uxi` through the `point` attribute, and can relocate an existing Uxi that has not been instantiated inside `Point`, such as
 
      {"#some_id:Views.MyView":{
           "point" : {
