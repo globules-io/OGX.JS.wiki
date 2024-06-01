@@ -115,10 +115,6 @@
 
       default:Uxi
 
-> Responsive Break Point
-
-      selector:Point
-
 > Scope Fork
 
       scope:Fork
