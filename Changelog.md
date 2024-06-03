@@ -3,6 +3,9 @@
 #### New Features
 * [Point] added array support in `Point`
 
+#### Bug Fixes
+* [Form] fix `paste` on a restricted field
+
 
 ### 1.39.0
 ### Breaking Changes
