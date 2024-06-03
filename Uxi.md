@@ -268,7 +268,7 @@
      instance.lookdown({"name" : "something"});
 
 #### getTopNode `1.39.1+`
-> Returns the top most node that is not a `Stage` or `Core`
+> Returns the top most node that is not a `Stage` or `Core`. Executing this method from `Core` or `Stage` will return null;
     
      instance.getTopNode();
 
