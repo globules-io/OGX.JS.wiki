@@ -1,4 +1,9 @@
 # Version 1.39
+### 1.39.1
+#### New Features
+* [Point] added array support in `Point`
+
+
 ### 1.39.0
 ### Breaking Changes
 
