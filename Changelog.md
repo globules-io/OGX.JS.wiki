@@ -2,6 +2,7 @@
 ### 1.39.1
 #### New Features
 * [Point] added array support in `Point`
+* [Uxi] added `getTopNode` method
 
 #### Bug Fixes
 * [Form] fix `paste` on a restricted field
