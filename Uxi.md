@@ -270,6 +270,7 @@
 #### getTopNode `1.39.1+`
 > Returns the top most node that is not a `Stage` or `Core`
     
+     instance.getTopNode();
 
     
 
