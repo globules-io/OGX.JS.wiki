@@ -30,7 +30,8 @@
      let config = {
           id:_*_, //Unique ID
           el:_SELECTOR_ , //Required, The selector for the target HTML element   
-          date:_DATE_ ,  //Optional, the current date, either a parse-able date or JS Date object,
+          date:_DATE_ ,  //Optional, the current selected date, either a parse-able date or JS Date object,
+          display_date: _DATE_ ,  //Optional, the date to display, either a parse-able date or JS Date object,
           selectable: _BOOL_ //Optional, defaults to true,
           no_selection: _ARRAY_, //Optional, an array of dates that cannot be selected, must match layout format
           off_dates: _ARRAY_, //Optional, an array of dates to be dislayed as "off"
