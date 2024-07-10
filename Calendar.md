@@ -109,11 +109,6 @@
 
       calendar.noSelection(['2023-01-04']);      
 
-### Year selector `1.27.0+`
-> To enable year selector, from a click on the top date, set
-
-      config = {year_pick: true, ...}
-
 ### Multiple layouts
 
 > You can also declare multiple layouts and switch from one another by swiping up/down. Then swiping left/right will increment the date based on the unit and value of the layout. The following configuration displays the days of a months. Swiping down switches the layout to rendering days of the current week.
