@@ -124,6 +124,10 @@
 
 > You can have as many layout/engine pairs as you want. Note that config is an extra object passed to the engine.
 
+> To retrieve the current layout (index)
+
+     calendar.layout();
+
 ### `1.20.0+`
 > Calendar layout and engine setup format has changed to allow custom parameters to a built-in layouts, without the need to create a custom layout. Before 1.20, only the engine could receive data via a config object
 
