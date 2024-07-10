@@ -1,4 +1,8 @@
 # Version 1.39
+### 1.39.2
+#### New Features
+* [Calendar] exposed layout index via `layout` method
+
 ### 1.39.1
 #### New Features
 * [Point] added array support in `Point`
