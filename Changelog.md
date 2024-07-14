@@ -3,6 +3,9 @@
 #### New Features
 * [Calendar] exposed layout index via `layout` method
 
+#### Bug Fixes
+* [Uxi] `onResize` callback not called when using `resize` method
+
 ### 1.39.1
 #### New Features
 * [Point] added array support in `Point`
