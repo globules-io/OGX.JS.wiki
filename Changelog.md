@@ -3,6 +3,9 @@
 #### New Features
 * [Calendar] exposed layout index via `layout` method
 
+#### Components
+* [Chat] `1.5.0` added support to `typing` for multiple users
+
 #### Bug Fixes
 * [Uxi] `onResize` callback not called when using `resize` method
 
