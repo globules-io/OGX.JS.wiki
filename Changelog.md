@@ -5,6 +5,7 @@
 
 #### Components
 * [Chat] `1.5.0` added support to `typing` for multiple users
+* [Notifier] `1.2.0` added `callback` per notification when the end-user taps it
 
 #### Bug Fixes
 * [Uxi] `onResize` callback not called when using `resize` method
