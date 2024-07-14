@@ -4,7 +4,7 @@
 * [Calendar] exposed layout index via `layout` method
 
 #### Components
-* [Chat] `1.5.0` added support to `typing` for multiple users
+* [Chat] `1.5.0` added support to `typing` for multiple users, and support to more native events for mobile
 * [Notifier] `1.2.0` added `callback` per notification when the end-user taps it
 
 #### Bug Fixes
