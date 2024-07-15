@@ -263,7 +263,7 @@
 
      ogx pack clean
 
-#### Restore `1.15.3+`
+#### Restore `1.15.2+`
 > Packed files can be restored if the unpacking command fails by running
 
      ogx pack restore
