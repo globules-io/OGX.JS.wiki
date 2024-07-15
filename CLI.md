@@ -258,6 +258,11 @@
 
 > Note that if you are hosting on IIS, you should add `.pak` to `MIME types` as `text/plain`. You should also add `.oml` as `application/json`
 
+#### Clean `1.15.2+`
+> Starting at version `1.15.2`, files to be packed are automatically back-up into their respective folder into the `ogx` folder, in case packing or unpacking fails. To remove the backed-up files, you can run
+
+     ogx pack clean
+
 ### Unpack
 
 > Unpacks a pak file into multiple files. Note that, this is automated with `ogx build restore`
