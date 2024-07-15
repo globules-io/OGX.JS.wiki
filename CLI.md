@@ -263,6 +263,11 @@
 
      ogx pack clean
 
+#### Restore `1.15.3+`
+> Packed files can be restored if the unpacking command fails by running
+
+     ogx pack restore
+
 ### Unpack
 
 > Unpacks a pak file into multiple files. Note that, this is automated with `ogx build restore`
