@@ -11,7 +11,7 @@
 * [Uxi] `onResize` callback not called when using `resize` method
 
 #### Other Changes
-* [CLI] 1.15.3 now pack automatically backs up `oml`, `json` and `html` files. Added `ogx pack restore` and `ogx pack clean commands`.
+* [CLI] 1.15.3 now pack automatically backs up `oml`, `json` and `html` files. Added `ogx pack restore` and `ogx pack clean` commands.
 
 ### 1.39.1
 #### New Features
