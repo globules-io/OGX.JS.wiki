@@ -78,7 +78,7 @@
 
       ogx open invoices
 
-> The targeted files are `www/js/views/view.Invoices.js`, `www/css/views/view.Invoices.css`, `www/js/html/template.Invoices.html` and `www/oml/invoices.html`
+> The targeted files are `www/js/views/view.Invoices.js`, `www/css/views/view.Invoices.css`, `www/js/html/template.Invoices.html` and `www/oml/invoices.oml`
 
 > You can also specify the type of file and lookup and open that specific file, considering the name of `View`
 
