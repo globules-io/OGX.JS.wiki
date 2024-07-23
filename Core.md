@@ -73,12 +73,12 @@
 
 > You can also pass a promise that retrieves then pass the encryption key
 
-const app = new OGX.App({encrypted: () => {
-     return new Promise(function(success, error){
-         //do async call then return key
-         success('mykey');
+     const app = new OGX.App({encrypted: () => {
+          return new Promise(function(success, error){
+              //do async call then return key
+              success('mykey');
+          });
      });
- });
 
 ### Exportable `1.25.0+`
 If set to `true`,  the `OML` tree can be exported starting from any node, if set to `false`, to export possible.
