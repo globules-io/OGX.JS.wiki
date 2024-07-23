@@ -71,7 +71,7 @@
 
 #### Async fetch encrypted key `1.40.0+`
 
-> You can also pass a promise that retrieves then pass the encryption key
+> You can also pass a promise that retrieves then passes the encryption key once resolved
 
      const app = new OGX.App({encrypted: () => {
           return new Promise(function(success, error){
