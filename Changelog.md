@@ -3,12 +3,14 @@
 #### New Features
 * [Core] encryption key can now be set via an async call, using a global function returning a promise
 
-     `const app = new OGX.App({encrypted: () => {`
-         `return new Promise(function(success, error){`
-             `//do async call then return keu`
-             `success('mykey');`
-         `});`
-     `});`
+> Basic Example
+
+     const app = new OGX.App({encrypted: () => {
+         return new Promise(function(success, error){
+             //do async call then return key
+             success('mykey');
+         });
+     });
 
 
 
