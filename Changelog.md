@@ -1,3 +1,10 @@
+# Version 1.40
+### 1.40.0
+#### New Features
+* [Core] encryption key can now be set via a async call, using a global function returning a promise
+
+***
+
 # Version 1.39
 ### 1.39.2
 #### New Features
