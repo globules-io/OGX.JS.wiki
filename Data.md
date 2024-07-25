@@ -54,7 +54,7 @@
 
     let inter = OGX.Data.intersect([1,2,3], [1,4,5]);
 
-### Trim
+### Trim `1.40.0+`
 
 > Recursively trims all values of type string, of all properties of a object, recursively. Array supported.
 
