@@ -8,6 +8,7 @@
      OGX.Data.adiff(__arrayA, __arrayB);
      OGX.Data.same(__objectA, __objectB, __deep);
      OGX.Data.intersect(__arrA, __arrB);
+     OGX.Data.trim(__obj);
      OGX.Data.props(__obj, __array);
      OGX.Data.clone(__obj);    
      OGX.Data.isFloat(__val);
@@ -52,6 +53,15 @@
 > Retrieves intersection from 2 array. Note that this only supports simple arrays, not arrays of objects
 
     let inter = OGX.Data.intersect([1,2,3], [1,4,5]);
+
+### Trim
+
+> Recursively trims all values of type string, of all properties of a object, recursively. Array supported.
+
+    let o = {first_name:'  Some ', last_name:' Guy', children:[{first_name:' Mike', last_name:' Whaterver ', children: ...}, {...}]}
+    OGX.Data.trim(o);
+
+    //{first_name:'Some', last_name:'Guy', children:[{first_name:'Mike', last_name:'Whaterver', children: ...}, {...}]}
 
 ### Props
 
