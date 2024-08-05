@@ -91,10 +91,11 @@
         }
      }
 
-> Now when the app is loaded, it will automatically go to `mystage/index`. You can then create more Routes and Views and then navigate between views calling
+> Now when the app is loaded, it will automatically go to `mystage/index`. You can then create more Routes and Views and then navigate between views calling.
 
      OGX.Router.goto('mystage/otherview');
 
+> You can also style Stages and Views by editing their respective css files, that have been automatically created and linked when you used the CLI to create the objects.
 
 ## Understading OGX.JS
 > It claims to be as abstract, at its core, as possible. The goal of this framework is the ability to render a tree of information mapped with a tree of objects, that displays and controls any node of the tree of information.
