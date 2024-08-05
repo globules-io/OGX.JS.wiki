@@ -126,7 +126,7 @@
 
      this.contruct = function(){
           setTimeout(() => {
-              OGX.Router.goto('mystage/something');
+             app.goto('mystage/something');
           }, 1000);
      };
 
