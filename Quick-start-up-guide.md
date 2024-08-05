@@ -95,6 +95,7 @@
 
      OGX.Router.goto('mystage/otherview');
 
+### Styling
 > You can also style Stages and Views by editing their respective css files, that have been automatically created and linked when you used the CLI to create the objects.
 
 ## Understading OGX.JS
