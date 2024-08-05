@@ -107,14 +107,7 @@
                         "template": "MyView"
                     }
                 }
-           },
-           "mystage/index": {
-              "oml":{
-                   "default:Views.MyView": {
-                        "template": "MyView"
-                    )
-               }
-           },
+           },           
            "mystage/something": {
                "oml":{
                   "default:Views.OtherView": {
