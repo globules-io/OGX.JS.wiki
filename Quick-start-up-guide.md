@@ -91,9 +91,41 @@
         }
      }
 
-> Now when the app is loaded, it will automatically go to `mystage/index`. You can then create more Routes and Views and then navigate between views calling.
+> Now when the app is loaded, it will automatically go to `mystage/index`. 
 
-     OGX.Router.goto('mystage/otherview');
+> Let's create Routes and Views and then navigate between them
+
+     ogx create view OtherView
+     ogx create template OtherView
+
+> Add new route
+     
+      "routes": {
+          "mystage/index": {
+              "oml":{
+                   "default:Views.MyView": {
+                        "template": "MyView"
+                    }
+                }
+           },
+           "mystage/index": {
+              "oml":{
+                   "default:Views.MyView": {
+                        "template": "MyView"
+                    )
+               }
+           },
+           "mystage/something": {
+               "oml":{
+                  "default:Views.OtherView": {
+                        "template": "OtherView"
+                    }
+                }
+            }
+        }
+     }
+
+     OGX.Router.goto('mystage/something');
 
 ### Styling
 > You can also style Stages and Views by editing their respective css files, that have been automatically created and linked when you used the CLI to create the objects.
