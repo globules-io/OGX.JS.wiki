@@ -53,7 +53,7 @@
 
      ogx create template MyView
 
-## Declare where in the Stage's template you want your View to be create
+## Declare where in the Stage's template you want your View to be created
 
 > Open the template in VSCODE by doing
 
@@ -66,20 +66,22 @@
 > Edit app.json to add the placeholder reference to the stage
 
      "vapps": {
-        "stage:Stages.MyStage": {
+        "mystage:Stages.MyStage": {
             "template": "MyStage",
             "use": true,
             "placeholder": "#view",
-            "home": "main"
+            "home": "index"
         }
     },
+
+> From now on, you can create more Views and Routes and when you navigate to a new route, the View will always be instanced in the `#view` placeholder (div)
 
 ## Create a route to your view
 
 > open app.json then in routing, add
 
      "routes": {
-          "stage/main": {
+          "mystage/index": {
               "oml":{
                    "default:Views.MyView": {
                         "template": "MyView"
@@ -89,6 +91,9 @@
         }
      }
 
+> Now when the app is loaded, it will automatically go to `mystage/index`. You can then create more Routes and Views and then navigate between views calling
+
+     OGX.Router.goto('mystage/otherview');
 
 
 ## Understading OGX.JS
