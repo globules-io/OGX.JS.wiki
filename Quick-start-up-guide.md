@@ -63,6 +63,17 @@
 
     <div id="view"></div>
 
+> Edit app.json to add the placeholder reference to the stage
+
+     "vapps": {
+        "stage:Stages.MyStage": {
+            "template": "MyStage",
+            "use": true,
+            "placeholder": "#view",
+            "home": "main"
+        }
+    },
+
 ## Create a route to your view
 
 > open app.json then in routing, add
