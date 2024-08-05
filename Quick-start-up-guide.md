@@ -33,6 +33,53 @@
 
 > The routing node of the `app.json` file is the routing for the entire application. It can also be modified at runtime.
 
+## Create a stage
+
+> Use the CLI to create a Stage
+
+     ogx create stage MyStage
+
+> Use the CLI to create a template for the Stage
+
+     ogx create template MyStage
+
+## Create a view
+
+> Use the CLI to create a View
+
+     ogx create view MyView
+
+> Use the CLI to create a template for the View
+
+     ogx create template MyView
+
+## Declare where in the Stage's template you want your View to be create
+
+> Open the template in VSCODE by doing
+
+    ogx open template MyStage
+
+> Create a placeholder for the Views
+
+    <div id="view"></div>
+
+## Create a route to your view
+
+> open app.json then in routing, add
+
+     "routes": {
+          "stage/main": {
+              "oml":{
+                   "default:Views.MyView": {
+                        "template": "MyView"
+                    }
+                }
+            }
+        }
+     }
+
+
+
 ## Understading OGX.JS
 > It claims to be as abstract, at its core, as possible. The goal of this framework is the ability to render a tree of information mapped with a tree of objects, that displays and controls any node of the tree of information.
 
