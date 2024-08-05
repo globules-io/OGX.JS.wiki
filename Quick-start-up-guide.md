@@ -136,7 +136,7 @@
 > You can also style Stages and Views by editing their respective css files, that have been automatically created and linked when you used the CLI to create the objects.
 
 ## Understading OGX.JS
-> It claims to be as abstract, at its core, as possible. The goal of this framework is the ability to render a tree of information mapped with a tree of objects, that displays and controls any node of the tree of information.
+> It claims to be as abstract, at its core, as much as possible. The goal of this framework is the ability to render a tree of information mapped with a tree of objects, that displays and controls any node of the tree of information.
 
 > It is highly recommended to read about [OML](https://github.com/globules-io/OGX.JS/wiki/OML) and [OSE](https://github.com/globules-io/OGX.JS/wiki/OSE) to grasp what this framework can do, which as an essential read to understand how to write a tree of objects and mapping data to it.
 
