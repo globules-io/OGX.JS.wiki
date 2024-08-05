@@ -125,7 +125,19 @@
         }
      }
 
-     OGX.Router.goto('mystage/something');
+> Open the MyView view
+
+     ogx open view MyView
+
+> Add a timeout to navigate to the other route
+
+     this.contruct = function(){
+          setTimeout(() => {
+              OGX.Router.goto('mystage/something');
+          }, 1000);
+     };
+
+> After one second, the app will be redirected to `mystage/something`
 
 ### Styling
 > You can also style Stages and Views by editing their respective css files, that have been automatically created and linked when you used the CLI to create the objects.
