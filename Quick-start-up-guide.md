@@ -2,7 +2,7 @@
 
 > To get started with OGX.JS, I recommend you to clone the [demo repo](https://github.com/globules-io/OGX.Demo) to get a first look and explore.
 
-> You can also watch our video tutorial via our [YouTube channel](https://www.youtube.com/channel/UCs0FYA68fXriJ1vN6-Lz1Rg) (content coming) and clone the [tutorial repo](https://github.com/globules-io/OGX.Tutorials).
+> You can also clone the [tutorial repo](https://github.com/globules-io/OGX.Tutorials).
 
 > You should also check out the [CLI](https://github.com/globules-io/OGX.JS/wiki/CLI) and the [Neutralino Demo](https://github.com/globules-io/OGX.NeutralinoDemo)
 
