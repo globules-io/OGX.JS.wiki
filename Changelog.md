@@ -13,6 +13,9 @@
          });
      });
 
+#### Bug Fixes
+* [Touch] fix remove `touch` when `touch` is `manual`
+
 
 
 ***
