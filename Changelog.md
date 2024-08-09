@@ -15,6 +15,7 @@
 
 #### Bug Fixes
 * [Touch] fix remove `touch` when `touch` is `manual`
+* [Touch] fix `Move` returns wrong direction on first move
 
 
 
