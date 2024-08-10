@@ -17,7 +17,8 @@
 * [Touch] fix remove `touch` when `touch` is `manual`
 * [Touch] fix `Move` returns wrong direction on first move
 
-
+#### Other Changes
+* [Uxi, OML] better handling of `scroll` via `OML` injection, faster rendering
 
 ***
 
