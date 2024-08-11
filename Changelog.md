@@ -19,6 +19,7 @@
 
 #### Other Changes
 * [Uxi, OML] better handling of `scroll` via `OML` injection, faster rendering
+* [Uxi, OML] better handling of `template` via `OML` injection, faster rendering
 
 ***
 
