@@ -2,6 +2,7 @@
 ### 1.40.0
 #### New Features
 * [DynamicList] `SELECT` now triggers item and element
+* [Uxi] added support to `placeholders` in config at `create`
 * [Data] added `trim` method which trims all values of type string, of each property of an object, recursively. Supports arrays.
 * [Core] encryption key can now be set via an async call, using a promise
 
