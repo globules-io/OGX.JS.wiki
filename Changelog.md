@@ -5,6 +5,7 @@
 * [Uxi] added support to `placeholders` at `create`
 * [Window] can now be set `scroll`
 * [Popup] can now be set `scroll`
+* [OML] added `make` method, to create an OML node given a selector, a class and optional config
 * [Data] added `trim` method which trims all values of type string, of each property of an object, recursively. Supports arrays.
 * [Core] encryption key can now be set via an async call, using a promise
 
