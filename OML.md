@@ -495,7 +495,7 @@
     let is_oml = OGX.OML.isOML('hello');   //false
     let is_oml = OGX.OML.isOML('{".selector:Html:{"html":"hello"}}');   //true    
 
-### Creating a node given selector, class and optional config
+### Creating a node given selector, class and optional config `1.40.0+`
 
    let oml = OGX.OML.make('.myclass', 'DynamicList', {id: 'myid'});
 
