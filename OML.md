@@ -227,18 +227,6 @@
 
      {".mySelector:MyClass" = {...}};
 
-### Break Points
-> On top of CSS media queries, you can change the allure of your application depending on the resolution. For that purpose, you need to use OML break points. Just like media queries, OML break points are defined by a low and a high value over the width of a parent. To render different OML nodes at different resolutions, set your OML break points this way:
-
-
-     {"selector:Point":{
-          "live":[ARRAY of ids of objects to reuse]
-          "0-400":[OML node],
-          "401-720":[OML node]
-     }}
-
-> For more information about using `Point`, check out the [dedicated section](https://github.com/globules-io/OGX.JS/wiki/Point)
-
 ### Binding
 > You can bind controls to DynamicList to act as a filtering control. You can use as many controls per property as you need.
 
