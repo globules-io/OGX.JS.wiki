@@ -53,7 +53,9 @@
 
      ogx create template MyView
 
-## Declare where in the Stage's template you want your View to be instantiated
+## Declare the stage placeholder
+
+> This tells where in the Stage's template you want your Views to be instantiated when you navigate to a route
 
 > Open the template in VSCODE by doing
 
