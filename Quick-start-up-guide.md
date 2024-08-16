@@ -130,7 +130,9 @@
           }, 1000);
      };
 
-> After one second, the app will be redirected to `mystage/something`
+> After one second, the app will be redirected to `mystage/something`. Here's what method do:
+
+> The `ux` method receives `true` when the view focusses and `false` and it blurs, and `onFocus` and `onBlur` follow the same logic. The only difference is, if you'd rather use a `boolean` to control your listeners or separate methods. The `onResize` method gets called when the view size changes. The `destroy` method is called when the view is destroyed. You do not need to add anything to `destroy` that you have instanciated with OGX.JS. This method is only useful if you create other objects with other libraries.
 
 ### Styling
 > You can also style Stages and Views by editing their respective css files, that have been automatically created and linked when you used the CLI to create the objects.
