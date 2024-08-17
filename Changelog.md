@@ -6,7 +6,7 @@
 
      ogx build release mykey --js
 
-> Note that the `.js` files in the `/bin` are not encrypted due to expected OGX init in this folder. This might change in the future to impose creating the OGX.JS instance in `bin/index.js` and be able to encrypt the rest of the `/bin` folder.
+> Note that the `.js` files in the `/bin` folder are not encrypted due to expected OGX init in this folder. This might change in the future to impose creating the OGX.JS instance in `bin/index.js` and be able to encrypt the rest of the `/bin` folder.
 
 #### Other Changes
 * [CLI] `1.16.0` added `--js` flag to use with `ogx build release mypassword` to encrypt user files
