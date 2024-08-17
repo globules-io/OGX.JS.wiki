@@ -1,12 +1,13 @@
 # Version 1.41
 ### 1.41.0
 #### New Features
-* [CLI] `1.16.0` added `--js` flag to use with `ogx build release mypassword` to encrypt user files
 * [Core] added supports to encrypted user files (views, stages, controllers)
 > This feature requires `OGX.CLI 1.16.0+`, make sure to update the CLI. In order to use this feature, your app must be built by doing
 
      ogx build release mykey --js
 
+#### Other Changes
+* [CLI] `1.16.0` added `--js` flag to use with `ogx build release mypassword` to encrypt user files
 
 ***
 
