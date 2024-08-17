@@ -240,6 +240,10 @@
 
      ogx build release MYPASSWORD
 
+> To build an encrypted release build including js files (views, stages, controllers) `1.16.0+`
+
+    ogx build release MYPASSWORD --js
+
 > To build via external tool
 
      ogx build android debug
