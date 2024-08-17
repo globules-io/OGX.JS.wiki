@@ -4,7 +4,7 @@
 * [Core] added supports to encrypted user files (views, stages, controllers)
 > This feature requires `OGX.CLI 1.16.0+`, make sure to update the CLI. In order to use this feature, your app must be built by doing
 
-     ogx build release mykey --js
+     ogx build release mypassword --js
 
 > Note that the `.js` files in the `/bin` folder are not encrypted due to expected OGX init in this folder. This might change in the future to impose creating the OGX.JS instance in `bin/index.js` and be able to encrypt the rest of the `/bin` folder.
 
