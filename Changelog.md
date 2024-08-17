@@ -1,3 +1,14 @@
+# Version 1.41
+### 1.41.0
+#### New Features
+* [Core] added supports to encrypted user files (views, stages, controllers)
+> This feature requires `OGX.CLI 1.16.0+`, make sure to update the CLI. In order to use this feature, your app must be build doing
+
+     ogx build release mykey --js
+
+
+***
+
 # Version 1.40
 ### 1.40.0
 #### New Features
