@@ -1,6 +1,7 @@
 # Version 1.41
 ### 1.41.0
 #### New Features
+* [Uxi] added `observeSize` and `observeSizeOnce` methods
 * [Core] added supports to encrypted user files (views, stages, controllers)
 > This feature requires `OGX.CLI 1.16.0+`, make sure to update the CLI. In order to use this feature, your app must be built by doing
 
@@ -8,7 +9,9 @@
 
 > Note that the `.js` files in the `/bin` folder are not encrypted due to expected OGX init in this folder. This might change in the future to impose creating the OGX.JS instance in `bin/index.js` and be able to encrypt the rest of the `/bin` folder.
 
+
 #### Other Changes
+* [Scroller] Relies on `observeSize` instead of `observe`
 * [CLI] `1.16.0` added `--js` flag to use with `ogx build release mypassword` to encrypt user files
 
 ***
