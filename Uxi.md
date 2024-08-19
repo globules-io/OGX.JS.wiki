@@ -256,6 +256,19 @@
          //my content has changed once!
      });
 
+#### observeSize `1.41.0+`
+> To observe for a size change over this instance
+ 
+     instance.observeSize(true, callback, optional_callback_params, optional_target);
+
+> To turn it off
+     instance.observeSize(false);
+
+#### observeSizeOnce `1.41.0+`
+> To observe for a size change over this instance, once.
+
+     instance.observeSize(callback, optional_callback_params, optional_target);
+
 
 #### lookup `1.39.0+`
 > Look for a node upstream given a query
