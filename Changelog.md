@@ -2,7 +2,7 @@
 ### 1.41.1
 #### Bug Fixes
 * [Touch] Fix `Drag` crash
-* [Resize] Fix `nwse`and `nesw` corners
+* [Resize] Fix cursor at `nwse` and `nesw` corners
 
 ### 1.41.0
 #### New Features
