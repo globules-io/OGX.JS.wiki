@@ -61,6 +61,7 @@
    * [[Docker|https://github.com/globules-io/OGX.Components/wiki/Docker]]
    * [[Flip|https://github.com/globules-io/OGX.Components/wiki/Flip]]
    * [[FlexCells|https://github.com/globules-io/OGX.Components/wiki/FlexCells]]
+   * [[ListPopup|https://github.com/globules-io/OGX.Components/wiki/ListPopup]]
    * [[Notifier|https://github.com/globules-io/OGX.Components/wiki/Notifier]]
    * [[Resizer|https://github.com/globules-io/OGX.Components/wiki/Resizer]]
    * [[Swapper|https://github.com/globules-io/OGX.Components/wiki/Swapper]]
