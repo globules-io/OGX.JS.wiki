@@ -2,6 +2,8 @@
 ### 1.42.0
 #### New Features
 * [Data] added `get2DTransform` method
+* [Data] added `dist` method to calculate distance between 2 points
+* [Data] added `angle` method to calculate angle between 2 points
 
 #### Components
 * [Resizer] new `Resizer` class to resize, scale, drag and rotate an element with multiple control points
