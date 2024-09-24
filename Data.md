@@ -164,11 +164,11 @@
 
     OGX.Data.clipboard('my copied text');
 
-### get2DTransform
+### get2DTransform `1.42.0+`
 
 > Retrieves the current 2D transformation from `DOMMatrix` as a 2D point `{x: int, y: int}`
 
-   OGX.Data.get2DTransform(myElement);
+    OGX.Data.get2DTransform(myElement);
 
     
 
