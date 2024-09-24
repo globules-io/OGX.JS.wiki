@@ -3,6 +3,9 @@
 #### New Features
 * [Data] added `get2DTransform` method
 
+#### Components
+* [Resizer] new `Resizer` class to resize, scale, drag and rotate an element with multiple control points
+
 #### Bug Fixes
 * [Touch] Fix `Drag` crash
 * [Resize] Fix cursor at `nwse` and `nesw` corners
