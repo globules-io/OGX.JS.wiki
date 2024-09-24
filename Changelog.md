@@ -1,5 +1,8 @@
 # Version 1.41
 ### 1.41.1
+#### New Features
+* [Data] added `get2DTransform` method
+
 #### Bug Fixes
 * [Touch] Fix `Drag` crash
 * [Resize] Fix cursor at `nwse` and `nesw` corners
