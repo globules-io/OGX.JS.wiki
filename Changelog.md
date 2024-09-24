@@ -5,6 +5,7 @@
 
 #### Components
 * [Resizer] new `Resizer` class to resize, scale, drag and rotate an element with multiple control points
+* [ListPopup] new `ListPopup` class to open a `DynamicList` item into a `Popup`
 
 #### Bug Fixes
 * [Touch] Fix `Drag` crash
