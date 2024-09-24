@@ -1,4 +1,8 @@
 # Version 1.41
+### 1.41.1
+#### Bug Fixes
+* [Touch] Fix `Drag` crash
+
 ### 1.41.0
 #### New Features
 * [Uxi] added `observeSize` and `observeSizeOnce` methods
