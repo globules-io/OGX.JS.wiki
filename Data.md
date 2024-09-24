@@ -22,6 +22,7 @@
      OGX.Data.getBestSize(__dimension, __value);     
      OGX.Data.eval(__obj, __prop, __val);
      OGX.Data.clipboard(__string);
+     OGX.Data.get2DTransform(__element);
 
 
 ### Merge
@@ -162,6 +163,13 @@
 > Copy to clipboard given string
 
     OGX.Data.clipboard('my copied text');
+
+### get2DTransform
+
+> Retrieves the current 2D transformation from `DOMMatrix` as a 2D point `{x: int, y: int}`
+
+   OGX.Data.get2DTransform(myElement);
+
     
 
 
