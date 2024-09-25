@@ -5,7 +5,7 @@
 * [Data] added `dist` method to calculate distance between 2 points
 * [Data] added `angle` method to calculate angle between 2 points
 * [Touch] `Drag` now keeps existing rotation transform
-* [Resize] added support to rotation
+* [Resize] added support to rotation and control points
 
 #### Components
 * [ListPopup] new `ListPopup` class to open a `DynamicList` item into a `Popup`
