@@ -63,7 +63,6 @@
    * [[FlexCells|https://github.com/globules-io/OGX.Components/wiki/FlexCells]]
    * [[ListPopup|https://github.com/globules-io/OGX.Components/wiki/ListPopup]]
    * [[Notifier|https://github.com/globules-io/OGX.Components/wiki/Notifier]]
-   * [[Resizer|https://github.com/globules-io/OGX.Components/wiki/Resizer]]
    * [[Swapper|https://github.com/globules-io/OGX.Components/wiki/Swapper]]
    * [[Table|https://github.com/globules-io/OGX.Components/wiki/Table]]
    * [[Timeband|https://github.com/globules-io/OGX.Components/wiki/Timeband]]
