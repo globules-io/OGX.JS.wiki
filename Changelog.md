@@ -1,7 +1,7 @@
 # Version 1.42
 ### 1.42.0
 #### New Features
-* [Data] added `get2DTransform` method
+* [Data] added `get2DTransform` method, returns translations over X and Y, and rotation
 * [Data] added `dist` method to calculate distance between 2 points
 * [Data] added `angle` method to calculate angle between 2 points
 * [Touch] `Drag` now keeps existing rotation transform
