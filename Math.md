@@ -1,1 +1,1 @@
-to do
+> `OGX.Math` is a static helper class. There is no need to create an instance of this class.
