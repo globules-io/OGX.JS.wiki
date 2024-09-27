@@ -69,6 +69,7 @@
 * Helpers
    * [[Color|Color]]
    * [[Data|Data]]
+   * [[Math|Math]]
    * [[Form|Form]]
    * [[Geo|Geo]]
 * Styling
