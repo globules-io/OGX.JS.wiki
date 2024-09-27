@@ -4,7 +4,7 @@
 * [Data] added `get2DTransform` method, returns translations over X and Y, and rotation tranforms
 * [Math] added `dist` method to calculate distance between 2 points
 * [Math] added `angle` method to calculate angle between 2 points
-* [Math] added `rotate` method to calculate vector rotation
+* [Math] added `rotate` method to rotate a vector
 * [Touch] `Drag` now keeps existing rotation transform
 * [Touch] `Move` added `stepX` and `stepY` values in callback
 * [Resize] added support to rotation and control points
