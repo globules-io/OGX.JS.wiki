@@ -7,7 +7,7 @@
 * [Math] added `rotate` method to rotate a vector
 * [Touch] `Drag` now keeps existing rotation transform
 * [Touch] `Move` added `stepX` and `stepY` values in callback
-* [Resize] added support to rotation and control points
+* [Resize] added support to rotation
 
 #### Components
 * [ListPopup] new `ListPopup` class to open a `DynamicList` item into a `Popup`
