@@ -23,8 +23,6 @@
      OGX.Data.eval(__obj, __prop, __val);
      OGX.Data.clipboard(__string);
      OGX.Data.get2DTransform(__element);
-     OGX.Data.dist(__pt0, __pt1);
-     OGX.Data.angle(__pt0, __pt1);
 
 
 ### Merge
@@ -171,18 +169,6 @@
 > Retrieves the current 2D transformation from `DOMMatrix` as an object `{x: int, y: int, r: number}`
 
     OGX.Data.get2DTransform(myElement);
-
-### dist `1.42.0+`
-
-> Calculate distance given 2 points
-
-    OGX.Data.dist({x: 30, y: 40}, {x: 100, y: 200});
-
-### angle `1.42.0+`
-
-> Calculate angle given 2 points
-
-    OGX.Data.angle({x: 30, y: 40}, {x: 100, y: 200});
 
 
 
