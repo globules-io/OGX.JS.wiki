@@ -15,6 +15,7 @@
 #### Bug Fixes
 * [Touch] Fix `Drag` crash
 * [Resize] Fix cursor at `nwse` and `nesw` corners
+* [Router] Fix `download` link handled as route
 
 ***
 
