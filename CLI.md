@@ -120,7 +120,7 @@
 
 > Note that this command must be run again if the `link` or `unlink` commands are used.
 
-### CSS
+### CSS `1.17.0+`
 
 > Recursively cycles through the template of a view, to prefill its `css` file with found classes and ids. The template must be linked to a view (have the same name).
 
