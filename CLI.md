@@ -120,6 +120,13 @@
 
 > Note that this command must be run again if the `link` or `unlink` commands are used.
 
+### CSS
+
+> Recursively cycles through the template of a view, to prefill its `css` file with found classes and ids. The template must be linked to a view (have the same name).
+
+     ogx css MyView
+
+
 ### Link
 
 > To list all files of a type, and link them in to the head tag of `index.html`. Note that this is done automatically when using the `create` command.
