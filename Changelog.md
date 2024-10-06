@@ -20,7 +20,7 @@
 
 #### Other Changes
 * [Touch] touches in `manual` state are disabled at start
-* [OML] passes created instances to the callback function if declared
+* [OML] `render` passes created instances to the callback function if declared
 
 ***
 
