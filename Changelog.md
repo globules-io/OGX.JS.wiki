@@ -10,7 +10,7 @@
 * [Resize] added support to rotation
 
 #### Components
-* [ListPopup] new `ListPopup` class to open a `DynamicList` item into a `Popup` with a topped/bottomed-then-scroll-again to close mechanism
+* [ListPopup] new `ListPopup` class to open a `DynamicList` item into a `Popup` with a topped/bottomed-then-scroll-again-to-close mechanism
 
 #### Bug Fixes
 * [Touch] Fix `Drag` crash
