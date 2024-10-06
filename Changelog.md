@@ -21,6 +21,7 @@
 #### Other Changes
 * [Touch] touches in `manual` state are disabled at start
 * [OML] `render` passes created instances to the callback function if declared
+* [OML] overhauled `focus` process, faster rendering
 
 ***
 
