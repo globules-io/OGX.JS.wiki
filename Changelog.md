@@ -18,7 +18,7 @@
 * [Router] Fix `download` link handled as route
 * [OSE] Fix `function` keyword
 
-### Other Changes
+#### Other Changes
 * [Touch] touches in `manual` state are disabled at start
 
 ***
