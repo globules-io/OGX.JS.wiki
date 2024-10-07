@@ -8,6 +8,7 @@
 * [Touch] `Drag` now keeps existing rotation transform
 * [Touch] `Move` added `stepX` and `stepY` values in callback
 * [Resize] added support to rotation
+* [Scroller] added `overflows` method, return the overflow height or `false` if not overflowing
 
 #### Components
 * [ListPopup] new `ListPopup` class to open a `DynamicList` item into a `Popup` with a topped/bottomed-then-scroll-again-to-close mechanism
