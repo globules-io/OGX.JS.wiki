@@ -55,6 +55,12 @@
 
      scroller.overflow(false);
 
+### Overflows `1.42.0+`
+
+> Get the scroller overflowing height in pixels. This method returns `false` if the height of the content of the scroller is less than its container.
+
+    scroller.overflows();
+
 ### Percent `1.26.0+`
 > To retrieve the current scroll position in percent
 
