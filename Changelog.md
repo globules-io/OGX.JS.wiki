@@ -11,7 +11,7 @@
 * [Scroller] added `overflows` method, return the overflow height or `false` if not overflowing
 
 #### Components
-* [ListPopup] new `ListPopup` class to open a `DynamicList` item into a `Popup` with a topped/bottomed-then-scroll-again-to-close mechanism
+* [ListPopup] new `ListPopup` object to open a `DynamicList` item into a `Popup` with a topped/bottomed-then-scroll-again-to-close mechanism
 
 #### Bug Fixes
 * [Touch] Fix `Drag` crash
