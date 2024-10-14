@@ -21,6 +21,9 @@
 * [Router] Fix `download` link handled as route
 * [OSE] Fix `function` keyword
 
+#### Deprecations
+* [Router] `addToHist` was marked as deprecated and removed in this version
+
 #### Other Changes
 * [Touch] touches in `manual` state are disabled at start
 * [OML] `render` passes created instances to the callback function if declared
