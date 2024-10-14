@@ -28,9 +28,8 @@
      }
 
      "routing": {
-          "options" : {
-               "index" : "mystage/my_home_path"
-          }
+          "index" : "mystage/my_home_path"
+          "options" : {...}
      }  
 
 
