@@ -1,5 +1,39 @@
 # Version 1.42
 ### 1.42.0
+#### Breaking Changes
+> Some minor breaking changes have been made around Stage creating. The properties `use` and `home` are now obsolete. They've been replaced by `options.index` in the router configuration in `app.json`
+
+> Before this change, the Stage declaration was
+  
+     "vapps": {
+          "mystage:Stages.SomeStage": {
+              "use": true,
+              "home": "my_home_path",
+              "anim": "swap flip",
+              "placeholder": "default",
+              "scope": "public",
+              "theater": false
+          }
+     }
+
+> Now
+ 
+     "vapps": {
+          "mystage:Stages.SomeStage": {              
+              "anim": "swap flip",
+              "placeholder": "default",
+              "scope": "public",
+              "theater": false
+          }
+     }
+
+     "routing": {
+          "options" : {
+               "index" : "mystage/my_home_path"
+          }
+     }  
+
+
 #### New Features
 * [Data] added `get2DTransform` method, returns translations over X and Y, and rotation tranforms
 * [Math] added `dist` method to calculate distance between 2 points
