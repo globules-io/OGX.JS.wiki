@@ -95,11 +95,11 @@
 ### URL Rewrite `1.42.0+`
 > You can also rewrite URLs, and choose or not to append the query string
  
-  {"stage1/myroute":{
-      "rewrite": {
-           "url" : "stage1/mynewroute",
-           "qsa" : true
-      }
+    {"stage1/myroute":{
+        "rewrite": {
+             "url" : "stage1/mynewroute",
+             "qsa" : true
+        }
   }};
 
 
