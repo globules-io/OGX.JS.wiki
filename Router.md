@@ -158,7 +158,7 @@
 
     const bool = app.router.isCached();
 
-### Popstate
+### Popstate `1.42.0+`
 > You can also manage the popstate event by adding a callback 
 
      app.router.onpopstate = (__url) => {
@@ -172,7 +172,7 @@
 > Returning `true` would mean that you handle at this moment the user going back in the history with the back button, and not the router, besides settings up the previous URL. That also means that the rendering of that URL is handled by the `onpopstate` callback and the router does not render an actual route, if that callback returns `true`.
 
 
-### Route Availability
+### Route Availability `1.42.0+`
 > By default, all routes are enabled. You can change that by specifying the "enabled" property in app.json per route, or you can disable/enable them later in your code
 
      app.router.disable('mystage/myroute');
