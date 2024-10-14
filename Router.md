@@ -169,7 +169,7 @@
            return false;
      };
 
-> Returning `true` would mean that you handle at this moment the user going back in the history with the back button, and not the router, besides settings up the previous URL. 
+> Returning `true` would mean that you handle at this moment the user going back in the history with the back button, and not the router, besides settings up the previous URL. That also means that the rendering of that URL is handled by the `onpopstate` callback and the router does not render an actual route, if that callback returns `true`.
 
 
 ### Route Availability
