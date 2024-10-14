@@ -44,6 +44,7 @@
 * [Scroller] added `overflows` method, return the overflow height or `false` if not overflowing
 * [Form] added support to elements with `editablecontent`
 * [Router] added support to query strings and URL rewrite
+* [Router] added `enable` and `disable` methods to change a route availability 
 
 #### Components
 * [ListPopup] new `ListPopup` object to open a `DynamicList` item into a `Popup` with a topped/bottomed-then-scroll-again-to-close mechanism
