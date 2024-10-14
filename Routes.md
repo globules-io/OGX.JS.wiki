@@ -71,7 +71,7 @@
            }
      }
 
-#### Query Strings
+#### Query Strings `1.42.0+`
 > If you prefer, you can use the standard query string method, which will be transformed as route data
 
      app.goto('mystage/myroute?title=mytitle&date=2024-01-01');
@@ -91,6 +91,17 @@
              }
          }
     }
+
+### URL Rewrite `1.42.0+`
+> You can also rewrite URLs, and choose or not to append the query string
+ 
+  {"stage1/myroute":{
+      "rewrite": {
+           "url" : "stage1/mynewroute",
+           "qsa" : true
+      }
+  }};
+
 
 ### Origin
 > You can request that a route can only be visited if the url of the current stage matches a certain origin.
