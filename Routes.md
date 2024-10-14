@@ -31,13 +31,13 @@
      {"stage1/users/(id:[0-9]+)/profile":{
            "oml": {
                 ...,
-                "data:OSE":"{{crumb id}}"
+                "data:OSE":"{{%id}}"
             }
       }}
 
 > For instance, to load a json document based on the id based on the crumb
 
-      "data:OSE":"{{json crumb id}}"
+      "data:OSE":"{{json %id}}"
 
 
 > Important thing to remember here. If you choose the name your property `data` for the captured data, then any templating done over the view will use that data object.
@@ -45,7 +45,7 @@
      {"stage1/users/id:([0-9]+)/profile":{
           "oml":{
                "#somediv:Views.MyView":{
-                     "data:OSE":"{{json $id}}"
+                     "data:OSE":"{{json %id}}"
                 }
           }
      }
@@ -55,7 +55,7 @@
      {"stage1/users/id:([0-9]+)/profile":{
           "oml": {
                "#somediv:Views.MyView":{
-                     "data:OSE":"{{#users[$id]}}"
+                     "data:OSE":"{{#users[%id]}}"
                }
           }
      }
@@ -66,10 +66,31 @@
      {"stage1/users/id:([0-9]+)/profile":{
           "oml": {
                "#somediv:Views.MyView":{
-                     "data:OSE":""
+                     "data:OSE":"{{%}}"
                 }
            }
      }
+
+#### Query Strings
+> If you prefer, you can use the standard query string method, which will be transformed as route data
+
+     app.goto('mystage/myroute?title=mytitle&date=2024-01-01');
+
+> Matching the route
+
+    {"stage1/myroute":{
+         ...
+    }
+
+> The object representing the query string is available via the `%` constant
+
+    {"stage1/myroute":{
+         "oml" : {
+             "default:Views.MyView":{
+                  "data:OSE" : "{{%}}"
+             }
+         }
+    }
 
 ### Origin
 > You can request that a route can only be visited if the url of the current stage matches a certain origin.
