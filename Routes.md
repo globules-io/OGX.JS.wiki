@@ -100,7 +100,7 @@
              "url" : "stage1/mynewroute",
              "qsa" : true
         }
-  }};
+    }};
 
 
 ### Origin
