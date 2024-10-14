@@ -3,7 +3,7 @@
 #### Breaking Changes
 > Some minor breaking changes have been made around Stage creating. The properties `use` and `home` are now obsolete. They've been replaced by `options.index` in the router configuration in `app.json`
 
-> Before this change, the Stage declaration was
+> Before this change, the Stage declaration in `app.json` was
   
      "vapps": {
           "mystage:Stages.SomeStage": {
