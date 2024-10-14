@@ -42,7 +42,7 @@
 
 > Important thing to remember here. If you choose the name your property `data` for the captured data, then any templating done over the view will use that data object.
 
-     {"stage1/users/id:([0-9]+)/profile":{
+     {"stage1/users/(id:[0-9]+)/profile":{
           "oml":{
                "#somediv:Views.MyView":{
                      "data:OSE":"{{json %id}}"
@@ -63,7 +63,7 @@
 > And to pass as data the entire captured object, in our case `{id:123}`, set your value to `""`:
 
 
-     {"stage1/users/id:([0-9]+)/profile":{
+     {"stage1/users/(id:[0-9]+)/profile":{
           "oml": {
                "#somediv:Views.MyView":{
                      "data:OSE":"{{%}}"
