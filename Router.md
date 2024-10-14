@@ -158,6 +158,28 @@
 
     const bool = app.router.isCached();
 
+### Popstate
+> You can also manage the popstate event by adding a callback 
+
+     app.router.onpopstate = (__url) => {
+           //if you want to deal with capture that event, return true
+           if(__url.indexOf('...') !== -1){
+                return true;
+           }
+           return false;
+     };
+
+> Returning `true` would mean that you handle at this moment the user going back in the history with the back button, and not the router, besides settings up the previous URL. 
+
+
+### Route Availability
+> By default, all routes are enabled. You can change that by specifying the "enabled" property in app.json per route, or you can disable/enable them later in your code
+
+     app.router.disable('mystage/myroute');
+     app.router.enable('mystage/myroute');
+
+> If a route is disabled, the end user will be from accessing the route.
+
 ### Events
 
 > If no 404 or 403 error redirections are set in the router options, the router will fallback on triggering events
