@@ -52,7 +52,7 @@
 
 > You can also link to a global variable, in our case `users`
 
-     {"stage1/users/id:([0-9]+)/profile":{
+     {"stage1/users/(id:[0-9]+)/profile":{
           "oml": {
                "#somediv:Views.MyView":{
                      "data:OSE":"{{#users[%id]}}"
