@@ -16,6 +16,10 @@
           }
      }
 
+     "routing": {         
+          "options" : {...}
+     } 
+
 > Now
  
      "vapps": {
