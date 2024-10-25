@@ -1,4 +1,8 @@
 # Version 1.42
+### 1.42.1
+#### Bug Fixes
+* [OML] Fix Controllers not constructed
+
 ### 1.42.0
 #### Breaking Changes
 > Some minor breaking changes have been made around Stage creating. The properties `use` and `home` are now obsolete. They've been replaced by `options.index` in the router configuration in `app.json`
