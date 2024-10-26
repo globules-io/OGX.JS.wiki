@@ -151,9 +151,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
          ...
          "vapps":{
               "stage:Stages.Stage":{
-                   "template": "Stage", 
-                   "use": true, 
-                   "home": "login", 
+                   "template": "Stage",                    
                    "placeholder": "#view",
                    "scope": "public", 
                    "theater": false
@@ -170,9 +168,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
       {
          ...
          "vapps":{
-              "stage:Stages.Stage":{                  
-                   "use": true, 
-                   "home": "login", 
+              "stage:Stages.Stage":{ 
                    "placeholder": "default"
               }
          },
