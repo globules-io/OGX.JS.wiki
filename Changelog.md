@@ -1,7 +1,7 @@
 # Version 1.42
 ### 1.42.1
 #### Bug Fixes
-* [OML] Fix Controllers not constructed
+* [OML] Fix `Controllers` which have a `Stage` as parent, not constructed
 
 ### 1.42.0
 #### Breaking Changes
