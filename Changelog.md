@@ -1,3 +1,18 @@
+# Version 1.43
+### 1.43.0
+#### New Features
+* [App] `addPopup` can now be passed an additional object to be resolved as `{{$}}` in `OSE` scripts, for popup content as `OML`
+
+#### Bug Fixes
+* [Tree] fix issue with `path` using custom `key`
+
+#### Deprecations
+* [Tree] methods that were marked as deprecated have been removed
+
+
+***
+
+
 # Version 1.42
 ### 1.42.1
 #### Bug Fixes
