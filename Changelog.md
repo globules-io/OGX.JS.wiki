@@ -2,6 +2,7 @@
 ### 1.43.0
 #### New Features
 * [App] `addPopup` can now be passed an additional object to be resolved as `{{$}}` in `OSE` scripts, for popup content as `OML`
+* [Router] added options `hide_popup` and `hide_window`, if set to `true`, closes the `Window` or `Popup` on `history back` but does not redirect
 
 #### Bug Fixes
 * [Tree] fix issue with `path` using custom `key`
