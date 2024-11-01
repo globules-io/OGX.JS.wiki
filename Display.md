@@ -56,7 +56,7 @@
         bind:'{{ function if($name === 'invoice'){ return 'type';}  return 'category';} }}'
     }
 
-## HTML
+### HTML
 
 > If you'd rather use the same HTML markup for every item and not store anything in the templater, you can use the _html_ property instead, such as
 
@@ -66,7 +66,7 @@
 
 > If you wish to know more about how to create dynamic markup, check out the page dedicated to [[Templater|Templater]]
 
-## CSS
+### CSS
 
 > Some components also offer to add a css class to the HTML markup representing each object. It works the exact same way as the _template_ property, in the sense that you can use a _string_ as the class
 
@@ -86,7 +86,7 @@
           }
       }
 
-## OML
+### OML
 
 > If you need to render a more complex object via a display (like in the case of a [[DynamicList|DynamicList]] that would render different objects per item), you can use the `oml` property.
 
@@ -96,4 +96,6 @@
                 ...
            }
       }
+
+## Multiple Displays
 
