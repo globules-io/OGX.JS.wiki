@@ -1,5 +1,7 @@
 > `Display` is a component used by many classes, including [[DynamicList|DynamicList]], [[Roulette|Roulette]] (...) that is used to compute the rendering of an object. It requires [[Templater|Templater]].
 
+## Single Display
+
 > By default, components that use a _Display_, will convert any standard configuration object (coming from a JSON configuration for instance) to a Display. For instance, if you use a _DynamicList_ and pass it a standard object for the configuration of the display, _DynamicList_ will automatically convert it to a _Display_.
 
 > The structure of the Display goes as follow:
@@ -98,4 +100,18 @@
       }
 
 ## Multiple Displays
+
+> You can also set multiple displays and get the display to use for a given item, by biding the display to a property of the item. In the following configuration, we set multiple displays and we bind a property named `type` to the display to use. If the item is of type `post` for instance, then this item must be rendered using `displays.post`
+   
+    display:{
+        bind: 'type'
+    },
+    displays:{
+        post: {oml : ...}
+        comment: {template: ...}
+    }
+
+
+
+
 
