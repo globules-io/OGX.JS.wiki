@@ -48,6 +48,7 @@
           css:_STRING_ //Optional, an css class to be added to the body of the popup,
           view:_OBJECT_, //Optional, a view configuration object,
           delay_oml:_BOOL_, //Optional, if set, the OML content will be rendered in the next thread
+          data: _OBJECT_, //Optional, if set, will be interpreted as `{{$}}` at `OML` rendering
      };
 
 ## Simple Popup
