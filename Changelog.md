@@ -1,8 +1,8 @@
 # Version 1.43
 ### 1.43.0
 #### New Features
-* [App] `addPopup` can now be passed an additional object to be resolved as `{{$}}` in `OSE` scripts, for `Popup` content as `OML`
-* [App] `addWindow` can now be passed an additional object to be resolved as `{{$}}` in `OSE` scripts, for `Window` content as `OML`
+* [App] `addPopup` can now be passed an optional `data` property to its config to be resolved as `{{$}}` in `OSE` scripts, for `Popup` content as `OML`
+* [App] `addWindow` can now be passed an optional `data` property to its config to be resolved as `{{$}}` in `OSE` scripts, for `Window` content as `OML`
 * [Router] added options `hide_popup` and `hide_window`, if set to `true`, closes the `Window` or `Popup` on `history back` but does not redirect
 
 #### Bug Fixes
