@@ -37,7 +37,8 @@
                    OGX.Window.ANIM_BOTTOM, //Optional, default to 
         zindex: _INT_ ///Optional,
         icon:_STRING_ //Optional,
-        icons:_ARRAY_ //Optional
+        icons:_ARRAY_ //Optional,
+        data: _OBJECT_ //Optional, if set, will be interpreted as `{{$}}` at `OML` rendering
      }; 
      let win = app.addWindow(config);
 
