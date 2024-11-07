@@ -4,6 +4,7 @@
 * [App] `addPopup` can now be passed an optional `data` property to its config to be resolved as `{{$}}` in `OSE` scripts, for `Popup` content as `OML`
 * [App] `addWindow` can now be passed an optional `data` property to its config to be resolved as `{{$}}` in `OSE` scripts, for `Window` content as `OML`
 * [Router] added options `hide_popup` and `hide_window`, if set to `true`, closes the `Window` or `Popup` on `history back` but does not redirect
+* [Router] added live cache controls via methods `cache`, `cacheOnce`, `uncache`
 
 #### Bug Fixes
 * [Tree] fix issue with `path` using custom `key`
