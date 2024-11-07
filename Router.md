@@ -107,6 +107,17 @@
           "oml" : { ... }
      }
 
+#### Live Controls
+> Starting at version `1.43.0`, you can change the caching of the current route
+
+     app.router.cacheOnce();
+     app.router.cache(_VALUE_);
+
+> You can also disable the cache given a `URL`
+
+     app.router.uncache(_URL_);
+
+
 ### Eval `1.14.0+`
 
 > If case you cannot rely on `scope` due to some additional permissions verification, you can set a function available globally to evaluate a route before it is travelled to. The function or method must return `true` or `false`
