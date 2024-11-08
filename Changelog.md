@@ -8,6 +8,7 @@
 
 #### Bug Fixes
 * [Tree] fix issue with `path` using custom `key`
+* [Uxi] fix overwritten `selector` upon `attach`
 
 #### Deprecations
 * [Tree] methods that were marked as deprecated have been removed
