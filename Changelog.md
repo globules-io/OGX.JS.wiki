@@ -1,8 +1,8 @@
 # Version 1.43
 ### 1.43.1
 #### Other Changes
-* [Stage] Additional debug messages (dev builds only)
-* [View] Additional debug messages (dev builds only)
+* [Stage] Additional `debug` messages (dev builds only)
+* [View] Additional `debug` messages (dev builds only)
 
 ### 1.43.0
 #### New Features
