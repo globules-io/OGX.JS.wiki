@@ -1,4 +1,9 @@
 # Version 1.43
+### 1.43.1
+#### Other Changes
+* [Stage] Additional debug messages (dev builds only)
+* [View] Additional debug messages (dev builds only)
+
 ### 1.43.0
 #### New Features
 * [App] `addPopup` can now be passed an optional `data` property to its config to be resolved as `{{$}}` in `OSE` scripts, for `Popup` content as `OML`
