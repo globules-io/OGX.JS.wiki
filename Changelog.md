@@ -6,7 +6,6 @@
 * [Tags] added `callbacks.input` and `onInput` callbacks
 
 #### Bug Fixes
-* [OML] fix controllers not constructed last
 * [OSE] fix issues with `$` as parameter
 
 
