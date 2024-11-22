@@ -1,6 +1,6 @@
 # Version 1.43
 ### 1.43.2
-#### Other Changes
+#### Bug Fixes
 * [OML] fix controllers not constructed last
 * [OSE] fix issues with `$` as parameter
 
