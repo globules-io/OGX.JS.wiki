@@ -1,4 +1,9 @@
 # Version 1.43
+### 1.43.2
+#### Other Changes
+* [OML] fix controllers not constructed last
+* [OSE] fix issues with `$` as parameter
+
 ### 1.43.1
 #### Other Changes
 * [Stage] Additional `debug` messages (dev builds only)
