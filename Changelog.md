@@ -3,6 +3,7 @@
 ### 1.44.0
 #### New Features
 * [Tags] added `key` flag to map `label` to another field in object mode
+* [Tags] added `callbacks.input` and `onInput` callbacks
 
 #### Bug Fixes
 * [OML] fix controllers not constructed last
