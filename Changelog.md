@@ -1,6 +1,9 @@
 # Version 1.44
 
 ### 1.44.0
+#### New Features
+* [Tags] added `key` flag to map `label` to another field in object mode
+
 #### Bug Fixes
 * [OML] fix controllers not constructed last
 * [OSE] fix issues with `$` as parameter
