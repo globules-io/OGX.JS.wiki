@@ -2,8 +2,12 @@
 
 ### 1.44.0
 #### New Features
+* [Tags] added `OML` support to tags
 * [Tags] added `key` flag to map `label` to another field in object mode
 * [Tags] added `callbacks.input` and `onInput` callbacks
+
+#### Deprecations
+* [Tags] `ASCII` tags are now deprecated
 
 #### Bug Fixes
 * [OSE] fix issues with `$` as parameter
