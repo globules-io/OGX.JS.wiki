@@ -6,8 +6,12 @@
 * [Tags] added `keys` flag to map `label` and 'id' to other fields, in object mode
 * [Tags] added `callbacks.input` and `onInput` callbacks
 
+#### Other Changes
+* [Tags] `mode` is now automatic
+
 #### Deprecations
 * [Tags] `ASCII` tags are now deprecated
+* [Tags] `mode` flag is now deprecated
 
 #### Bug Fixes
 * [OSE] fix issues with `$` as parameter
