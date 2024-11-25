@@ -7,6 +7,7 @@
 * [Tags] `ASCII` mode is now obsolete and has been removed
 * [Tags] `hide_input_on_disable` flag is obsolete and has been removed
 * [Tags] `click_more` flag is obsolete and has been removed
+* [Tags] `mode` flag is obsolete and has been removed
 * [Display] the default fallback type has been renamed from `__default` to `default`
 
 #### New Features
@@ -18,9 +19,6 @@
 
 #### Other Changes
 * [Tags] `mode` is now automatic
-
-#### Deprecations
-* [Tags] `mode` flag is now deprecated
 
 #### Bug Fixes
 * [OSE] fix issues with `$` as parameter
