@@ -13,6 +13,7 @@
 * [Tags] added `Display` support
 * [Tags] added `keys` flag to map `label` and `id` to other fields, in object mode
 * [Tags] added `callbacks.input` and `onInput` callbacks
+* [Tags] suggestions now supports `max` and `show_more` flags
 
 #### Other Changes
 * [Tags] `mode` is now automatic
