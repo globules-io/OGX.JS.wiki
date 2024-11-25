@@ -11,9 +11,9 @@
 
 ### Breaking Changes
 * [CSS] the `CSS` class for `Tags` have been renamed to `ogx_tag`
+* [Tags] `ASCII` tags are now obsolete and has been removed
 
 #### Deprecations
-* [Tags] `ASCII` tags are now deprecated
 * [Tags] `mode` flag is now deprecated
 
 #### Bug Fixes
