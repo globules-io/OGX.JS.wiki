@@ -2,7 +2,7 @@
 
 ### 1.44.0
 #### Breaking Changes
-> Due to the overhaul of the Tags component, that now uses `DynamicList`, the `ASCII` mode is now obsolete, and the CSS class for a tag has been renamed from `ogx_tags_tag` to `ogx_tag`
+> Due to the overhaul of the Tags component, that now uses `DynamicList` and `Display`, some flags and features are now obsolete
 * [CSS] the `CSS` class for `Tags` have been renamed to `ogx_tag`
 * [Tags] `ASCII` mode is now obsolete and has been removed
 * [Tags] `hide_input_on_disable` flag is obsolete and has been removed
