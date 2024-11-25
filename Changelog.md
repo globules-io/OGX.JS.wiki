@@ -3,6 +3,7 @@
 ### 1.44.0
 #### New Features
 * [Tags] added `OML` support to tags
+* [Tags] added `Display` support
 * [Tags] added `keys` flag to map `label` and 'id' to other fields, in object mode
 * [Tags] added `callbacks.input` and `onInput` callbacks
 
