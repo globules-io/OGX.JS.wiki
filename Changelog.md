@@ -5,7 +5,7 @@
 > Due to the overhaul of the Tags component, that now uses `DynamicList`, the `ASCII` mode is now obsolete, and the CSS class for a tag has been renamed from `ogx_tags_tag` to `ogx_tag`
 * [CSS] the `CSS` class for `Tags` have been renamed to `ogx_tag`
 * [Tags] `ASCII` mode is now obsolete and has been removed
-* [Bind] the default fallback type has been renamed from `__default` to `default`
+* [Display] the default fallback type has been renamed from `__default` to `default`
 
 #### New Features
 * [Tags] added `OML` support to tags
