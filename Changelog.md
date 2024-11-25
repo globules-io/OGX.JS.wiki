@@ -8,6 +8,7 @@
 * [Tags] `hide_input_on_disable` flag is obsolete and has been removed
 * [Tags] `click_more` flag is obsolete and has been removed
 * [Tags] `mode` flag is obsolete and has been removed
+* [Tags] `TAG_ADDED` and `TAG_REMOVED` have been renamed to `ADDED` and `REMOVED`
 * [Display] the default fallback type has been renamed from `__default` to `default`
 
 #### New Features
