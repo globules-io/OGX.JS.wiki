@@ -10,7 +10,7 @@
 #### Other Changes
 * [Tags] `mode` is now automatic
 
-### Breaking Changes
+#### Breaking Changes
 * [CSS] the `CSS` class for `Tags` have been renamed to `ogx_tag`
 * [Tags] `ASCII` mode is now obsolete and has been removed
 
