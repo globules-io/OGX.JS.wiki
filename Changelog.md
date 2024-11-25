@@ -1,6 +1,11 @@
 # Version 1.44
 
 ### 1.44.0
+#### Breaking Changes
+> Due to the overhaul of the Tags component, that now uses `DynamicList`, the `ASCII` mode is now obsolete, and the CSS class for a tag has been renamed from `ogx_tags_tag` to `ogx_tag`
+* [CSS] the `CSS` class for `Tags` have been renamed to `ogx_tag`
+* [Tags] `ASCII` mode is now obsolete and has been removed
+
 #### New Features
 * [Tags] added `OML` support to tags
 * [Tags] added `Display` support
@@ -9,11 +14,6 @@
 
 #### Other Changes
 * [Tags] `mode` is now automatic
-
-#### Breaking Changes
-> Due to the overhaul of the Tags component, that now uses `DynamicList`, the `ASCII` mode is now obsolete, and the CSS class for a tag has been renamed from `ogx_tags_tag` to `ogx_tag`
-* [CSS] the `CSS` class for `Tags` have been renamed to `ogx_tag`
-* [Tags] `ASCII` mode is now obsolete and has been removed
 
 #### Deprecations
 * [Tags] `mode` flag is now deprecated
