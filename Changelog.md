@@ -2,7 +2,7 @@
 
 ### 1.44.0
 #### Breaking Changes
-> Due to the overhaul of the Tags component, that now uses `DynamicList`, `Display` and supports `OML`, some flags and features are now obsolete. Note that these changes most likely do not affect your code beyond removing obsolete flags, and adjusting some `CSS` declarations.
+> Due to the overhaul of the Tags component, that now uses `DynamicList`, `Display` and now supports `OML`, some flags and features are now obsolete. Note that these changes most likely do not affect your code beyond removing obsolete flags, and adjusting some `CSS` declarations.
 
 * [CSS] the `CSS` class for `Tags` have been renamed from `ogx_tags_tag` to `ogx_tag`
 * [Tags] `ASCII` mode is now obsolete and has been removed
