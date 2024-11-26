@@ -14,7 +14,7 @@
 #### New Features
 * [Tags] added `OML` support to tags
 * [Tags] added `Display` support
-* [Tags] added `keys` flag to map `label` and `id` to other fields, in object mode
+* [Tags] added `keys` flag to map `label`, `id` and `value` to other fields, in object mode
 * [Tags] added `callbacks.input` and `onInput` callbacks
 * [Tags] suggestions now supports `display_max` and `display_more` flags
 
