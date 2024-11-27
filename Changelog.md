@@ -25,6 +25,7 @@
 
 #### Bug Fixes
 * [OSE] fix issues with `$` as parameter
+* [Uxi] fix `ogx_uxi_disabled` class missing
 
 
 ***
