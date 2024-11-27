@@ -21,7 +21,7 @@
 
 #### Other Changes
 * [Tags] `mode` is now automatic
-* [Theme] default theme updated to support update `Tags` component
+* [Theme] default theme updated to support updated `Tags` component
 
 #### Bug Fixes
 * [OSE] fix issues with `$` as parameter
