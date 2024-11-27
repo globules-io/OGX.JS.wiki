@@ -21,7 +21,7 @@
 
 #### Other Changes
 * [Tags] `mode` is now automatic
-* [Theme] default theme updated `1.2.4.1` to support updated `Tags` component and `Roulette` tweaks
+* [Theme] default theme updated `1.2.4` to support updated `Tags` component and `Roulette` tweaks
 
 #### Bug Fixes
 * [OSE] fix issues with `$` as parameter
