@@ -23,6 +23,7 @@
 #### Other Changes
 * [Tags] `mode` is now automatic
 * [Theme] default theme updated `1.2.4` to support updated `Tags` component and `Roulette` tweaks
+* [CLI] updated to version `1.17.1` to add `onEnable` and `onDisable` overridables callbacks on `View` and `Stage`
 
 #### Bug Fixes
 * [OSE] fix issues with `$` as parameter
