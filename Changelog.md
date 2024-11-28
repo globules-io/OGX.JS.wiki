@@ -13,7 +13,8 @@
 * [Display] the default fallback type has been renamed from `__default` to `default`
 
 #### New Features
-* [Tags] added `OML` support to tags
+* [Uxi] added `onEnable` and `onDisable` overridables
+* [Tags] added `OML` support to tags 
 * [Tags] added `Display` support
 * [Tags] added `keys` flag to map `label`, `id` and `value` to other fields, in object mode
 * [Tags] added `callbacks.input` and `onInput` callbacks
