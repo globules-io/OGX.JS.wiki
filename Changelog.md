@@ -13,7 +13,7 @@
 * [Display] the default fallback type has been renamed from `__default` to `default`
 
 #### New Features
-* [Uxi] added `onEnable` and `onDisable` overridables callbacks
+* [Uxi] added `onEnable` and `onDisable` overridable callbacks
 * [Tags] added `OML` support to tags 
 * [Tags] added `Display` support
 * [Tags] added `keys` flag to map `label`, `id` and `value` to other fields, in object mode
@@ -23,7 +23,7 @@
 #### Other Changes
 * [Tags] `mode` is now automatic
 * [Theme] default theme updated `1.2.4` to support updated `Tags` component and `Roulette` tweaks
-* [CLI] updated to version `1.17.1` to add `onEnable` and `onDisable` overridables callbacks on `View` and `Stage`
+* [CLI] updated to version `1.17.1` to add `onEnable` and `onDisable` overridable callbacks on `View` and `Stage`
 
 #### Bug Fixes
 * [OSE] fix issues with `$` as parameter
