@@ -1,4 +1,8 @@
 # Version 1.44
+### 1.44.1
+
+#### Bug Fixes
+* [Tags] fix crash on `name` missing
 
 ### 1.44.0
 #### Breaking Changes
