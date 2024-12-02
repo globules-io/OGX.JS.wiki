@@ -1,7 +1,7 @@
 # Version 1.44
 ### 1.44.2
 #### Bug Fixes
-* [Tags] `bind` not working
+* [Tags] fix `bind` not working
 
 ### 1.44.1
 #### Bug Fixes
