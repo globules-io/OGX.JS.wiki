@@ -1,10 +1,3 @@
-# Version 1.45
-### 1.45.0
-#### New Features
-* [Uxi] now fully clone-able (recursively) using the `clone` method
-
-***
-
 # Version 1.44
 ### 1.44.2
 #### Bug Fixes
