@@ -1,7 +1,11 @@
 # Version 1.45
 ### 1.45.0
+#### New Features
 * [App] faster/better handling of resize, removed obsolete code
 * [Popup] added support to `auto` height
+
+#### Bug Fixes
+* [Popup] fix Popup not centered after calling `width` or `height` methods
 
 # Version 1.44
 ### 1.44.2
