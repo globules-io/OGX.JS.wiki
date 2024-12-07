@@ -7,6 +7,8 @@
 #### Bug Fixes
 * [Popup] fix centering after calling `width` or `height` methods
 
+***
+
 # Version 1.44
 ### 1.44.2
 #### Bug Fixes
