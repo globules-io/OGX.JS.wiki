@@ -5,7 +5,7 @@
 * [Popup] added support to `auto` height
 
 #### Bug Fixes
-* [Popup] fix centereing after calling `width` or `height` methods
+* [Popup] fix centering after calling `width` or `height` methods
 
 # Version 1.44
 ### 1.44.2
