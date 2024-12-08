@@ -3,6 +3,7 @@
 #### New Features
 * [App] faster/better handling of resize, removed obsolete code
 * [Popup] added support to `auto` height
+* [OML] added support to data remapping in tree
 
 #### Bug Fixes
 * [Popup] fix centering after calling `width` or `height` methods
