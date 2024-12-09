@@ -11,6 +11,7 @@
 
 #### Deprecations
 > Due to the CSS property aspect-ratio widely available, all `OGX.Media` methods are now deprecated except for the `crop` method
+* [Media] deprecated 
 
 ***
 
