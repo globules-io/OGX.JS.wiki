@@ -10,8 +10,7 @@
 * [Popup] fix centering after calling `width` or `height` methods
 
 #### Deprecations
-> Due to the CSS property aspect-ratio widely available, all `OGX.Media` methods are now deprecated except for the `crop` method
-* [Media] deprecated 
+> Due to the CSS property aspect-ratio widely available, all `OGX.Media` methods are now deprecated except for the `crop` method and will be removed in the next major version
 
 ***
 
