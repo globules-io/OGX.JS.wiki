@@ -2,7 +2,7 @@
 ### 1.45.0
 #### New Features
 * [App] faster/better handling of resize, removed obsolete code
-* [Popup] added support to `auto` height
+* [Popup] added support to `auto_height`
 * [OML] added support to data remapping in tree, ie. `{{oml myOMLfile $childobj}}`
 * [OSE] added support to chaining `:OML` and `:OSE` tags
 
