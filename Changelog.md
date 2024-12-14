@@ -5,6 +5,7 @@
 * [Popup] added support to `auto_height`
 * [OML] added support to data remapping in tree, ie. `{{oml myOMLfile $childobj}}`
 * [OSE] added support to chaining `:OML` and `:OSE` tags
+* [Media] added `read` method to convert a `File` into a `url`
 
 #### Bug Fixes
 * [Popup] fix centering after calling `width` or `height` methods
@@ -14,7 +15,7 @@
 * [Dots] refactor `bind`
 
 #### Deprecations
-> Due to the CSS property `aspect-ratio` widely available, all `OGX.Media` methods are now deprecated (except for the `crop` method) have been removed from `prod` builds
+> Due to the CSS property `aspect-ratio` widely available, all `OGX.Media` methods are now deprecated (except for the `crop` and `read` method) have been removed from `prod` builds
 
 ***
 
