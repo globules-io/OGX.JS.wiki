@@ -10,6 +10,9 @@
 * [Popup] fix centering after calling `width` or `height` methods
 * [Carousel] fix `Dots` removed on render
 
+#### Other Changes
+* [Dots] refactor `bind`
+
 #### Deprecations
 > Due to the CSS property `aspect-ratio` widely available, all `OGX.Media` methods are now deprecated (except for the `crop` method) have been removed from `prod` builds
 
