@@ -1,3 +1,5 @@
+> Previous methods have been deprecated as of version `1.45.0` and removed from the wiki. Check out your console with the dev build for warnings.
+
 ### Crop `1.32.0+`
 > The crop method allows you to resize and/or crop a base64 encoded image
 
