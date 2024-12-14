@@ -18,5 +18,9 @@
 
     OGX.Media.read(_FILE_, _CALLBACK_);
 
+> Practical example 
+
+  OGX.Media.read(myFile, (__file, __url) => { ... });
+
      
 
