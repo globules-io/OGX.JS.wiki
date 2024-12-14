@@ -20,7 +20,7 @@
 
 > Practical example 
 
-  OGX.Media.read(myFile, (__file, __url) => { ... });
+    OGX.Media.read(myFile, (__file, __url) => { ... });
 
      
 
