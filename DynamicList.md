@@ -26,6 +26,7 @@
     let config = {
         el:_SELECTOR_,  //mandatory
         display:_OBJECT_,  //mandatory, the display object to use, see Display Object
+        display_max:_INT_, //optional, max items to display
         mode:'single|multi|toggle|hit|static|set',  //optional, defaults to 'single',
         reselect:_BOOLEAN_, //Optional, only applicable to 'mode:single', triggers select again even if item is already selected
         reorder:_BOOLEAN_, //Optional, if the user can tap-hold-drag an item to change its position, defaults to false
