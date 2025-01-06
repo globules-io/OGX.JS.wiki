@@ -6,6 +6,7 @@
 * [OML] added support to data remapping in tree, ie. `{{oml myOMLfile $childobj}}`
 * [OSE] added support to chaining `:OML` and `:OSE` tags
 * [Media] added `read` method to convert a `File` into a `url`
+* [DynamicList] added `display_max` flag
 
 #### Bug Fixes
 * [Popup] fix centering after calling `width` or `height` methods
