@@ -27,6 +27,7 @@
         el:_SELECTOR_,  //mandatory
         display:_OBJECT_,  //mandatory, the display object to use, see Display Object
         display_max:_INT_, //optional, max items to display
+        chunks:_INT_, //optional, chunk rendering
         mode:'single|multi|toggle|hit|static|set',  //optional, defaults to 'single',
         reselect:_BOOLEAN_, //Optional, only applicable to 'mode:single', triggers select again even if item is already selected
         reorder:_BOOLEAN_, //Optional, if the user can tap-hold-drag an item to change its position, defaults to false
@@ -358,6 +359,8 @@
 
      list.scroll('id', 'a12345678bgf153');
 
+## Chunks `1.45.0+`
+> If your list is huge, you can use chunk rendering to minimize the performance impact of rendering a huge list in one shot. The list must be `scroll` for chunk rendering. For instance, if your list has 5000 items, you can set to render it by chunks of, say, 200. When the user scrolls at the bottom of the list, another chunk of items of length of 200 will be added at the bottom of the list, and so om and so forth.
 
 ## Events 
 
