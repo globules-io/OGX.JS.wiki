@@ -1,3 +1,8 @@
+# Version 1.46
+### 1.46.0
+
+***
+
 # Version 1.45
 ### 1.45.0
 #### New Features
