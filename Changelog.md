@@ -1,5 +1,10 @@
 # Version 1.46
 ### 1.46.0
+#### New Features
+* [App] `app.splash.hide` method added to manually hide the splash screen
+
+#### Other Changes
+* [Splash] better handling of browser tab becoming blurred while app still at loading screen
 
 ***
 
