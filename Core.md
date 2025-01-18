@@ -52,6 +52,8 @@
           }
      }
 
+> If you are setting `auto_hide : false`, you can later on call `app.splash.hide();` to manually hide the splash screen
+
 ### Exit 
 
 > You can prevent the app from exiting or reloading by setting `false` to exit
