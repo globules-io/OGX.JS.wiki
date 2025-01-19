@@ -151,7 +151,7 @@
 > The difference with `eval` is that `eval` is not passed any parameter and is not permanent. Once the gate has been passed, it is removed.
 
 ### Idle
-> Idle is the maximum time in seconds spent in "tab blur, for a route, when the browser's tab blurs. After which, the route will be automatically reloaded, ignoring and discarding the cached version. This basically ignores the cached version of a URL, if the browser's tab has lost focus for more than X seconds.
+> Idle is the maximum time in seconds spent in "tab blur" (when the browser's tab blurs), for a route. After which, the route will be automatically reloaded, ignoring and discarding the cached version. This basically ignores the cached version of a URL, if the browser's tab has lost focus for more than X seconds.
 
 In router, in `app.json`
 
