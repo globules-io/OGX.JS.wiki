@@ -9,6 +9,7 @@
 
 #### Other Changes
 * [Splash] better handling of browser tab becoming blurred while app still at loading screen
+* [Router] Additional debug messages about `idle`
 
 ***
 
