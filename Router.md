@@ -150,6 +150,24 @@
 
 > The difference with `eval` is that `eval` is not passed any parameter and is not permanent. Once the gate has been passed, it is removed.
 
+### Idle
+> Idle is the maximum time elapsed when the browser's tab blurs after which the route will be automatically reloaded, ignoring and discarding the cached version.
+
+In router, in `app.json`
+
+     "options":{
+          "idle" : true
+     }
+
+In route, in `app.json`
+
+     "mystage/myview":{
+          "idle" : 30
+     }
+
+    
+
+
 ### Reload `1.26.1+`
 > Reload is a short to getting the request and then navigating to the same url again. 
 
