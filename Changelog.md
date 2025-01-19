@@ -3,6 +3,10 @@
 #### New Features
 * [App] `app.splash.hide` method added to manually hide the splash screen
 
+#### Bug Fixes
+* [Router] fixes improper cached route deleted from cache
+* [Router] fixes skipped rendering due to same URL adds URL to history
+
 #### Other Changes
 * [Splash] better handling of browser tab becoming blurred while app still at loading screen
 
