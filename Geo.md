@@ -85,6 +85,14 @@
           __params //Object, optional, optional obj that will be returned in the callback 
      );
 
+> Attempt to convert a partial address into a complete address object
+
+     geo.partialAddressToAddress(
+          __address, //String, partial or complete address
+          __callback, //Function, return callback
+          __params, //Object, optional, optional obj that will be returned in the callback 
+     )
+
 > Attempt to convert a partial address into a country, state, city object
 
      geo.partialAddressToCountryStateCity(
