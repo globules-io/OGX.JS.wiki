@@ -11,6 +11,9 @@
 * [Splash] better handling of browser tab becoming blurred while app still at loading screen
 * [Router] Additional debug messages about `idle`
 
+#### Deprecations
+* [Roulette] the `setData` method has been marked as deprecated, use the `list` method instead
+
 ***
 
 # Version 1.45
