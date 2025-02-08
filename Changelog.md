@@ -3,6 +3,7 @@
 #### New Features
 * [App] `app.splash.hide` method added to manually hide the splash screen
 * [Roulette] added `max_slide` config flag, rolls a maximum of `max_slide` before reaching the proper value
+* [Roulette] added `search` config flag, to lookup and roll to a value
 
 #### Bug Fixes
 * [Router] fixes improper cached route deleted from cache
