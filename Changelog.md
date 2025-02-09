@@ -8,6 +8,7 @@
 #### Bug Fixes
 * [Router] fixes improper cached route deleted from cache
 * [Router] fixes skipped rendering due to same URL adds URL to history
+* [Carousel] fixes `addNode` on empty `Carousel` doesn't get focus
 
 #### Other Changes
 * [Splash] better handling of browser tab becoming blurred while app still at loading screen
