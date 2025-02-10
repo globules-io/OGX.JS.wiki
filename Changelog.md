@@ -14,6 +14,9 @@
 #### Other Changes
 * [Splash] better handling of browser tab becoming blurred while app still at loading screen
 * [Router] Additional debug messages about `idle`
+* [Theme] fix input fields marked as invalid on paste
+
+
 
 #### Deprecations
 * [Roulette] the `setData` method has been marked as deprecated, use the `list` method instead
