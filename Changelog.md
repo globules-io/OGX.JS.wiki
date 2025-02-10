@@ -3,7 +3,8 @@
 #### New Features
 * [App] `app.splash.hide` method added to manually hide the splash screen
 * [Roulette] added `max_slide` config flag, rolls a maximum of `max_slide` before reaching the proper value
-* [Roulette] added `search` config flag, to lookup and roll to a value
+* [Roulette] added `search` and `search_key` config flags, to lookup and roll to a value
+* [Roulette] added `label_key` and `value_key` config flags, to replace deprecated `key`
 
 #### Bug Fixes
 * [Router] fixes improper cached route deleted from cache
@@ -16,6 +17,7 @@
 
 #### Deprecations
 * [Roulette] the `setData` method has been marked as deprecated, use the `list` method instead
+* [Roulette] the `key` flag has been marked as deprecated, use the `label_key` and `value_key` instead
 
 ***
 
