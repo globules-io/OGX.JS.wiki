@@ -3,8 +3,8 @@
 #### New Features
 * [App] `app.splash.hide` method added to manually hide the splash screen
 * [Roulette] added `max_slide` config flag, rolls a maximum of `max_slide` before reaching the proper value
-* [Roulette] added `search` and `search_key` config flags, to lookup and roll to a value
-* [Roulette] added `label_key` and `value_key` config flags, to replace deprecated `key`
+* [Roulette] added `search` and `keys.search` config flags, to lookup and roll to a value
+* [Roulette] added `keys.label` and `keys.value` config flags, to replace deprecated `key`
 
 #### Bug Fixes
 * [Router] fixes improper cached route deleted from cache
