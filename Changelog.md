@@ -10,6 +10,7 @@
 * [Router] fixes improper cached route deleted from cache
 * [Router] fixes skipped rendering due to same URL adds URL to history
 * [Carousel] fixes `addNode` on empty `Carousel`, node doesn't get focus
+* [DynamicList] fixes `noSelection` with array of values as single parameter
 
 #### Other Changes
 * [Splash] better handling of browser tab becoming blurred while app still at loading screen
