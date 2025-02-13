@@ -24,7 +24,8 @@
           enabled:true|false, //default to true
           list:_ARRAY_, //Required, an array of strings or objects
           value:_CURRENT_VALUE_ //Required, the value to display at start
-          key:_STRING_, //Optional
+          keys:_OBJECT_, //Optional, see keys
+          search:_BOOL, //Optional, see search
           display:_DISPLAY_OBJECT_ //Optional,
           mode:_CONSTANT_ //Optional,
           name:_STRING_ //Optional,
@@ -74,11 +75,14 @@
 > We need to set the `key` to _description_ in the config, such as
 
       {...,
-          key:'description',
+          keys:{id:'description'},
           list:[{description:'My house', value:'home', zip:'12345'}, {description:'Soul beater', value:'work', zip:'66666'}]
       }
 
 > Now if we wanted to display one that one field, we should use a display object to tell the component what to render and where to render it
+
+## Keys
+> By default, there are 4 keys: `id`, `label`, `value` and `search`. Adjust the keys depending on your data structure.
 
 ## Modes
 > `Roulette` offers two _roll_ modes, `MODE_REWIND` and `MODE_CLOSEST`. These modes only affect when setting the value through the `val` method. The `prev` and `next` methods are unaffected.
