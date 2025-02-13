@@ -5,6 +5,7 @@
 * [Roulette] added `max_slide` config flag, rolls a maximum of `max_slide` before reaching the proper value
 * [Roulette] added `search` and `keys.search` config flags, to lookup and roll to a value
 * [Roulette] added `keys.label` and `keys.value` config flags, to replace deprecated `key`
+* [Roulette] prevent crash if calling `list` and `val` methods before the component has rendered
 
 #### Bug Fixes
 * [Router] fixes improper cached route deleted from cache
