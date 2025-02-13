@@ -72,7 +72,7 @@
           list:[{description:'My house', value:'home', zip:'12345'}, {description:'Soul beater', value:'work', zip:'66666'}]
       }
 
-> We need to set the `key` to _description_ in the config, such as
+> We need to set the `keys` to _description_ in the config, such as
 
       {...,
           keys:{id:'description'},
@@ -83,6 +83,9 @@
 
 ## Keys
 > By default, there are 4 keys: `id`, `label`, `value` and `search`. Adjust the keys depending on your data structure.
+
+## Search
+> If the `search` flag is set to true, the component appends a search field to lookup for a value. Set `keys.search` to the field that holds the searchable value.
 
 ## Modes
 > `Roulette` offers two _roll_ modes, `MODE_REWIND` and `MODE_CLOSEST`. These modes only affect when setting the value through the `val` method. The `prev` and `next` methods are unaffected.
