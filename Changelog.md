@@ -21,7 +21,7 @@
 
 #### Deprecations
 * [Roulette] the `setData` method has been marked as deprecated, use the `list` method instead
-* [Roulette] the `key` flag has been marked as deprecated, use the `label_key` and `value_key` instead
+* [Roulette] the `key` flag has been marked as deprecated, use the `keys.label` and `keys.value` instead
 
 ***
 
