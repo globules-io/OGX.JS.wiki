@@ -20,8 +20,6 @@
 * [Router] Additional debug messages about `idle`
 * [Theme] fix input fields marked as invalid on paste
 
-
-
 #### Deprecations
 * [Roulette] the `setData` method has been marked as deprecated, use the `list` method instead
 * [Roulette] the `key` flag has been marked as deprecated, use the `keys.label` and `keys.value` instead
