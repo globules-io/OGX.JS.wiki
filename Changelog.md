@@ -13,6 +13,7 @@
 * [Router] fixes skipped rendering due to same URL adds URL to history
 * [Carousel] fixes `addNode` on empty `Carousel`, node doesn't get focus
 * [DynamicList] fixes `noSelection` with array of values as single parameter
+* [Roulette] fixes value doesn't roll back after non full swipe
 
 #### Other Changes
 * [Splash] better handling of browser tab becoming blurred while app still at loading screen
