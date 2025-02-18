@@ -6,6 +6,7 @@
 * [Roulette] added `search` and `keys.search` config flags, to lookup and roll to a value
 * [Roulette] added `keys.label` and `keys.value` config flags, to replace deprecated `key`
 * [Roulette] prevent crash if calling `list` and `val` methods before the component has rendered
+* [Touch] now cancels event on capture if events is cancelable
 
 #### Bug Fixes
 * [Router] fixes improper cached route deleted from cache
