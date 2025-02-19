@@ -165,7 +165,7 @@
      }
 
      //filtering with it
-     array.addFilter('some_property', myCustomFilter, null);
+     array.addFilter('some_property', 'function', myCustomFilter);
 
 
 ## Querying
