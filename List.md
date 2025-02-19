@@ -157,7 +157,7 @@
 >OGX.List also offers the possibility to extend its filtering capabilities by using custom filtering functions. All custom filters must return _true_ or _false_.
 
      //custom filter receiving the value of the filtered property 
-     function myCustomFilter(__item, __val){
+     function myCustomFilter(__item,){
           if(...){
                 return true;
           }
