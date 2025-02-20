@@ -1,3 +1,11 @@
+# Version 1.47
+
+### 1.47.0
+#### New Features
+* [OML] added custom function filtering via `function` keyword support to `Bind`
+
+***
+
 # Version 1.46
 ### 1.46.0
 #### New Features
