@@ -2,7 +2,13 @@
 
 ### 1.47.0
 #### New Features
-* [OML] added custom function filtering via `function` keyword support to `Bind`
+* [OML] added custom function filtering via `function` keyword support to `Bind`, i.e.
+
+     "my_property:Bind": {
+          "object:OSE": "{{uxi my_tags:Tags}}",
+          "function:OSE" : "{{my_global_function}}"
+     }
+
 
 ***
 
