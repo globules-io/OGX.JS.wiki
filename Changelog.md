@@ -2,12 +2,15 @@
 
 ### 1.47.0
 #### New Features
-* [Bind] added custom filtering function via `function` keyword support, i.e.
+* [OML] added custom filtering function via `function` keyword support in `OML`, i.e.
 
       "my_property:Bind": {
           "object:OSE": "{{uxi my_tags:Tags}}",
           "function:OSE" : "{{my_global_function}}"
       }
+
+#### Deprecations
+* [DynamicList] `clear` was marked as deprecated in favor to `wipe` and has been removed
 
 
 ***
