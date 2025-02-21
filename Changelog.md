@@ -12,6 +12,9 @@
 #### Deprecations
 * [DynamicList] `clear` was marked as deprecated in favor to `wipe` and has been removed
 
+#### Components
+* [FlexCells] added `axis` method and `axis_swap` config flag
+
 
 ***
 
