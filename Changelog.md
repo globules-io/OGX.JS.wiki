@@ -13,7 +13,7 @@
 * [DynamicList] `clear` was marked as deprecated in favor to `wipe` and has been removed
 
 #### Components
-* [FlexCells] `1.7.1` added `axis` method and `axis_swap` config flag
+* [FlexCells] `1.7.2` added `axis` method and `axis_swap` config flag
 * [Docker] `1.4.1` fixes bad build
 
 ***
