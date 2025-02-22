@@ -9,6 +9,9 @@
           "function:OSE" : "{{my_global_function}}"
       }
 
+#### Bug Fixes
+* [OML] fixes moving live `Uxi` of type `Html`
+
 #### Deprecations
 * [DynamicList] `clear` was marked as deprecated in favor to `wipe` and has been removed
 
