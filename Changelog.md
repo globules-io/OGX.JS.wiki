@@ -11,6 +11,7 @@
 
 #### Bug Fixes
 * [OML] fixes moving live `Uxi` of type `Html`
+* [Router] fixes route cached on reload, should not cache
 
 #### Deprecations
 * [DynamicList] `clear` was marked as deprecated in favor to `wipe` and has been removed
