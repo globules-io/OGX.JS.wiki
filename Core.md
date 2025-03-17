@@ -34,6 +34,7 @@
           disable_context: bool,
           unique: bool,
           exit: bool,
+          ready: function,
           splash: ... see splash
      }
 
@@ -113,7 +114,14 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
           //false => another instance is already running
      } );  
 
-     
+### Ready `1.47.0+ `  
+
+> Set a callback to be fired when app is ready
+
+     let app = new OGX.App({ready: () => {
+          //app is ready 
+     });
+ 
 
 ## Routing
 
