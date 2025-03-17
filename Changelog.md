@@ -22,6 +22,9 @@
 * [FlexCells] `1.7.2` added `axis` method and `axis_swap` config flag
 * [Docker] `1.4.1` fixes bad build
 
+### Other Changes
+* [Theme] default theme updated to `1.2.4.4`
+
 ***
 
 # Version 1.46
