@@ -8,6 +8,8 @@
           "object:OSE": "{{uxi my_tags:Tags}}",
           "function:OSE" : "{{my_global_function}}"
       }
+* [App] added optional `ready` callback
+
 
 #### Bug Fixes
 * [OML] fixes moving live `Uxi` of type `Html`
