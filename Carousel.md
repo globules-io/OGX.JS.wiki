@@ -162,6 +162,10 @@ __node, __data, __show, __anim, __cb
   
     carousel.empty();
 
+> To get the number of panels `1.47.0+`
+
+    carousel.length();
+
 > To render new children `1.11.0+`
 
     carousel.render(OML, DATA); 
