@@ -25,7 +25,7 @@
 ### Load `1.47.0+`
 > Load an image from URL and return base64 encoded string
 
-   OGX.Media.load('/img/image.png', (__base64) => {});
+    OGX.Media.load('/img/image.png', (__base64) => {});
 
 
      
