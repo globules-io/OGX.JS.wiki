@@ -10,7 +10,7 @@
       }
 * [App] added optional `ready` callback
 * [Carousel] added `length` method to get number of panels
-* [Media] added load method to load and convert from URL an image to base64
+* [Media] added `load` method to load and convert from URL an image to base64
 
 
 #### Bug Fixes
