@@ -9,6 +9,7 @@
           "function:OSE" : "{{my_global_function}}"
       }
 * [App] added optional `ready` callback
+* [Carousel] added `length` method to get number of panels
 
 
 #### Bug Fixes
