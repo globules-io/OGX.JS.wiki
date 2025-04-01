@@ -1,5 +1,11 @@
 # Version 1.47
 
+### 1.47.1
+#### Bug Fixes
+* [Touch] Swipe fix capture
+
+***
+
 ### 1.47.0
 #### New Features
 * [OML] added custom filtering function in `Bind` via `function` keyword support in `OML`, i.e.
