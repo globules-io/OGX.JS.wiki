@@ -4,6 +4,9 @@
 #### Bug Fixes
 * [Touch] Swipe fix capture
 
+#### Other Changes
+* [Display] returns default `display` if `displays` doesn't have requested `display` via `bind`
+
 ***
 
 ### 1.47.0
