@@ -3,6 +3,7 @@
 ### 1.47.2
 #### Bug Fixes
 * [Tree] fix `getTree` JSON circular structure
+* [Tree] fix `deleteItem` Uxi's not deleted wwhen using OML rendering
 
 ***
 
