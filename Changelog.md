@@ -1,5 +1,11 @@
 # Version 1.47
 
+### 1.47.2
+#### Bug Fixes
+* [Tree] fix `getTree` JSON circular structure
+
+***
+
 ### 1.47.1
 #### Bug Fixes
 * [Touch] Swipe fix capture
