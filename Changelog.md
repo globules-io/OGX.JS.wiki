@@ -2,7 +2,7 @@
 
 ### 1.48.0
 #### New Features
-* [Display] added mapping object of values when using `bind`
+* [Display] added mapping (object of mapped values) when using `bind`
 
       //display config
       display: {
