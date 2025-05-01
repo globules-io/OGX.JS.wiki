@@ -2,7 +2,7 @@
 
 ### 1.48.0
 #### New Features
-* [Display] added `mapping` (object of mapped values) when using `bind`
+* [Display] added `mapping` (object of mapped values) when using `bind` (`css`, `oml`, `template` supported)
 
       //bound object (from a list)
       {_id:'some_id', type : 'car', brand: 'Ford', ...}
