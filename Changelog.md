@@ -5,10 +5,10 @@
 * [Display] added `mapping` (object of mapped values) when using `bind`
 
       //display config
-      display: {
+      { display: {
          css: {bind: 'type'},
          mapping: {car: 'auto'}
-      } 
+      }}
 
       //bound object (from a list)
       {_id:'some_id', type : 'car', brand: 'Ford', ...}
