@@ -10,13 +10,16 @@
       //display config
       { 
            display: {
-              css: {bind: 'type',  mapping: {car: 'auto'}}      
+              css: {bind: 'type',  mapping: {car: 'auto'}}
+              template : {bind: 'brand', mapping: {Ford: 'pickup'}} 
            }          
       }      
 
       //returns css class
       'auto'
-    
+
+      //returns template
+      'pickup'  
      
      
    
