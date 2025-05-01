@@ -14,8 +14,8 @@
            }          
       }      
 
-      //returns css
-      '.auto'
+      //returns css class
+      'auto'
     
      
      
