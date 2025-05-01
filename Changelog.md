@@ -4,15 +4,15 @@
 #### New Features
 * [Display] added `mapping` (object of mapped values) when using `bind`
 
+      //bound object (from a list)
+      {_id:'some_id', type : 'car', brand: 'Ford', ...}
+
       //display config
       { 
            display: {
               css: {bind: 'type',  mapping: {car: 'auto'}}      
            }          
-      }
-
-      //bound object (from a list)
-      {_id:'some_id', type : 'car', brand: 'Ford', ...}
+      }      
 
       //returns css
       '.auto'
