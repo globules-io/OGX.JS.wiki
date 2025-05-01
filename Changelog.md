@@ -18,7 +18,7 @@
       //returns css class
       'auto'
 
-      //returns HTML template (as HTML) named
+      //returns HTML template content (templatized) from file named
       'template.pickup.html'    
    
 
