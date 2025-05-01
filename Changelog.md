@@ -20,6 +20,9 @@
 
       //returns HTML template content (templatized) from file named
       'template.pickup.html'    
+
+#### Components
+* [Notifier] 1.2.1 : better handling of animation when clearing and adding
    
 
 ***
