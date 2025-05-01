@@ -22,7 +22,7 @@
       'template.pickup.html'    
 
 #### Components
-* [Notifier] 1.2.1 : better handling of animation when clearing and adding
+* [Notifier] `1.2.1` : better handling of animation when clearing and adding
    
 
 ***
