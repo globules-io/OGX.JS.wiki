@@ -13,7 +13,8 @@
       //bound object (from a list)
       {_id:'some_id', type : 'car', brand: 'Ford', ...}
 
-      //returns .auto css class
+      //returns css
+      '.auto'
     
      
      
