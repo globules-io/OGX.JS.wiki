@@ -111,6 +111,26 @@
         comment: {template: ...}
     }
 
+## Mapping (`1.48.0+`)
+> You can also set a mapping object (of mapped values) when using `bind` (`css`, `oml`, `template` supported)
+
+      //bound object (from a list)
+      {_id:'some_id', type : 'car', brand: 'Ford', ...}
+
+      //display config
+      { 
+           display: {
+              css: {bind: 'type',  mapping: {car: 'auto'}}
+              template : {bind: 'brand', mapping: {Ford: 'pickup'}} 
+           }          
+      }      
+
+      //returns css class
+      'auto'
+
+      //returns HTML template content (templatized) from file named
+      'template.pickup.html'  
+
 
 
 
