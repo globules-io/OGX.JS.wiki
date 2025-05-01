@@ -18,10 +18,8 @@
       //returns css class
       'auto'
 
-      //returns template
-      'pickup'  
-     
-     
+      //returns HTML template named
+      'template.pickup.html'    
    
 
 ***
