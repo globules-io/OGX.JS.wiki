@@ -21,6 +21,8 @@
       //returns HTML template content (templatized) from file named
       'template.pickup.html'    
 
+* [Display] added support to `path` in bind i.e.: `{bind: 'target.type'}`
+
 #### Components
 * [Notifier] `1.2.1` : better handling of animation when clearing and adding
    
