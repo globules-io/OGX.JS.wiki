@@ -25,6 +25,10 @@
 
 #### Components
 * [Notifier] `1.2.1` : better handling of animation when clearing and adding
+
+#### CSS
+* [Theme] `1.2.4.7` : fixes missing class for Roulette
+* [CSS] `1.0.0.232` : fixes missing class for Roulette
    
 
 ***
