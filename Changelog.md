@@ -25,6 +25,9 @@
 * [DynamicList] added `shift_selection` flag, to select multiple items when the `shift` key is pressed, mode must be set to `multi`
 * [List] added `empty` and `size` operators
 
+#### Bug Fixes
+* [DynamicList] fix item not removed from selection after `delete` or `findDelete`
+
 #### Components
 * [Notifier] `1.2.1` : better handling of animation when clearing and adding
 
