@@ -1,5 +1,11 @@
 # Version 1.48
 
+### 1.48.1
+#### Bug Fixes
+* [Form] fix issues with components embedded in form (such as `Tags`) and `json` type when using `toObj` method
+
+***
+
 ### 1.48.0
 #### New Features
 * [Display] added `mapping` (object of mapped values) when using `bind` (`css`, `oml`, `template` supported)
