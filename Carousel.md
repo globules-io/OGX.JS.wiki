@@ -83,30 +83,26 @@
 
 > To show/slide to a view, pass its position 
 
-     carousel.showPanel(_INT_, _ANIM_);
+     carousel.index(_INT_, _ANIM_, _TRIGER_, _FORCE_);
 
 > such as
 
-     carousel.showPanel(3, true);
+     carousel.index(3);
 
 > `_ANIM_` defaults to `true`
 
 
 > To get the current displayed panel
 
-     let current = carousel.val();
-
-> To show a panel given an index
- 
-     carousel.val(_INDEX_);
+     let current = carousel.index();
 
 > Being the same as
 
-     carousel.showPanel(_INDEX_);
+     carousel.index(_INDEX_);
 
 > Show panel given index and trigger change
 
-     carousel.val(_INDEX_, true);
+     carousel.index(_INDEX_, _ANIM_, true);
 
 > To add a panel and render an OML node in it
 __node, __data, __show, __anim, __cb
