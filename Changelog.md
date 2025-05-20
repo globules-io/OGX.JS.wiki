@@ -3,6 +3,7 @@
 ### 1.49.0
 #### Deprecations
 * [Container] `showIndex` was deprecated in favor of `index` and has been removed
+* [Carousel] `showPanel` has been marked as deprecated in favor of `index`
 
 ***
 
