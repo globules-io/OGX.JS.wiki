@@ -91,14 +91,9 @@
 
 > `_ANIM_` defaults to `true`
 
-
 > To get the current displayed panel
 
      let current = carousel.index();
-
-> Being the same as
-
-     carousel.index(_INDEX_);
 
 > Show panel given index and trigger change
 
