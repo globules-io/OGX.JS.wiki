@@ -1,3 +1,11 @@
+# Version 1.49
+
+### 1.49.0
+#### Deprecations
+* [Container] `showIndex` was deprecated in favor of `index` and has been removed
+
+***
+
 # Version 1.48
 
 ### 1.48.1
