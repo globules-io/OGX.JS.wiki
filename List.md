@@ -113,6 +113,8 @@
      'substr' //Substring mode, equal to, expects value to be array [_from_, _to_, _niddle_]
      'regex' //Regex match
      'exist' //if the property exists
+     'empty' //if the array is empty
+     'size' //if the array is of size
 
 >OGX.JS also supports filtering over _dates_ and _date-time_ objects (as string). For instance, to filter all people registered between the 2017-01-01 and 2017-01-04 (not inclusive), do
 
