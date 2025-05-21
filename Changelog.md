@@ -1,6 +1,10 @@
 # Version 1.49
 
 ### 1.49.0
+#### New Feaures
+* [Carousel] now supports a mix of `Uxi` and non-instantiated `Html` (Html `instance` flag was previously needed)
+
+
 #### Deprecations
 * [Container] `showIndex` was deprecated in favor of `index` and has been removed
 * [Carousel] `showPanel` has been marked as deprecated in favor of `index`
