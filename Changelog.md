@@ -4,6 +4,7 @@
 #### New Feaures
 * [Uxi] `observeOnce` is now overridable, can be called in a loop and will cancel previous observer
 * [Carousel] now supports a mix of `Uxi` and non-instantiated `Html` (Html `instance` flag was previously needed)
+* [List] `read` now accepts arguments in a different order than specified when caching
 
 
 #### Deprecations
