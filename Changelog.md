@@ -1,3 +1,14 @@
+# Version 1.50
+
+### 1.50.0
+#### New Features
+* [Media] added `toFile` method to convert a `base64` encoded media to a File object
+
+#### Deprecations
+* [Media] previously deprecated methods have been removed
+
+***
+
 # Version 1.49
 
 ### 1.49.0
