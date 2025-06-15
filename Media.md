@@ -27,6 +27,12 @@
 
     OGX.Media.load('/img/image.png', (__base64) => {});
 
+### toFile `1.50.0+`
+> Convert a base64 encoded media to a File object
+
+    const file = OGX.Media.toFile('data:image/png;base64,...', 'mypic.png');
+ 
+
 
      
 
