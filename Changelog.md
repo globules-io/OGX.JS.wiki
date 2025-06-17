@@ -6,7 +6,7 @@
 * [Media] added optional error callback to `read` method, such as `OGX.Media.read(file, success_cb, error_cb);`
 
 #### Bug Fixes
-* [Carousel] fix `render` not focusing nodes
+* [Carousel] fix `render` not focusing nodes on focused Carousel
 
 #### Deprecations
 * [Media] previously deprecated methods have been removed
