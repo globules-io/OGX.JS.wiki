@@ -5,6 +5,9 @@
 * [Media] added `toFile` method to convert a `base64` encoded media to a `File` object
 * [Media] added optional error callback to `read` method, such as `OGX.Media.read(file, success_cb, error_cb);`
 
+#### Bug Fixes
+* [Carousel] fix `render` not focusing nodes
+
 #### Deprecations
 * [Media] previously deprecated methods have been removed
 
