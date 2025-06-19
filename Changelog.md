@@ -13,6 +13,7 @@
 
 #### Deprecations
 * [Media] previously deprecated methods have been removed
+* [Scroller] `scroll_callback` config attribute was deprecated and has been removed
 
 ***
 
