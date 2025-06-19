@@ -7,6 +7,7 @@
 
 #### Bug Fixes
 * [Carousel] fix `render` not focusing nodes on focused Carousel
+* [Scroller] fix not always triggering `BOTTOM` event if content is not pixel perfect
 
 #### Other Changes
 * [Form] `unbindAll` better performance
