@@ -8,6 +8,9 @@
 #### Bug Fixes
 * [Carousel] fix `render` not focusing nodes on focused Carousel
 
+#### Other Changes
+* [Form] `unbindAll` better performance
+
 #### Deprecations
 * [Media] previously deprecated methods have been removed
 
