@@ -11,7 +11,7 @@
 
 #### Other Changes
 * [Form] `unbindAll` better performance
-* [Uxi] better handling of resize tree
+* [Uxi] better handling of `resize` tree
 
 #### Deprecations
 * [Media] previously deprecated methods have been removed
