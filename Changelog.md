@@ -11,10 +11,15 @@
 
 #### Other Changes
 * [Form] `unbindAll` better performance
+* [Uxi] better handling of resize tree
 
 #### Deprecations
 * [Media] previously deprecated methods have been removed
 * [Scroller] `scroll_callback` config attribute was deprecated and has been removed
+
+#### Components
+* [FlexCells] `1.7.3` : fix cell resizing not propagated
+* [Notifier] `1.2.2` : minor queue handling tweak
 
 ***
 
