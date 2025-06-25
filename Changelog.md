@@ -16,6 +16,7 @@
 #### Deprecations
 * [Media] previously deprecated methods have been removed
 * [Scroller] `scroll_callback` config attribute was deprecated and has been removed
+* [Calendar] setting up `layout` and `engine` as non object was deprecated and has been removed
 
 #### Components
 * [FlexCells] `1.7.3` : fix cell resizing not propagated
