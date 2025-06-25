@@ -180,7 +180,7 @@
 
           //Optional, a html method that returns the layout an HTML string, defaults to empty string
           this.html = function(__date, __engine, __options){
-               return '';
+               return __engine(__date, __options);
           };
 
           //Optional, a value method that return an object containing the increment value, default to the following
