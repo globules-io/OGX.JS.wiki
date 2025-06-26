@@ -8,6 +8,7 @@
 #### Bug Fixes
 * [Carousel] fix `render` not focusing nodes on focused Carousel
 * [Scroller] fix not always triggering `BOTTOM` event if content is not pixel perfect
+* [StackedTree] fix erroneous `css` class added from `display` calculation when no `css` is set
 
 #### Other Changes
 * [Form] `unbindAll` better performance
