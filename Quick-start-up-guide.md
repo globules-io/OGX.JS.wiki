@@ -74,6 +74,7 @@
         }
     },
 
+
 > From now on, you can create more Views and Routes and when you navigate to a new route, the View will always be instanced in the `#view` placeholder (div)
 
 ## Create a route to your view
@@ -90,6 +91,12 @@
             }
         }
      }
+
+> Set the default index route for your app, in routing
+
+     "routing": {
+          "index": "mystage/index"
+      }
 
 > Now when the app is loaded, it will automatically go to `mystage/index`. 
 
