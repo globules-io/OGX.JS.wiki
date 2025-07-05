@@ -69,10 +69,8 @@
 
      "vapps": {
         "mystage:Stages.MyStage": {
-            "template": "MyStage",
-            "use": true,
-            "placeholder": "#view",
-            "home": "index"
+            "template": "MyStage",  
+            "placeholder": "#view"
         }
     },
 
