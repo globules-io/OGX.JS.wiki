@@ -128,18 +128,6 @@
 
      calendar.layout();
 
-### `1.20.0+`
-> Calendar layout and engine setup format has changed to allow custom parameters to a built-in layouts, without the need to create a custom layout. Before 1.20, only the engine could receive data via a config object
-
-    {"layout":"WEEK_DAYS", "engine":"CUSTOM_ENGINE", "config":{}}
-
-> Since 1.20, both the layout and engine can be passed a custom object. The layout and the engine must be declared by name now.
-
-    {
-          "layout":{"name":"WEEK_DAYS", "config":{"format":"YYYY"}}, 
-          "engine":{"name":"CUSTOM_ENGINE", "config":{}}
-    }
-
 ### Change layouts `1.19.0+`
 
 > You can change on the fly the layouts configuration 
