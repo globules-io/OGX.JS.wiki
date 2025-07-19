@@ -1,3 +1,11 @@
+# Version 1.51
+
+### 1.51.0
+#### Other Changes
+* [DynamicList] behavior change, item is now removed from selection when item is filtered out
+
+***
+
 # Version 1.50
 
 ### 1.50.0
