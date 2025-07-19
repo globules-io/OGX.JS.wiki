@@ -1,8 +1,8 @@
 # Version 1.51
 
 ### 1.51.0
-#### Other Changes
-* [DynamicList] behavior change, item is now removed from selection when item is filtered out
+#### New Features
+* [DynamicList] added `filter_remove_selection` flag, if set to `true`, selected items that are filtered out are removed from selection. Defaults to `true`.
 
 ***
 
