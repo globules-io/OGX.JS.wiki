@@ -40,7 +40,7 @@
         selection:_ARRAY //optional, an array of values from the key, of each element to select. Requires setting key.
         no_selection:_OBECT_ //optional, an object to define what items cannot be selected,
         shift_selection:_BOOL_ //optional, select items in a group when pressing the shift key, mode must be 'multi',
-        filter_remove_selection: _BOOL_ //optional, remove the items from selection that are filtered out
+        filter_remove_selection: _BOOL_ //optional, remove the items from selection that are filtered out, defaults to `true`
         callbacks: _OBECT_  //optional, see callbacks
     };
 
