@@ -3,6 +3,7 @@
 ### 1.51.0
 #### New Features
 * [DynamicList] added `filter_remove_selection` flag, if set to `true`, selected items that are filtered out are removed from selection. Defaults to `true`.
+* [Roulette] can now be instantiated without `list` (will skip rendering)
 
 ***
 
