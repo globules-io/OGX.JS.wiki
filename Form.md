@@ -63,7 +63,7 @@
 
       {
           el:_SELECTOR_, //Mandatory, the selector
-          fields:_OBJ_, //Mandatory, property/field pairs
+          fields:_OBJ_, //Optional, property/field pairs
           allowed:false, //Optional, see fields
           forbidden:false, //Optional, see fields         
           change_cb:_FUNCTION_, //Optional, callback fired upon change
