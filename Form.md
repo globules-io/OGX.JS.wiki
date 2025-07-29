@@ -63,8 +63,9 @@
 
       {
           el:_SELECTOR_, //Mandatory, the selector
+          fields:_OBJ_, //Mandatory, property/field pairs
           allowed:false, //Optional, see fields
-          forbidden:false, //Optional, see fields
+          forbidden:false, //Optional, see fields         
           change_cb:_FUNCTION_, //Optional, callback fired upon change
           submit_cb:_FUNCTION_ //Optional, callback fired upon submit,
           validate:_BOOL_, //Optional, validates the form on submit,
