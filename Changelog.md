@@ -8,7 +8,7 @@
 * [Form] now treats `required` fields of length `0` as invalid
 
 #### Other Changes
-* [CLI] `1.19.0` : `ogx build release [password]` now automatically sets the production version of OGX.JS, `restore` sets the dev version
+* [CLI] `1.19.0` : `ogx build release [password]` now automatically uses the production version of OGX.JS, `ogx build restore [password]` uses the development version
 
 
 ***
