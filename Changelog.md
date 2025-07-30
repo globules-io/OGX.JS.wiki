@@ -7,6 +7,10 @@
 * [Form] added `gather` flag in form config (via `bindForm`), if `true`, `change_cb` will return found fields in the form element not defined in `fields` attribute of the form config anyway, defaults to `false`
 * [Form] now treats `required` fields of length `0` as invalid
 
+#### Other Changes
+* [CLI] `1.19.0` : `ogx build release [password]` now automatically sets the production version of OGX.JS, `restore` sets the dev version
+
+
 ***
 
 # Version 1.50
