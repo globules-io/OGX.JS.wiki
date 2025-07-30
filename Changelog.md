@@ -5,7 +5,7 @@
 * [DynamicList] added `filter_remove_selection` flag, if set to `true`, selected items that are filtered out are removed from selection. Defaults to `true`.
 * [Roulette] can now be instantiated without `list` (will skip rendering)
 * [Form] added `gather` flag in form config (via `bindForm`), if `true`, `change_cb` will return found fields in the form element not defined in `fields` attribute of the form config anyway, defaults to `false`
-* [Form] now treats `required` fields of length 0 as invalid
+* [Form] now treats `required` fields of length `0` as invalid
 
 ***
 
