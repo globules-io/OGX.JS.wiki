@@ -132,9 +132,9 @@
 
 #### Options
 
-> Available options are `history` and `reload`. If you don't pass any options, it defaults to
+> Available options are `history` `reload` and `data`. If you don't pass any options, it defaults to
 
-     {history:true, reload:false}
+     {history:true, reload:false, data:null}
 
 > `reload` is only considered when the target url is the same as the current url. By default, the application will ignore going to the same route unless `reload` is set to `true`
 
