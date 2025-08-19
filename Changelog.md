@@ -9,6 +9,7 @@
 
 #### Other Changes
 * [CLI] `1.19.0` : `ogx build release [password]` now automatically uses the production version of OGX.JS, `ogx build restore [password]` uses the development version
+* [Theme] `1.2.4.9` : fixes light theme images
 
 
 ***
