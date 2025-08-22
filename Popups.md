@@ -358,8 +358,8 @@
 
 ## Move
 
-    app.centerPopup(_ID_);
-    app.movePopup(_ID_, _X_, _Y_);
+    mypopup.center();
+    mypopup.move(_X_, _Y_);
 
 > Note that is your popup has _center_ set to _true_, the popup will always recenter on its own. Also note that if the popup size was initially defined as a relative value (%), then the popup will also resize when the interface resizes.
 
