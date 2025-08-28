@@ -163,9 +163,7 @@ In route, in `app.json`
 
      "mystage/myview":{
           "idle" : 30
-     }
-
-    
+     }    
 
 
 ### Reload `1.26.1+`
@@ -186,6 +184,11 @@ In route, in `app.json`
 > Find if the current route has been cached
 
     const bool = app.router.isCached();
+
+### add
+> Push a URL to the history
+
+  app.router.add('/private/myroute');
 
 ### Popstate `1.42.0+`
 > You can also manage the popstate event by adding a callback 
