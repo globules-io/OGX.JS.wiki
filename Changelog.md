@@ -7,8 +7,11 @@
 * [Form] added `gather` flag in form config (via `bindForm`), if `true`, `change_cb` will return found fields in the form element not defined in `fields` attribute of the form config anyway, defaults to `false`
 * [Form] now treats `required` fields of length `0` as invalid
 
+#### Bug Fixes
+* [OML] fix created children of Uxi focused when node is blurred when using `OGX.OML.render`
+
 #### Components
-* [FlipBook] `1.0.0` : new `FlipBook` component
+* [FlipBook] `1.3.1` : new `FlipBook` component
 
 #### Other Changes
 * [CLI] `1.19.0` : `ogx build release [password]` now automatically uses the production version of OGX.JS, `ogx build restore [password]` uses the development version
