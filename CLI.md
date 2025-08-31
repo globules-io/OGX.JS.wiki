@@ -324,11 +324,11 @@
 #### FTP `1.20.0`
 > To deploy a build via a FTP server, in the root folder
 
-     ogx deploy ftp username:password@ipaddress:port path
+     ogx deploy ftp username:password@host:port path
 
 > To save the info of the FTP server
 
-     ogx deploy ftp username:password@ipaddress:port path --save
+     ogx deploy ftp username:password@host:port path --save
 
 > Then later you can just type
 
@@ -336,11 +336,13 @@
 
 > Or you can specify a name
 
-     ogx deploy ftp username:password@ipaddress:port path --save uat
+     ogx deploy ftp username:password@host:port path --save uat
 
 > Then later you can just type
 
      ogx deploy ftp uat
+
+> Note that for certain hosts configuration, you might need to set `username` as `host|username`
 
 > Example
  
