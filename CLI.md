@@ -294,9 +294,58 @@
 
 ### Deploy
 
-> To deploy a build to a device
+#### ADB
+> To deploy a build to an android device via adb
 
-     ogx deploy android debug
+     ogx deploy adb debug
+
+#### Local / Mounted Drive `1.20.0`
+> To deploy a build on a local or remote drive
+
+   ogx deploy local E:/some_folder
+
+> To deploy a build on a local or remote drive and save the path
+
+   ogx deploy local E:/some_folder --save
+
+> Then later you can ust use
+
+   ogx deploy local
+
+> Or you can specify a name
+
+   ogx deploy local E:/some_folder --save server
+
+> Then later you can just type
+
+   ogx deploy ftp server
+
+
+#### FTP `1.20.0`
+> To deploy a build via a FTP server, in the root folder
+
+   ogx deploy ftp username:password@ipaddress:port path
+
+> To save the info of the FTP server
+
+   ogx deploy ftp username:password@ipaddress:port path --save
+
+> Then later you can just type
+
+   ogx deploy ftp
+
+> Or you can specify a name
+
+   ogx deploy ftp username:password@ipaddress:port path --save uat
+
+> Then later you can just type
+
+   ogx deploy ftp uat
+
+> Example
+ 
+   ogx deploy ftp test:test@localhost:21 /
+ 
 
 ## Workflow
 
