@@ -302,49 +302,49 @@
 #### Local / Mounted Drive `1.20.0`
 > To deploy a build on a local or remote drive
 
-   ogx deploy local E:/some_folder
+     ogx deploy local E:/some_folder
 
 > To deploy a build on a local or remote drive and save the path
 
-   ogx deploy local E:/some_folder --save
+     ogx deploy local E:/some_folder --save
 
 > Then later you can ust use
 
-   ogx deploy local
+     ogx deploy local
 
 > Or you can specify a name
 
-   ogx deploy local E:/some_folder --save server
+     ogx deploy local E:/some_folder --save server
 
 > Then later you can just type
 
-   ogx deploy ftp server
+     ogx deploy ftp server
 
 
 #### FTP `1.20.0`
 > To deploy a build via a FTP server, in the root folder
 
-   ogx deploy ftp username:password@ipaddress:port path
+     ogx deploy ftp username:password@ipaddress:port path
 
 > To save the info of the FTP server
 
-   ogx deploy ftp username:password@ipaddress:port path --save
+     ogx deploy ftp username:password@ipaddress:port path --save
 
 > Then later you can just type
 
-   ogx deploy ftp
+     ogx deploy ftp
 
 > Or you can specify a name
 
-   ogx deploy ftp username:password@ipaddress:port path --save uat
+     ogx deploy ftp username:password@ipaddress:port path --save uat
 
 > Then later you can just type
 
-   ogx deploy ftp uat
+     ogx deploy ftp uat
 
 > Example
  
-   ogx deploy ftp test:test@localhost:21 /
+     ogx deploy ftp test:test@localhost:21 /
  
 
 ## Workflow
