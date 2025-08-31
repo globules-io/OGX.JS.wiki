@@ -369,7 +369,7 @@
 
 > Optionaly, you can deploy the build to a remote server (in `/mywebsite/root`)
 
-    ogx deploy ftp username:password@domain.com:21 /mywebsite/root
+     ogx deploy ftp username:password@domain.com:21 /mywebsite/root
 
 > To restore a non encrypted release build into workable files
 
