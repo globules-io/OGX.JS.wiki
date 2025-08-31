@@ -318,7 +318,7 @@
 
 > Then later you can just type
 
-     ogx deploy ftp server
+     ogx deploy local server
 
 
 #### FTP `1.20.0`
