@@ -95,7 +95,7 @@ The component can display different containers based on scopes. To use scoping, 
 meaning the component will display all containers that match the _admin_ OR _finance_ scope. If a node or container does not possess any of the scope, it won't display. You can of course update the scope of the component on the fly using _setScope_
 
 ## Example
-Here is an example of a configuration for the component.
+> Here is an example of a configuration for the component, when using a list
 
      let config = {
           el:'#mydiv', 
@@ -111,3 +111,18 @@ Here is an example of a configuration for the component.
       }
 
       let list = this.create('NestList', config);
+
+> Here is an example of a configuration for the component, when using `node:OM`
+
+      let config = {        
+          "list" : [{"title":"A"}, {"title":"B"}],
+          "node:OML": [
+                 {
+                      "default:Templates.TemplateA:{}
+                 },
+                 {
+                      "default:Templates.TemplateN:{}
+                 }
+           ]
+
+
