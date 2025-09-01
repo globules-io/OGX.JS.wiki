@@ -119,10 +119,10 @@ meaning the component will display all containers that match the _admin_ OR _fin
               "list" : [{"title":"A"}, {"title":"B"}],
               "node:OML": [
                  {
-                      "default:Templates.TemplateA:{}
+                      "default:Templates.TemplateA":{}
                  },
                  {
-                      "default:Templates.TemplateN:{}
+                      "default:Templates.TemplateN":{}
                  }
            ]
       };
