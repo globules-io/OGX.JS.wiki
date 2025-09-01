@@ -112,11 +112,12 @@ meaning the component will display all containers that match the _admin_ OR _fin
 
       let list = this.create('NestList', config);
 
-> Here is an example of a configuration for the component, when using `node:OM`
+> Here is an example of a configuration for the component, when using `OML`
 
-      let config = {        
-          "list" : [{"title":"A"}, {"title":"B"}],
-          "node:OML": [
+      let oml = {
+          "default:NestList":{     
+              "list" : [{"title":"A"}, {"title":"B"}],
+              "node:OML": [
                  {
                       "default:Templates.TemplateA:{}
                  },
@@ -124,5 +125,6 @@ meaning the component will display all containers that match the _admin_ OR _fin
                       "default:Templates.TemplateN:{}
                  }
            ]
+      };
 
 
