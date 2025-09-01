@@ -125,6 +125,8 @@ meaning the component will display all containers that match the _admin_ OR _fin
                       "default:Templates.TemplateN":{}
                  }
            ]
-      };
+      };  
+
+      OGX.OML.render(this, oml);
 
 
