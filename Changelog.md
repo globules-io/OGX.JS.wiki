@@ -6,7 +6,7 @@
 * [Roulette] can now be instantiated without `list` (will skip rendering)
 * [Form] added `gather` flag in form config (via `bindForm`), if `true`, `change_cb` will return found fields in the form element not defined in `fields` attribute of the form config anyway, defaults to `false`
 * [Form] now treats `required` fields of length `0` as invalid
-* [Router] `popstate` method now returns `url` and data `object`
+* [Router] `onpopstate` callback now passes`url` and data `object`
 
 #### Bug Fixes
 * [OML] fix created children of Uxi focused when node is blurred when using `OGX.OML.render`
