@@ -193,7 +193,7 @@ In route, in `app.json`
 ### Popstate `1.42.0+`
 > You can also manage the popstate event by adding a callback 
 
-     app.router.onpopstate = (__url) => {
+     app.router.onpopstate = (__url, __data) => {
            //if you want to deal with capture that event, return true
            if(__url.indexOf('...') !== -1){
                 return true;
