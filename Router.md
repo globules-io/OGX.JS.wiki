@@ -183,12 +183,12 @@ In route, in `app.json`
 ### isCached `1.39.0+`
 > Find if the current route has been cached
 
-    const bool = app.router.isCached();
+     const bool = app.router.isCached();
 
 ### add
 > Push a URL to the history
 
-  app.router.add('/private/myroute');
+     app.router.add('/private/myroute');
 
 ### Popstate `1.42.0+`
 > You can also manage the popstate event by adding a callback 
