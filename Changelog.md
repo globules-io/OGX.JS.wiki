@@ -1,5 +1,6 @@
 # Version 1.52
 ### 1.52.0
+
 #### Deprecations
 * [Router] `app.router.onpopstate` function now only passed 1 argument which is the `request`
 
