@@ -75,6 +75,10 @@
      "node:OML":"myOMLFile"
      "node:OML":"{{oml myOMLFile}}"
 
+> Subfiles can also target custom selectors. The custom selector will be added to the top node of the file.
+
+     "default .myselector:OML" : "myOMLFile"
+
 > Reusing the previous 
 
      {"#myDiv:Templates.MyTemplate":{
