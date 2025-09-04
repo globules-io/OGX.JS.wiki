@@ -13,11 +13,11 @@
 
 > First load of the app, window is the URL request upon a hard GET, for instance, if you app was bookmarked at a certain route/url, and the user loaded with app with `/app#some_stage/some_route`
 
-     {route: {…}, url: 'default_stage/default_route', origin: null, window: 'some_stage/some_route'}
+     {route: {…}, url: 'default_stage/default_route', origin: null, window: 'some_stage/some_route', data: {...} }
 
 > When you navigate with `goto` within the app
 
-     {route: {…}, url: 'some_stage/some_route', origin: 'default_stage/default_route', window: false}
+     {route: {…}, url: 'some_stage/some_route', origin: 'default_stage/default_route', window: false, data: {...}}
 
 ### Options
 
