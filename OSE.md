@@ -17,7 +17,7 @@
 
 > Variables starting with `$` refer to an optional `data object`.
 
-> Variables starting with `%` refer to the `route's data object`.
+> Variables starting with `%` refer to the `request's data object`.
 
 > Variables starting with `#` refer to `global variables`.   
 
