@@ -193,6 +193,8 @@ In route, in `app.json`
 ### Popstate `1.42.0+`
 > You can also manage the popstate event by adding a callback 
 
+> Deprecated : multiple parameters
+
      app.router.onpopstate = (__url, __data) => {
            //if you want to deal with capture that event, return true
            if(__url.indexOf('...') !== -1){
@@ -200,6 +202,17 @@ In route, in `app.json`
            }
            return false;
      };
+
+> Since 1.52.0, the request is returned
+
+     app.router.onpopstate = (__request) => {
+           //if you want to deal with capture that event, return true
+           if(__request.url.indexOf('...') !== -1){  
+                return true;
+           }
+           return false;
+     };
+
 
 > Returning `true` would mean that you handle at this moment the user going back in the history with the back button, and not the router, besides settings up the previous URL. That also means that the rendering of that URL is handled by the `onpopstate` callback and the router does not render an actual route, if that callback returns `true`.
 
