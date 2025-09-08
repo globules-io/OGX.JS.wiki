@@ -1,5 +1,7 @@
 # Version 1.52
 ### 1.52.0
+> 1.52.x might be the last version 1 of OGX.JS as we have started rewriting the core. No new features are expected anymore for v1, only bug fixes
+
 #### New Features
 * [OML] now supports custom selector when linking `OML` files
 
