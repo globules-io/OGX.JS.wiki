@@ -5,6 +5,15 @@
 
 #### Deprecations
 * [Router] `app.router.onpopstate` function now only passed 1 argument which is the `request`
+* [Data] `merge` now expect `overwrite`, `strict`, `copy` parameters as an object `{ overwrite: boolean, strict: boolean, copy: boolean }`
+* [Data] `weld` now expect `overwrite`, `strict`, `copy` parameters as an object `{ overwrite: boolean, strict: boolean, copy: boolean }`
+* [App] `config.theater` as `boolean` is now deprecated, use `config.theater: {enabled: boolean}`
+* [App] `config.views` as been deprecated with no replacement
+* [App] `config.popups` as been deprecated and moved to `config.defaults.popup`
+* [App] `config.overlays` as been deprecated and moved to `config.defaults.overlay`
+* [App] `config.stages` as been deprecated and moved to `config.defaults.stage`
+* [App] `config.windows` as been deprecated and moved to `config.defaults.window`
+
 
 
 ***
