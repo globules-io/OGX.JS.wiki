@@ -2,8 +2,8 @@
 
 ## Methods
 
-     OGX.Data.merge(__master, __slave, __overwrite, __copy, __strict);
-     OGX.Data.weld(__master, __slave, __overwrite, __copy);
+     OGX.Data.merge(__master, __slave, __options);
+     OGX.Data.weld(__master, __slave, __options);
      OGX.Data.diff(__master, __slave, __strict);
      OGX.Data.adiff(__arrayA, __arrayB);
      OGX.Data.same(__objectA, __objectB, __deep);
@@ -27,20 +27,22 @@
 
 ### Merge
 
-> The `merge` method merges two objects into one, by appending to the master object the slave's properties . If the `__override` flag is set to `true` and the same properties are found in both objects, the slave's properties/values will override the master's.
-> The `__copy` flag, if set to `true`, returns a copy of the master object, leaving the master object untouched.
-> If the `__strict` flag is set to `true`, only existing properties of the master slave will be updated.
+> The `merge` method merges two objects into one, by appending to the master object the slave's properties.
+> Default options are `{ overwrite: false, strict: false, copy: false }`
+> If the `overwrite` flag is set to `true` and the same properties are found in both objects, the slave's properties/values will override the master's.
+> The `copy` flag, if set to `true`, returns a copy of the master object, leaving the master object untouched.
+> If the `strict` flag is set to `true`, only existing properties of the master slave will be updated.
 
-     let new_object = OGX.Data.merge(objectA, objectB, true, true, false);
+     let new_object = OGX.Data.merge(objectA, objectB, options);
 
 > Note that merge will only consider a single level/depth of properties. For deep merging, use the `weld` method.
 
 
 ### Weld
 
-> Similar to `merge` but with deep update as `merge` only supports a single depth. The `weld` method does not support the `__strict` flag.
+> Similar to `merge` but with deep update as `merge` only supports a single depth. The `weld` method does not support the `strict` flag.
 
-     let new_object = OGX.Data.weld(objectA, objectB, true, true);
+     let new_object = OGX.Data.weld(objectA, objectB, options);
 
 
 ### diff `1.9.5+`
