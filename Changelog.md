@@ -1,5 +1,5 @@
 # Version 2.0
-> This new major version of OGX.JS is a complete core rewrite, while keeping complete backward compatibility.
+> This new major version of OGX.JS is a complete core rewrite, while keeping a fair backward compatibility.
 
 ***
 
