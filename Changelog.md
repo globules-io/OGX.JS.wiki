@@ -1,7 +1,7 @@
 # Version 1.52
 ### 1.52.0
 #### New Features
-* [OML] now support custom selector when linking OML files
+* [OML] now supports custom selector when linking `OML` files
 
 #### Deprecations
 * [Router] `app.router.onpopstate` function now only passed 1 argument which is the `request`
