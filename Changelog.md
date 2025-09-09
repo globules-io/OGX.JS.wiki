@@ -1,5 +1,11 @@
 # Version 2.0
-> This new major version of OGX.JS is a complete core rewrite, while keeping a fair backward compatibility. New features TBA.
+> This new major version of OGX.JS is a complete core rewrite, while keeping a fair backward compatibility.
+
+### New Features
+* No dependency
+* Typescript support
+* Reduced size
+* Faster rendering
 
 ***
 
