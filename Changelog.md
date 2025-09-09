@@ -3,7 +3,7 @@
 
 ### Features
 * Open Source
-* No dependency
+* No engine dependency
 * Typescript support
 * Reduced size
 * Faster rendering
