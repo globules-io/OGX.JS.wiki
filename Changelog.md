@@ -1,10 +1,7 @@
 # Version 2.0
 > This new major version of OGX.JS is a complete core rewrite, while keeping a fair backward compatibility.
 
-[OGX.Engine Homepage]( https://github.com/globules-io/OGX.Engine)
-
 ### Features
-* Open Source
 * No engine dependency
 * Typescript support
 * Reduced size
