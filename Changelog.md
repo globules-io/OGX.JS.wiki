@@ -6,6 +6,7 @@
 * Typescript support
 * Reduced size
 * Faster rendering
+* Core without components
 * All components installable from CLI
 
 ***
