@@ -10,7 +10,7 @@
 ***
 
 # Version 1.52
-> 1.52.x is the last version 1 of OGX.JS as we have started rewriting the core. No new features are expected anymore for v1, only bug fixes. Some deprecations are however necessary for a smooth transition to v2.
+> 1.52.x is the last version OGX.JS v1, as we have started rewriting the core. No new features are expected anymore for v1, only bug fixes. Some deprecations are however necessary for a smooth transition to v2.
 
 ### 1.52.1
 #### Bug Fixes
