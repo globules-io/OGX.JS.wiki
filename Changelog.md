@@ -17,7 +17,6 @@
 #### Bug Fixes
 * [Carousel] fix wrong position after panel remove
 
-
 ### 1.52.0
 #### New Features
 * [OML] now supports custom selector when linking `OML` files
