@@ -107,6 +107,10 @@
           "oml" : { ... }
      }
 
+> Or you can clear the entire cache at once
+
+     app.router.clearCache();
+
 #### Live Controls
 > Starting at version `1.43.0`, you can change the caching of the current route
 
