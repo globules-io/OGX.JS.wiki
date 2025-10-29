@@ -16,6 +16,7 @@
 ### 1.52.2
 #### Bug Fixes
 * [OML] fix `*:Uxi` not targeting proper element in rare complex cases when using `lookup`
+* [OML] fix `focus` always called on non visible `Uxi` after recursive creation
 
 ### 1.52.1
 #### Bug Fixes
