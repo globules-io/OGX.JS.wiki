@@ -17,6 +17,9 @@
 #### Bug Fixes
 * [Carousel] fix panel not focused after panel remove
 
+#### Components
+* [FlipBook] `1.4.1` : prevent z-index mess up
+
 ### 1.52.2
 #### Bug Fixes
 * [OML] fix `*:Uxi` not targeting proper element in rare complex cases when using `lookup`
