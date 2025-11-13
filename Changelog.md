@@ -17,6 +17,7 @@
 #### Bug Fixes
 * [Carousel] fix panel not focused after panel remove
 * [DynamicList] fix `onRender` callback not called if list is filtered and length is 0
+* [Point] fix `Point` not init on `sleeping` `Uxi`
 
 #### Components
 * [FlipBook] `1.4.1` : prevent z-index mess up
