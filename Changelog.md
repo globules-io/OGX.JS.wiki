@@ -21,6 +21,7 @@
 
 #### Components
 * [FlipBook] `1.4.1` : prevent z-index mess up
+* [FlexCells] `1.9.0` : can now specify a custom class to target a cell via `config.target`
 
 ***
 
