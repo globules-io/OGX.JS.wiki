@@ -13,6 +13,12 @@
 # Version 1.52
 > 1.52.x is the last version OGX.JS v1, as we have started rewriting the core. No new features are expected anymore for v1, only bug fixes. Some deprecations are however necessary for a smooth transition to v2.
 
+### 1.52.4
+#### Bug Fixes
+* [DynamicList] fix updating `key` at runtime via `key` method
+
+***
+
 ### 1.52.3
 #### Bug Fixes
 * [Carousel] fix panel not focused after panel remove
