@@ -16,6 +16,7 @@
 ### 1.52.4
 #### Bug Fixes
 * [DynamicList] fix updating `key` at runtime via `key` method
+* [DynamicList] better handling of `selection` from config
 
 #### Components
 * [FlipBook] `1.4.2` : prevent flipping while batch flipping
