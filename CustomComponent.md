@@ -13,16 +13,16 @@
            this.construct = function(){};  
 
            //called when the component appears on screen, and/or parent been enabled
-           this.enable = function(){};
+           this.onFocus = function(){};
 
            //called when the component disappears off screen, and/or parent been disabled
-           this.disable = function(){}; 
+           this.onBlur = function(){}; 
 
            //called when the component is enabled or disabled, clone method
            this.ux = function(boolean){};
 
            //called when the parent resizes
-           this.resize = function(){};
+           this.onResze = function(){};
 
            //called when the component is destroyed by the framework
            this.destroy = function(){};         
