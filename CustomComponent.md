@@ -22,7 +22,7 @@
            this.ux = function(boolean){};
 
            //called when the parent resizes
-           this.onResze = function(){};
+           this.onResize = function(){};
 
            //called when the component is destroyed by the framework
            this.destroy = function(){};         
