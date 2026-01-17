@@ -18,6 +18,9 @@
 * [Popup] fix issue with `height` method optional callback
 * [GridSwiper] fix issue related to layout changing when resizing
 
+#### Components
+* [FlipBook] `1.4.4` : better prevent flipping while batch flipping
+
 ### 1.52.4
 #### Bug Fixes
 * [DynamicList] fix updating `key` at runtime via `key` method
