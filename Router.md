@@ -233,8 +233,8 @@ In route, in `app.json`
 
 > If no 404 or 403 error redirections are set in the router options, the router will fallback on triggering events
 
-     OGX.Router.FORBIDDEN //404
-     OGX.Router.NOT_FOUND //403
+     OGX.Router.FORBIDDEN //403
+     OGX.Router.NOT_FOUND //404
      OGX.Router.GOTO //when an internal link is encountered
      OGX.Router.BACK //when user hits the back button
 
