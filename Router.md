@@ -79,7 +79,7 @@
 
 ### Cache `1.25.0+`
 
-> When navigating from one route to the other, the default behavior is to destroy the top most Uxi in the stage's `placeholder` element. If you wish to re-use the render of a route (url), you can cache it and set an expiration length in seconds (in how long the cache will expire). The cache must be turned on in the router's option
+> When navigating from one route to the other, the default behavior is to destroy the top most Uxi in the stage's `placeholder` element. If you wish to re-use the rendering (html + css + js) of a route (url), you can cache it and set an expiration length in seconds (in how long the cache will expire). The cache must be turned on in the router's option
 
      "options":{"cache":true, ...}
 
