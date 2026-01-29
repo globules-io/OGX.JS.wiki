@@ -7,7 +7,7 @@
     const conf = {
         anim: _ANIMATION_, //optional
         display: _DISPLAY_OBJ_, //optional
-        close_on_click: true|false //optional
+        close_on_click: true|function|false //optional
     };
 
     this.addOverlay(conf);
