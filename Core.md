@@ -476,6 +476,17 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 > Get device information
 
      app.device();
+ 
+     {
+          mobile: false, 
+          webview: false, 
+          platform: 'browser', 
+          orientation: 'landscape', 
+          width: 0,
+          height: 0,
+          touch: false
+     }
+
 
 ### Extending App `1.37.0+`
 > OGX.JS Core class can be extended to fit your needs. Consider a custom Core class
