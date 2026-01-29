@@ -2,19 +2,12 @@
 
 > From any `Uxi`, or object that extends the `Overlay` class
 
-config_default = {
-        anim: OGX.Overlay.FADE,
-        display:{css:'', html:' '},       
-        index:false,
-        close_on_click:false
-    };
-
 ## Adding
     
     const conf = {
-        anim: _ANIMATION_, 
-        display: _DISPLAY_OBJ_,
-        close_on_click: true|false
+        anim: _ANIMATION_, //optional
+        display: _DISPLAY_OBJ_, //optional
+        close_on_click: true|false //optional
     };
 
     this.addOverlay(conf);
