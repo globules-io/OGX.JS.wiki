@@ -275,13 +275,6 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
     
      let app = new OGX.App();
 
-## Methods & Shortcuts
-
-> This object also brings some shortcuts to creating, removing object and other time savers.
-
-> Check if app is running on iOS device
-
-     app.iOS();
 
 ### Stages
 
