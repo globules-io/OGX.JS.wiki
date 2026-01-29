@@ -14,8 +14,8 @@
 > 1.52.x is the last version OGX.JS v1, as we have started rewriting the core. No new features are expected anymore for v1, only bug fixes. Some deprecations are however necessary for a smooth transition to v2.
 
 ### 1.52.5
-#### New Features
-* [App] refactored device information methods (isWebView, iOS) into a single `device` method
+#### Deprecations
+* [App] refactored device information methods (isWebView, iOS) into a single `device` method, previous methods marked as deprecated
 
 #### Bug Fixes
 * [Popup] fix issue with `height` method optional callback
