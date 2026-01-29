@@ -472,7 +472,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      app.version((__version) => { console.log(__version); });
 
-### Device `1.52.5+
+### Device `1.52.5+`
 > Get device information
 
      app.device();
