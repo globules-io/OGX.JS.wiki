@@ -469,7 +469,6 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
 > Note that only `Stages` and `Views` are supported
 
-
 ### Hot Reload `1.25.0+`
 > You can live reload `HTML` and `CSS` documents (`/bin` `/views` `/stages` only) when using the `dev` version of `OGX.JS`
 
@@ -479,6 +478,11 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 > Fetch the manifest version
 
      app.version((__version) => { console.log(__version); });
+
+### Device `1.52.5+
+> Get device information
+
+     app.device();
 
 ### Extending App `1.37.0+`
 > OGX.JS Core class can be extended to fit your needs. Consider a custom Core class
