@@ -22,7 +22,7 @@
 * [GridSwiper] fix issue related to layout changing when resizing
 
 #### Components
-* [FlipBook] `1.4.3` : fix improper burst flip timeout
+* [FlipBook] `1.4.4` : fix improper burst flip timeout
 
 ### 1.52.4
 #### Bug Fixes
