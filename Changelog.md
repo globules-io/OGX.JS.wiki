@@ -24,6 +24,8 @@
 #### Components
 * [FlipBook] `1.4.4` : fix improper burst flip timeout
 
+***
+
 ### 1.52.4
 #### Bug Fixes
 * [DynamicList] fix updating `key` at runtime via `key` method
