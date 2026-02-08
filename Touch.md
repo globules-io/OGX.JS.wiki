@@ -150,6 +150,18 @@
 
 > Note that `this.touch.dist` is an instance of `OGX.Touches.Move`. Other available objects are `OGX.Touches.Hold`, `OGX.Touches.Swipe` and `OGX.Touches.Drag`
 
+#### Double
+> Catch a double click or touch
+
+     {
+          delay: 180,
+          target: false,
+          capture: false,
+          cb_down: null,
+          cb: false,
+          state: 'auto'
+     }
+
 
 #### Right Click / Context Menu
 > Test if an event if a right click, in this example, we test over a Calendar from inside a view
