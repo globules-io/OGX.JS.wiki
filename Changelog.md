@@ -15,7 +15,8 @@
 
 ### 1.52.6
 #### Bug Fixes
-* [List] fixes `unique` not returning value if value is null, false or 0
+* [List] fix `unique` not returning value if value is null, false or 0
+* [OSE] fix broken `crumb` keyword
 
 ***
 
