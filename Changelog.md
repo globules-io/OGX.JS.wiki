@@ -18,6 +18,9 @@
 * [List] fix `unique` not returning value if value is null, false or 0
 * [OSE] fix broken `crumb` keyword
 
+#### Other Changes
+* [Touch] `Double` now passes the event back to `config.cb`
+
 ***
 
 ### 1.52.5
