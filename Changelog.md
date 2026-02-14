@@ -16,7 +16,7 @@
 ### 1.52.6
 #### Bug Fixes
 * [List] fix `unique` not returning value if value is null, false or 0
-* [Bind] fix event `FILTER` not trigger when bound to element
+* [Bind] fix event `FILTER` not triggered when bound to element
 * [OSE] fix broken `crumb` keyword
 * [App] fix `OSE` not interpreted when using `addPopup` and setting html
 
