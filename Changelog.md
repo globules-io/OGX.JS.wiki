@@ -18,7 +18,7 @@
 * [List] fix `unique` not returning value if value is null, false or 0
 * [Bind] fix event `FILTER` not triggered when bound to element
 * [OSE] fix broken `crumb` keyword
-* [App] fix `OSE` not interpreted when using `addPopup` and setting html
+* [App] fix `OSE` not interpreted when using `addPopup` and setting `html` 
 
 #### Other Changes
 * [Touch] `Double` now passes the event back to `config.cb`
