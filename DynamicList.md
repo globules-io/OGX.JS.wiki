@@ -216,6 +216,10 @@
 
      list.noSelection({enabled:true, prop:'color', val:'red'});
 
+> Or pass an array of id 
+
+     list.noSelection(['id0123', 'id4567']);
+
 ## Rendering
 
     list.render(); //Renders the whole list
