@@ -16,6 +16,7 @@
 ### 1.52.7
 #### Other Changes
 * [CSS] Minor tweaks
+* [DynamicList] prevent adding to selection an item already selected
 
 ***
 
