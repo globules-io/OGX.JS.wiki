@@ -15,6 +15,7 @@
 
 ### 1.52.7
 #### Other Changes
+* [Carousel] Minor refactor ``addPanel`` ``addNode``
 * [CSS] Minor tweaks
 * [DynamicList] prevent adding to selection an item already selected
 
