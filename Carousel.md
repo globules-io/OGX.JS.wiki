@@ -99,10 +99,13 @@
 
      carousel.index(_INDEX_, _ANIM_, true);
 
-> To add a panel and render an OML node in it
-__node, __data, __show, __anim, __cb
+> Add a panel and render html in it
 
-     carousel.addNode(_OML_, _DATA_, _SHOW_, _ANIM_, _CALLBACK_);
+     carousel.addPanel(_HTML_, _INDEX_, _SHOW_, _ANIM_, _CALLBACK_);
+
+> To add a panel and render an OML node in it
+
+     carousel.addNode(_OML_, _DATA_, _INDEX_, _SHOW_, _ANIM_, _CALLBACK_);
 
 > `_DATA_` is an optional object, `_SHOW_` is a boolean to show or not after creation, `_ANIM_` optional animation or boolean, `_CALLBACK_` optional callback called when the panel has been rendered
 
