@@ -14,6 +14,9 @@
 > 1.52.x is the last version OGX.JS v1, as we have started rewriting the core. No new features are expected anymore for v1, only bug fixes. Some deprecations are however necessary for a smooth transition to v2.
 
 ### 1.52.7
+#### Bug Fixes
+* [Uxi] `gather` fix passing 2nd parameters as non object, defaults to `id`
+
 #### Other Changes
 * [Carousel] Minor refactor ``addPanel`` ``addNode``
 * [CSS] Minor tweaks
