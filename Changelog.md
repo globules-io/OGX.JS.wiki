@@ -16,6 +16,7 @@
 ### 1.52.7
 #### Bug Fixes
 * [Uxi] `gather` fix passing 2nd parameters as non object, defaults to `id`
+* [RouletteTree] fix `enable` `disable` not focusing/blurring 
 
 #### Other Changes
 * [Carousel] Minor refactor ``addPanel`` ``addNode``
