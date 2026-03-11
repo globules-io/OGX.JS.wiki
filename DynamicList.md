@@ -186,6 +186,10 @@
 
     list.select('_id', ['100', '101']);
 
+> Or without specifying key
+
+    list.select(['100', '101']);
+
 > You can also select at start of the list by setting the selection array, such as
 
     {..., "selection" : ['20', '22', '35']}
