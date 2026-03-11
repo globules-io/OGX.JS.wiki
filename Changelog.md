@@ -15,7 +15,9 @@
 
 ### 1.52.8
 #### Other Changes
-* [DynamicList] `select` added array support
+* [DynamicList] `select` added array of values support
+
+***
 
 ### 1.52.7
 #### Bug Fixes
