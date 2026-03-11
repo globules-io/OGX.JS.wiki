@@ -17,6 +17,9 @@
 #### Other Changes
 * [DynamicList] `select` added array of values support
 
+#### Bug Fixes
+* [Uxi] Fix crash when resizing and node isn't resize-able 
+
 ***
 
 ### 1.52.7
