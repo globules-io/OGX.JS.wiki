@@ -14,11 +14,15 @@
 > 1.52.x is the last version OGX.JS v1, as we have started rewriting the core. No new features are expected anymore for v1, only bug fixes. Some deprecations are however necessary for a smooth transition to v2.
 
 ### 1.52.8
+#### Deprecations
+* [Window] `config.anim` is now for additional animation css class, set position via `config.position`
+
 #### Bug Fixes
 * [DynamicList] Fix triggering `SELECT` and null value when item isn't selectable
 
 #### Other Changes
 * [DynamicList] `select` added array of values support
+* [Point] does not render anymore if target width is 0
 
 #### Bug Fixes
 * [Uxi] Fix crash when resizing and node isn't resize-able 
