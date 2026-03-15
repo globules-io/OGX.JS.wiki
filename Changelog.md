@@ -10,9 +10,16 @@
 
 ***
 
-# Version 1.52
-> 1.52.x is the last version OGX.JS v1, as we have started rewriting the core. No new features are expected anymore for v1, only bug fixes. Some deprecations are however necessary for a smooth transition to v2.
+# Version 1.53
+> 1.53.x is the last version OGX.JS v1, as we have started rewriting the core. Some deprecations are however necessary for a smooth transition to v2.
 
+### 1.53.0
+#### New Features
+* [Uxi] added `onWake` `onSleep` overridable callbacks, are passed a boolean to indicate if self or a parent as detached or changed its parent node
+
+***
+
+# Version 1.52
 ### 1.52.8
 #### Deprecations
 * [Window] `config.anim` is now for additional animation css class, set position via `config.position`
