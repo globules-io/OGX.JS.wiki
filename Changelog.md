@@ -23,6 +23,7 @@
 #### Other Changes
 * [DynamicList] `select` added array of values support
 * [Point] does not render anymore if target width is 0
+* [OML] `*:Uxi` does not move target node if node.parent and destination are the same
 
 #### Bug Fixes
 * [Uxi] Fix crash when resizing and node isn't resize-able 
