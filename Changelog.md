@@ -17,6 +17,9 @@
 #### New Features
 * [Uxi] added `onWake` `onSleep` overridable callbacks, are passed a boolean to indicate if self or a parent as detached or changed its parent node
 
+#### Components
+* [FlexCells] `1.9.1` fix issue with wrong cell sizes reported with `cellSize()`
+
 ***
 
 # Version 1.52
