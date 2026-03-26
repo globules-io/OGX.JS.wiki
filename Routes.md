@@ -10,6 +10,7 @@
         "cache": false, 
         "idle": false,
         "origin": null,
+        "depth": 2,
         "oml":[OML Node]
      }}
 
@@ -137,4 +138,13 @@
      {history:true, reload:false, data:null}
 
 > `reload` is only considered when the target url is the same as the current url. By default, the application will ignore going to the same route unless `reload` is set to `true`
+
+### Depth ``1.53.0+``
+
+> OSE in OML depth for interpretation can be set per route, which is the equivalent to setting
+
+     OGX.OML.maxDepth(n);
+
+
+>
 
