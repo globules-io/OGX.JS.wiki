@@ -16,6 +16,7 @@
 ### 1.53.0
 #### New Features
 * [Uxi] added `onWake` `onSleep` overridable callbacks, are passed a boolean to indicate if self or a parent as detached or changed its parent node
+* [Router] route now supports `depth` attribute which sets `OGX.OML.maxDepth` for this route only
 
 #### Other Changes
 * [Calendar] `display` date returned as a clone
