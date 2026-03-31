@@ -250,14 +250,15 @@
 
 > Setting callbacks at config
 
-      {..., callbacks:{select: mySelectFunction, unselect: myUnselectFunction}}
+      {..., callbacks:{select: myOnSelectFunction, unselect: myOnUnselectFunction, render: myOnRenderFunction}}
 
 > Note that you can also setup callbacks with OML and OSE using the `method` Node
 
 > Setting callbacks at runtime
 
-      calendar.onSelect = mySelectFunction;
-      calendar.onUnselect = myUnselectFunction;
+      calendar.onSelect = myOnSelectFunction;
+      calendar.onUnselect = myOnUnselectFunction;
+      calendar.onRender = myOnRenderFunction
 
 ## Events
 
