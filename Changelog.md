@@ -21,9 +21,12 @@
 
 #### Other Changes
 * [Calendar] `display` date returned as a clone
+* [Calendar] `capture` in config now propagated to its `GridSwiper`
+* [Carousel] better handling of blur/focus after render
 
 #### Bug Fixes
 * [Calendar] fix `GridSwiper` children not `enabled` if `swipe` is set to `false`
+* [GridSwiper] fix `capture` breaking with touch events
 
 #### Components
 * [FlexCells] `1.9.1` fix issue with wrong cell sizes reported with `cellSize()`
