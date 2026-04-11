@@ -86,6 +86,13 @@
 
 > In this case, the file `www/js/views/view.Invoices.js` will open
 
+### Copy
+
+> Copy files between projects considering both project folders are in the same parent
+
+     ogx copy view MyView MY_OTHER_PROJECT
+
+
 ### Images
 
 > To list all image files present in your `www/img` folder and all the images in each theme, and link them in the `preload` tag of `app.json`
