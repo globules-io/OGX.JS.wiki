@@ -30,6 +30,7 @@
 
 #### Components
 * [FlexCells] `1.9.1` fix issue with wrong cell sizes reported with `cellSize()`
+* [TimePicker] `1.0.0` new analog time picker
 
 ***
 
