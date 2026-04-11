@@ -90,7 +90,7 @@
 
 > Copy files between projects considering both project folders are in the same parent
 
-     ogx copy view MyView MY_OTHER_PROJECT
+     ogx copy view MyView MY_OTHER_PROJECT_ROOT
 
 
 ### Images
