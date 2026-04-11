@@ -67,6 +67,7 @@
    * [[Swapper|https://github.com/globules-io/OGX.Components/wiki/Swapper]]
    * [[Table|https://github.com/globules-io/OGX.Components/wiki/Table]]
    * [[Timeband|https://github.com/globules-io/OGX.Components/wiki/Timeband]]
+   * [[TimePicker|https://github.com/globules-io/OGX.Components/wiki/TimePicker]]
 * Helpers
    * [[Color|Color]]
    * [[Data|Data]]
