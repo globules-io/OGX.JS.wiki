@@ -1,5 +1,6 @@
 # Version 2.0
 > This new major version of OGX.JS is a complete core rewrite, while keeping a fair backward compatibility.
+> 1.5x.x is the last version OGX.JS v1, as we have started rewriting the core. Some deprecations are however necessary for a smooth transition to v2.
 
 ### Features
 * No engine dependency
@@ -10,8 +11,18 @@
 
 ***
 
+# Version 1.54
+#### New Features
+* [Net] added support to preloading sounds as `.webm`
+* [Audio] `prepare` can now be passed a Howler configuration object
+* [Audio] `play` can now be passed a Howler configuration object
+
+#### Other Changes
+* [CLI] bumped to version `1.20.1`, added support to `.webm` in prepare
+
+***
+
 # Version 1.53
-> 1.53.x is the last version OGX.JS v1, as we have started rewriting the core. Some deprecations are however necessary for a smooth transition to v2.
 
 ### 1.53.0
 #### New Features
@@ -138,8 +149,6 @@
 * [App] `config.overlays` as been deprecated and moved to `config.defaults.overlay`
 * [App] `config.stages` as been deprecated and moved to `config.defaults.stage`
 * [App] `config.windows` as been deprecated and moved to `config.defaults.window`
-
-
 
 ***
 
