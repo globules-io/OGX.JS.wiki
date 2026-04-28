@@ -13,16 +13,22 @@
 
 ## Play
 
-> To play a cached sound (`_LOOP_` is `false` by default and `_VOLUME_` set to `1`).
+> To play a cached sound. `Options` is an optional object to configure `Howler`
 
-     OGX.Audio.play(_ID_, _VOLUME_, _LOOP_);
+     OGX.Audio.play(_ID_, _OPTIONS_);
 
 >A practical example
 
-     OGX.Audio.play('click', 0.5);
+     OGX.Audio.play('click', {volume: 0.5, loop: false});
 
 ## Get
 
 > To retrieve a preloaded sound
 
      OGX.Audio.get(_ID_);
+
+## Prepare
+
+> To convert all preloaded sounds into `Howls`. `Options` is an optional object to configure `Howler`
+
+     OGX.Audio.prepare(_OPTIONS_);
