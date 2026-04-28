@@ -29,6 +29,6 @@
 
 ## Prepare
 
-> To convert all preloaded sounds into `Howls`. `Options` is an optional object to configure `Howler`
+> To convert all preloaded sounds into `Howls`. `Options` is an optional object to configure `Howler`. If sounds are not prepared, each sound will be converted to a `Howl` at runtime.
 
      OGX.Audio.prepare(_OPTIONS_);
