@@ -18,7 +18,7 @@
 * [Audio] `play` can now be passed a Howler configuration object
 
 #### Other Changes
-* [CLI] bumped to version `1.20.1`, added support to `.webm` in prepare
+* [CLI] bumped to version `1.20.1`, added support to `.webm` in `prepare`
 
 ***
 
