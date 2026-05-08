@@ -18,7 +18,7 @@
 * [Audio] `play` can now be passed a Howler configuration object
 
 #### Bug Fixes
-* [Router] prevent history back to disabled route
+* [Router] prevent `history.back` to disabled route
 
 #### Other Changes
 * [OML] `scope` is now tested against every object at runtime creation (vs route/oml only)
