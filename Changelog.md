@@ -17,6 +17,9 @@
 * [Audio] `prepare` can now be passed a Howler configuration object
 * [Audio] `play` can now be passed a Howler configuration object
 
+#### Bug Fixes
+* [Router] prevent history back to disabled route
+
 #### Other Changes
 * [OML] `scope` is now tested against every object at runtime creation (vs route/oml only)
 * [CLI] bumped to version `1.20.1`, added support to `.webm` in `prepare`
