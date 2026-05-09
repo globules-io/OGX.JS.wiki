@@ -16,6 +16,7 @@
 * [Net] added support to preloading sounds as `.webm`
 * [Audio] `prepare` can now be passed a Howler configuration object
 * [Audio] `play` can now be passed a Howler configuration object
+* [Router] added `replace` method
 
 #### Bug Fixes
 * [Router] prevent `history.back` to disabled route
