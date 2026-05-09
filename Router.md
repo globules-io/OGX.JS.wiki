@@ -194,7 +194,7 @@ In route, in `app.json`
 
      app.router.add('/private/myroute');
 
-### replace
+### replace `1.54.0+`
 > Replace the current url
 
      app.router.replace('/private/myroute');
