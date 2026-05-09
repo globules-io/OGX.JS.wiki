@@ -194,6 +194,11 @@ In route, in `app.json`
 
      app.router.add('/private/myroute');
 
+### replace
+> Replace the current url
+
+     app.router.replace('/private/myroute');
+
 ### Popstate `1.42.0+`
 > You can also manage the popstate event by adding a callback 
 
