@@ -11,6 +11,16 @@
 
 ***
 
+# Version 1.55
+#### New Features
+* [Core] `getWindows` can now be passed a regex to filter ids
+* [Core] `getPopups` can now be passed a regex to filter ids
+
+#### Other Changes
+* Reduced build size
+
+***
+
 # Version 1.54
 #### New Features
 * [Net] added support to preloading sounds as `.webm`
