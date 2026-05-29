@@ -15,6 +15,7 @@
 #### New Features
 * [App] `getWindows` can now be passed a regex to filter ids
 * [App] `getPopups` can now be passed a regex to filter ids
+* [Scroller] added support to `pageup` `pagedown` Keyboard events
 
 #### Other Changes
 * Reduced build size
