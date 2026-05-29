@@ -321,9 +321,9 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      app.getWindow(__id);
 
-> Get all Windows
+> Get all Windows (regex is optional)
 
-     app.getWindows();
+     app.getWindows(__regex);
 
 > Check if a Window exists
 
