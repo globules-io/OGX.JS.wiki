@@ -13,8 +13,8 @@
 
 # Version 1.55
 #### New Features
-* [Core] `getWindows` can now be passed a regex to filter ids
-* [Core] `getPopups` can now be passed a regex to filter ids
+* [App] `getWindows` can now be passed a regex to filter ids
+* [App] `getPopups` can now be passed a regex to filter ids
 
 #### Other Changes
 * Reduced build size
