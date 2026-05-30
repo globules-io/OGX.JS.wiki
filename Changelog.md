@@ -1,16 +1,3 @@
-# Version 2.0
-> This new major version of OGX.JS is a complete core rewrite, while keeping a fair backward compatibility.
-> 1.5x.x is the last version OGX.JS v1, as we have started rewriting the core. Some deprecations are however necessary for a smooth transition to v2.
-
-### Features
-* No engine dependency
-* Typescript support
-* Reduced size
-* Faster rendering
-* All components installable from CLI
-
-***
-
 # Version 1.55
 #### New Features
 * [App] `getWindows` can now be passed a regex to filter ids
