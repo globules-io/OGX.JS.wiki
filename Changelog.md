@@ -17,8 +17,12 @@
 * [App] `getPopups` can now be passed a regex to filter ids
 * [Scroller] added support to `pageup` `pagedown` Keyboard events
 
+#### Bug Fixes
+* [DynamicList] fix wrong item on selection when an item is rendered as `OML` and contains another `DynamicList`
+
 #### Other Changes
-* Reduced build size
+* [DynamicList] minor tweaks
+* [Build] Reduced size
 
 ***
 
