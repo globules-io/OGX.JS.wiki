@@ -21,7 +21,7 @@
 * [DynamicList] fix wrong item on selection when an item is rendered as `OML` and contains another `DynamicList`
 
 #### Other Changes
-* [DynamicList] minor tweaks
+* [DynamicList] minor tweaks, faster
 * [Build] Reduced size
 
 ***
