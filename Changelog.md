@@ -11,6 +11,10 @@
 * [DynamicList] minor tweaks, faster
 * [Build] Reduced size
 
+#### Components
+* [MenuMore] `1.0.0` initial release
+* [Chat] `1.7.2` fixes `keys.from` bug
+
 ***
 
 # Version 1.54
