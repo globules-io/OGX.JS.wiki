@@ -63,6 +63,7 @@
    * [[FlipBook|https://github.com/globules-io/OGX.Components/wiki/FlipBook]]
    * [[FlexCells|https://github.com/globules-io/OGX.Components/wiki/FlexCells]]
    * [[ListPopup|https://github.com/globules-io/OGX.Components/wiki/ListPopup]]
+   * [[MenuMore|https://github.com/globules-io/OGX.Components/wiki/MenuMore]]
    * [[Notifier|https://github.com/globules-io/OGX.Components/wiki/Notifier]]
    * [[Swapper|https://github.com/globules-io/OGX.Components/wiki/Swapper]]
    * [[Table|https://github.com/globules-io/OGX.Components/wiki/Table]]
