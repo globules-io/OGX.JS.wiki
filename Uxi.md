@@ -36,6 +36,15 @@
 
     this.onBlur = function(){ ... };
 
+#### onWake
+> Called when the Uxi is attached
+
+    this.onWake = function(__self, __data){ ... };
+
+### onSleep
+> Called when the Uxi is detached
+
+    this.onSleep = function(__self){ ... };
    
 #### ux
 > This method is like the onFocus/onBlur duo except it is passed true or false. It is also linked to the focus/blur methods. When the object is blurred, this method receives false, when it is focused, it receives true
