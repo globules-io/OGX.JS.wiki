@@ -3,6 +3,8 @@
 * [App] `getWindows` can now be passed a regex to filter ids
 * [App] `getPopups` can now be passed a regex to filter ids
 * [Scroller] added support to `pageup` `pagedown` Keyboard events
+* [Uxi] `onWake` callback now passed a 2nd argument representing `route.data`
+* [Router] added support to passing `route.data` to a cached top `Uxi`
 
 #### Bug Fixes
 * [DynamicList] fix wrong item on selection when an item is rendered as `OML` and contains another `DynamicList`
