@@ -43,7 +43,7 @@
 
     this.onWake = function(__self, __data){ ... };
 
-### onSleep
+#### onSleep
 > Called when the Uxi is detached
 > `__self` is a Boolean if `true` it is the top most Uxi that was attached, if `false` one of its parent was attached
 
