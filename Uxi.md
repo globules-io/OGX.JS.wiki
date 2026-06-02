@@ -39,7 +39,7 @@
 #### onWake
 > Called when the Uxi is attached. 
 > `__self` is a Boolean if `true` it is the top most Uxi that was attached, if `false` one of its parent was attached
-> `__data` is optional route data (if attached from a navigation)
+> `__data` is optional route data (if attached from a navigation from Router cache)
 
     this.onWake = function(__self, __data){ ... };
 
