@@ -1,7 +1,7 @@
 # Version 1.55
 ### 1.55.1
 #### Other Changes
-* [Carousel] safe destroy nodes when calling `replaceNode` and `replaceNodeAt`
+* [Carousel] safe destroy nodes when calling `replaceNode`
 
 ***
 
