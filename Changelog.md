@@ -1,4 +1,11 @@
 # Version 1.55
+### 1.55.1
+#### Other Changes
+* [Carousel] safe destroy nodes when calling `replaceNode` and `replaceNodeAt`
+
+***
+
+### 1.55.0
 #### New Features
 * [App] `getWindows` can now be passed a regex to filter ids
 * [App] `getPopups` can now be passed a regex to filter ids
@@ -20,6 +27,7 @@
 ***
 
 # Version 1.54
+### 1.54.0
 #### New Features
 * [Net] added support to preloading sounds as `.webm`
 * [Audio] `prepare` can now be passed a Howler configuration object
