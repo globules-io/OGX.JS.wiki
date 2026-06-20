@@ -4,6 +4,9 @@
 * [Carousel] safe destroy nodes when calling `replaceNode`
 * [Form] return original field value if parsing fails
 
+#### Bug Fixes
+* [Carousel] fix `replaceNode` adding node at the end of the node list instead of expected index
+
 ***
 
 ### 1.55.0
