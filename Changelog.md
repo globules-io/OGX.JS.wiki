@@ -2,7 +2,7 @@
 ### 1.55.1
 #### Other Changes
 * [Carousel] safe destroy nodes when calling `replaceNode`
-* [Form] return original value if parsing fails
+* [Form] return original field value if parsing fails
 
 ***
 
