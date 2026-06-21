@@ -6,6 +6,7 @@
 
 #### Bug Fixes
 * [Carousel] fix `replaceNode` adding node at the end of the node list instead of expected index
+* [Roulette] hidden field not set when using `list` method with optional `value` and `config.name`
 
 ***
 
