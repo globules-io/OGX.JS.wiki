@@ -1,4 +1,11 @@
 # Version 1.55
+### 1.55.2
+#### Bug Fixes
+* [Roulette] fix `search` field collapsing on no result
+* [Roulette] fix `search` field not reset when setting new list via `list` and search has value
+
+***
+
 ### 1.55.1
 #### Other Changes
 * [Carousel] safe destroy nodes when calling `replaceNode`
