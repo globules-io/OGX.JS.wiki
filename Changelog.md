@@ -1,5 +1,9 @@
 # Version 1.56
 ### 1.56.0
+#### New Features
+* [Calendar] added `select_past` flag, if false can't select past date
+* [Calendar] added `select_future` flag, if false can't select future date
+
 #### Other Changes
 * Removed `chromeos` specific flags
 
