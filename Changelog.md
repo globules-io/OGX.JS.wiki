@@ -1,3 +1,10 @@
+# Version 1.56
+### 1.56.0
+#### Other Changes
+* Removed `chromeos` specific flags
+
+***
+
 # Version 1.55
 ### 1.55.2
 #### Bug Fixes
