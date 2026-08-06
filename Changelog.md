@@ -5,7 +5,7 @@
 * [Calendar] added `select_future` flag, if false can't select future date
 
 #### Other Changes
-* Removed `chromeos` specific flags
+* Removed `chromeos` support / specific flags
 
 ***
 
