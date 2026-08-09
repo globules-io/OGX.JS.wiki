@@ -4,6 +4,9 @@
 * [Calendar] added `select_past` flag, if `false` can't select past date
 * [Calendar] added `select_future` flag, if `false` can't select future date
 
+#### Deprecations
+* [Roulette] `setData` was marked as deprecated and has been removed
+
 #### Other Changes
 * Removed `chromeos` support / specific flags
 
