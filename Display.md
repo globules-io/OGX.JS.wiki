@@ -41,6 +41,17 @@
           }
       }
 
+> Starting at version `1.56.0`, the value of a template can be passed into the object (instead of string) as string or function. If you use a function, is should be globally available and return a string for value.
+
+      {
+          template:{
+               value: 'myTemplate'
+               //or
+               value: myGlobalFunction
+          }
+      }
+       
+
 > This tells the _Display_ to use a specific template stored in _Templater_, and that the name of the template will be found in the value of the property of the object.
 
 > For instance, if we have a list of object, and each object has a _type_ property, and that we base the name of the template to use over this property (provided each template is already stored in the templater), our configuration would look like this
