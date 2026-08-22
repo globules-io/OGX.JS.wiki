@@ -88,6 +88,7 @@
      tags.clear(); //Removes all user tags
      tags.add(_STRING_);  //Add a user tag
      tags.remove(_STRING_);  //Add a user tag
+     tags.display(_OBJECT_); //Gets or Sets the display to its internal lists
 
 ## Events
   
