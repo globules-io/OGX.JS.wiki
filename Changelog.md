@@ -9,6 +9,8 @@
 * [Display] `css` value can now be passed as object `{value: 'myCSS'}`, and value can be a function
 * [Display] `css` added function support to `add`
 * [Display] `html` value can now be a function
+* [Display]  added inline style support via `style` (limited support)
+* [DynamicList]  added support to `Display style` method
 * [Tags] added `display` method to get/set the `display` to its internal lists
 
 #### Deprecations
