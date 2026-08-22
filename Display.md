@@ -7,10 +7,11 @@
 > The structure of the Display goes as follow:
 
      {
-          template:_STRING_ or _OBJECT_ or false, //Optional, defaults to false
-          html:_STRING_ or false, //Optional, defaults to false,
-          oml:_OML_ //Optional, the oml for a placeholder, defaults to false,
-          css:_STRING_ or _OBJECT_ or false, //Optional, defaults to false,         
+          template: _STRING_ or _OBJECT_ or false, //Optional, defaults to false
+          html: _STRING_ or false, //Optional, defaults to false,
+          oml: _OML_ //Optional, the oml for a placeholder, defaults to false,
+          css: _STRING_ or _OBJECT_ or false, //Optional, defaults to false,      
+          style: _FUNCTION_ or false  //Optional, defaults to false    
      }
 
 ## Templates
@@ -98,6 +99,16 @@
                add:_STRING_ or _FUNCTION_,
                remove:_STRING_
           }
+      }
+
+### Style `1.56.0+`
+> Inline style can also be forced using the `style` property. Note that it has very limited support because most components have their own mechanism to use inline style to control their elements. Use `css` instead.
+
+      {
+           style: (__item) => {
+                 //return a string to overwrite the style attribute based on the item
+                 return 'color:' + __item.color;
+           }
       }
 
 ### OML
