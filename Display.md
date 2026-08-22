@@ -94,7 +94,8 @@
       {
           css:{
                bind:_PROPERTY_,
-               add:_STRING_,
+               value:_STRING_
+               add:_STRING_ or _FUNCTION_,
                remove:_STRING_
           }
       }
