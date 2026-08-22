@@ -5,7 +5,7 @@
 * [Calendar] added `select_future` flag, if `false` can't select future date
 * [Data] added `fclone` method. Unlike `clone`, it clones and preserves functions
 * [Data] `merge` can be passed `copy: 'fclone'` as parameters instead of `copy: true` to use `fclone` method
-* [Display] `css` value can now be passed as object, and value can be a function
+* [Display] `css` value can now be passed as object `{value: 'myCSS'}`, and value can be a function
 * [Display] `css` added function support to `add`
 * [Display] `html` value can now be a function
 * [Tags] added `display` method to get/set the `display` to its internal lists
