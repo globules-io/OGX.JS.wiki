@@ -37,6 +37,7 @@
      let new_object = OGX.Data.merge(objectA, objectB, options);
 
 > Note that merge will only consider a single level/depth of properties. For deep merging, use the `weld` method.
+> Also note that starting at version `1.56.0`, the `copy` property can be passed `'fclone'` to use `fclone` method to copy.
 
 
 ### Weld
