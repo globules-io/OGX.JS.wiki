@@ -10,7 +10,8 @@
      OGX.Data.intersect(__arrA, __arrB);
      OGX.Data.trim(__obj);
      OGX.Data.props(__obj, __array);
-     OGX.Data.clone(__obj);    
+     OGX.Data.clone(__obj);  
+     OGX.Data.fclone(__obj);     
      OGX.Data.isFloat(__val);
      OGX.Data.isInt(__val);
      OGX.Data.isSizeExp(__string);
@@ -77,6 +78,12 @@
 > A deep cloning method, shortcut to stringify/parse via JSON.
 
       let new_object = OGX.Data.clone(objectA);
+
+### fClone `1.56.0+`
+
+> Similar to clone but this method supports JSON types and functions
+
+      let new_object = OGX.Data.fclone(objectA);
 
 ### isFloat
 
