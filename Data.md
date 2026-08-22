@@ -52,13 +52,13 @@
 
     let diff = OGX.Data.diff(objectA, objectB, true);
 
-### Intersect `1.38.2+`
+### intersect `1.38.2+`
 
 > Retrieves intersection from 2 array. Note that this only supports simple arrays, not arrays of objects
 
     let inter = OGX.Data.intersect([1,2,3], [1,4,5]);
 
-### Trim `1.40.0+`
+### trim `1.40.0+`
 
 > Recursively trims all values of type string, of all properties of a object, recursively. Array supported.
 
@@ -67,19 +67,19 @@
 
     //{first_name:'Some', last_name:'Guy', children:[{first_name:'Mike', last_name:'Whaterver', children: ...}, {...}]}
 
-### Props
+### props
 
 > Use this method to check if an object has the required properties. Returns `true` or `false`.
 
      let bool = OGX.Data.props(objectA, ['age', 'gender', 'weight']);
 
-### Clone
+### clone
 
 > A deep cloning method, shortcut to stringify/parse via JSON.
 
       let new_object = OGX.Data.clone(objectA);
 
-### fClone `1.56.0+`
+### fclone `1.56.0+`
 
 > Similar to clone but this method supports JSON types and functions
 
