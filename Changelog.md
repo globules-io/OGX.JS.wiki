@@ -7,7 +7,7 @@
 * [Data] `merge` can be passed `copy: 'fclone'` as parameters instead of `copy: true` to use `fclone` method
 * [Display] `css` value can now be passed as object, and value can be a function
 * [Display] `css` added function support to `add`
-* [Tags] added `display` method to get/set the display to its internal lists
+* [Tags] added `display` method to get/set the `display` to its internal lists
 
 #### Deprecations
 * [Roulette] `setData` was marked as deprecated and has been removed
