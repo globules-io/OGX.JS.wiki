@@ -3,6 +3,10 @@
 #### New Features
 * [Calendar] added `select_past` flag, if `false` can't select past date
 * [Calendar] added `select_future` flag, if `false` can't select future date
+* [Data] added `fclone` method. Unlike `clone`, it preserves functions
+* [Data] `merge` can be passed `copy: 'fclone'` as parameters instead of `copy: true` to use `fclone` method
+* [Display] `css` value can now be passed as object, and value can be a function
+* [Display] `css` added function support to `add`
 
 #### Deprecations
 * [Roulette] `setData` was marked as deprecated and has been removed
