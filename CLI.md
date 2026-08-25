@@ -365,7 +365,7 @@
 
      ogx build release
 
-> To build an encrypted release build
+> To build an encrypted release build (add `--js` to also encrypt js files)
 
      ogx build release MYPASSWORD
 
@@ -375,7 +375,7 @@
      ogx prepare /* prepare index */
      ogx pack all /* pack all supported files into a single file */    
      ogx compress /* compress files and update index */
-     ogx encrypt [key] /* encrypts app.json */
+     ogx encrypt [key] /* encrypts files (add --js to also encrypt js files)  */
 
 > Optionaly, you can deploy the build to a remote server (in `/mywebsite/root`)
 
@@ -385,7 +385,7 @@
 
      ogx build restore
 
-> To restore an encrypted release build into workable files
+> To restore an encrypted release build into workable files (add `--js` to also decrypt js files)
 
      ogx build restore MYPASSWORD
 
@@ -395,7 +395,7 @@
      ogx restore  /* restore uncompressed files */
      ogx unpack all /* unpack all supported files into multiple files */
      ogx dev  /* tell the CLI to use dev build of OGX */    
-     ogx prepare /* rebuild index file */  
+     ogx prepare /* rebuild index file (add --js to also encrypt js files) */  
 
 > Note that if you pack and encrypt, pak files will be encrypted too, starting at version `1.14.0`
 
