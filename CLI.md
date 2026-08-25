@@ -389,11 +389,9 @@
 
      ogx build restore MYPASSWORD
 
-> Alternatively, you can do all these steps, if you'd rather verify the build status after each step.
-     
-     ogx decrypt [key] /* decrypt app.json */
-     ogx restore  /* restore uncompressed files */
-     ogx unpack all /* unpack all supported files into multiple files */
+> Alternatively, you can do all these steps, if you'd rather verify the build status after each step.     
+    
+     ogx restore  /* restore uncompressed files */     
      ogx dev  /* tell the CLI to use dev build of OGX */    
      ogx prepare /* rebuild index file (add --js to also encrypt js files) */  
 
