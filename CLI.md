@@ -9,7 +9,7 @@
       //init npm package
       npm init 
 
-      //allow dependencies install
+      //allow dependencies auto install
       npm config set allow-scripts=@globules-io/ogx.cli --location=user
 
       //install CLI globally       
