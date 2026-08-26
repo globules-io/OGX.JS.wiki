@@ -29,6 +29,10 @@
 ## Installation
 > To install the CLI (recommended)
 
+     //allow dependencies auto install
+     npm config set allow-scripts=@globules-io/ogx.cli --location=user
+
+     //install CLI globally
      npm install @globules-io/ogx.cli -g
 
 > Then, to install the framework in the `www` folder of your project
