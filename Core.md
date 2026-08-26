@@ -36,6 +36,7 @@
           exit: bool,
           ready: function,
           splash: ... see splash
+          config_hook: ... see config hook
      }
 
 ### Splash `1.31.0+`
@@ -113,6 +114,14 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
           //true => is unique
           //false => another instance is already running
      } );  
+
+### Config Hooks `1.56.0+`
+
+> To modify on-the-fly for content of `app.json`, you can use a config hook
+  
+     let app = new OGX.App({config_hook: (config)=>{
+           //modify config (app.json) as you wish
+     });   
 
 ### Ready `1.47.0+ `  
 
