@@ -3,6 +3,7 @@
 #### New Features
 * [Calendar] added `select_past` flag, if `false` can't select past date
 * [Calendar] added `select_future` flag, if `false` can't select future date
+* [Core] added `config_hook` option to modify `app.json` once loaded and decrypted and before handling `preload`
 * [Data] added `fclone` method. Unlike `clone`, it clones and preserves functions
 * [Data] `merge` can be passed `copy: 'fclone'` as parameters instead of `copy: true` to use `fclone` method
 * [Data] `weld` can be passed `copy: 'fclone'` as parameters instead of `copy: true` to use `fclone` method
