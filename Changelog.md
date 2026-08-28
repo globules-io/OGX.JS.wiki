@@ -227,8 +227,6 @@
 * [FlipBook] `1.3.1` : new `FlipBook` component
 
 #### Other Changes
-* [CLI] `1.20.0` : `ogx deploy ftp` and `ogx deploy local` added
-* [CLI] `1.19.0` : `ogx build release [password]` now automatically uses the production version of OGX.JS, `ogx build restore [password]` uses the development version
 * [Theme] `1.2.5` : fixes `light` theme image path
 
 ***
