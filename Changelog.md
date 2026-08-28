@@ -76,7 +76,6 @@
 
 #### Other Changes
 * [OML] `scope` is now tested against every object at runtime creation (vs route/oml only)
-* [CLI] bumped to version `1.20.1`, added support to `.webm` in `prepare`
 * [Theme] bumped to version `1.2.6`, fixes `Window` light theme icons inverted colors 
 
 ***
