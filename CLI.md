@@ -393,3 +393,6 @@
 
 > Note that if you pack and encrypt, pak files will be encrypted too, starting at version `1.14.0`
 
+### Changelog
+
+
