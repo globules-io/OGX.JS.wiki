@@ -389,7 +389,7 @@
     
      ogx restore  /* restore uncompressed files */     
      ogx dev  /* tell the CLI to use dev build of OGX */    
-     ogx prepare /* rebuild index file (add --js to also encrypt js files) */  
+     ogx prepare /* rebuild index file */  
 
 > Note that if you pack and encrypt, pak files will be encrypted too, starting at version `1.14.0`
 
