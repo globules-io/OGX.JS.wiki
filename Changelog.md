@@ -575,7 +575,6 @@
 
 #### Other Changes
 * [Scroller] Relies on `observeSize` instead of `observe`
-* [CLI] `1.16.0` added `--js` flag to use with `ogx build release mypassword` to encrypt user files
 
 ***
 
