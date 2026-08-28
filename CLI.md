@@ -394,5 +394,8 @@
 > Note that if you pack and encrypt, pak files will be encrypted too, starting at version `1.14.0`
 
 ### Changelog
+* `1.22.0`
+* `1.21.0`
+* `1.20.1` added support to `.webm` in `prepare`
 
 
