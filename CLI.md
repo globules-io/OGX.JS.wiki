@@ -403,5 +403,6 @@
 * `1.18.0` copy files between projects via `copy` command
 * `1.17.0` added `css` command
 * `1.16.0` added `--js` flag to use with `ogx build release mypassword` to encrypt user files
+* `1.15.2` now pack automatically backs up `oml`, `json` and `html` files. Added `ogx pack restore` and `ogx pack clean` commands.
 
 
