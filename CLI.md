@@ -365,7 +365,7 @@
 
      ogx build release
 
-> To build an encrypted release build (add `--js` to also encrypt js files)
+> To build an encrypted release build (add `--js` to also encrypt js files, add `--zip` to generate a zip file with supported files)
 
      ogx build release MYPASSWORD
 
