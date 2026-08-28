@@ -793,7 +793,6 @@
 * [Ghost] now extends `Placeholder`
 * [Router] now caches the route only when the route has fully rendered
 * [Theme] updated to `1.2.2`
-* [CLI] `1.14.3` better handling of `link` and `unlinks`
 
 ***
 
