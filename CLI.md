@@ -381,13 +381,9 @@
 
      ogx deploy ftp username:password@domain.com:21 /mywebsite/root
 
-> To restore a non encrypted release build into workable files
+> To restore a release build into workable files
 
      ogx build restore
-
-> To restore an encrypted release build into workable files (add `--js` to also decrypt js files)
-
-     ogx build restore MYPASSWORD
 
 > Alternatively, you can do all these steps, if you'd rather verify the build status after each step.     
     
