@@ -397,5 +397,7 @@
 * `1.22.0`
 * `1.21.0`
 * `1.20.1` added support to `.webm` in `prepare`
+* `1.20.0` added `ogx deploy ftp` and `ogx deploy local` 
+* `1.19.0` `ogx build release [password]` now automatically uses the production version of OGX.JS, `ogx build restore [password]` uses the development version
 
 
