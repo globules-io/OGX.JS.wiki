@@ -1,5 +1,7 @@
 # Version 1.56
 ### 1.56.1
+#### Bug Fixes
+* [Point] fix crash
 #### Other Changes
 * [Net] better handling of `pak` files
 
