@@ -1,11 +1,14 @@
 # Version 1.57
 ### 1.57.0
+#### New Features
+* [Roulette] exposed `drag` boolean flag 
+
 #### Bug Fixes
 * [OML] removed obsolete `floating` flag
 * [Core] fixed hidden `Popup` not removed with `removePopup` shortcut to find+kill methods
 
-#### New Features
-* [Roulette] exposed `drag` boolean flag 
+#### Other Changes
+* [Window] stricter config flags merging
 
 
 ***
