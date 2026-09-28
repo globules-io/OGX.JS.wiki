@@ -4,6 +4,9 @@
 * [OML] removed obsolete `floating` flag
 * [Core] fixed hidden `Popup` not removed with `removePopup` shortcut to find+kill methods
 
+#### New Features
+* [Roulette] exposed `drag` boolean flag 
+
 
 ***
 
