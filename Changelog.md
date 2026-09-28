@@ -1,7 +1,17 @@
+# Version 1.57
+### 1.57.0
+#### Bug Fixes
+* [OML] removed obsolete `floating` flag
+* [Core] fixed hidden `Popup` not removed with `removePopup` shortcut to find+kill methods
+
+
+***
+
 # Version 1.56
 ### 1.56.1
 #### Bug Fixes
 * [Point] fix crash
+
 #### Other Changes
 * [Net] better handling of `pak` files
 
