@@ -25,7 +25,8 @@
           list:_ARRAY_, //Required, an array of strings or objects
           value:_CURRENT_VALUE_ //Required, the value to display at start
           keys:_OBJECT_, //Optional, see keys
-          search:_BOOL, //Optional, see search
+          search:_BOOL_, //Optional, see search
+          drag:_BOOL_, //Optional, drag to change value, defaults to true
           display:_DISPLAY_OBJECT_ //Optional,
           mode:_CONSTANT_ //Optional,
           name:_STRING_ //Optional,
