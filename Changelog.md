@@ -2,6 +2,7 @@
 ### 1.57.0
 #### New Features
 * [Roulette] exposed `drag` boolean flag 
+* [Core] `getVisiblePopups` can now be passed a target and direct children only
 
 #### Bug Fixes
 * [OML] removed obsolete `floating` flag
