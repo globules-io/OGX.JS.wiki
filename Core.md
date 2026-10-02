@@ -404,9 +404,9 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      app.getPopup(__id);
 
-> Get visible Popups, return array
+> Get visible Popups, returns an array of Popups. Since 1.57.0 you can pass optional parameters. If no parent is passed, the default is the current Stage and all Popups from children and sub-children are returned. To only return direct children, set target and `true` for `direct_children_only`
 
-     app.getVisiblePopups();
+     app.getVisiblePopups(__parent, __direct_children_only);
 
 > Check if a Popup exists
 
