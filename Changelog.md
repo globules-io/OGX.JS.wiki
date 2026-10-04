@@ -8,6 +8,9 @@
 * [OML] removed obsolete `floating` flag
 * [Core] fixed hidden `Popup` not removed with `removePopup` shortcut to find+kill methods
 
+#### Deprecations
+* [Data] Passing parameters instead of a single object in `weld` and `merge` were marked as deprecated and have been removed
+
 #### Other Changes
 * [Window] stricter config flags merging
 
