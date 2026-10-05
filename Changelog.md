@@ -8,7 +8,6 @@
 * [OML] added `kill` to `Uxi` tag to remove existing `Uxi` when using `Point`
 
 #### Bug Fixes
-* [OML] removed obsolete `floating` flag
 * [Core] fixed hidden `Popup` not removed with `removePopup` shortcut to find+kill methods
 
 #### Deprecations
@@ -16,6 +15,7 @@
 * [Carousel] `showPanel` and `val` methods were marked as deprecated and have been removed
 
 #### Other Changes
+* [OML] removed obsolete `floating` flag
 * [Window] stricter config flags merging
 
 
