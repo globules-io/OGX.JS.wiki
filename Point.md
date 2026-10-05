@@ -81,6 +81,17 @@
         }
     }
 
+## Kill `1.57.0+`
+> You can also dispose of unused nodes that were created at a different break point by using the same look-up methods and declaring the `kill` property
+
+    {"myId:Uxi" : { "kill": true }}    
+
+    {"*:Uxi" : {
+         "target" : { "lookdown" : {"name" : "MyName"} },
+         "kill": true
+    }}
+    
+
 ## Methods
 
 ### getPoint
