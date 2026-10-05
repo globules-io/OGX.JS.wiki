@@ -4,6 +4,7 @@
 * [Roulette] exposed `drag` boolean flag 
 * [Core] `getVisiblePopups` can now be passed a target and direct children only
 * [Ghost] added `point` support
+* [Carousel] added support to `css` `Display` when passing `list`
 
 #### Bug Fixes
 * [OML] removed obsolete `floating` flag
