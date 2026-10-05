@@ -5,6 +5,7 @@
 * [Core] `getVisiblePopups` can now be passed a target and direct children only
 * [Ghost] added `point` support
 * [Carousel] added support to `css` `Display` when passing `list`
+* [OML] added `kill` to `Uxi` tag to remove existing `Uxi` when using `Point`
 
 #### Bug Fixes
 * [OML] removed obsolete `floating` flag
