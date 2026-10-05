@@ -11,6 +11,7 @@
 
 #### Deprecations
 * [Data] Passing parameters instead of a single object in `weld` and `merge` was marked as deprecated and has been removed
+* [Carousel] `showPanel` and `val` methods were marked as deprecated and have been removed
 
 #### Other Changes
 * [Window] stricter config flags merging
