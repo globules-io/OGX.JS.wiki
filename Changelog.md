@@ -3,6 +3,7 @@
 #### New Features
 * [Roulette] exposed `drag` boolean flag 
 * [Core] `getVisiblePopups` can now be passed a target and direct children only
+* [Ghost] added `point` support
 
 #### Bug Fixes
 * [OML] removed obsolete `floating` flag
