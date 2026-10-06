@@ -20,7 +20,7 @@
 
      let config = {
           el:_SELECTOR_, //Required, selector
-          scope:_ARRAY_, //Optional, array of scope
+          scope:_STRING_, //Optional, scope
           enabled:true|false, //Optional, defaults to true
           speed:_INT_ //Optional, Transition speed, defaults to 200,
           list:_ARRAY_ //See below
@@ -71,8 +71,8 @@
           el:'#myDiv',
           scope:['public'],
           list:[
-              {label:'Meat', icon:'meat', scope:['public', 'user']}, 
-              {label:'Fish', icon:'meat', scope:['user']}
+              {label:'Meat', icon:'meat', scope:'public' user'}, 
+              {label:'Fish', icon:'meat', scope:'user'}
           ]
      }
 
@@ -80,11 +80,11 @@
 
 > Now if your visitor logs in and you now wish to display the _Meat_ node, you can update the scope of the component to reflect that, such as
 
-     tree.setScope(['user']);
+     tree.scope('user');
 
 > The component will display all nodes with the _user_ scope in its scope array, or even do
 
-     tree.setScope(['public', 'user']);
+     tree.scope('public user');
 
 > Now the component will display all nodes with _public_ and/or _user_ scope
 
@@ -92,7 +92,7 @@
 
      tree.enable();
      tree.disable();
-     tree.setScope(_ARRAY_);
+     tree.scope(_STRING_);
      tree.prev();
      tree.reset();
      tree.destroy();
