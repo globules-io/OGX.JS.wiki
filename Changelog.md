@@ -6,6 +6,7 @@
 * [Ghost] added `point` support
 * [Carousel] added support to `css` `Display` when passing `list`
 * [OML] added `kill` to `Uxi` tag to remove existing `Uxi` when using `Point`
+* [StackedTree] now sensitive to `JWT` `scope` change
 
 #### Bug Fixes
 * [Core] fixed hidden `Popup` not removed with `removePopup` shortcut to find+kill methods
