@@ -92,7 +92,7 @@
  
 
      let array = [{price:10}];
-     let template = '<span class="price">{{$price=addDec($price)}}{{$$price}}</span>';
+     let template = '<span class="price">${{$price=addDec($price)}}{{$price}}</span>';
 
 >Would result in
 
