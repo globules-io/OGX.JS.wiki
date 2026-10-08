@@ -7,6 +7,7 @@
 * [Carousel] added support to `css` `Display` when passing `list`
 * [OML] added `kill` to `Uxi` tag to remove existing `Uxi` when using `Point`
 * [StackedTree] now sensitive to `JWT` `scope` change
+* [Scope] `issuer` can be automatically set from domain, can't be passed a 2nd time on new token
 
 #### Bug Fixes
 * [Core] fixed hidden `Popup` not removed with `removePopup` shortcut to find+kill methods
