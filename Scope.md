@@ -7,6 +7,7 @@
      OGX.Scope.token(jwt_access_token_object, string_issuer);
 
 ### Eval
+> You can otherwise do some manual checks based on a given scope
 
      OGX.Scope.eval(_SCOPE_EXPRESSION_, _SCOPE_);
 
