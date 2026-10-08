@@ -10,7 +10,7 @@
 * [Scope] `issuer` can be automatically set from domain, can't be passed a 2nd time on new token
 
 #### Bug Fixes
-* [Core] fixed hidden `Popup` not removed with `removePopup` shortcut to find+kill methods
+* [Core] fixed hidden `Popup` not removed with `removePopup`
 
 #### Deprecations
 * [Data] Passing parameters instead of a single object in `weld` and `merge` was marked as deprecated and has been removed
