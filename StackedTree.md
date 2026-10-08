@@ -76,17 +76,19 @@
           ]
      }
 
-> In this case, the component is initiated with only one scope in its scope array, the _public_ scope, so it will only display the nodes that have at least _public_ in its scope array. In this example, only the _Meat_ node will be displayed.
+> In this case, the component is initiated with only one scope in its scope, the _public_ scope, so it will only display the nodes that have at least _public_ in its scope. In this example, only the _Meat_ node will be displayed.
 
 > Now if your visitor logs in and you now wish to display the _Meat_ node, you can update the scope of the component to reflect that, such as
 
      tree.scope('user');
 
-> The component will display all nodes with the _user_ scope in its scope array, or even do
+> The component will display all nodes with the _user_ scope in its scope, or even do
 
      tree.scope('public user');
 
 > Now the component will display all nodes with _public_ and/or _user_ scope
+
+> Note that if you use `JWT` scoped tokens via `OGX.Scope`, the change is automatic
 
 ## Methods
 
