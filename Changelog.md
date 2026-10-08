@@ -15,6 +15,7 @@
 #### Deprecations
 * [Data] Passing parameters instead of a single object in `weld` and `merge` was marked as deprecated and has been removed
 * [Carousel] `showPanel` and `val` methods were marked as deprecated and have been removed
+* [Scope] passing `scope` as array was marked as deprecated and has been removed
 
 #### Other Changes
 * [OML] removed obsolete `floating` flag
