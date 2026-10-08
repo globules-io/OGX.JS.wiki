@@ -2,9 +2,11 @@
 > Scope is designed to test and verify a scope against an entity
 
 ### Set
-> If you use JWT tokens, you can set your scope globally based on the token. The scope is then shared across the entire framework.
+> If you use `JWT` tokens, you can set your scope globally based on the token. The scope is then shared across the entire framework.
 
      OGX.Scope.token(jwt_access_token_object, string_issuer);
+
+> Note that starting at version `1.57.0`, if you do not set the `issuer`, it will be considered that the issuer is the main label of the current domain. For instance if the hostname is www.something.com then the issuer will be considered to be `something`. It must match the issuer of the token. Also note that the issuer can only be passed once. A newer token with a different scope can be passed later on when the app is running but the issuer cannot be overwritten.
 
 ### Eval
 > You can otherwise do some manual checks based on a given scope
