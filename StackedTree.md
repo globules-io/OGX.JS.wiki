@@ -41,7 +41,7 @@
      {
           label:_STRING_, //Required, the label of the node,
           icon:_STRING_, //Optional, a CSS icon class
-          scope:_ARRAY, //Optional, The array of scope for which this node is visible
+          scope:_STRING_, //Optional, The scope for which this node is visible
           items:_ARRAY_ //Optional, sub nodes
      }
 
@@ -71,7 +71,7 @@
           el: '#myDiv',
           scope: 'public',
           list:[
-              {label:'Meat', icon:'meat', scope:'public' user'}, 
+              {label:'Meat', icon:'meat', scope:'public user'}, 
               {label:'Fish', icon:'meat', scope:'user'}
           ]
      }
