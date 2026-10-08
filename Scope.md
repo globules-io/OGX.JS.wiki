@@ -2,7 +2,7 @@
 > Scope is designed to test and verify a scope against an entity
 
 ### Set
-> If you use JWT tokens, you can set your scope globally based on the token
+> If you use JWT tokens, you can set your scope globally based on the token. The scope is then shared across the entire framework.
 
      OGX.Scope.token(jwt_access_token, string_issuer);
 
