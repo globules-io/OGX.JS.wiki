@@ -394,7 +394,7 @@
 > Note that if you pack and encrypt, pak files will be encrypted too, starting at version `1.14.0`
 
 ### Changelog
-* `1.22.0` added `--zip` switch to `build release`
+* `1.21.2` prevent app.json erased upon double restore, fonts absolute path
 * `1.21.1` safe `release`/`restore`
 * `1.21.0` fix ejs encryption, move backup to `ogx/backup`
 * `1.20.1` added support to `.webm` in `prepare`
