@@ -1,4 +1,10 @@
 # Version 1.57
+### 1.57.1
+#### Bug Fixes
+* [Carousel] fix `index` parsing
+
+***
+
 ### 1.57.0
 #### New Features
 * [Roulette] exposed `drag` boolean flag 
