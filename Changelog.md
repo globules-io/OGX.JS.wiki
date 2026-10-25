@@ -2,6 +2,7 @@
 ### 1.57.1
 #### Bug Fixes
 * [Carousel] fix `index` parsing
+* [Point] fix route `data` not passed upon point change
 
 ***
 
