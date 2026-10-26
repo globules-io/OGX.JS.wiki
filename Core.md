@@ -233,7 +233,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
 ## Scope
 
-> An array of available scope for the entire application. If your application doesn't handle multiple types of users with different permissions, leave it to `["public"]`
+> An array of available scope for the entire application. If your application doesn't handle multiple types of users with different permissions, leave it to `"public"`
 
 > The general rule for scope is that, if it is defined as array for a node, the end user must have at least one of the expected scope to see this node. If the scope of the node is declared as string, then the scope must be exact.
 
@@ -251,8 +251,8 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
 > Loose scope example (must have as least one), `deprecated`
 
-     {"something:Something":{
-          "scope":["admin", "manager"]
+     {"something:Something": {
+          "scope": "admin manager"
      }}
 
 #### JWT mode
@@ -271,11 +271,11 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
 > If you set the `jwt` flag to `false` in `app.json`, then you can manually set the current scope by using
 
-     OGX.Scope.scope(ARRAY);
+     OGX.Scope.scope(STRING);
 
 > such as
 
-     OGX.Scope.scope(['user', 'support']);
+     OGX.Scope.scope('user support');
 
 
      
