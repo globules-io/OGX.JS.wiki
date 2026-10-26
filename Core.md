@@ -249,12 +249,6 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
           "scope":"(admin|manager)|(support+accessA)"
      }}
 
-> Loose scope example (must have as least one), `deprecated`
-
-     {"something:Something": {
-          "scope": "admin manager"
-     }}
-
 #### JWT mode
 
 > If your app supports multiple user types and you use JWT tokens, you can change the scope of the app by passing the token and the issuer to OGX.Scope
