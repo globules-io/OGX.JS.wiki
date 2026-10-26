@@ -233,11 +233,11 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
 ## Scope
 
-> An array of available scope for the entire application. If your application doesn't handle multiple types of users with different permissions, leave it to `"public"`
+> Available scope for the entire application. If your application doesn't handle multiple types of users with different permissions, leave it to `"public"`
 
-> The general rule for scope is that, if it is defined as array for a node, the end user must have at least one of the expected scope to see this node. If the scope of the node is declared as string, then the scope must be exact.
+> The general rule for scope is that, if it is defined for a node, the end user must have at least one of the expected scope to see this node. 
 
-> Strict scope example (must have all)
+> Scope example
 
      {"something:Something":{
           "scope":"admin manager"
