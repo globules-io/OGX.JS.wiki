@@ -1,3 +1,13 @@
+# Version 1.58
+### 1.58.0
+#### New Features
+* [Scroller] added `user_scroll` config attribute and `userScroll` method to turn on/off the mouse/touch scrolling
+
+#### Bug Fixes
+* [Window] fix broken `placeholder` from strict config
+
+***
+
 # Version 1.57
 ### 1.57.1
 #### Bug Fixes
