@@ -25,6 +25,12 @@
 
 > Important note, the height of the target container **must be set** in pixels or percent.
 
+### OML
+
+     {"default:Scroller": { 
+           "node:OML": [{...}]
+     }}
+
 ### Get/Set
 
 >Retrieve the HTML elements representing the content (inner) and the scroller object (outer).
