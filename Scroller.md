@@ -5,9 +5,10 @@
      let config = {
           el:_SELECTOR_,
           auto_scroll:true|false  //defaults to true, scrolls down when new content is added
-          zindex:_INT_, //defaults to 9999
-          observe:_BOOL_, //defaults to true,
-          trigger:_BOOL_ //defaults to true
+          zindex:_INT_,           //defaults to 9999
+          observe:_BOOL_,         //defaults to true,
+          trigger:_BOOL_          //defaults to true,
+          user_scroll:_BOOL_      //defaults to true
      };
      let scroller = new OGX.Scroller(config);
 
@@ -62,9 +63,14 @@
     scroller.overflows();
 
 ### Percent `1.26.0+`
-> To retrieve the current scroll position in percent
+> To retrieve the current scroll position in percent.
 
      scroller.percent();
+
+### userScroll `1.58.0+`
+> To turn on/off the user scrolling. Note that the scrolling is still available via code if set to off.
+
+     scroller.userScroll(true|false);
 
 ### Events
 
