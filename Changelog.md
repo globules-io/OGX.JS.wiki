@@ -6,6 +6,9 @@
 #### Bug Fixes
 * [Window] fix broken `placeholder` from strict config
 
+#### Other Changes
+* [Router] prevent crash with `cache` and `uncache` if route is not found
+
 ***
 
 # Version 1.57
