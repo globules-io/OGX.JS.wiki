@@ -18,8 +18,8 @@
 
     $('#myDiv').on(OGX.Scroller.READY, function(__e, __data){
         $('#myDiv').off(OGX.Scroller.READY);  //Turn it off right away
-        //now you can add content to scroller.getInner() which is the inner HTML element of the scrollpane
-        let inner = scroller.getInner();
+        //now you can add content to scroller.inner() which is the inner HTML element of the scrollpane
+        let inner = scroller.inner();
         $(inner).append(_SOME_HTML_CONTENT);
     });
 
@@ -35,8 +35,8 @@
 
 >Retrieve the HTML elements representing the content (inner) and the scroller object (outer).
 
-     scroller.getInner();
-     scroller.getOuter();
+     scroller.inner();
+     scroller.outer();
 
 >The inner HTML element is the one to use to add content to your scroller. The outer is the HTML element the component was instantiated in, which is also the mask (visible zone). You must set an height to you div to create an "overflow" for the scroller to work.
 
