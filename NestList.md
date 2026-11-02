@@ -20,7 +20,7 @@
 
      let config = {
           el:_SELECTOR_ //requited, the HTML element where to instantiate this component
-          scope:_ARRAY_ //optional, defaults to ['public']  
+          scope:_STRING_ //optional, defaults to "public" 
           list:_ARRAY_ //Array of items to display, depends on mode,
           map:_OBJECT_ //An optional map of properties (title, scope)
           order:_ARRAY_ //Optional, the preferred order of nests
