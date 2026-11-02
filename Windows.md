@@ -31,10 +31,10 @@
         head: OGX.Window.HEAD_NONE |
                OGX.Window.HEAD_CLOSE |
                OGX.Window.HEAD_BACK, //Optional, defaults to OGX.Window.STYLE_NONE
-        anim: OGX.Window.ANIM_LEFT | 
-                   OGX.Window.ANIM_RIGHT | 
-                   OGX.Window.ANIM_TOP | 
-                   OGX.Window.ANIM_BOTTOM, //Optional, default to 
+        position: OGX.Window.POSITION_LEFT | 
+                   OGX.Window.POSITION_RIGHT | 
+                   OGX.Window.POSITION_TOP | 
+                   OGX.Window.POSITION_BOTTOM, //Optional, default to 
         zindex: _INT_ ///Optional,
         icon:_STRING_ //Optional,
         icons:_ARRAY_ //Optional,
