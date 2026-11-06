@@ -152,7 +152,8 @@
 
      {
         dir:  1|-1, //if -1 : pinching in, if 1 pinching out       
-        dist: Int, //distance between the 2 touches        
+        dist: float, //distance between the 2 touches,
+        step: float //step distance since last call   
     }
 
 #### State `1.19.0+`
