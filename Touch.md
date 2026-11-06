@@ -46,6 +46,7 @@
      OGX.Touches.Drag
      OGX.Touches.Hold
      OGX.Touches.Move
+     OGX.Touches.Pinch
 
 > To enable those behaviors, you have to set their configuration.
 
@@ -136,6 +137,24 @@
         dirY: 1|0|-1 //direction Y
     }
 
+#### Pinch `1.58.0+`
+> Default configuration for Pinch.
+
+     {
+         cb_pinch: false,   //callback on pinch
+         cb_up: false,     //callback on release
+         cb_down: false,   //callback on down        
+         target: false,     //target element,
+         capture: false    //Boolean, if true, event is trapped and doesn't bubble up
+     };
+
+> Callback object
+
+     {
+        dir:  1|-1, //if -1 : pinching in, if 1 pinching out       
+        dist: Int, //distance between the 2 touches        
+    }
+
 #### State `1.19.0+`
 > If you do not want to worry about enabling and disabling the touch listeners, leave the state to `auto`. Setting `state` to `manual` will have you control when to enable and disable them, using the following code
    
@@ -148,7 +167,7 @@
      let myothertouch = new OGX.Touches.Move(this);
      myothertouch .set({...});
 
-> Note that `this.touch.dist` is an instance of `OGX.Touches.Move`. Other available objects are `OGX.Touches.Hold`, `OGX.Touches.Swipe` and `OGX.Touches.Drag`
+> Note that `this.touch.dist` is an instance of `OGX.Touches.Move`. Other available objects are `OGX.Touches.Hold`, `OGX.Touches.Swipe`, `OGX.Touches.Drag` and `OGX.Touches.Pinch`
 
 #### Double
 > Catch a double click or touch
