@@ -10,6 +10,7 @@
 
 #### Other Changes
 * [Router] prevent crash with `cache` and `uncache` if route is not found
+* [Media] `crop` prevent crash with base64 data already containing `data:image/png;base64,`
 
 ***
 
