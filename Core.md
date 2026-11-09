@@ -34,6 +34,7 @@
           disable_context: bool,
           unique: bool,
           exit: bool,
+          secure: bool,
           ready: function,
           splash: ... see splash
           config_hook: ... see config hook
@@ -114,6 +115,9 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
           //true => is unique
           //false => another instance is already running
      } );  
+
+### Secure `1.58.0+`
+> Prevents `console` logging while the app is running and crashes the tab (production builds only)
 
 ### Config Hooks `1.56.0+`
 
