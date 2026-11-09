@@ -57,6 +57,7 @@
         speed: 10, //interval speed
         x: true, //X axis
         y: false, //Y axis
+        touches: 1, //Int, number of touches for the swipe to happen
         cb_down: false,  //Function, callback
         cb_swipe: false, //Function, callback
         cb_up: false,    //Function, callback,
@@ -85,6 +86,7 @@
         limit_x: null,  //distance on X after which the drag stops
         limit_y: null,  //distance on Y after which the drag stops
         target: false,  //target if not main object
+        touches: 1, //Int, number of touches for the swipe to happen
         cb_down: false, //Function, callback
         cb_drag: false, //Function, callback
         cb_up: false    //Function, callback,
