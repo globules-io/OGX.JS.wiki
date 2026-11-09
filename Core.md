@@ -119,6 +119,8 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 ### Secure `1.58.0+`
 > Prevents `console` logging while the app is running and crashes the tab (production builds only)
 
+     let app = new OGX.App({secure: true, ...});  
+
 ### Config Hooks `1.56.0+`
 
 > To modify on-the-fly for content of `app.json`, you can use a config hook
