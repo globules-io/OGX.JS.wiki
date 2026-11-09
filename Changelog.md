@@ -4,6 +4,7 @@
 * [Scroller] added `user_scroll` config attribute and `userScroll` method to turn on/off the mouse/touch scrolling
 * [Touch] added `Pinch` type
 * [Touch] `Swipe`, `Drag`, `Move` can now be set a number of touches via `config.touches`
+* [Core] Added `secure` option to prevent `console` debugging
 
 #### Bug Fixes
 * [Window] fix broken `placeholder` from strict config
