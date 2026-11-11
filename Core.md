@@ -87,7 +87,9 @@
 
 #### WASM encrypted key and domain verification `1.58.0+`
 
-> Starting at version `1.58.0` and OGX.CLI `1.22.0`, you can opt-in to use a `WASM` extension to store the encryption key and domain, instead of using a Promise to retrieve the key.
+> Starting at version `1.58.0` and OGX.CLI `1.22.0`, you can opt-in to use a `WASM` extension to store the encryption key and domain, instead of using a Promise to retrieve the key. The encryption option must be set to `wasm`.
+
+     let app = new OGX.App({encrypted: 'wasm', ...});  
 
      ogx build release MYPASSWORD --wasm mydomain.com
 
