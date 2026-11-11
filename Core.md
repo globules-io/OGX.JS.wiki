@@ -27,14 +27,14 @@
 > Here are the available options when creating an app
  
      {
-          encrypted: bool,
+          encrypted: bool|'wasm',
           exportable: bool,
           max_render_time: int,
           max_depth: int,
           disable_context: bool,
           unique: bool,
           exit: bool,
-          secure: bool,
+          secure: bool|int,
           ready: function,
           splash: ... see splash
           config_hook: ... see config hook
@@ -117,9 +117,13 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
      } );  
 
 ### Secure `1.58.0+`
-> Prevents `console` logging while the app is running and crashes the tab (production builds only)
+> Prevents `console` logging while the app is running and crashes the tab (production builds only). Supported values are `false, true, 1, 2`. Note that this feature is experimental and not available on dev builds.
 
      let app = new OGX.App({secure: true, ...});  
+
+> If set to `true` or `1` the app tries to detect the opened console and unloads OGX (stages, views etc). If set to `2`, the app adds a crash routine to crash the tab.
+
+
 
 ### Config Hooks `1.56.0+`
 
