@@ -5,7 +5,7 @@
 * [Touch] added `Pinch` type
 * [Touch] `Swipe`, `Drag`, `Move` can now be set a number of touches via `config.touches`
 * [Core] Added `secure` option to prevent `console` debugging
-* [Core] Added `encrypted` value as `wasm`, reads from embedded web assembly binary, requires `OGX.CLI` version `1.22` with `ogx build release PWD --wasm domain.com`
+* [Core] Added `encrypted` value as `wasm`, reads from embedded web assembly binary, requires `OGX.CLI` version `1.22` with `ogx build release PWD --wasm mydomain.com`
 
 #### Bug Fixes
 * [Window] fix broken `placeholder` from strict config
