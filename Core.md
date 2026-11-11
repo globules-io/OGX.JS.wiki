@@ -85,6 +85,14 @@
           });
      });
 
+#### WASM encrypted key and domain verification `1.58.0+`
+
+> Starting at version `1.58.0` and OGX.CLI `1.22.0`, you can opt-in to use a `WASM` extension to store the encryption key and domain, instead of using a Promise to retrieve the key.
+
+     ogx build release MYPASSWORD --wasm mydomain.com
+
+> In this case the key and domain are embedded in a web assembly extension. Upon load, if the domain matches the current running domain, the key is retrieved and the files are decrypted.
+
 ### Exportable `1.25.0+`
 If set to `true`,  the `OML` tree can be exported starting from any node, if set to `false`, to export possible.
 
