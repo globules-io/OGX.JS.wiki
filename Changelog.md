@@ -4,7 +4,7 @@
 * [Scroller] added `user_scroll` config attribute and `userScroll` method to turn on/off the mouse/touch scrolling
 * [Touch] added `Pinch` type
 * [Touch] `Swipe`, `Drag`, `Move` can now be set a number of touches via `config.touches`
-* [Core] Added `secure` option to prevent `console` debugging
+* [Core] Added `secure` option to prevent `console` debugging and tab crash if set to `2`
 * [Core] Added `encrypted` value as `wasm`, reads from embedded web assembly binary, requires `OGX.CLI` version `1.22` with `ogx build release PWD --wasm mydomain.com`
 
 #### Bug Fixes
