@@ -35,10 +35,11 @@
         trigger:true|false,  //optional, triggers on rendering, defaults to false
         key:'_UNIQUE_OBJ_KEY_'  //optional but recommended, a property available across the entire data list, such as "id"
         as:_STRING_, //optional, a keyword for scope targeting in oml rendering, defaults to 'item',
-        scope:_BOOLEAN_, //optional, if the list is sensitive to scope, defaults to true
-        list:_ARRAY_, //optional, the data as array as objects,
+        scope:_BOOLEAN_ //optional, if the list is sensitive to scope, defaults to true
+        list:_ARRAY_ //optional, the data as array as objects,
         selection:_ARRAY //optional, an array of values from the key, of each element to select. Requires setting key.
         no_selection:_OBECT_ //optional, an object to define what items cannot be selected,
+        max_selection:_INT_ //optional, the max selected items (must be mode 'multi')
         shift_selection:_BOOL_ //optional, select items in a group when pressing the shift key, mode must be 'multi',
         filter_remove_selection: _BOOL_ //optional, remove the items from selection that are filtered out, defaults to `true`
         callbacks: _OBECT_  //optional, see callbacks
