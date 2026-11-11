@@ -260,7 +260,11 @@
 
 > To build an encrypted release build including js files (views, stages, controllers) `1.16.0+`
 
-    ogx build release MYPASSWORD --js
+     ogx build release MYPASSWORD --js
+
+> To build an encrypted release build while storing the key and domain in a wasm binary `1.22.0+`
+
+     ogx build release MYPASSWORD --wasm MYDOMAIN.com --js
 
 > To build via external tool
 
