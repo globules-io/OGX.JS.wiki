@@ -7,11 +7,13 @@
 
 ## Methods
 
-     app.theater.show(_ANIM_); //Show the theater, _ANIM_ is optional
-     app.theater.hide(_ANIM_); //Hide the theater, _ANIM_ is optional    
+     app.theater.show(); //Show the theater
+     app.theater.hide(); //Hide the theater
 
 ## Constants
 
-     OGX.Theater.ZOOM
-     OGX.Theater.SWAP
-     OGX.Theater.FLIP
+     OGX.Theater.SHOW  //TheaterShow, triggered when the theater is shown
+     OGX.Theater.HIDE  //TheaterHide, triggered when the theater is hidden
+     OGX.Theater.ZOOM  //TheaterZoom
+
+> Stage transitions use `OGX.Stage.SWAP` (`swap`) and `OGX.Stage.FLIP` (`flip`). Those constants are not on `OGX.Theater`. `show` and `hide` take no animation argument.

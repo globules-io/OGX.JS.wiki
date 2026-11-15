@@ -87,13 +87,13 @@
      tags.val(_ARRAY_); //Get/Set user tags
      tags.clear(); //Removes all user tags
      tags.add(_STRING_);  //Add a user tag
-     tags.remove(_STRING_);  //Add a user tag
+     tags.remove(_STRING_);  //Remove a user tag
      tags.display(_OBJECT_); //Gets or Sets the display to its internal lists
 
 ## Events
   
-     OGX.Tags.TAG_ADDED //User tag added, broadcast added tag
-     OGX.Tags.TAG_REMOVED //User tag removed, broadcast removed tag
+     OGX.Tags.ADDED //User tag added, broadcast added tag. The event string is TagsAdded
+     OGX.Tags.REMOVED //User tag removed, broadcast removed tag. The event string is TagsRemoved
      OGX.Tags.CHANGE //User tag added or removed, broadcast current tags
      OGX.Tags.SELECT //User has touched a current tag
          

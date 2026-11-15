@@ -101,5 +101,6 @@
 
 ## Events
      
-     OGX.StackedTree.CHANGE
-     OGX.StackedTree.SELECT     
+     OGX.StackedTree.BACK     //Previous level. The event string is StackedTreeBack
+     OGX.StackedTree.ENTER    //A node that has children was opened. The event string is StackedTreeEnter
+     OGX.StackedTree.SELECT   //A node with no children was selected. The event string is StackedTreeSelect     

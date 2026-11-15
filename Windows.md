@@ -30,11 +30,11 @@
         css: _CUSTOM_CSS_CLASS_,
         head: OGX.Window.HEAD_NONE |
                OGX.Window.HEAD_CLOSE |
-               OGX.Window.HEAD_BACK, //Optional, defaults to OGX.Window.STYLE_NONE
+               OGX.Window.HEAD_BACK, //Optional, defaults to OGX.Window.HEAD_BACK ('back')
         position: OGX.Window.POSITION_LEFT | 
                    OGX.Window.POSITION_RIGHT | 
                    OGX.Window.POSITION_TOP | 
-                   OGX.Window.POSITION_BOTTOM, //Optional, default to 
+                   OGX.Window.POSITION_BOTTOM, //Optional, defaults to OGX.Window.POSITION_LEFT ('left') 
         zindex: _INT_ ///Optional,
         icon:_STRING_ //Optional,
         icons:_ARRAY_ //Optional,
@@ -55,18 +55,18 @@
 
      let win = this.addWindow(config);
 
-> Example - create a window of 300px width with a scrollable body and a 'BACK' head style and show it right away animating it (slide) coming FROM the LEFT
+> Example - create a window of 300px width with a scrollable body, a BACK head, and a left-side position
 
     let config = {
         id:'myWindow',
         head: OGX.Window.HEAD_BACK, //or 'back'
         width: '300px',
-        anim: OGX.Window.ANIM_LEFT,
+        position: OGX.Window.POSITION_LEFT, //or 'left'
         scroll:true     
     };
     let win = app.addWindow(config);
 
-> Note that you can also use the value of the constant for the animation, such as `'left'`, `'right'`, `'top'` or `'bottom'`. Using the constant is recommended though in case of future changes.
+> The slide direction is `position`: `POSITION_LEFT`, `POSITION_RIGHT`, `POSITION_TOP`, `POSITION_BOTTOM`, or the strings `left`, `right`, `top`, and `bottom`. The default is `left`. `anim` defaults to `false`. If `position` is omitted and `anim` is a string, that string is copied onto `position` and a deprecation warning is logged. There is no `OGX.Window.ANIM_LEFT` constant.
 
 ## Size
 > Window supports size expressions. Size can be passed as number or string (with or without unit). For more info about this, check out the [Data component](https://github.com/globules-io/OGX.JS/wiki/Data#getbestsize).

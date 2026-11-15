@@ -35,7 +35,7 @@
           selectable: _BOOL_ //Optional, defaults to true,
           no_selection: _ARRAY_, //Optional, an array of dates that cannot be selected, must match layout format
           select_past: _BOOL_ //Optional, defaults to true,
-          select_futuret: _BOOL_ //Optional, defaults to true,
+          select_future: _BOOL_ //Optional, defaults to true,
           off_dates: _ARRAY_, //Optional, an array of dates to be dislayed as "off"
           swipe:_BOOL_ //Optional, defaults to true,
           browse:_BOOL_ //Optional, defaults to true,

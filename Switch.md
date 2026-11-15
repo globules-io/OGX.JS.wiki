@@ -14,12 +14,11 @@
 
      let config = {
           el:_SELECTOR_, //Required, selector
-          data:[{label:_STRING_, value:*}, {label:_STRING_, value:*}],  //Defaults to [{label:'OFF', value:0}, {label:'ON', value:1}] //Optional
+          data:[{label:_STRING_, value:*}, {label:_STRING_, value:*}],  //Defaults to [{label:'OFF', value:false}, {label:'ON', value:true}]
           labels:true|false, //Optional, display labels, default to true
           enabled:true|false, //Optional, defaults to true
           name:_STRING_, //Optional
-          value:*, //The current value
-          speed:_INT_ //Optional, animation speed, defaults to 250ms          
+          value:* //The current value. Defaults to false          
      };
      let switch = new OGX.Switch(config);
 

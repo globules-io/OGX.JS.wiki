@@ -123,7 +123,7 @@
 
      ..., sort:{enabled:true, property:'type', way:1}, ...
 
-> Note that _way_ is the sorting order, either ascending (-1) or descending (1)
+> `way` is passed to `List.order`. `1` is ascending and `-1` is descending. The default `way` is `1`.
 
 ## Methods
 

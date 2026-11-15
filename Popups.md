@@ -25,7 +25,7 @@
           max_width:_NUMBER_ //Optional, if resizable, the max width in pixels
           max_height:_NUMBER_ //Optional, if resizable, the max height in pixels
           x:_NUMBER_, //Optional, the x position at start
-          y:_NUMBER_, //Optional, the x position at start
+          y:_NUMBER_, //Optional, the y position at start
           title:_STRING_, //Optional, the title of the popup,
           buttons:_ARRAY_, //Optional, an array of strings or objects    
           tabs:_ARRAY_, //Optional, an array of objects as required for OGX.Tabs
@@ -338,11 +338,11 @@
 
 #### Anim
 
-> You can show/hide using an animation (or not). Only 2 animations are supported for now: `OGX.Popup.FADE` and `OGX.Popup.SCALE`, that you should set in the config of the Popup, such as
+> You can show or hide a popup with an animation, or without one. The anim constants are `OGX.Popup.FADE` (`fade`), `OGX.Popup.SCALE` (`scale`), and `OGX.Popup.SLIDE` (`slide`).
 
      {
           ..., 
-          anim: OGX.Popup.FADE | OGX.Popup.SCALE | false
+          anim: OGX.Popup.FADE | OGX.Popup.SCALE | OGX.Popup.SLIDE | false
      }   
 
 > `OGX.Popup.SCALE` can be adjusted via an additional parameter `anim_param`, which determines the scaling factor of the animation, and defaults to 0.7
@@ -353,7 +353,7 @@
           anim_param:{scale:0.7}
      }    
 
-> Note that you can also use the value of the constant, such as `'fade'` or `'scale'`, using the constant is recommended in case of future changes. 
+> You can also pass the string value, such as `'fade'`, `'scale'`, or `'slide'`. 
          
 
 ## Move
@@ -369,7 +369,7 @@
 
      app.removePopup(_ID_, _ANIMATION_, _CALLBACK_, _CB_PARAMS_);
 
-> Deleting a popup will also call the _destroy_ method of any view embedded inside the popup. Note that if you want to remove a popup with no animation, you can pass `false` or `OGX.Popup.NOANIM`. If no _animation_ value is passed, the popup will be removed reusing the animation used to show that popup. 
+> Deleting a popup will also call the _destroy_ method of any view embedded inside the popup. Pass `false` to remove it with no animation. `app.removePopup` defaults that argument to `true`. There is no `OGX.Popup.NOANIM` constant. 
 
 ## Events
 

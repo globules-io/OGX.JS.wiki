@@ -45,7 +45,7 @@
 
 > If you use HTML templates and your templates are stored in the templater, you can do
 
-      let config = {..., left:{width:'50%', html:OGX.Templater.getTemplate('whatever') ...}};
+      let config = {..., left:{width:'50%', html:OGX.Templater.get('whatever') ...}};
 
 > If you wish to auto instantiate objects within the components, pass an OML node, such as
 
@@ -61,13 +61,11 @@
 
 ## Events
    
-      OGX.Iceberg.READY 
-      OGX.Iceberg.SWIPE
-      OGX.Iceberg.SWIPE_LEFT 
-      OGX.Iceberg.SWIPE_RIGHT     
-      OGX.Iceberg.SWIPE_UP 
-      OGX.Iceberg.SWIPE_DOWN
-      OGX.Iceberg.RESTORE
+      OGX.Iceberg.SWIPE_LEFT    //icebergSwipeLeft
+      OGX.Iceberg.SWIPE_RIGHT   //icebergSwipeRight
+      OGX.Iceberg.SWIPE_UP      //icebergSwipeUp
+      OGX.Iceberg.SWIPE_DOWN    //icebergSwipeDown
+      OGX.Iceberg.RESTORE       //icebergRestore
 
 
 ## Destroy
