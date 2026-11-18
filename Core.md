@@ -33,9 +33,9 @@
           max_depth: int,
           disable_context: bool,
           unique: bool,
-          exit: bool,
-          secure: ... see secure,
+          exit: bool,         
           ready: function,
+          secure: ... see secure,
           splash: ... see splash
           config_hook: ... see config hook
      }
@@ -127,11 +127,11 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
      } );  
 
 ### Secure `1.58.0+`
-> Detects console debugging. Note that this feature is experimental and not available on dev builds.
+> Detects console debugging. Note that this feature is **experimental**.
 
      let app = new OGX.App({secure: true, ...});  
 
-> Passing `true` fallbacks to safe values (see below) and trigger an event `OGX.Secure.IS_DEBUGGED`. You can pass an object instead of a boolean to control advanced features.
+> Passing `true` fallbacks to safe values (see below) and trigger an event `OGX.Secure.IS_DEBUGGED` when the console is open. You can pass an object instead of a Boolean to control advanced features.
 
      {watch_console: true, unload_files: false, crash_tab: false}
 
