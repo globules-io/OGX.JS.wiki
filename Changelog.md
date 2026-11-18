@@ -1,4 +1,9 @@
 # Version 1.58
+### 1.58.1
+#### Other Changes
+* [Core] Changed secure option as object to allow more control, added event `OGX.Secure.IS_DEBUGGED`
+
+
 ### 1.58.0
 #### New Features
 * [Scroller] added `user_scroll` config attribute and `userScroll` method to turn on/off the mouse/touch scrolling
