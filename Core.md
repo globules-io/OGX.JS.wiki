@@ -131,7 +131,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      let app = new OGX.App({secure: true, ...});  
 
-> Passing `true` fallbacks to safe values (see below) and trigger an event `OGX.Secure.IS_DEBUGGED` when the console is open. You can pass an object instead of a Boolean to control advanced features.
+> Passing `true` fallbacks to safe values (see below) and triggers an event `OGX.Secure.IS_DEBUGGED` when the console is open. You can pass an object instead of a Boolean to control advanced features.
 
      {watch_console: true, unload_files: false, crash_tab: false}
 
