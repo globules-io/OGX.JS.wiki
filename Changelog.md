@@ -1,3 +1,10 @@
+# Version 1.59
+### 1.59.0
+#### New Features
+* [Secure] refactored into a key/value `wasm` stash (requires CLI 1.24+)
+
+***
+
 # Version 1.58
 ### 1.58.1
 #### Other Changes
