@@ -6,10 +6,12 @@
 ***
 
 # Version 1.58
+### 1.58.2
+* [Uxi] `parse` fix missing data parameter
+
 ### 1.58.1
 #### Other Changes
 * [Core] Changed secure option as object to allow more control, added event `OGX.Secure.IS_DEBUGGED`
-
 
 ### 1.58.0
 #### New Features
