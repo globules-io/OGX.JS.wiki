@@ -3,6 +3,9 @@
 #### New Features
 * [Secure] refactored into a key/value `wasm` stash (requires CLI 1.24+)
 
+#### Deprecations
+* [Router] `expire` has been marked as deprecated in favor to `uncache`
+
 ***
 
 # Version 1.58
