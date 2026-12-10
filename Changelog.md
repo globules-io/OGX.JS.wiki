@@ -7,7 +7,7 @@
 
 # Version 1.58
 ### 1.58.3
-* [Router] fix `Uxi` not destroyed when uncached
+* [Router] fix top most `Uxi` not destroyed when route is uncached
 
 ### 1.58.2
 * [Uxi] `parse` fix missing data parameter
