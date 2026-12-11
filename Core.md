@@ -124,7 +124,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
      let app = new OGX.App({unique: (__bool) => {
           //true => is unique
           //false => another instance is already running
-     } );  
+     }} );  
 
 ### Secure `1.58.0+`
 > Detects console debugging. Note that this feature is **experimental**.
@@ -142,7 +142,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
   
      let app = new OGX.App({config_hook: (config)=>{
            //modify config (app.json) as you wish
-     });   
+     }});   
 
 ### Ready `1.47.0+ `  
 
@@ -150,7 +150,7 @@ If set to `true`,  the `OML` tree can be exported starting from any node, if set
 
      let app = new OGX.App({ready: () => {
           //app is ready 
-     });
+     }});
  
 
 ## Routing
