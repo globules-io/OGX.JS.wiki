@@ -4,6 +4,7 @@
 * [Secure] refactored into a key/value `wasm` stash (requires CLI 1.24+)
 * [Uxi] Adding a node to `nodes` via `this.add` recursively bubbles up the tree via overridable callback `onChildAdded`
 * [Uxi] Removing a node from `nodes` via `this.remove` recursively bubbles up the tree via overridable callback `onChildRemoved`
+* [Carousel] better handling of linking panels to nodes by handling `this.onChildAdded` callback
 
 #### Deprecations
 * [Router] `expire` has been marked as deprecated in favor to `uncache`
