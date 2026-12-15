@@ -12,7 +12,7 @@
 
      ogx secret MYDOMAIN
 
-### getSecret
+### Retrieving
 > Return a value based on the property it was stored with
 
      OGX.Secure.getSecret('my_property', (__res)=>{console.log(__res)});
