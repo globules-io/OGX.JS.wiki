@@ -1,5 +1,7 @@
 > Staring at version `1.59.0`, `OGX.Secure` can be used to retrieve more sensitive information from a `wasm` stash. This requires OGX.CLI version 1.23.0. The built-in `wasm` binary will check for the current domain it is ran on, and if it matches the domain set at storage time, it will return the value.
 
+> While this is not a completely secure solution for the front-end, it prevents exposing sensitive hardcoded values in the code, by discouraging bad actors with having to work to extract values.
+
 ### Storing
 > Create `ogx_secret.json` on the project root. Store the information in a single object, such as 
 
