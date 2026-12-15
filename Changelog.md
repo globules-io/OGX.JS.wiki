@@ -8,6 +8,7 @@
 
 #### Deprecations
 * [Router] `expire` has been marked as deprecated in favor to `uncache`
+* [Carousel] `val` and `showPanel` were marked as deprecated and have been removed
 
 ***
 
