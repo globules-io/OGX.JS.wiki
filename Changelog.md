@@ -1,7 +1,7 @@
 # Version 1.59
 ### 1.59.0
 #### New Features
-* [Secure] refactored into a key/value `wasm` stash via `getSecret` method (requires CLI 1.24+)
+* [Secure] refactored into a key/value `wasm` stash via `getSecret` method (requires CLI 1.23+)
 * [Uxi] Adding a node to `nodes` via `this.add` recursively bubbles up the tree via overridable callback `onChildAdded`
 * [Uxi] Removing a node from `nodes` via `this.remove` recursively bubbles up the tree via overridable callback `onChildRemoved`
 * [Carousel] better handling of linking panels to nodes and `focus`/`blur` by handling `this.onChildAdded` callback
