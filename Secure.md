@@ -1,5 +1,18 @@
-> Staring at version 1.59.0, OGx.Secure can be used to retrieve more sensitive information from a wasm stash. This requires OGX.CLI version 1.23.0.
+> Staring at version `1.59.0`, OGX.Secure can be used to retrieve more sensitive information from a wasm stash. This requires OGX.CLI version 1.23.0. The built-in `wasm` binary will check for the current domain it is ran on, and if it matches the domain set at storage time, it will return the value.
+
+### Storing
+> Create `ogx_secret.json` on the project root. Store the information in a single object, such as 
+
+     { 
+        "my_property" : "my_value",
+         ...
+     }
+
+> Then trom the OGX.CLI, run 
+
+     ogx secret MYDOMAIN
 
 ### getSecret
 > Return a value based on the property it was stored with
-     OGX.Secure.getSecret('test', (__res)=>{console.log(__res)});
+
+     OGX.Secure.getSecret('my_property', (__res)=>{console.log(__res)});
