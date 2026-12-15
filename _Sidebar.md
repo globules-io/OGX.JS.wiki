@@ -19,6 +19,7 @@
    * [[Point|Point]]
    * [[Popup|Popups]]
    * [[Scope|Scope]]
+   * [[Secure|Secure]]
    * [[Stage|Stage]]  
    * [[Tasker|Tasker]]    
    * [[Theater|Theater]]
