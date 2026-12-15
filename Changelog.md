@@ -8,6 +8,7 @@
 
 #### Deprecations
 * [Router] `expire` has been marked as deprecated in favor to `uncache`
+* [Router] `onpopstate` multiple arguments was deprecated and the warning and handling has been removed
 * [Carousel] `val` and `showPanel` were marked as deprecated and have been removed
 
 ***
