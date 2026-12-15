@@ -2,6 +2,8 @@
 ### 1.59.0
 #### New Features
 * [Secure] refactored into a key/value `wasm` stash (requires CLI 1.24+)
+* [Uxi] Adding a node to `nodes` via `this.add` recursively bubbles up the tree via overridable callback `onChildAdded`
+* [Uxi] Removing a node from `nodes` via `this.remove` recursively bubbles up the tree via overridable callback `onChildRemoved`
 
 #### Deprecations
 * [Router] `expire` has been marked as deprecated in favor to `uncache`
