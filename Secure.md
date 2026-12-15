@@ -8,7 +8,7 @@
          ...
      }
 
-> Then trom the OGX.CLI, run 
+> Then using the OGX.CLI, run 
 
      ogx secret MYDOMAIN
 
