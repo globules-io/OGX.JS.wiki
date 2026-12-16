@@ -5,7 +5,7 @@
 * [Uxi] Adding a node to `nodes` via `this.add` recursively bubbles up the tree via overridable callback `onChildAdded`
 * [Uxi] Removing a node from `nodes` via `this.remove` recursively bubbles up the tree via overridable callback `onChildRemoved`
 * [Carousel] Better handling of linking panels to nodes and `focus`/`blur` by handling `this.onChildAdded` callback
-* [Router] Cache now supports dynamic routes (routes using regex / capture)
+* [Router] `Cache` now supports dynamic routes (routes using regex / capture)
 
 #### Deprecations
 * [Router] `expire` has been marked as deprecated in favor to `uncache`
