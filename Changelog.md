@@ -7,6 +7,9 @@
 * [Carousel] Better handling of linking panels to nodes and `focus`/`blur` by handling `this.onChildAdded` callback
 * [Router] `Cache` now supports dynamic routes (routes using regex / capture)
 
+#### Bug Fixes
+* [Router] fixed `request` passed to `popstate` callback containing obsolete values
+
 #### Deprecations
 * [Router] `expire` has been marked as deprecated in favor to `uncache`
 * [Router] `onpopstate` multiple arguments was deprecated and the warning and handling has been removed
