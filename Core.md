@@ -19,7 +19,7 @@
      {
          "routing":{},
          "vapps":{},
-         "templates":{},
+         "preload":{},
          "scope":"public"        
      }
 
