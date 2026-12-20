@@ -49,12 +49,12 @@
 
     this.onSleep = function(__self){ ... };
 
-### onNodeAdded `1.49.0+`
+#### onNodeAdded `1.49.0+`
 > Called recursively when a Uxi is added downstream, passed the added Uxi and a boolean to indicate if the current node is the parent
 
     this.onNodeAdded = function(__uxi, __self){ ... };
 
-### onNodeRemoved `1.49.0+`
+#### onNodeRemoved `1.49.0+`
 > Called recursively when a Uxi is removed downstream, passed the removed Uxi and a boolean to indicate if the current node was the parent
 
     this.onNodeRemoved = function(__uxi, __self){ ... };
